@@ -4,7 +4,7 @@ Tam plan: [PLAN.md](PLAN.md) · İçerik yazım kuralları: [ICERIK-REHBERI.md](
 
 ## Kaynaklar
 - `kaynaklar/` (PDF'ler ve `kaynaklar/_metin/` çıkarılmış metinler) **asla** commit edilmez, `docs/` altına kopyalanmaz, yayınlanmaz, hiçbir servise gönderilmez.
-- Kaynaktan görsel, paragraf veya ünite sonu sorusu **birebir** alınmaz; her şey kendi cümlelerimizle yazılır.
+- Kaynaktan görsel, paragraf, ünite sonu sorusu veya çıkmış sınav sorusu **birebir** alınmaz; her şey kendi cümlelerimizle yazılır (sınanan bilgi aynı kalır).
 - Site gönüllü ve gayriresmîdir: İÜ/AUZEF logosu, resmî görünüm veya "resmî" iddiası yok.
 
 ## Paralel oturumlar
@@ -19,6 +19,8 @@ Tam plan: [PLAN.md](PLAN.md) · İçerik yazım kuralları: [ICERIK-REHBERI.md](
 - Ünite sonu sorularının sınadığı bilgi havuza girer; kök ve şıklar yeniden yazılır, şık sırası değişir.
 - Soru id'leri (`<ders>-NN-MM`) **asla** yeniden numaralanmaz veya başka soruya verilmez; yeni soru sona eklenir.
 - Markdown'da `{{`, `}}` ve çıplak `<` kullanılmaz (Vue derlemesini bozar).
+- Cevap anahtarı (resmî, derleme ya da kitabın kendi anahtarı) kitapla çelişirse **kitap esas alınır**; açıklamada not düşülür.
+- Çıkmış soru havuzu `docs/<ders>/data/cikmis.json` yalnızca ana oturumda düzenlenir; id'ler (`<ders>-cikmis-NNN`) sabittir. Güncel e-kitapta olmayan konu `guncel: false` ile işaretlenir, silinmez.
 
 ## Bitirmeden önce
 1. `npm run kontrol -- <ders>` hatasız.

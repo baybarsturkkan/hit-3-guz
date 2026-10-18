@@ -80,3 +80,34 @@ Frontmatter: `title`, `ders`, `unite`, `sinav: vize|final`. Bölümler:
 
 ## Yayın
 GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparım (ya da komutları veririm). Repo Settings → Pages → Source: **GitHub Actions**. Workflow her push'ta kontrol + derleme yapıp `https://<kullanıcı>.github.io/<repo>/` adresine yayınlar.
+
+---
+
+# Durum (2026-10-18)
+
+## Yapılanlar
+- **İskelet** (commit `b050ac9`): VitePress sitesi, bileşenler (ünite soruları, deneme, tekrar listesi, kartlar, ilerleme), Türkçe katlamalı arama, `scripts/pdf_metin.py` (ünite sınırı satır düzeyinde bulunur), `scripts/kontrol.mjs`, GitHub Pages workflow'u, `CLAUDE.md`, `ICERIK-REHBERI.md`.
+- **Pilot ders TV Analizi:** 14 ünite, 365 soru, 182 kart; `kontrol --tam` ve build hatasız; tarayıcıda masaüstü ve 375px mobilde test edildi.
+- **Çıkmış soru havuzları** (commit `760d37d`): kullanıcının eklediği 3 soru PDF'inden (Kurumsal vize, Kurumsal final/büt, İkna çıkmış).
+  - `docs/ikna/data/cikmis.json`: 104 soru (82 çıkmış + 22 "Ek soru"), tüm ünitelere dağılmış, doğru şık konumu dengeli.
+  - `docs/kurumsal/data/cikmis.json`: 172 soru. Yıllar arası tekrarlar birleştirildi. 116'sı güncel kitaptaki konulardan (ünite başına 6–13 soru; çıkmış soru olmayan ünitelere "Ek soru"), 56'sı eski müfredat.
+  - Biçim: `id` = `<ders>-cikmis-NNN`, `sinav` (vize/final), `unite?`, `kaynak[]` (ör. "2024-25 Final" ya da "Ek soru"), `guncel?`.
+  - Deneme sayfası: "Soru kaynağı" seçimi (Çıkmış — varsayılan / Ünite soruları / Karışık) ve "eski konuları da kat" onay kutusu (varsayılan açık). Vize kapsamı: ünitesi bilinen soruda ünite ≤ 7, bilinmeyende `sinav === 'vize'`.
+  - Etiketler: "Ek soru"lar "Çıkmış soru" diye değil "Ek soru" diye gösterilir; incelemede "Çıktığı sınav: …" ve eski müfredat notu var.
+  - `kontrol.mjs` çıkmış dosyalarının şemasını, şık dağılımını ve soru PDF'leriyle kopya benzerliğini denetler.
+
+## Kararlar ve nedenleri
+- **Kurumsal e-kitabı 2025-26'da yenilenmiş.** Eski sınavlardaki konuların yaklaşık yarısı güncel metinde yok (Mintzberg, White, Goffee-Jones, konu yaşam döngüsü, Carroll, Moore-Thorson, iletişim iklimi, İPS vb.). Bu sorular silinmedi, `guncel: false` ile işaretlendi: hoca yine sorabilir ama öğrenci önceliği bilsin diye.
+- **Cevap anahtarları kitaba göre düzeltildi:**
+  - İkna: Freud → libido; tutumun bilişsel ögesi → düşünce; Park'ın kitle tanımı → eleştiri yeteneği olmayan topluluk; ethos iki yönlü (değerler ve güvenilirlik); "adalet" diye verilen tanım aslında sağduyu.
+  - Kurumsal kitabın kendi ünite sonu anahtarı hatalı: u2 S7, u2 S8, u4 S12, u5 S9, u10 S2 (doğrusu çerçeve çatışması), u10 S3 (doğrusu gündem kurma). Açıklamalarda not düşüldü.
+  - Kurumsal derlemede çelişkili iki soru (kriz yönetimi "geleceği öngörmek"; işlevsel yaklaşım–sosyal sorumluluk) havuza alınmadı. Moore-Thorson sorusu mantıklı olan "değildir" kalıbıyla yazıldı.
+- **Sorular birebir kopyalanmadı.** Site herkese açık; aynı bilgi sınanıyor ama kök ve şıklar yeniden yazıldı, şıklar karıştırıldı. Kullanıcı 2026-10-18'de çıkmış soruların şık yerleri dahil birebir kopyalanmasını istedi; telif durumu doğrulanamadığı için bu yapılmadı (bkz. sıradaki adımlar).
+- Sidebar dosya sisteminden üretilir; oturumlar paylaşılan dosyalara dokunmadan paralel çalışabilir.
+
+## Sıradaki adımlar
+1. **Pilot değişiklikleri bekleniyor:** kullanıcı "pilotta şu değişiklikleri istiyorum" yazdı ama liste boş geldi; ne istendiği sorulacak.
+2. Çıkmış soruların birebir hâli konusunda kullanıcıyla karar netleşecek (yeniden yazılmış hâller şu an yayında olacak hâl).
+3. Pilot onayından sonra 8 içerik oturumu: İkna 1–7, İkna 8–14, İmaj 1–7, İmaj 8–14, Yazım 1–7, Yazım 8–14, Kurumsal 1–14, Sağlık 1–14. Kurumsal oturumu güncel (2025-26) metni esas alır.
+4. Son entegrasyon: oturum çıktılarının kontrolü, örnek ünitelerin kaynakla karşılaştırılması, tam `npm run kontrol` + build, commit.
+5. **Push yapılmadı.** GitHub'da public repo açılınca remote ekleme ve push kullanıcının onayıyla yapılacak; Pages kaynağı "GitHub Actions" seçilecek.
