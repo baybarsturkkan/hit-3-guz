@@ -1,0 +1,1009 @@
+{
+  "aciklama": "Önceki yılların AUZEF İkna Teorileri ve Retorik sınav sorularından uyarlanmıştır (aynı bilgi, yeniden yazılmış soru ve şıklar). \"Ek soru\" olanlar az soru çıkmış konular için kitaptan eklenmiştir.",
+  "sorular": [
+    {
+      "id": "ikna-cikmis-001", "unite": 1, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "İletişimle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Karşılıklı mesaj alışverişine dayanır.",
+        "Jest, mimik, dış görünüş, sözcük ve cümle gibi pek çok ögeyi kapsar.",
+        "Basit ve tek parçalı bir düzeneğe sahiptir.",
+        "İnsan için bir yaşam becerisidir.",
+        "İnsan yaşamında önemli bir yer tutar."
+      ],
+      "cevap": 2,
+      "aciklama": "İletişim; kaynak, mesaj, kanal, alıcı, geri bildirim ve bağlam gibi pek çok bileşenin etkileşimiyle gerçekleşen karmaşık bir süreçtir; basit bir düzenek değildir."
+    },
+    {
+      "id": "ikna-cikmis-002", "unite": 1, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Topluma ait değer ve yargıların toplumun öteki üyeleriyle paylaşılması, iletişim gereksiniminin hangi boyutlarına örnektir?",
+      "secenekler": ["Bireysel ve psikolojik", "Toplumsal ve kültürel", "Psikolojik ve toplumsal", "Kültürel ve psikolojik", "Bireysel ve toplumsal"],
+      "cevap": 1,
+      "aciklama": "Ortak değer ve yargıları paylaşmak hem toplumu bir arada tutar hem kültürü kuşaktan kuşağa taşır; bu yüzden toplumsal ve kültürel boyuta girer."
+    },
+    {
+      "id": "ikna-cikmis-003", "unite": 1, "sinav": "vize", "kaynak": ["2025-26 Vize", "2024-25 Vize"],
+      "soru": "Aristoteles iletişimin olmazsa olmaz üç temel ögesini hangileri olarak tanımlamıştır?",
+      "secenekler": ["Kaynak – araç – hedef", "Mesaj – kanal – geri bildirim", "İçerik – yapı – simge", "Konuşmacı – konuşma – dinleyiciler", "Mesaj – metin – ses"],
+      "cevap": 3,
+      "aciklama": "Aristoteles \"Retorik\"te iletişimi konuşmacı, konuşma ve dinleyiciler üzerinden açıklar; bu, kaynak–mesaj–alıcı modellerinin ilk örneğidir."
+    },
+    {
+      "id": "ikna-cikmis-004", "unite": 1, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "İkna sürecinde hedefin tutumlarıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Geçmişten, gelenekten ve inançlardan beslenen tutumları değiştirmek neredeyse imkânsızdır.",
+        "Çok önemli olmayan tutumları değiştirmek daha kolaydır.",
+        "Tutum değişikliği yaratmak isteyen kaynak önce hedefin o tutuma ne kadar bağlı olduğunu bilmelidir.",
+        "Farklı konulara ilişkin tutumların oluşumu ve bağlılık şiddeti birbirinden farklıdır.",
+        "Hedefin tutuma bağlılığı ne kadar güçlü olursa olsun tutum kolayca değiştirilebilir."
+      ],
+      "cevap": 4,
+      "aciklama": "Bağlılık şiddeti arttıkça tutumu değiştirmek zorlaşır; bu yüzden \"her durumda kolayca değişir\" ifadesi yanlıştır."
+    },
+    {
+      "id": "ikna-cikmis-005", "unite": 1, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Kitaba göre iletişim sürecinin en önemli unsuru hangisidir?",
+      "secenekler": ["Kaynak", "Mesaj", "Kanal", "Kod", "Alıcı"],
+      "cevap": 0,
+      "aciklama": "Kitapta kaynağın iletişim sürecinin en önemli unsuru olduğu belirtilir; mesajı oluşturan ve ileten odur."
+    },
+    {
+      "id": "ikna-cikmis-006", "unite": 1, "sinav": "vize", "kaynak": ["Ek soru"],
+      "soru": "İkna edici iletişimin amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yalnızca hedefe bilgi aktarmak",
+        "Hedefi baskıyla istenen yöne zorlamak",
+        "Hedefte istenen yönde tutum ve davranış değişikliği sağlamak ya da mevcut tutum ve davranışın korunmasını sağlamak",
+        "Yalnızca hedefi eğlendirmek",
+        "Kaynağın kendini ifade etmesini sağlamak"
+      ],
+      "cevap": 2,
+      "aciklama": "İkna edici iletişim, hedefte istenen yönde değişiklik yaratmayı ya da mevcut tutum ve davranışların aynı kalmasını amaçlar."
+    },
+    {
+      "id": "ikna-cikmis-007", "unite": 1, "sinav": "vize", "kaynak": ["Ek soru"],
+      "soru": "Ünitenin sonucuna göre iknayı zorlamadan ayıran temel özellik nedir?",
+      "secenekler": [
+        "Yalnızca kitle iletişim araçlarıyla yapılması",
+        "Mutlaka yüz yüze gerçekleşmesi",
+        "Geri bildirim içermemesi",
+        "Bilinçli bir niyetle ve hedefin rızası alınarak tutum ve davranış değişikliği amaçlaması",
+        "Kaynağın hedeften daha güçlü olması"
+      ],
+      "cevap": 3,
+      "aciklama": "İkna bilinçli bir niyet taşır ve değişikliği zorlama olmadan, hedefin rızasıyla sağlamayı amaçlar."
+    },
+    {
+      "id": "ikna-cikmis-008", "unite": 2, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Bireyler arasındaki mesafeleri özel, kişisel, sosyal ve genel alan olarak dörde ayıran bilim insanı kimdir?",
+      "secenekler": ["Carl Hovland", "Edward T. Hall", "Leon Festinger", "Albert Mehrabian", "Paul Watzlawick"],
+      "cevap": 1,
+      "aciklama": "Proksemik (yakınlık bilimi) alanının kurucusu Edward T. Hall'dur."
+    },
+    {
+      "id": "ikna-cikmis-009", "unite": 2, "sinav": "vize", "kaynak": ["2025-26 Vize", "2024-25 Vize"],
+      "soru": "Yalnızca aile bireylerine ve sevilen kişilere ayrılan, bunlar dışında birinin girmesi rahatsızlık yaratan mesafe hangisidir?",
+      "secenekler": ["Kişisel alan", "Sosyal alan", "Özel alan", "Genel alan", "Fiziksel alan"],
+      "cevap": 2,
+      "aciklama": "En yakın ve en mahrem mesafe özel alandır."
+    },
+    {
+      "id": "ikna-cikmis-010", "unite": 2, "sinav": "vize", "kaynak": ["2025-26 Vize", "2025-26 Final"],
+      "soru": "Kaynağın söyledikleriyle yaptıklarının birbiriyle çelişmemesi hangi kavramla ifade edilir?",
+      "secenekler": ["Özgüven", "Uzmanlık", "Samimiyet", "Analitik düşünme", "Tutarlılık"],
+      "cevap": 4,
+      "aciklama": "Söylemi ile eylemi uyumlu olan kaynak tutarlıdır ve hedefin gözünde güvenilir olur."
+    },
+    {
+      "id": "ikna-cikmis-011", "unite": 2, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Bugünün olaylarından ders çıkararak geleceğe dönük doğru stratejiler belirleyebilmeyi sağlayan ve kaynağın güvenilir görülmesine zemin hazırlayan özellik hangisidir?",
+      "secenekler": ["Analitik düşünme", "Samimiyet", "Tutarlılık", "Özgüven", "Uzmanlık"],
+      "cevap": 0,
+      "aciklama": "Analitik düşünme becerisine sahip kişiler olayları çözümleyip geleceğe dönük doğru stratejiler kurar."
+    },
+    {
+      "id": "ikna-cikmis-012", "unite": 2, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "\"İnsanların gerçeği nasıl algılayıp yorumladığını, kişinin gerçekliğe ilişkin kendi görüşünden vazgeçmeden anlayabilmesi\" hangi kavramın tanımıdır?",
+      "secenekler": ["Sempati", "Güvenilirlik", "Tutum", "Empati", "Davranış"],
+      "cevap": 3,
+      "aciklama": "Bu tanım empatiye aittir; empati kendi görüşünü kaybetmeden karşıdakini anlamaktır."
+    },
+    {
+      "id": "ikna-cikmis-013", "unite": 2, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "İkna sürecinde kaynağın empati yeteneği neden önemlidir?",
+      "secenekler": [
+        "Kaynağın yalnızca duygusal bağ kurmasını sağladığı için",
+        "Kişinin kendini karşısındakinin yerine koyarak onun duygu durumunu anlamaya çalışmasını ve bunu ifade etmesini sağladığı için",
+        "Yalnızca benzer duygular yaşamakla sınırlı olduğu için",
+        "Yalnızca sözlü iletişim becerisini geliştirdiği için",
+        "Karşıdakini yalnızca duygusal olarak anlamayı gerektirdiği için"
+      ],
+      "cevap": 1,
+      "aciklama": "Empati sayesinde kaynak hedefin ne hissettiğini ve neye ihtiyaç duyduğunu kavrar; mesajını da buna göre kurar."
+    },
+    {
+      "id": "ikna-cikmis-014", "unite": 2, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Aşağıdakilerden hangisi kaynağın iletişim becerisiyle ilgili unsurlardan biri **değildir**?",
+      "secenekler": [
+        "Beden dilini doğru ve etkili kullanmak",
+        "Bağlamı doğru kurabilmek",
+        "Her durumda kendini yalnızca kısa ifadelerle anlatmak",
+        "Olumlu bir izlenim bırakmak",
+        "Kendini doğru biçimde ifade edebilmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Etkili iletişim duruma uyum gerektirir; \"her zaman kısa ifade\" bir kural değildir."
+    },
+    {
+      "id": "ikna-cikmis-015", "unite": 2, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Belirsizlik içeren, belli bir nesneye ya da yönelime sahip olmayan nesnel duygu durumu hangisidir?",
+      "secenekler": ["Korku", "Önyargı", "Güvensizlik", "Belirsizlik", "Kaygı"],
+      "cevap": 4,
+      "aciklama": "Kitaba göre korku belli bir şeye yönelmiş, nesneye bağlı bir duygudur; kaygı ise nesnesi olmayan, belirsizlik içeren bir durumdur."
+    },
+    {
+      "id": "ikna-cikmis-016", "unite": 2, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Gerçek kişi ve durumlar hakkında hiçbir ön çalışma yapmadan ve bilgi edinmeden yargıya varmaya ne denir?",
+      "secenekler": ["Dedikodu", "Önyargı", "Güven eksikliği", "Yalan söylemek", "Belirsizlik"],
+      "cevap": 1,
+      "aciklama": "Yeterli bilgi olmadan yargıya varmak önyargıdır; kaynağın güvenilirliğini zedeleyen unsurlardandır."
+    },
+    {
+      "id": "ikna-cikmis-017", "unite": 3, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "İknada hedefle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "İkna sürecinin olmazsa olmaz ögelerindendir.",
+        "İletiyi alan ve açımlayan taraftır.",
+        "Mesajın ulaşması amaçlanan kişi, grup ya da kitledir.",
+        "Aynı kaynağı ve aynı sunumu dinleyen kişilerin ikna olma eşikleri aynıdır.",
+        "Kaynaktan gelen mesajı kendi duygu, düşünce ve deneyimleriyle çözümler."
+      ],
+      "cevap": 3,
+      "aciklama": "Her bireyin özellikleri farklı olduğu için aynı sunumu dinleyenlerin ikna olma eşikleri de farklıdır."
+    },
+    {
+      "id": "ikna-cikmis-018", "unite": 3, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "I. Eğitim  II. Zekâ  III. Motivasyon unsurları  IV. Propaganda unsurları  V. Kişilik özellikleri\nİkna edici söylemin alıcıda eylem yaratabilmesi için alıcıya ait belirleyici unsurlar hangileridir?",
+      "secenekler": ["Yalnız V", "II, III ve IV", "I, II, III ve V", "Yalnız I", "I ve IV"],
+      "cevap": 2,
+      "aciklama": "Eğitim, zekâ, motivasyon ve kişilik alıcının mesajı nasıl değerlendireceğini belirler; propaganda unsurları ise alıcıya değil kaynağın yöntemine aittir."
+    },
+    {
+      "id": "ikna-cikmis-019", "unite": 3, "sinav": "vize", "kaynak": ["2025-26 Final", "2024-25 Vize"],
+      "soru": "Mesajı aktarmak için en uygun aracın seçilmesi neden önemlidir?",
+      "secenekler": [
+        "Mesajın doğru kişiye ulaşmasını sağladığı için",
+        "Mesajın anlaşılmasını zorlaştırdığı için",
+        "Hedefin ilgisini kaybetmesine yol açtığı için",
+        "Yalnızca iletişimi hızlandırdığı için",
+        "Yalnızca kaynağın güvenilirliğini artırdığı için"
+      ],
+      "cevap": 0,
+      "aciklama": "Hedefe uygun araç seçilmezse mesaj hedefe ulaşmaz; mesaja en uygun kanal kullanılmalıdır."
+    },
+    {
+      "id": "ikna-cikmis-020", "unite": 3, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "İkna edici mesajlarda korku faktörü ne zaman etkili olur?",
+      "secenekler": [
+        "Korku dozu aşırı olduğunda",
+        "Korku hiç kullanılmadığında",
+        "Korku yalnızca bilgi içeren mesajlarda kullanıldığında",
+        "Korkunun dozu iyi ayarlandığında",
+        "Korku her zaman mesajın etkisini azaltır"
+      ],
+      "cevap": 3,
+      "aciklama": "Korku, dinleyiciyi savunmaya itecek kadar aşırı olmadan tehlikeyi ciddiye aldıracak dozda kullanıldığında etkilidir."
+    },
+    {
+      "id": "ikna-cikmis-021", "unite": 3, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Mesajın çift yönlü hazırlanmasının amacı nedir?",
+      "secenekler": [
+        "Yalnızca duygulara seslenmek",
+        "Duygular ile bilişsel unsurları birbirinden ayırmak",
+        "Yalnızca bilişsel unsurlara seslenmek",
+        "Mesajı kısa tutmak",
+        "Hem duygulara hem de bilişsel unsurlara seslenmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Çift yönlü mesaj mantıksal kanıtlarla duygusal çağrıları birleştirir; hem akla hem kalbe seslenir."
+    },
+    {
+      "id": "ikna-cikmis-022", "unite": 3, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "İknada mesajla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kaynağın iletmek istediklerini kod ve simgelere dönüştürmesiyle ortaya çıkar.",
+        "Kaynağın sözlü-sözsüz unsurları ve hedefin bunları çözümleyip alımlaması standart özellikler gösterir.",
+        "İkna sürecinin önemli ögelerindendir.",
+        "Kaynaktaki içeriğin bir seçim sürecinden geçerek hedefe aktarılan ifadesidir.",
+        "Mesaj aktarım süreci kişiseldir."
+      ],
+      "cevap": 1,
+      "aciklama": "Mesajın kodlanması ve alımlanması standart değildir; kaynağın becerisine, hedefin algısına, kültürüne ve psikolojik durumuna göre değişir."
+    },
+    {
+      "id": "ikna-cikmis-023", "unite": 3, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "I. Demografik özellikler  II. Kişilik özellikleri  III. Biyolojik özellikler\nBunlardan hangileri mesaj üzerinde etkili olan unsurlardandır?",
+      "secenekler": ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "Yalnız II"],
+      "cevap": 2,
+      "aciklama": "İkna edici mesaj hedefin demografik ve kişilik özellikleri dikkate alınarak tasarlanır."
+    },
+    {
+      "id": "ikna-cikmis-024", "unite": 4, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "\"Retorik\" adlı eseriyle ikna sanatının ilk sistemli kuramını ortaya koyan düşünür kimdir?",
+      "secenekler": ["Platon", "Cicero", "Sokrates", "Aristoteles", "Quintilianus"],
+      "cevap": 3,
+      "aciklama": "Aristoteles \"Retorik\"te ikna sanatını sistemli biçimde ele alan ilk düşünürdür; ethos, pathos ve logos kavramlarını tanımlar."
+    },
+    {
+      "id": "ikna-cikmis-025", "unite": 4, "sinav": "vize", "kaynak": ["2025-26 Vize", "2025-26 Final"],
+      "soru": "Retorikle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Temeli iknaya dayanır.",
+        "İkna sanatı, inandırma sanatı olarak da tanımlanır.",
+        "Genellikle doğru ve güzel düşünceleri benimsetmek için başvurulur.",
+        "Karşıdakinin görüşünü değiştirmek için gereken doğru bilgiyi iletmek esastır.",
+        "Bir düşünceyi baskı ve zor kullanarak benimsetmektir."
+      ],
+      "cevap": 4,
+      "aciklama": "Retorik rızaya dayalı bir inandırma sürecidir; baskı ve zor kullanmak iknanın değil zorlamanın konusudur."
+    },
+    {
+      "id": "ikna-cikmis-026", "unite": 4, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Aristoteles'in ikna araçlarından konuşmacının karakterine ve güvenilirliğine dayanan hangisidir?",
+      "secenekler": ["Logos", "Ethos", "Pathos", "Kairos", "Topos"],
+      "cevap": 1,
+      "aciklama": "Ethos konuşmacının kişiliğine, pathos dinleyicinin duygularına, logos konuşmanın mantığına dayanır."
+    },
+    {
+      "id": "ikna-cikmis-027", "unite": 4, "sinav": "vize", "kaynak": ["2025-26 Vize", "2024-25 Vize"],
+      "soru": "Aristoteles'in erdemleriyle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Cesaret – alınması gereken kararları alabilmek, söylenmesi gerekeni söyleyebilmek",
+        "Cömertlik – yalnızca maddi değil, manevi yatkınlığın da yüksek olması",
+        "Adalet – bir adım sonrasını kestirebilmek, kararlarının sonuçlarını görebilmek, vizyon sahibi olmak",
+        "Hoşgörü – anlayışlı olmak, bugüne seslenen bir değer",
+        "Ölçülülük – eylemlerde karşı tarafın mevcut durumunu da değerlendirmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Bir adım sonrasını görebilmek ve vizyon sahibi olmak kitapta sağduyunun tanımıdır. Adalet, davranılmak istediğimiz biçimde başkalarına adil davranabilmektir."
+    },
+    {
+      "id": "ikna-cikmis-028", "unite": 4, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Aşağıdakilerden hangisi logosun davranış özelliklerine örnek **verilemez**?",
+      "secenekler": ["Düşünce", "Öneri", "Yargılar", "Soru-cevap", "Tutkular"],
+      "cevap": 4,
+      "aciklama": "Logos düşünce, öneri, yargı ve soru-cevap gibi akla dayalı davranışları kapsar; tutkular pathosun alanıdır."
+    },
+    {
+      "id": "ikna-cikmis-029", "unite": 4, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Etkili bir ikna sürecinde logos ne işe yarar?",
+      "secenekler": [
+        "Mantıklı ve geçerli kanıtlar sunar.",
+        "Dinleyicinin duygularını harekete geçirir.",
+        "Konuşmacının kişisel ilişkilerini güçlendirir.",
+        "Konuşmacının saygınlığını artırır.",
+        "Yalnızca konuşmanın sırasını düzenler."
+      ],
+      "cevap": 0,
+      "aciklama": "Logos akla ve mantığa seslenir; kanıtlara ve mantıksal çıkarımlara dayanır."
+    },
+    {
+      "id": "ikna-cikmis-030", "unite": 4, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Logosla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Akılla akla gitmek, logosun en temel anlamıdır.",
+        "İlgili olay, olgu ve durumları açıklayan kaynaktır.",
+        "Mantıksal gücün ve içeriğin kuvvetidir.",
+        "Duygular, logos kanıtında belirleyicidir.",
+        "Konuşmadaki kanıtlama ve mantıktır."
+      ],
+      "cevap": 3,
+      "aciklama": "Duygular logosun değil pathosun alanına girer."
+    },
+    {
+      "id": "ikna-cikmis-031", "unite": 4, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Ethosla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Üç ikna kanıtı içinde ilk açıklanması gereken, konuşmacının oluşturduğu ethostur.",
+        "Değerler, duygular ve kişinin güvenilirliği olmak üzere üç yönlüdür.",
+        "İknacının unvanını, prestijini ve saygınlığını da ifade eder.",
+        "Antik Yunancada \"yaşam yeri\", \"yaşam yolunun alışkanlıklara göre yürünmesi\" anlamında kullanılmıştır.",
+        "Doğuştan gelen ve sonradan edinilen özelliklerden oluşur."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre ethos, değerler ve kişinin güvenilirliği/karakteri olmak üzere iki yönlüdür; duygular pathosun alanıdır."
+    },
+    {
+      "id": "ikna-cikmis-032", "unite": 4, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Gelecekte yapılacak eylemler hakkında karar aldırmaya ve kamuoyu oluşturmaya yönelik retorik türü hangisidir?",
+      "secenekler": ["Adli retorik", "Tarihsel retorik", "Politik retorik", "Eğitimsel retorik", "Etik retorik"],
+      "cevap": 2,
+      "aciklama": "Aristoteles'in üç söylev türü politik, adli ve törenseldir; geleceğe dönük kararların tartışıldığı tür politik retoriktir."
+    },
+    {
+      "id": "ikna-cikmis-033", "unite": 5, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Le Bon'a göre medeniyetlerin yenileşmesine yol açan fikir ve inanç değişimlerinin temelinde ne vardır?",
+      "secenekler": [
+        "Kiliseye duyulan güvenin artması",
+        "Halkın yönetime katılması",
+        "Paranın icadı",
+        "Medeniyetlerin kaynağı olan dinî, siyasi ve sosyal inançların yıkılması",
+        "Din ve devlet adamlarına bağlılığın artması"
+      ],
+      "cevap": 3,
+      "aciklama": "Le Bon'a göre büyük değişimler fikirlerde ve inançlarda olur; bunun temelinde medeniyetlerin kaynağı olan inançların tahrip edilmesi yatar."
+    },
+    {
+      "id": "ikna-cikmis-034", "unite": 5, "sinav": "vize", "kaynak": ["2025-26 Vize", "2025-26 Final", "2024-25 Vize"],
+      "soru": "Freud kitle psikolojisini açıklarken Le Bon ve McDougall'ın \"telkin\" kavramı yerine hangi kavramdan yola çıkmıştır?",
+      "secenekler": ["Dürtü", "Ego", "Libido", "Anonimlik", "Kolektif bilinçaltı"],
+      "cevap": 2,
+      "aciklama": "Kitapta açıkça libido kavramı geçer: Freud kitleyi bir arada tutan duygusal bağları libidoyla açıklar. (Dikkat: 2024-25 vize anahtarında \"dürtü\" işaretlenmişti; kitap ve 2025-26 anahtarları libido der.)"
+    },
+    {
+      "id": "ikna-cikmis-035", "unite": 5, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "\"Kitleler Psikolojisi\" adlı eserin yazarı kimdir?",
+      "secenekler": ["Sigmund Freud", "William McDougall", "Carl Gustav Jung", "Gabriel Tarde", "Gustave Le Bon"],
+      "cevap": 4,
+      "aciklama": "\"Kitleler Psikolojisi\" Gustave Le Bon'un 1895 tarihli eseridir."
+    },
+    {
+      "id": "ikna-cikmis-036", "unite": 5, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Kitlelerin bir araya gelmesiyle oluşan topluluğa ne ad verilir?",
+      "secenekler": ["Hedef kitle", "Kalabalık", "Kolektivizm", "Anonimlik", "Grup"],
+      "cevap": 1,
+      "aciklama": "Kitlelerin belli bir zaman ve yerde bir araya gelmesiyle oluşan topluluk kalabalıktır."
+    },
+    {
+      "id": "ikna-cikmis-037", "unite": 5, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Park'a göre kitle nasıl bir yapıdır?",
+      "secenekler": [
+        "Aynı yerde bulunan insan topluluğu",
+        "Yalnızca geçici bir kalabalık",
+        "Ortak bir amaç için bilinçli olarak bir araya gelmiş bireyler",
+        "Eleştiri, değerlendirme ve muhakeme yeteneği olmadan kendini kolektifliğe bırakmış bir yapı",
+        "İnisiyatifi bireysel olarak sürdüren bir grup"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitapta Park'a göre kitle; muhakeme yeteneği olmayan, eleştirmeyen ve değerlendirme yapmayan kolektif bir yapıdır. (Dolaşan bazı derlemelerde bu sorunun cevabı \"eleştiri ve değerlendirme yeteneğine sahip yapı\" diye hatalı verilmiştir; kitap tersini söyler.)"
+    },
+    {
+      "id": "ikna-cikmis-038", "unite": 5, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "Kitle psikolojisinde anonimlik neyi ifade eder?",
+      "secenekler": [
+        "Bireylerin kimliklerinin bilinmemesini",
+        "Bireylerin bağımsız düşünebilmesini",
+        "Bireylerin kitle içinde eşit haklara sahip olmasını",
+        "Bireylerin her durumda kendilerini tanımasını",
+        "Bireylerin kendi başına karar alabilmesini"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitle içinde birey tanınmaz hâle gelir; bu anonimlik sorumluluk duygusunu azaltır."
+    },
+    {
+      "id": "ikna-cikmis-039", "unite": 5, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "1921'de yayımlanan \"Kitleler Psikolojisi ve Benin Analizi\" kitabında, Le Bon ve McDougall'un değindiği kitle içindeki insanların dönüşümünü kendi bakışıyla inceleyen isim kimdir?",
+      "secenekler": ["Alfred Adler", "Carl Gustave Jung", "Eric Erikson", "Karen Horney", "Sigmund Freud"],
+      "cevap": 4,
+      "aciklama": "Bu eser Sigmund Freud'a aittir; Freud kitle olgusunu psikanalitik kavramlarla, libido üzerinden inceler."
+    },
+    {
+      "id": "ikna-cikmis-040", "unite": 5, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Le Bon'a göre kitleye özgü niteliklerin oluşma nedenleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "secenekler": [
+        "Kitleler isimsiz, dolayısıyla sorumsuz ve sayıca üstündür.",
+        "Bireyler sorumluluk duygularını bırakıp içgüdülerine teslim olur.",
+        "Bireyler zihinsel bulaşmadan etkilenmez, kendi yönlerini kendileri bulur.",
+        "Bireyler arasındaki düşünsel etkileşim kitleye özgü özellikler doğurur.",
+        "Faal bir kitledeki birey iradesini ve bilinçli kişiliğini yitirir."
+      ],
+      "cevap": 2,
+      "aciklama": "Le Bon'a göre kitledeki temel mekanizma zihinsel bulaşmadır; birey iradesini yitirir."
+    },
+    {
+      "id": "ikna-cikmis-041", "unite": 6, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "I. Duygu  II. Psikoloji  III. Düşünce\nBunlardan hangileri tutumun ögelerindendir?",
+      "secenekler": ["Yalnız I", "Yalnız II", "Yalnız III", "I ve II", "I ve III"],
+      "cevap": 4,
+      "aciklama": "Tutumun üç ögesi düşünce, duygu ve davranıştır; psikoloji tutumu inceleyen bilim dalıdır."
+    },
+    {
+      "id": "ikna-cikmis-042", "unite": 6, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Tutumlarla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Güçlü tutumlar o yönde davranış gösterme olasılığını artırır.",
+        "Tutumlar hiçbir değerlendirme içermez.",
+        "Tutumlar insanın bir davranışa hazır olduğunu gösterir.",
+        "Tutumlar güdülenmeyle de ilişkilidir.",
+        "Tutumlar tepki vermeyle karakterize edilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Tutum, bir nesneye olumlu ya da olumsuz tepki verme eğilimidir; tanımı gereği değerlendirme içerir."
+    },
+    {
+      "id": "ikna-cikmis-043", "unite": 6, "sinav": "vize", "kaynak": ["2025-26 Vize", "2024-25 Vize"],
+      "soru": "Bireyin tutum nesnesi hakkındaki bilgi ve düşüncelerini içeren, tutumun bilişsel ögesi hangisidir?",
+      "secenekler": ["Davranış", "Duygu", "Motivasyon", "Düşünce", "İnanç"],
+      "cevap": 3,
+      "aciklama": "Kitaba göre tutumun üç ögesi düşünce, duygu ve davranıştır; düşünce tutumun bilişsel ögesidir. (Dikkat: Bu soruda 2025-26 anahtarında \"davranış\", 2024-25 anahtarında \"inanç\" işaretlenmişti; kitaba göre doğru cevap düşüncedir.)"
+    },
+    {
+      "id": "ikna-cikmis-044", "unite": 6, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "Bireyin tutumları ile davranışları ya da çelişen bilgileri arasında yaşadığı gerilimi açıklayan bilişsel çelişki (uyumsuzluk) kuramını geliştiren kimdir?",
+      "secenekler": ["Leon Festinger", "Fritz Heider", "Carl Hovland", "Muzafer Şerif", "Daniel Katz"],
+      "cevap": 0,
+      "aciklama": "Bilişsel çelişki kuramı Leon Festinger'e aittir; birey bu gerilimi azaltmak için değişime yönelir."
+    },
+    {
+      "id": "ikna-cikmis-045", "unite": 6, "sinav": "vize", "kaynak": ["2025-26 Final", "2024-25 Vize"],
+      "soru": "Tutumun davranışı değil, davranışın tutumu etkilediğini savunan kuram hangisidir?",
+      "secenekler": ["İşlevsel kuram", "Etki-tepki kuramı", "Tutarlılık kuramı", "Sosyal yargı kuramı", "Öğrenme kuramı"],
+      "cevap": 2,
+      "aciklama": "Tutarlılık kuramlarına göre birey davranışıyla çelişmemek için tutumunu sonradan davranışına uydurabilir."
+    },
+    {
+      "id": "ikna-cikmis-046", "unite": 6, "sinav": "vize", "kaynak": ["2024-25 Vize"],
+      "soru": "G. H. Allport tutumu nasıl tanımlar?",
+      "secenekler": [
+        "Toplumsal normlara uyum sağlama durumu",
+        "Bireyin davranışları üzerinde yönlendirici ya da dinamik etkisi olan ruhsal ve sinirsel hazırlık durumu",
+        "Yalnızca düşünce ve inançların ifadesi",
+        "Başkalarının tutumlarını gözlemleyip davranış geliştirme süreci",
+        "Bir nesneye yönelik içsel ödül-ceza sistemi"
+      ],
+      "cevap": 1,
+      "aciklama": "Allport'a göre tutum, deneyimle örgütlenen ve tepkiler üzerinde yönlendirici etkisi olan zihinsel ve sinirsel bir hazır olma durumudur."
+    },
+    {
+      "id": "ikna-cikmis-047", "unite": 6, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Tutumların kişiye fayda sağladığını ve bu fayda tükendiğinde tutumun değiştirildiğini savunan kuram hangisidir?",
+      "secenekler": ["Tutarlılık kuramı", "Öğrenme kuramı", "Etki-tepki kuramı", "İşlevsel kuram", "Sosyal yargı kuramı"],
+      "cevap": 3,
+      "aciklama": "İşlevsel kuram tutumları sağladıkları yarar üzerinden açıklar; yarar bitince tutum değişir."
+    },
+    {
+      "id": "ikna-cikmis-048", "unite": 6, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "I. Eğitim düzeyi  II. Gelir durumu  III. Savunucu iletişim  IV. Ev düzeni  V. Roller ve davranışlar\nBunlardan hangileri tutumları belirleyen önemli unsurlardandır?",
+      "secenekler": ["I, II, IV ve V", "II, III, IV ve V", "I, II ve III", "I, II, III ve V", "I, III ve IV"],
+      "cevap": 0,
+      "aciklama": "Eğitim, gelir, ev düzeni ve roller tutumları belirler; savunucu iletişim bir belirleyici değildir."
+    },
+    {
+      "id": "ikna-cikmis-049", "unite": 7, "sinav": "vize", "kaynak": ["2025-26 Vize"],
+      "soru": "\"Dürtü bir istek ya da ihtiyaçla başlar, davranışla sürer ve ………… ile sona erer.\" Boşluğa ne gelmelidir?",
+      "secenekler": ["Savunma mekanizması", "Saldırganlık", "Doyum", "Gereksinim", "İçgüdü"],
+      "cevap": 2,
+      "aciklama": "İhtiyaç karşılanınca gerilim ortadan kalkar ve süreç doyumla sona erer."
+    },
+    {
+      "id": "ikna-cikmis-050", "unite": 7, "sinav": "vize", "kaynak": ["2025-26 Final", "2024-25 Vize"],
+      "soru": "\"Motivasyon\" sözcüğünün kökenindeki anlam aşağıdakilerden hangisidir?",
+      "secenekler": ["Sosyal bir etkileşim türü", "Dışsal bir ödül sistemi", "Ekonomik bir teşvik", "İçsel bir motivasyon kaynağı", "Bir gereksinimi gidermeye zorlayan güç"],
+      "cevap": 4,
+      "aciklama": "Motivasyon Latince \"movere\" (hareket etmek) kökünden gelir; kişiyi bir gereksinimi gidermeye iten güçtür."
+    },
+    {
+      "id": "ikna-cikmis-051", "unite": 7, "sinav": "vize", "kaynak": ["2025-26 Vize", "2024-25 Vize"],
+      "soru": "Motivasyon araçlarıyla ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Sosyo-ekonomik araçlar – kâra katılma",
+        "Örgütsel ve yönetsel araçlar – rekabet",
+        "Psiko-sosyal araçlar – danışmanlık hizmeti",
+        "Örgütsel ve yönetsel araçlar – fiziksel çalışma şartları",
+        "Sosyo-ekonomik araçlar – istihdam güvencesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Rekabet bireyin başarı ve tanınma ihtiyacına seslendiği için psiko-sosyal araçlardandır."
+    },
+    {
+      "id": "ikna-cikmis-052", "unite": 7, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "I. Davranışın sonucunda oluşur.  II. Hedefe ulaşılınca geçici de olsa giderilir.  III. Üzerinde tartışmaların sürdüğü bir terimdir.\nGüdülenmeyle ilgili bunlardan hangileri söylenebilir?",
+      "secenekler": ["Yalnız I", "I ve II", "I ve III", "II ve III", "Yalnız II"],
+      "cevap": 3,
+      "aciklama": "Güdülenme davranışın sonucu değil nedenidir (I yanlış); ihtiyaç giderilince geçici olarak azalır (II) ve tartışmalı bir terimdir (III)."
+    },
+    {
+      "id": "ikna-cikmis-053", "unite": 7, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Organizmayı ortak bir amaca yönlendiren, öğrenilemeyen, doğuştan gelen bedensel ve biyolojik itkiye ne ad verilir?",
+      "secenekler": ["İçgüdü", "Gereksinme", "Güdülenme", "Dürtü", "Deneyim"],
+      "cevap": 0,
+      "aciklama": "Öğrenilmeyen, doğuştan gelen ve türe özgü itki içgüdüdür."
+    },
+    {
+      "id": "ikna-cikmis-054", "unite": 8, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Aristippos'un haz anlayışıyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Her haz en az bir başkası kadar iyidir.",
+        "Maddi hazlar manevi hazlardan daha değerlidir.",
+        "Maddi hazları doğuran duyumlar anın hareketleriyle ilgilidir.",
+        "Manevi hazlar geçmişi ve geleceği hesaba katar.",
+        "Hazların kaynağı önemlidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Aristippos hazların niteliğiyle değil yoğunluğuyla ilgilenir; ona göre hazzın kaynağı önemli değildir."
+    },
+    {
+      "id": "ikna-cikmis-055", "unite": 8, "sinav": "final", "kaynak": ["2025-26 Final", "2023-24 Büt"],
+      "soru": "Epikuros'a göre mutlu bir hayat için gereken zihinsel ve ruhsal dinginliği sağlayan, uzun süreli ve kalıcı hazlara ne ad verilir?",
+      "secenekler": ["Kinetik haz", "Statik haz", "Devingen haz", "Potansiyel haz", "Proksemik haz"],
+      "cevap": 1,
+      "aciklama": "Kalıcı ruhsal dinginlik (ataraksia) statik hazdır; anlık, bedensel hazlar kinetik (devingen) hazdır."
+    },
+    {
+      "id": "ikna-cikmis-056", "unite": 8, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Aristippos'un hazcılık anlayışı hangi terimle tanımlanır?",
+      "secenekler": ["Niteliksel hazcılık", "Ruhsal hazcılık", "Niceliksel hazcılık", "Sembolik hazcılık", "Dinamik hazcılık"],
+      "cevap": 2,
+      "aciklama": "Aristippos hazzın niceliğiyle (yoğunluğuyla) ilgilenir; en yoğun haz tercih edilmelidir."
+    },
+    {
+      "id": "ikna-cikmis-057", "unite": 8, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Bireylerin yalnızca kendi haz ve mutluluklarını istediğini, yalnızca kendi hazlarını artırmayı amaçladığını ve sürekli en güçlü arzularını yapmaya çalıştığını söyleyen üç biçimli anlayış hangisidir?",
+      "secenekler": ["Psikolojik hazcılık", "Niteliksel hazcılık", "Ahlaki hazcılık", "Fonksiyonel hazcılık", "Niceliksel hazcılık"],
+      "cevap": 0,
+      "aciklama": "Bu üç biçim, insanın temel güdüsünün hazza ulaşmak olduğunu savunan psikolojik hazcılığın türleridir."
+    },
+    {
+      "id": "ikna-cikmis-058", "unite": 8, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Epikuros'un haz anlayışıyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Acıdan uzak durulmalıdır.",
+        "Hazlar statik ya da kinetik yapıdadır.",
+        "Hayatın amacı hazzın kendisidir.",
+        "Bütün hazlar eşit değerdedir.",
+        "Hazlar artırılmalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Epikuros bütün hazları eşit görmez; asıl hedefin kalıcı ruhsal dinginlik, yani statik haz olduğunu söyler."
+    },
+    {
+      "id": "ikna-cikmis-059", "unite": 8, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Etki-tepki kuramını sistematik davranışçı kuram olarak geliştiren isim kimdir?",
+      "secenekler": ["Festinger", "Allport", "Maslow", "Le Bon", "Hull"],
+      "cevap": 4,
+      "aciklama": "Kitaba göre etki-tepki kuramını sistematik davranışçı kuram olarak geliştiren Hull'dur."
+    },
+    {
+      "id": "ikna-cikmis-060", "unite": 8, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Davranışçı yaklaşıma (etki-tepki) göre arzu edilen davranışın gerçekleşmesi neye bağlıdır?",
+      "secenekler": [
+        "Organizmanın içgüdülerini bastırmasına",
+        "Organizmanın dışarıdan gelen uyarıcıları doğru algılamasına",
+        "Organizmanın hiçbir ihtiyaç duymamasına",
+        "Yalnızca kalıtsal özelliklere",
+        "Yalnızca kaynağın karizmasına"
+      ],
+      "cevap": 1,
+      "aciklama": "Davranışçılar bunu etki-tepki (uyarıcı-davranış) ilişkisiyle açıklar."
+    },
+    {
+      "id": "ikna-cikmis-061", "unite": 8, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "İlkçağ hazcılığından sonra modern dönemde toplumsal haz ve mutluluğa yönelen ve mutluluğu en yüksek değer sayan yaklaşım hangisidir?",
+      "secenekler": ["Kinizm", "Stoacılık", "Yararcılık (faydacılık)", "Varoluşçuluk", "Rasyonalizm"],
+      "cevap": 2,
+      "aciklama": "Yararcı (faydacı) etik toplumsal mutluluğu en yüksek değer olarak görür; hedonizmin modern dönemdeki uzantısıdır."
+    },
+    {
+      "id": "ikna-cikmis-062", "unite": 9, "sinav": "final", "kaynak": ["2025-26 Final", "2023-24 Büt"],
+      "soru": "Kişilikle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kişiliği karakter ve yetenek olmak üzere iki unsur oluşturur.",
+        "İnsanın tüm biyolojik ve psikolojik bütünlüğünü içine alır.",
+        "Düşünüş, davranış ve duyuş biçimlerini etkileyen unsurların kendine has görüntüsüdür.",
+        "Tavır ve davranışların dışa vurumudur.",
+        "Kişilik oluşumunda hem kalıtım hem toplumsallaşma etkilidir."
+      ],
+      "cevap": 0,
+      "aciklama": "Kişilik karakter ile mizacın (huyun) birleşiminden oluşur; \"karakter + yetenek\" formülü yanlıştır."
+    },
+    {
+      "id": "ikna-cikmis-063", "unite": 9, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Mizaçla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kişinin hareketliliği ve duygusal yapısıyla oluşur.",
+        "Duygusal tepkilerin günlük yaşamdaki değişimini ifade eder.",
+        "Hormonal yapıyla ortaya çıkar.",
+        "Kişilik analizinde tek belirleyici değildir.",
+        "Sonradan kazanılır."
+      ],
+      "cevap": 4,
+      "aciklama": "Mizaç doğuştan gelir; sonradan kazanılan unsur karakterdir."
+    },
+    {
+      "id": "ikna-cikmis-064", "unite": 9, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Kişilik kuramlarıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kişiliğe yönelik kuramlar çoğunlukla işlevseldir.",
+        "Kuramcılar gelişimin zamansallığını vurgulamıştır.",
+        "Kuramcılar tek tek davranışların derinlemesine yön analizini yapmıştır.",
+        "Kuramcılar ortalama insanın genel sorunlarıyla ilgilenmiştir.",
+        "Kuramlarda güdülerin önemli bir yeri vardır."
+      ],
+      "cevap": 2,
+      "aciklama": "Kişilik kuramları tekil davranışların derinlemesine analizini değil, bireyin bütünlüğünü ve genel örüntülerini açıklamayı amaçlar."
+    },
+    {
+      "id": "ikna-cikmis-065", "unite": 9, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Freud'un egoya ilişkin görüşleriyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kişiliğin çevreyle uyumunu sağlar.",
+        "Gerçeklik ilkesine göre işler.",
+        "Benlik olarak da adlandırılır.",
+        "Vicdan ve ego ideali olmak üzere iki kısımdan oluşur.",
+        "Katalizör görevi üstlenir."
+      ],
+      "cevap": 3,
+      "aciklama": "Vicdan ve ego ideali egonun değil süperegonun (üst benliğin) iki bileşenidir."
+    },
+    {
+      "id": "ikna-cikmis-066", "unite": 9, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Yetenek kavramıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Belli durumları anlama ve algılama yeterliliğidir.",
+        "Kişilikten tamamen bağımsız bir birimdir.",
+        "Zihinsel yetenekler fiziksel becerileri de kapsar.",
+        "Fiziksel yetenek bedeni istenen biçimde kullanabilme yetisidir.",
+        "Zihinsel yeterlilik anlama, soyut düşünme ve sentez yapabilme yetisidir."
+      ],
+      "cevap": 1,
+      "aciklama": "Yetenek kişilikten bağımsız değildir; bireyin bütünlüğü içinde ele alınır."
+    },
+    {
+      "id": "ikna-cikmis-067", "unite": 9, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Freud'a göre psişik sistemi oluşturan üç öge hangi seçenekte doğru verilmiştir?",
+      "secenekler": ["Bilinç, kişisel bilinçdışı, kolektif bilinçdışı", "Ebeveyn, yetişkin, çocuk", "Persona, gölge, özben", "Düşünce, duygu, davranış", "İd, ego, süperego"],
+      "cevap": 4,
+      "aciklama": "Freud psişik sistemin id, ego ve süperegodan oluştuğunu ve bunlar arasında çatışma yaşandığını söyler."
+    },
+    {
+      "id": "ikna-cikmis-068", "unite": 10, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Jung'a göre bilinç ile bilinçdışını içinde barındıran ve bir çemberle (mandala) simgelenen kişilik merkezi hangisidir?",
+      "secenekler": ["Gölge", "Anima", "Persona", "Özben", "Animus"],
+      "cevap": 3,
+      "aciklama": "Özben (self) kişiliğin merkezidir; bilinci ve bilinçdışını kapsar ve dengeler."
+    },
+    {
+      "id": "ikna-cikmis-069", "unite": 10, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Bireyin bazı yönlerden kendini başkalarından yetersiz hissetmesiyle yaşadığı karmaşaya ne ad verilir?",
+      "secenekler": ["Aşağılık kompleksi", "İd", "Persona", "Psişe", "Çocuk ego"],
+      "cevap": 0,
+      "aciklama": "Aşağılık kompleksi Adler'in bireysel psikolojisinin temel kavramıdır; birey bunu üstünlük çabasıyla aşmaya çalışır."
+    },
+    {
+      "id": "ikna-cikmis-070", "unite": 10, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Jung'un kolektif bilinçdışı kavramıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "İnsan, kolektif bilinçdışında biriken bilgi ve deneyimlerin etkisi altındadır.",
+        "İnsanlığın geçmiş yaşantılarından edinilen deneyimlerin bireye ulaşmasıdır.",
+        "Bireyin toplumsallaşma sürecinde edindiği bilinçdışı içeriklerdir.",
+        "İnsanın doğumla birlikte taşıdığı gizli bellektir.",
+        "Jung'un psikolojiye en önemli katkılarındandır."
+      ],
+      "cevap": 2,
+      "aciklama": "Kolektif bilinçdışı doğuştan gelir ve tüm insanlığın ortak mirasıdır; toplumsallaşmayla edinilenler kişisel bilinçdışıdır."
+    },
+    {
+      "id": "ikna-cikmis-071", "unite": 10, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Kişinin gerçekte olmadığı kişi olarak tanımlanan ve sevmediğimiz insanlarla ilişkimizi düzenleyen arketip hangisidir?",
+      "secenekler": ["Özben", "Mandala", "Gölge", "Psişe", "Persona"],
+      "cevap": 4,
+      "aciklama": "Persona bireyin dış dünyaya gösterdiği toplumsal maskedir."
+    },
+    {
+      "id": "ikna-cikmis-072", "unite": 10, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Aşağıdakilerden hangisi Adler'in kuramını Freud'unkinden ayıran özelliklerden biri **değildir**?",
+      "secenekler": [
+        "Davranışı sosyal güçlerin belirlemesi",
+        "Kişilik oluşumunda iyi bir çocukluk dönemi geçirmenin gerekliliği",
+        "Davranışı gelecek beklentilerinin şekillendirmesi",
+        "Kişiliğin bir bütün olması",
+        "Aile ve çevrenin önemsenmesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Çocukluğun kişilik oluşumundaki önemini Freud da vurgular; bu bir fark değil ortak noktadır."
+    },
+    {
+      "id": "ikna-cikmis-073", "unite": 10, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Adler, Freud'un hangi kompleksini gereksiz görerek bilinçaltına atma eylemlerini bir savunma eğilimi olarak ele almıştır?",
+      "secenekler": ["Elektra kompleksi", "Başarı kompleksi", "Aşağılık kompleksi", "Oedipus kompleksi", "Üstünlük kompleksi"],
+      "cevap": 3,
+      "aciklama": "Adler, Oedipus kompleksini gereksiz bulmuş; davranışı sosyal güçlerin ve gelecek beklentilerinin şekillendirdiğini savunmuştur."
+    },
+    {
+      "id": "ikna-cikmis-074", "unite": 10, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "İçe dönük (introvert) ve dışa dönük (extrovert) kavramlarını ilk öne süren araştırmacı kimdir?",
+      "secenekler": ["Carl Gustave Jung", "Alfred Adler", "Sigmund Freud", "Eric Berne", "Karen Horney"],
+      "cevap": 0,
+      "aciklama": "Jung, sağlıklı bir kişiliğin hem içe hem dışa dönüklüğü dengeli biçimde taşıması gerektiğini söyler."
+    },
+    {
+      "id": "ikna-cikmis-075", "unite": 10, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "1912'de Bireysel Psikoloji Topluluğu'nu kuran ve kişiliğin geçmiş anılara, doğum sırasına ve rüyaların yorumuna bakılarak anlaşılması gerektiğini söyleyen kuramcı kimdir?",
+      "secenekler": ["Jung", "Freud", "Alfred Adler", "Horney", "Berne"],
+      "cevap": 2,
+      "aciklama": "Adler bireysel psikoloji ekolünün kurucusudur; bakışı Freud'dan farklı olarak geleceğe dönüktür."
+    },
+    {
+      "id": "ikna-cikmis-076", "unite": 10, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Jung'a göre bilinç, kişisel bilinçdışı ve kolektif bilinçdışının bütününü kapsayan, kişiliğin tümüne verilen ad nedir?",
+      "secenekler": ["Persona", "Psişe", "Gölge", "Anima", "Ego"],
+      "cevap": 1,
+      "aciklama": "Jung kişiliğin tümüne psişe der; psişe bilinçli ve bilinçsiz tüm eylem, düşünce ve duyguları içerir."
+    },
+    {
+      "id": "ikna-cikmis-077", "unite": 11, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Eric Berne günlük yaşamda sürekli ortaya çıkan ve yinelenen belirli transaksiyonlara ne ad vermiştir?",
+      "secenekler": ["Transaksiyonel yanıt", "Ebeveyn yön", "Oyun", "Okey", "Transaksiyonel uyaran"],
+      "cevap": 2,
+      "aciklama": "Berne, gizli mesaj içeren ve tekrar eden iletişim kalıplarına \"oyun\" adını verir."
+    },
+    {
+      "id": "ikna-cikmis-078", "unite": 11, "sinav": "final", "kaynak": ["2025-26 Final", "2024-25 Final"],
+      "soru": "Karen Horney'in kuramıyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Narsisizme karşı çıkar.",
+        "Kusurlu bir ortamda büyüyen çocukta bu durum kaygı olarak geri döner.",
+        "Temel kaygı, insan ilişkilerindeki güvensizlik duygusundan kaynaklanır.",
+        "Oedipus karmaşası cinsel ve saldırgan bir çatışma değildir.",
+        "Saldırganlık doğuştandır."
+      ],
+      "cevap": 4,
+      "aciklama": "Horney'e göre saldırganlık doğuştan değildir; temel kaygıya karşı gelişen bir savunmadır."
+    },
+    {
+      "id": "ikna-cikmis-079", "unite": 11, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Eric Berne'in \"yetişkin ego durumu\"nun temel özelliği nedir?",
+      "secenekler": [
+        "Mantıklı ve rasyonel düşünme yeteneği",
+        "Toplumsal normlara uyma çabası",
+        "Çocukluktan gelen duygusal tepkiler",
+        "İçsel çatışmalar ve kaygılar",
+        "Duygusal güven arayışı"
+      ],
+      "cevap": 0,
+      "aciklama": "Yetişkin ego durumu şimdiye odaklanır, verileri analiz eder ve akılcı düşünür."
+    },
+    {
+      "id": "ikna-cikmis-080", "unite": 11, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Karen Horney'in kuramıyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Sosyokültürel unsurların öğrenme sürecini etkilediğini öne sürmüştür.",
+        "Aile içi sorunların davranış bozukluğuna yol açabileceğini söylemiştir.",
+        "Davranışların altındaki temel güdünün korku ve kaygıdan uzaklaşmak olduğunu söyler.",
+        "Freud'un kuramını sosyolojik bir kuram olarak değerlendirmiştir.",
+        "Kadının anatomik yapısı nedeniyle kendini eksik hissettiği görüşüne karşı çıkar."
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre Horney, Freud'un kuramını mekanik ve biyolojik bulmuş ve eleştirmiştir; sosyolojik bir kuram olarak değerlendirmemiştir."
+    },
+    {
+      "id": "ikna-cikmis-081", "unite": 11, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Berne'in ebeveyn benlik durumuyla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Koruyucu ebeveyn başkalarının iyiliği için çabalar.",
+        "Koruyucu ebeveyn kendini kültürün taşıyıcısı olarak görür.",
+        "Eleştirel ebeveyn toplumsal kurallar için uyarır ve eleştirir.",
+        "Eleştirel ve koruyucu olmak üzere iki türü vardır.",
+        "Ebeveyn ve otorite figürlerine ait kayıtlar olarak düşünülür."
+      ],
+      "cevap": 1,
+      "aciklama": "Kültürün taşıyıcısı olmak eleştirel ebeveynin özelliğidir."
+    },
+    {
+      "id": "ikna-cikmis-082", "unite": 11, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Horney'e göre nevrotik ihtiyaçlar nedeniyle insanların gösterdiği üç temel davranış tipi hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Ebeveyn – yetişkin – çocuk",
+        "İd – ego – süperego",
+        "Varolma – ilişki – gelişme",
+        "Sempatik-dışa dönük, antipatik-içe dönük, saldırgan-öfkeli",
+        "Başarı – bağlanma – güç"
+      ],
+      "cevap": 3,
+      "aciklama": "Horney on nevrotik ihtiyaçtan söz eder; bunlar sempatik-dışa dönük, antipatik-içe dönük ve saldırgan-öfkeli davranışlara yol açar."
+    },
+    {
+      "id": "ikna-cikmis-083", "unite": 12, "sinav": "final", "kaynak": ["2025-26 Final", "2023-24 Büt"],
+      "soru": "Maslow'un ihtiyaçlar hiyerarşisinde fizyolojik ihtiyaçlar karşılandıktan sonra hangi ihtiyaçlar önem kazanır?",
+      "secenekler": ["Kendini gerçekleştirme", "Saygınlık", "Güvenlik", "Sevgi ve aidiyet", "Fizyolojik ihtiyaçlar"],
+      "cevap": 2,
+      "aciklama": "Fizyolojik ihtiyaçlardan sonraki basamak güvenlik ihtiyaçlarıdır."
+    },
+    {
+      "id": "ikna-cikmis-084", "unite": 12, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Maslow'un ihtiyaçlar hiyerarşisi kuramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Birey ikinci basamağı karşılamadan üçüncü basamağı karşılayabilir.",
+        "Maslow güvenlik ihtiyacını insanı diğer canlılardan ayıran özellik sayar.",
+        "Kuram insan motivasyonuna karamsar bir bakıştır.",
+        "Henüz baskın olmayan bir ihtiyaç için bireyi harekete geçirmek kolaydır.",
+        "İhtiyaçlar genetik temellidir ve bireyi çoğu zaman bilinci dışında etkiler."
+      ],
+      "cevap": 4,
+      "aciklama": "Maslow temel ihtiyaçların doğuştan ve genetik temelli olduğunu, çoğu zaman bilinçdışı etkilediğini savunur."
+    },
+    {
+      "id": "ikna-cikmis-085", "unite": 12, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Alderfer'in kuramında Maslow'un fizyolojik ve güvenlik ihtiyaçlarını kapsayan grup hangisidir?",
+      "secenekler": ["İlişki kurma ihtiyaçları", "Varolma ihtiyaçları", "Güç ihtiyaçları", "Gelişme ihtiyaçları", "Bağlanma ihtiyaçları"],
+      "cevap": 1,
+      "aciklama": "VİG kuramında V (varolma) Maslow'un fizyolojik ve güvenlik ihtiyaçlarına karşılık gelir."
+    },
+    {
+      "id": "ikna-cikmis-086", "unite": 12, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Alderfer'in VİG yaklaşımında \"gelişme ihtiyacı\" Maslow'un hangi ihtiyaçlarını kapsar?",
+      "secenekler": [
+        "Fizyolojik ve güvenlik",
+        "Güvenlik ve ilişki kurma",
+        "Varolma ve ilişki kurma",
+        "Saygınlık ve kendini gerçekleştirme (kendini etkin kılma)",
+        "Sevgi ve aidiyet"
+      ],
+      "cevap": 3,
+      "aciklama": "G (gelişme) Maslow'un saygınlık ve kendini gerçekleştirme ihtiyaçlarını kapsar."
+    },
+    {
+      "id": "ikna-cikmis-087", "unite": 12, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Alderfer'in VİG yaklaşımıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Maslow'un modeline göre daha katı bir modeldir.",
+        "Maslow'un kuramını desteklemek ve eksiklerini gidermek için ortaya atılmıştır.",
+        "Birden çok ihtiyaç aynı anda kişiyi güdüleyebilir.",
+        "Başlangıç noktası Maslow'un hiyerarşisidir.",
+        "İhtiyaçlar üç grupta toplanmıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "VİG Maslow'u esnetir; ihtiyaçların aynı anda güdüleyebileceğini söyler. Daha katı değil, daha esnektir."
+    },
+    {
+      "id": "ikna-cikmis-088", "unite": 13, "sinav": "final", "kaynak": ["2025-26 Final", "2023-24 Büt"],
+      "soru": "Güç ihtiyacı yüksek bireylerle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Etki alanlarının geniş olmasına ve konumlarından gelen statüye önem verirler.",
+        "Gücü sağlayacak durumlarda başkalarıyla yarışmayı severler.",
+        "Başkalarının kendileri üzerinde güç ve etki sahibi olmasını isterler.",
+        "Otorite kaynaklarını genişletmek ve başkalarını etkilemek isterler.",
+        "Güçlerini koruyan davranışlar gösterirler."
+      ],
+      "cevap": 2,
+      "aciklama": "Güç ihtiyacı yüksek kişi kontrolün kendisinde olmasını ister; başkasının kendisi üzerinde güç kurmasını istemek bunun tersidir."
+    },
+    {
+      "id": "ikna-cikmis-089", "unite": 13, "sinav": "final", "kaynak": ["2025-26 Final", "2023-24 Büt"],
+      "soru": "Bağlanma güdüsü yüksek bireylerle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Parti, kokteyl gibi toplumsal etkinliklerden hoşlanırlar.",
+        "Bir grupla özdeşleşerek kimlik duygusu kazanmak isterler.",
+        "Başkalarınca sevilmeyi önemserler.",
+        "Arkadaşlık ve duygusal ilişkiler kurmak isterler.",
+        "Kendileri için belirledikleri otorite figürlerine daha az itaat ederler."
+      ],
+      "cevap": 4,
+      "aciklama": "Bağlanma ihtiyacı yüksek kişiler ilişkilerini bozmamak için otoriteye ve grup kurallarına daha uyumludur."
+    },
+    {
+      "id": "ikna-cikmis-090", "unite": 13, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Herzberg'e göre hijyen etmenlerinin varlığı ne sağlar?",
+      "secenekler": [
+        "Çalışanı ek olarak motive eder.",
+        "İş yerindeki tatminsizliği ortadan kaldırır.",
+        "İşte ilerleme sağlar.",
+        "İşin çekiciliğini artırır.",
+        "Çalışanın doyumunu artırır."
+      ],
+      "cevap": 1,
+      "aciklama": "Hijyen etmenleri motive etmez; yalnızca tatminsizliği giderir. Doyumu sağlayan güdüleyici (içsel) etmenlerdir."
+    },
+    {
+      "id": "ikna-cikmis-091", "unite": 13, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "İhtiyaçları \"örtük\" ve \"açığa çıkmış\" ihtiyaçlar olarak da ayıran kuramcı kimdir?",
+      "secenekler": ["Alderfer", "Herzberg", "Maslow", "Murray", "McClelland"],
+      "cevap": 3,
+      "aciklama": "Henry Murray ihtiyaçları örtük (latent) ve açığa çıkmış (manifest) olarak ayırır."
+    },
+    {
+      "id": "ikna-cikmis-092", "unite": 13, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Herzberg'e göre aşağıdakilerden hangisi güdüleyici (içsel, doyum) faktörlerden biri **değildir**?",
+      "secenekler": ["Ücret", "Başarı", "Saygınlık", "Sorumluluk", "Terfi"],
+      "cevap": 0,
+      "aciklama": "Ücret, iş koşulları, iş ilişkileri ve yönetim politikaları dışsal (hijyen) faktörlerdir; başarı, saygınlık, sorumluluk ve terfi güdüleyicidir."
+    },
+    {
+      "id": "ikna-cikmis-093", "unite": 13, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "McClelland'ın Başarı Güdüsü Kuramı'nda ele alınan üç ihtiyaç hangileridir?",
+      "secenekler": [
+        "Varolma, ilişki kurma, gelişme",
+        "Fizyolojik, güvenlik, sevgi",
+        "Başarı (gerçekleştirme), bağlanma, güç",
+        "Hijyen, motivasyon, doyum",
+        "Örtük, açığa çıkmış, bilinçdışı"
+      ],
+      "cevap": 2,
+      "aciklama": "McClelland gerçekleştirme (başarı), bağlanma ve güç ihtiyaçlarını inceler; en çok başarma ihtiyacı üzerinde durur."
+    },
+    {
+      "id": "ikna-cikmis-094", "unite": 14, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Bir satıcının, müşteri henüz karar vermeden \"Bu ürünü alırsanız kendi komisyonumdan da vazgeçiyorum\" diyerek teklifine ek kazanç eklemesi hangi ikna taktiğidir?",
+      "secenekler": ["Sadece o değil taktiği", "Evet-evet taktiği", "Kapıyı aralama taktiği", "Kapıyı kapama taktiği", "Herkes bunu yapıyor taktiği"],
+      "cevap": 0,
+      "aciklama": "Sadece o değil taktiğinde ürün henüz kabul edilmeden hedefin elde edeceği ek artılar sıralanır."
+    },
+    {
+      "id": "ikna-cikmis-095", "unite": 14, "sinav": "final", "kaynak": ["2025-26 Final"],
+      "soru": "Bir araba satıcısının önce reddedileceğini bildiği çok yüksek bir fiyat söyleyip ardından fiyatı müşterinin kabul edebileceği düzeye indirmesi hangi taktiktir?",
+      "secenekler": ["Herkes bunu yapıyor taktiği", "Kapıyı aralama taktiği", "Borca sokma taktiği", "Kapıyı kapama taktiği", "Soruya soruyla yanıt verme taktiği"],
+      "cevap": 3,
+      "aciklama": "Kapıyı kapama taktiğinde önce reddedilmesi muhtemel büyük bir talep sunulur, sonra asıl talepte bulunulur."
+    },
+    {
+      "id": "ikna-cikmis-096", "unite": 14, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "Kıtlık ilkesine dayanan ikna stratejisi hangisidir?",
+      "secenekler": ["Sadece o değil taktiği", "Ne kadar az o kadar değerli taktiği", "Evet-evet taktiği", "Gitgide artan ricalar taktiği", "Acaba değil hangi taktiği"],
+      "cevap": 1,
+      "aciklama": "Bir şeyin az bulunur olduğunu vurgulamak onun algılanan değerini artırır."
+    },
+    {
+      "id": "ikna-cikmis-097", "unite": 14, "sinav": "final", "kaynak": ["2024-25 Final"],
+      "soru": "\"Acaba değil hangi\" taktiğinde hangi strateji kullanılır?",
+      "secenekler": [
+        "Hedefin zihnini bloke etmek",
+        "Hedefi kendine borçlu hissettirmek",
+        "İkna eylemi için hedefe seçenekler sunmak",
+        "Karşılıklı taviz vermek",
+        "Hedefe art arda sorular sormak"
+      ],
+      "cevap": 2,
+      "aciklama": "\"Alır mısınız?\" yerine \"Çay mı, kahve mi?\" gibi seçenekler sunularak hedef doğrudan kabule yönlendirilir."
+    },
+    {
+      "id": "ikna-cikmis-098", "unite": 14, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Misafire \"Bir şey içer misiniz?\" diye sormak yerine \"Çay mı, kahve mi içersiniz?\" diye sorulması hangi taktiğe örnektir?",
+      "secenekler": ["Gitgide artan ricalar taktiği", "Evet-evet taktiği", "Herkes bunu yapıyor taktiği", "Sadece o değil taktiği", "Acaba değil hangi taktiği"],
+      "cevap": 4,
+      "aciklama": "\"Acaba\" (yapar mı?) sorusu yerine \"hangi\" sorusu sorularak kabul kararı garantiye alınır."
+    },
+    {
+      "id": "ikna-cikmis-099", "unite": 14, "sinav": "final", "kaynak": ["2023-24 Büt"],
+      "soru": "Ürünün en temel fiyatının büyük rakamlarla gösterilip, ek ürünlerle birlikte müşteriye bu ilk fiyattan çok daha yüksek bir bedele mal olması kitapta hangi taktiğe örnek verilir?",
+      "secenekler": ["Gitgide artan ricalar taktiği", "Acaba değil hangi taktiği", "Evet-evet taktiği", "Borca sokma taktiği", "Kapıyı kapama taktiği"],
+      "cevap": 0,
+      "aciklama": "Gitgide artan ricalarda önce hayır denemeyecek küçük bir istekle başlanır, sonra istekler adım adım büyütülür."
+    },
+    {
+      "id": "ikna-cikmis-100", "unite": 14, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Önce küçük bir destek isteyip bu kabul edildikten sonra daha büyük isteklerin önünü açma taktiği hangisidir?",
+      "secenekler": ["Kapıyı kapama taktiği", "Borca sokma taktiği", "Herkes bunu yapıyor taktiği", "Kapıyı aralama taktiği", "Soruya soruyla yanıt verme taktiği"],
+      "cevap": 3,
+      "aciklama": "Kapıyı aralama taktiğinin tam tersi kapıyı kapama taktiğidir."
+    },
+    {
+      "id": "ikna-cikmis-101", "unite": 14, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "İknacının hedef istemediği hâlde onun için fazla çaba harcayarak hedefin kendini borçlu hissetmesini sağladığı taktik hangisidir?",
+      "secenekler": ["Evet-evet taktiği", "Borca sokma taktiği", "Kapıyı aralama taktiği", "Ne kadar az o kadar değerli taktiği", "Sadece o değil taktiği"],
+      "cevap": 1,
+      "aciklama": "Borca sokma taktiği karşılıklılık duygusuna dayanır."
+    },
+    {
+      "id": "ikna-cikmis-102", "unite": 14, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Hedef kararsız kaldığında başka insanların benzer konularda nasıl davrandığını aktararak onu yönlendirme taktiği hangisidir?",
+      "secenekler": ["Acaba değil hangi taktiği", "Kapıyı kapama taktiği", "Gitgide artan ricalar taktiği", "Borca sokma taktiği", "Herkes bunu yapıyor taktiği"],
+      "cevap": 4,
+      "aciklama": "Herkes bunu yapıyor taktiği, kararsız hedefi başkalarının davranışını örnek göstererek yönlendirir."
+    },
+    {
+      "id": "ikna-cikmis-103", "unite": 14, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Hedefe cevabı \"evet\" olacak soruların art arda sorulup sonunda asıl isteğin yöneltilmesi hangi taktiktir?",
+      "secenekler": ["Sadece o değil taktiği", "Kapıyı aralama taktiği", "Evet-evet taktiği", "Herkes bunu yapıyor taktiği", "Kapıyı kapama taktiği"],
+      "cevap": 2,
+      "aciklama": "Evet-evet taktiğinde ardışık \"evet\"ler hedefi asıl soruya da evet demeye hazırlar."
+    },
+    {
+      "id": "ikna-cikmis-104", "unite": 14, "sinav": "final", "kaynak": ["Ek soru"],
+      "soru": "Sıklıkla politikacıların kullandığı, iknacının kendini zor durumdan kurtarmak için başvurduğu taktik hangisidir?",
+      "secenekler": ["Soruya soruyla yanıt verme taktiği", "Kapıyı aralama taktiği", "Borca sokma taktiği", "Evet-evet taktiği", "Ne kadar az o kadar değerli taktiği"],
+      "cevap": 0,
+      "aciklama": "Soruya soruyla yanıt vermek, iknacının zor bir sorudan kaçmasını sağlar."
+    }
+  ]
+}

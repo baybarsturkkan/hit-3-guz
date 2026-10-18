@@ -193,6 +193,58 @@ function kopyaTara(kaynakDosya, metin, yer) {
   }
 }
 
+// ---- çıkmış sorulardan uyarlanan deneme havuzu: docs/<ders>/data/cikmis.json ----
+function cikmisKontrol(d) {
+  const dosya = path.join(DOCS, d.slug, 'data', 'cikmis.json')
+  if (!fs.existsSync(dosya)) return null
+  const yer = rel(dosya)
+  let v
+  try {
+    v = JSON.parse(fs.readFileSync(dosya, 'utf8'))
+  } catch (e) {
+    hata(yer, `JSON okunamadı: ${e.message}`)
+    return null
+  }
+  const sorular = Array.isArray(v.sorular) ? v.sorular : []
+  if (!sorular.length) hata(yer, '"sorular" boş')
+  const idDeseni = new RegExp(`^${d.slug}-cikmis-\\d{3}$`)
+  const konum = [0, 0, 0, 0, 0]
+  const metinler = []
+  const uniteSay = new Map()
+  sorular.forEach((s, i) => {
+    const sy = `${yer} soru ${i + 1}${s?.id ? ` (${s.id})` : ''}`
+    if (!idDeseni.test(s?.id ?? '')) hata(sy, `id "${d.slug}-cikmis-NNN" biçiminde olmalı`)
+    else if (tumIdler.has(s.id)) hata(sy, `id tekrar ediyor (ayrıca: ${tumIdler.get(s.id)})`)
+    else tumIdler.set(s.id, yer)
+    if (!s?.soru?.trim()) hata(sy, '"soru" boş')
+    if (!Array.isArray(s?.secenekler) || s.secenekler.length !== 5) hata(sy, 'tam 5 seçenek olmalı')
+    else {
+      if (s.secenekler.some((x) => typeof x !== 'string' || !x.trim())) hata(sy, 'boş seçenek var')
+      if (new Set(s.secenekler.map((x) => String(x).trim().toLocaleLowerCase('tr'))).size !== 5) hata(sy, 'aynı seçenek iki kez yazılmış')
+    }
+    if (!Number.isInteger(s?.cevap) || s.cevap < 0 || s.cevap > 4) hata(sy, '"cevap" 0–4 arası tam sayı olmalı')
+    else konum[s.cevap]++
+    if (!s?.aciklama?.trim()) hata(sy, '"aciklama" boş')
+    if (!['vize', 'final'].includes(s?.sinav)) hata(sy, '"sinav" "vize" ya da "final" olmalı')
+    if (s?.unite !== undefined && !(Number.isInteger(s.unite) && s.unite >= 1 && s.unite <= 14)) hata(sy, '"unite" 1–14 olmalı')
+    if (!Array.isArray(s?.kaynak) || !s.kaynak.length) hata(sy, '"kaynak" (çıktığı sınavlar ya da "Ek soru") dolu dizi olmalı')
+    if (s?.unite) uniteSay.set(s.unite, (uniteSay.get(s.unite) ?? 0) + 1)
+    metinler.push(s?.soru ?? '', ...(s?.secenekler ?? []), s?.aciklama ?? '')
+  })
+  const enCok = Math.max(...konum)
+  if (sorular.length >= 10 && enCok / sorular.length > 0.35) uyari(yer, `doğru şıklar dengesiz (A–E: ${konum.join('/')})`)
+  // Kaynak soru derlemesiyle birebir kopya taraması (yerelde varsa)
+  const sk = path.join(METIN, 'sorular')
+  if (fs.existsSync(sk)) {
+    const anahtar = d.ad.split(' ')[0].toLocaleLowerCase('tr')
+    for (const f of fs.readdirSync(sk)) {
+      if (f.toLocaleLowerCase('tr').includes(anahtar)) kopyaTara(path.join(sk, f), metinler.join('\n'), yer)
+    }
+  }
+  const dagilim = [...uniteSay.entries()].sort((a, b) => a[0] - b[0]).map(([u, n]) => `${u}:${n}`).join(' ')
+  return `${sorular.length} çıkmış · konum ${konum.join('/')} · ünite ${dagilim || '-'}`
+}
+
 // ---- docs altında kaynak dosya olmamalı ----
 function tara(klasor) {
   for (const g of fs.readdirSync(klasor, { withFileTypes: true })) {
@@ -242,12 +294,14 @@ for (const d of DERSLER) {
       kopyaTara(kaynak, j.metinler.join('\n'), rel(js))
     }
   }
+  const cikmisOzet = cikmisKontrol(d)
   if (!raporla) {
     hatalar.length = oncekiHata
     uyarilar.length = oncekiUyari
     continue
   }
   ozet.push(`${d.kisa.padEnd(18)} ${String(hazir).padStart(2)}/14 ünite · ${String(soru).padStart(4)} soru · ${String(kart).padStart(4)} kart`)
+  if (cikmisOzet) ozet.push(`${''.padEnd(18)} ${cikmisOzet}`)
 }
 
 console.log(ozet.join('\n'))

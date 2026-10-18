@@ -4,7 +4,7 @@ import { withBase } from 'vitepress'
 import TestOyna from './TestOyna.vue'
 import { DERSLER, dersBul, iki } from '../../dersler'
 import { TEKRAR_CIKIS_SERISI, denemeKaydet, durum, tekrarTemizle, tekrardanCikar, yukle } from '../store'
-import { bicimle, idIleSorular, karistir, type KonumluSoru } from '../veri'
+import { bicimle, idIleSorular, karistir, uniteVarMi, type KonumluSoru } from '../veri'
 
 const sorular = ref<KonumluSoru[]>([])
 const yukleniyor = ref(true)
@@ -51,7 +51,9 @@ function temizle(slug: string) {
   if (window.confirm(`${dersBul(slug)?.ad} tekrar listesi silinsin mi?`)) tekrarTemizle(slug)
 }
 
-const uniteLink = (s: KonumluSoru) => withBase(`/${s.ders}/${iki(s.unite)}`)
+const uniteLink = (s: KonumluSoru) =>
+  withBase(s.unite && uniteVarMi(s.ders, s.unite) ? `/${s.ders}/${iki(s.unite)}` : `/${s.ders}/`)
+const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak ? (s.kaynak.some((k) => k !== 'Ek soru') ? 'Çıkmış soru' : 'Ek soru') : ''].filter(Boolean).join(' · ')
 </script>
 
 <template>
@@ -119,7 +121,7 @@ const uniteLink = (s: KonumluSoru) => withBase(`/${s.ders}/${iki(s.unite)}`)
             <span class="tekrar-soru">
               <span v-html="bicimle(s.soru)" />
               <small>
-                <a :href="uniteLink(s)">Ünite {{ s.unite }}</a> · {{ durum.tekrar[s.id]?.yanlis }} kez yanlış
+                <a :href="uniteLink(s)">{{ yerAdi(s) }}</a> · {{ durum.tekrar[s.id]?.yanlis }} kez yanlış
               </small>
             </span>
           </li>

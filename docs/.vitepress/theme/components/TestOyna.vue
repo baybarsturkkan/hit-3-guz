@@ -2,7 +2,7 @@
 import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { withBase } from 'vitepress'
 import { cevapKaydet, durum, yukle } from '../store'
-import { HARFLER, bicimle, type KonumluSoru } from '../veri'
+import { HARFLER, bicimle, uniteVarMi, type KonumluSoru } from '../veri'
 import { dersBul, iki } from '../../dersler'
 
 const props = withDefaults(
@@ -106,8 +106,19 @@ function tus(e: KeyboardEvent) {
 }
 
 const sureYazi = (sn: number) => `${Math.floor(sn / 60)}:${String(sn % 60).padStart(2, '0')}`
-const etiket = (s: KonumluSoru) => `${dersBul(s.ders)?.kisa ?? s.ders} · Ünite ${s.unite}`
-const uniteLink = (s: KonumluSoru) => withBase(`/${s.ders}/${iki(s.unite)}`)
+/** "Ek soru" bir sınav adı değil: çıkmış soru havuzuna eksik konular için eklenen soru. */
+const sinavlar = (s: KonumluSoru) => (s.kaynak ?? []).filter((k) => k !== 'Ek soru')
+const etiket = (s: KonumluSoru) =>
+  [
+    dersBul(s.ders)?.kisa ?? s.ders,
+    s.unite ? `Ünite ${s.unite}` : '',
+    s.kaynak ? (sinavlar(s).length ? 'Çıkmış soru' : 'Ek soru') : '',
+  ]
+    .filter(Boolean)
+    .join(' · ')
+// Ünitesi bilinmeyen ya da henüz yazılmamış ünitedeki soru ders sayfasına bağlanır.
+const uniteLink = (s: KonumluSoru) =>
+  withBase(s.unite && uniteVarMi(s.ders, s.unite) ? `/${s.ders}/${iki(s.unite)}` : `/${s.ders}/`)
 const tekrardaMi = (id: string) => !!durum.tekrar[id]
 
 const sonucListesi = computed(() =>
@@ -223,6 +234,11 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
           </ul>
           <p v-if="x.c === null" class="not">Boş bırakıldı.</p>
           <p class="aciklama" v-html="bicimle(x.s.aciklama)" />
+          <p v-if="x.s.kaynak?.length" class="not kaynak-notu">
+            <template v-if="sinavlar(x.s).length">Çıktığı sınav: {{ sinavlar(x.s).join(', ') }}</template>
+            <template v-else>Ek soru: çıkmış soru bulunmayan bir konu için kitaptan hazırlandı.</template>
+            <span v-if="x.s.guncel === false"> · Bu konu güncel e-kitapta yer almıyor (eski müfredat).</span>
+          </p>
         </li>
       </ol>
     </template>

@@ -17,10 +17,21 @@ export interface UniteVeri {
   kartlar: Kart[]
   sorular: Soru[]
 }
-/** Testlerde kullanılan, hangi dersten/üniteden geldiği bilinen soru */
+/** Testlerde kullanılan, hangi dersten/üniteden geldiği bilinen soru (unite 0 = üniteye bağlanamayan çıkmış soru) */
 export interface KonumluSoru extends Soru {
   ders: string
   unite: number
+  /** Çıkmış sorudan uyarlandıysa hangi sınav(lar)da çıktığı, ör. "2024-2025 Vize" */
+  kaynak?: string[]
+  /** false: konu güncel e-kitapta yok (eski müfredat) */
+  guncel?: boolean
+}
+/** docs/<ders>/data/cikmis.json içindeki soru */
+export interface CikmisSoru extends Soru {
+  sinav: 'vize' | 'final'
+  unite?: number
+  kaynak: string[]
+  guncel?: boolean
 }
 
 // docs/<ders>/data/uNN.json dosyaları; lazy: sadece ihtiyaç duyulan ünite indirilir.
@@ -51,13 +62,47 @@ export async function sorulariYukle(slug: string, uniteler: number[]): Promise<K
   )
 }
 
-/** Soru id'lerinden ("ikna-03-07") soruları bulur; silinmiş sorular atlanır. */
+// docs/<ders>/data/cikmis.json: çıkmış sınav sorularından uyarlanan deneme havuzu
+const cikmisModuller = import.meta.glob<{ default: { sorular: CikmisSoru[] } }>('../../*/data/cikmis.json')
+const cikmisYol = (slug: string) => `../../${slug}/data/cikmis.json`
+
+export function cikmisVarMi(slug: string) {
+  return cikmisYol(slug) in cikmisModuller
+}
+
+async function cikmisTumu(slug: string): Promise<KonumluSoru[]> {
+  const yukleyici = cikmisModuller[cikmisYol(slug)]
+  if (!yukleyici) return []
+  const { sorular } = (await yukleyici()).default
+  return sorular.map(({ sinav, ...s }) => ({ ...s, ders: slug, unite: s.unite ?? 0 }))
+}
+
+/**
+ * Vize kapsamı: ünitesi bilinen soruda ünite 1–7; ünitesi bilinmeyende vize sınavında çıkmış olması.
+ * Final kapsamı: hepsi.
+ */
+export async function cikmisYukle(slug: string, tur: 'vize' | 'final', eskiDahil = true): Promise<KonumluSoru[]> {
+  const yukleyici = cikmisModuller[cikmisYol(slug)]
+  if (!yukleyici) return []
+  const { sorular } = (await yukleyici()).default
+  return sorular
+    .filter((s) => eskiDahil || s.guncel !== false)
+    .filter((s) => tur === 'final' || (s.unite ? s.unite <= 7 : s.sinav === 'vize'))
+    .map(({ sinav, ...s }) => ({ ...s, ders: slug, unite: s.unite ?? 0 }))
+}
+
+/** Soru id'lerinden ("ikna-03-07", "ikna-cikmis-012") soruları bulur; silinmiş sorular atlanır. */
 export async function idIleSorular(idler: string[]): Promise<KonumluSoru[]> {
-  const uniteler = [...new Set(idler.map((id) => id.split('-').slice(0, 2).join('-')))]
+  const gruplar = [...new Set(idler.map((id) => id.split('-').slice(0, 2).join('-')))]
   const havuz = new Map<string, KonumluSoru>()
   await Promise.all(
-    uniteler.map(async (uid) => {
-      const { slug, unite } = uniteCoz(uid)
+    gruplar.map(async (grup) => {
+      const [slug, ek] = grup.split('-')
+      if (ek === 'cikmis') {
+        ;(await cikmisTumu(slug)).forEach((s) => havuz.set(s.id, s))
+        return
+      }
+      const { unite } = uniteCoz(grup)
       const v = await uniteYukle(slug, unite)
       v?.sorular.forEach((s) => havuz.set(s.id, { ...s, ders: slug, unite }))
     }),
