@@ -1,0 +1,366 @@
+{
+  "unite": 13,
+  "kartlar": [
+    { "on": "Postmodern dönemde kimlik", "arka": "Benzerlikler değil, farklılıklar ve tikellikler ekseninde tanımlanır (cinsiyet, ırk, etnisite)." },
+    { "on": "Kimlik ve öteki", "arka": "Birey kendini ötekinin aynasında kurar; öteki ne kadar belirginse kendisi de o kadar belirgindir." },
+    { "on": "Temsil sözcüğünün kökeni", "arka": "Arapça \"misl\": benzetme, benzerini yapma, örnek verme, resmetme. İngilizce karşılığı representation." },
+    { "on": "Hall'a göre temsil", "arka": "Bir kültürün üyelerinin dili anlam üretmek için kullandığı süreç." },
+    { "on": "Hall'un iki temsil sistemi", "arka": "Zihinsel temsil: şeyler ↔ kavramlar.\nDil: kavramlar ↔ göstergeler." },
+    { "on": "İnşacı kuram", "arka": "Anlam göstergenin maddi niteliğine değil sembolik işlevine bağlı. Yöntemleri: göstergebilim ve söylem analizi." },
+    { "on": "Foucault ve söylem", "arka": "Dil yerine söylem; söylediği/yaptığı ayrımını kaldırır; bilgi-güç-beden ilişkisi; söylem metinlerarasılıkla pekişir." },
+    { "on": "Fiske'ye göre söylem", "arka": "Tutarlı bir anlam setini kurup yaymak için toplumsal olarak geliştirilmiş dil/temsil sistemi; bir grubun çıkarına hizmet eder." },
+    { "on": "Dyer'in üç sorusu", "arka": "Kim temsil ediyor? (yapım)\nNe/nasıl temsil ediliyor? (program)\nİzleyici nasıl anlıyor? (kabul)" },
+    { "on": "Fiske'nin üç televizyon kodu", "arka": "Toplumsal: dekor, kostüm, makyaj, hareket, diyalog.\nTeknik: kamera, aydınlatma, kurgu, müzik, oyunculuk.\nİdeolojik: bireycilik, ataerkillik, maddecilik, kapitalizm." },
+    { "on": "Temsilin iki anlamı (Casey vd.)", "arka": "Betimleme ve vekâlet etme." },
+    { "on": "Stereotip", "arka": "Karakter yaratmanın kısa ve ekonomik yolu; özellikleri kategorilere indirger, temsili ideolojik kılar." },
+    { "on": "Yerli dizilerde temsile kim karar verir?", "arka": "Reyting ve reklam veren görüşü doğrultusunda yapım şirketi ve kanal yöneticileri." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-13-01",
+      "soru": "Farklılığın ve özgünlüğün yüceltildiği postmodern dönemde kimlikler nasıl tanımlanmaktadır?",
+      "secenekler": [
+        "Yalnızca evrensellik üzerinden",
+        "Yalnızca benzerlikler üzerinden",
+        "Farklılıklar ve tikellikler ekseninde",
+        "Yalnızca ulusal sınırlarla",
+        "Yalnızca ekonomik sınıfa göre"
+      ],
+      "cevap": 2,
+      "aciklama": "Postmodern dönemde kimlikler benzerlik ve evrensellik yerine farklılıklar ve tikellikler ekseninde tanımlanır; cinsiyet, ırk, etnisite gibi kimlikler önem kazanır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-13-02",
+      "soru": "Ünitede kimlik ile \"öteki\" arasındaki ilişki nasıl açıklanır?",
+      "secenekler": [
+        "Birey kendi kimliğini \"öteki\"nin aynasında tanımlar; \"öteki\" ne kadar belirginse \"kendisi\" de o kadar belirginleşir.",
+        "Kimlik ötekiden tamamen bağımsızdır.",
+        "Öteki yalnızca yabancı ülkelerde bulunur.",
+        "Kimlik doğuştan sabittir.",
+        "Öteki kimliği zayıflatır ve ortadan kaldırır."
+      ],
+      "cevap": 0,
+      "aciklama": "Bütün kimlikler inşa edilmiştir; \"öteki\" olmadan bireyin kendini tanımlaması mümkün değildir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-13-03",
+      "soru": "Ulusal kimlik gibi kolektif kimlikler \"biz\" olabilmek için neye ihtiyaç duyar?",
+      "secenekler": ["Ortak bir dile", "Ortak bir ekonomiye", "Devlete", "Medyaya", "\"Biz olmayana\", yani ötekilere"],
+      "cevap": 4,
+      "aciklama": "Kolektif kimlikler \"biz\" olabilmek için \"biz olmayana\" ihtiyaç duyar.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-13-04",
+      "soru": "Ünitede \"öteki\"nin tanımlanması sürecinde önemli bir belirleyici olarak gösterilen nedir?",
+      "secenekler": ["Okul", "Aile", "Din", "Medya", "Ekonomi"],
+      "cevap": 3,
+      "aciklama": "Medya ötekinin tanımlanmasında önemli bir belirleyicidir; çağdaş temsil kuramında medyanın anlam inşa etme özelliği ötekinin temsilinin incelenmesini gerekli kılar.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-13-05",
+      "soru": "Dizilerin dramatik yapısının başat ögesi olan karakterler nasıl ortaya çıkar?",
+      "secenekler": [
+        "Yalnızca oyuncuların doğaçlamasıyla",
+        "Yazım ekibinin, yapımcının ve televizyon kuruluşu temsilcilerinin fikir birliğiyle",
+        "Yalnızca izleyici oylamasıyla",
+        "Yalnızca gerçek kişilerin hayatından birebir alınarak",
+        "Yalnızca yönetmenin tercihiyle"
+      ],
+      "cevap": 1,
+      "aciklama": "Karakterler bu fikir birliğiyle oluşan kurmaca kişiliklerdir; gerçeğe çok benzedikleri için kurmaca–gerçek sınırı bulanıklaşır.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-13-06",
+      "soru": "\"Representation\" sözcüğünün karşılığı olan \"temsil\" hangi kökten gelir?",
+      "secenekler": ["Farsça \"temsîl\"", "Latince \"imago\"", "Yunanca \"mimesis\"", "Arapça \"misl\"", "Fransızca \"représenter\""],
+      "cevap": 3,
+      "aciklama": "Temsil, Arapça \"misl\" kökünden gelir ve benzetme, benzerini yapma, örnek verme, resmetme anlamlarını taşır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-13-07",
+      "soru": "Hall temsili nasıl tanımlar?",
+      "secenekler": [
+        "Bir kültürün üyelerinin dili anlam üretmek için kullandıkları süreç",
+        "Gerçeğin birebir kopyalanması",
+        "Yalnızca siyasi temsil",
+        "Bir ürünün reklamı",
+        "Yalnızca resim sanatı"
+      ],
+      "cevap": 0,
+      "aciklama": "Hall'a (2009) göre temsil, kültür üyelerinin dili anlam üretmek için kullanmasıdır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-13-08",
+      "soru": "Hall'un temsil sistemlerinden \"zihinsel temsil\" nedir?",
+      "secenekler": [
+        "Kavramların göstergelerle eşleştirilmesi",
+        "Trafik işaretlerinin öğrenilmesi",
+        "Her çeşit gerçek ya da kurmaca nesne, insan ve olayın zihinde bir kavram setiyle karşılanması",
+        "Televizyon görüntüsünün kaydedilmesi",
+        "Bir grubun adına konuşulması"
+      ],
+      "cevap": 2,
+      "aciklama": "Zihinsel temsil şeyler ile kavramlar arasında bağ kurar; böylece kafanın içindeki ve dışındaki şeyler ilişkilendirilir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-13-09",
+      "soru": "Hall'a göre temsili oluşturan ikinci sistem olan dil hangi bağlantıyı kurar?",
+      "secenekler": [
+        "Şeyler ile kavramlar arasında",
+        "İzleyici ile reklam veren arasında",
+        "Yapımcı ile oyuncu arasında",
+        "Geçmiş ile gelecek arasında",
+        "Kavramlar ile göstergeler arasında"
+      ],
+      "cevap": 4,
+      "aciklama": "Birinci sistem (zihinsel temsil) şeylerle kavramları, ikinci sistem (dil) kavramlarla göstergeleri bağlar; üçünü birleştiren süreç temsildir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-13-10",
+      "soru": "Hall'un geniş \"dil\" anlayışına göre aşağıdakilerden hangileri dil olarak işleyebilir?\nI. Giysiler\nII. Yüz ifadeleri\nIII. Trafik işaretleri",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Anlamı diğer insanlara taşıyabilen her gösterge sistemi, yani yazılı, sözlü, görsel imgeler, elektronik sinyaller, giysiler, yüz ifadeleri ve trafik işaretleri bir dil olarak işler.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-13-11",
+      "soru": "İnşacı kurama göre anlam neye göre belirlenir?",
+      "secenekler": [
+        "Göstergenin maddi niteliğine",
+        "Göstergenin sembolik işlevine",
+        "Yalnızca yazarın niyetine",
+        "Yalnızca teknolojiye",
+        "Rastlantıya"
+      ],
+      "cevap": 1,
+      "aciklama": "İnşacı kuram temsili maddi nesneleri kullanan bir uygulama olarak görür; ama anlamı göstergenin maddi niteliği değil sembolik işlevi belirler.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-13-12",
+      "soru": "İnşacı kuramda kullanılan iki yöntem hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Anket ve gözlem",
+        "Deney ve istatistik",
+        "Kodlama ve kodaçımlama",
+        "Göstergebilim ve söylem analizi",
+        "Kullanımlar ve doyumlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Göstergebilim bir dilbilim modeline dayanır; söylem analizi ise anlamı kimin kurduğuyla ilgilenir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-13-13",
+      "soru": "Dil yerine söylem kavramını koyarak birinin \"söylediği\" ile \"yaptığı\" arasındaki ayrımı ortadan kaldıran ve söylem analizini geliştiren düşünür kimdir?",
+      "secenekler": ["Foucault", "Hall", "Fiske", "Dyer", "Cottle"],
+      "cevap": 0,
+      "aciklama": "Foucault dil yoluyla anlam üretimi yerine söylem yoluyla bilgi üretimine odaklanmıştır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-13-14",
+      "soru": "Söylem analizi yönteminin temel çalışma alanı nedir?",
+      "secenekler": [
+        "Televizyonun teknik altyapısı",
+        "Reklam gelirleri",
+        "Modern toplumda bilgi, güç ve beden arasındaki ilişkiler",
+        "Yalnızca dilbilgisi kuralları",
+        "Yayın saatleri"
+      ],
+      "cevap": 2,
+      "aciklama": "Söylem analizinin temel alanı bilgi, güç ve beden ilişkileridir (Hall, 2009).",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-13-15",
+      "soru": "Foucault'ya göre söylemin güçle ilişkisi neyin sayesinde ortaya çıkar ve söylem böylece pekişir?",
+      "secenekler": ["Sansürün", "Metinlerarasılığın (metinlerin oluşturduğu ağın)", "Reytingin", "Sessizliğin", "Tek bir metnin"],
+      "cevap": 1,
+      "aciklama": "Açıklama gücü olan birinin bilgisi başkalarının yaşamını yönlendiren gerçek hâline gelebilir; söylem–güç ilişkisi metinlerarasılıkla ortaya çıkar ve pekişir.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-13-16",
+      "soru": "Fiske'ye (2007) göre söylem nedir?",
+      "secenekler": [
+        "Yalnızca bir konuşma metni",
+        "Bireysel bir düşünce",
+        "Tarafsız bir bilgi aktarımı",
+        "Yalnızca siyasetçilerin konuşması",
+        "Önemli bir konu hakkında tutarlı bir anlam seti kurup yaymak için toplumsal olarak geliştirilmiş, bir grubun çıkarına hizmet eden dil ya da temsil sistemi"
+      ],
+      "cevap": 4,
+      "aciklama": "Fiske'ye göre bu anlamlar, onların yerleşmesi için ideolojik olarak çalışan bir grubun çıkarlarına hizmet eder.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-13-17",
+      "soru": "Cottle'a göre medyadaki temsiller ve kimlikler aracılığıyla neler inşa edilir?",
+      "secenekler": [
+        "Yalnızca reklamlar",
+        "Yalnızca haberler",
+        "Yalnızca \"biz\"",
+        "Hem \"biz\" hem de onun karşıtlığında \"ötekiler\"",
+        "Hiçbir kimlik inşa edilmez"
+      ],
+      "cevap": 3,
+      "aciklama": "İzleyiciler \"biz\"i \"biz olmayan\"la ilişkisi üzerinden kurmaya davet edilir; bu karşıtlıkta \"ötekiler\" de inşa edilir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-13-18",
+      "soru": "Hall'un temsili bir anlam üretim süreci olarak tanımlamasından yola çıkıldığında televizyon için ne söylenebilir?",
+      "secenekler": [
+        "Televizyon bir temsil aracıdır ve gerçekte var olanın dışında bir dünya (televizyon dünyası) kurar.",
+        "Televizyon yalnızca gerçeği aynen yansıtır.",
+        "Televizyonun temsille ilgisi yoktur.",
+        "Televizyon yalnızca teknik bir cihazdır.",
+        "Televizyon anlam üretmez, yalnızca iletir."
+      ],
+      "cevap": 0,
+      "aciklama": "Televizyon hem anlam üreten hem ileten bir dil ve söylem aracıdır; kendine özgü bir temsil biçimi kurar.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-13-19",
+      "soru": "Dyer'in temsil kavramını açıkladığı sorulardan \"Kim temsil ediyor?\" sorusu temsilin hangi yönünü sorgular?",
+      "secenekler": ["Kabulle ilgili yönünü", "Programla ilgili yönünü", "Yapımla ilgili yönünü", "Teknik yönünü", "Ekonomik yönünü"],
+      "cevap": 2,
+      "aciklama": "\"Kim temsil ediyor?\" yapımla, \"Ne/nasıl temsil ediliyor?\" programla, \"İzleyiciler nasıl anlıyor?\" kabulle ilgilidir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-13-20",
+      "soru": "Dyer'e göre \"İzleyiciler temsili nasıl anlıyor?\" sorusu temsilin hangi yönünü vurgular?",
+      "secenekler": ["Yapımla ilgili yönünü", "Kabulle ilgili yönünü", "Programla ilgili yönünü", "Hukuki yönünü", "Estetik yönünü"],
+      "cevap": 1,
+      "aciklama": "Bu soru temsilin kabulle (alımlamayla) ilgili yönünü vurgular.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-13-21",
+      "soru": "Dyer'in önerdiği yapıya göre temsilin var olabilmesinin önkoşulu nedir?",
+      "secenekler": ["Yüksek bütçe", "Teknolojik altyapı", "Devlet desteği", "Ünlü oyuncular", "Ortak kültür"],
+      "cevap": 4,
+      "aciklama": "Ortak kültür temsilin önkoşuludur; toplumsal/kültürel uzlaşım ve gelenekler sürecin her aşamasında belirleyicidir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-13-22",
+      "soru": "Fiske'nin televizyon kodları sınıflandırmasında kamera kullanımı, aydınlatma, kurgu, müzik ve oyunculuk hangi kod kategorisinde yer alır?",
+      "secenekler": ["Toplumsal kodlar", "İdeolojik kodlar", "Hukuki kodlar", "Teknik kodlar", "Davranışsal kodlar"],
+      "cevap": 3,
+      "aciklama": "Bunlar teknik kodlardır. Dekor, kostüm, makyaj, hareket ve diyalog toplumsal kodlardır.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-13-23",
+      "soru": "Fiske'ye göre toplumsal ve teknik kodlara gömülü olarak bulunan ideolojik kodlara hangi seçenekte örnek verilmiştir?",
+      "secenekler": [
+        "Bireycilik, ataerkillik, maddecilik, kapitalizm",
+        "Dekor, kostüm, makyaj",
+        "Kamera, aydınlatma, kurgu",
+        "Müzik, oyunculuk, diyalog",
+        "Hareket, ses, ışık"
+      ],
+      "cevap": 0,
+      "aciklama": "İdeolojik kodlar bireycilik, ataerkillik, maddecilik ve kapitalizm gibi kodlardır.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-13-24",
+      "soru": "Casey ve arkadaşlarına göre televizyon dizilerinde temsil sözcüğü hangi iki anlamda kullanılır?",
+      "secenekler": [
+        "Kodlama ve kodaçımlama",
+        "Düzanlam ve yananlam",
+        "Betimleme ve vekâlet etme",
+        "Üretim ve tüketim",
+        "Haber ve eğlence"
+      ],
+      "cevap": 2,
+      "aciklama": "Dizilerde temsil hem betimleme hem de vekâlet etme anlamında kullanılır.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "tv-13-25",
+      "soru": "Televizyondaki görüntülerin gerçek gibi algılanmasının nedeni olarak ünitede ne gösterilir?",
+      "secenekler": [
+        "Siyah-beyaz olmaları",
+        "İkonik göstergeler olmaları; yani temsil ettikleri gerçek insan, nesne ve durumlara çok benzemeleri",
+        "Hiç kurgulanmamış olmaları",
+        "Yalnızca canlı yayınlanmaları",
+        "Yalnızca belgesellerde kullanılmaları"
+      ],
+      "cevap": 1,
+      "aciklama": "Görüntüler ikonik göstergelerdir; ama inşacı kurama göre yapım sürecinden geçmiş, yeniden üretilmiş anlamlardır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-13-26",
+      "soru": "Yerli dizilerde stereotiplerin kullanılması için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Grubun gerçek çeşitliliğini ve oranını tam olarak yansıtır.",
+        "Karakter yaratmanın en pahalı yoludur.",
+        "İdeolojik bir yanı yoktur.",
+        "İzleyicinin algılamasını zorlaştırır.",
+        "Karakter oluşturmanın kısa ve ekonomik bir yoludur; özellikleri kategorilere indirgediği için temsili ideolojik kılar."
+      ],
+      "cevap": 4,
+      "aciklama": "Bir grubun çeşitliliğini ve oranını temsil etmek imkânsız olduğundan stereotiplere başvurulur; bu indirgeme temsili ideolojik kılar.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-13-27",
+      "soru": "Mini etek, kemik çerçeveli gözlük ve not defteriyle karakterize edilen \"kadın sekreter\" stereotipi hangi mesajları içerir?",
+      "secenekler": [
+        "Mesleği kadın işi olarak tanımlar ve kadınların ancak yardımcı görevlerde çalışabileceği mesajını verir; kadınların işlerinde cinselliklerini kullandığı imajını yaratır.",
+        "Kadınların yönetici olması gerektiğini vurgular.",
+        "Meslekte cinsiyet eşitliğini savunur.",
+        "Erkeklerin sekreterlik yapması gerektiğini gösterir.",
+        "Hiçbir mesaj içermez."
+      ],
+      "cevap": 0,
+      "aciklama": "Bu stereotip hem cinsiyete dayalı işbölümünü hem de cinsellik imajını yeniden üretir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "tv-13-28",
+      "soru": "Casey ve arkadaşlarına göre son dönem temsil çalışmaları hangi soruya yönelmiştir?",
+      "secenekler": [
+        "\"Hangi dizi daha çok izleniyor?\"",
+        "\"Reklam süresi ne kadar?\"",
+        "\"Hangi kamera kullanılıyor?\"",
+        "\"Stereotipleri kim üretir?\"",
+        "\"Dizi kaç bölüm sürüyor?\""
+      ],
+      "cevap": 3,
+      "aciklama": "Buradaki güç ilişkisi bazılarını sessiz bırakırken bazılarına konuşma hakkı tanır; bu yüzden neyin temsil edildiği kimin temsil ettiğinden bağımsız değildir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "tv-13-29",
+      "soru": "Yerli dizilerde kimin, ne kadar ve nasıl temsil edileceğine kimler karar verir?",
+      "secenekler": [
+        "Yalnızca izleyiciler",
+        "Yalnızca oyuncular",
+        "Reyting sistemindeki izleyici dönüşü ve reklam verenin görüşü doğrultusunda dizi yapım şirketi ve kanal yöneticileri",
+        "Yalnızca devlet kurumları",
+        "Temsil edilen grubun kendisi"
+      ],
+      "cevap": 2,
+      "aciklama": "Bu nedenle yerli dizilerdeki temsil de \"temsil edenler\"in biçimlendirdiği bir yapıntı, gerçeğin çarpıtılmış bir hâlidir.",
+      "onemli": ["5.6"]
+    }
+  ]
+}

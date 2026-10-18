@@ -1,0 +1,273 @@
+{
+  "unite": 14,
+  "kartlar": [
+    { "on": "Storey", "arka": "Bir metin farklı insanlar için, farklı koşullarda, farklı anlamlara sahip olabilir." },
+    { "on": "Çokanlamlılık", "arka": "Alımlamayı etkileyen birçok faktörden doğan farklı okumalar (Hall)." },
+    { "on": "Kullanışlar / doyumlar", "arka": "Kullanış: medyayı kullanma nedeni (sorun giderme).\nDoyum: güdüden doğan, kullanımdan önce gelen tatmin arayışı." },
+    { "on": "Kişisel ilişki doyumu", "arka": "Arkadaşlık, toplumsal yarar." },
+    { "on": "Kişisel özdeşlik (kimlik) doyumu", "arka": "Toplumsal olaylar hakkında bilgi alma, değerleri destekleme, gerçekleri arama." },
+    { "on": "Aydınlatmanın temel amacı", "arka": "Çevremizi algılayışımızı yönlendirmek ve dile getirmek." },
+    { "on": "Çekim ölçekleri neye göre değişir?", "arka": "Konuya ve görüntü alanına göre." },
+    { "on": "Göstergenin varlığı neye bağlıdır?", "arka": "Kullanıcıların onu gösterge olarak kabul etmesine." },
+    { "on": "Kültürel Çalışmaların gücü", "arka": "Medyanın gücü sorunsalını görecelileştirmesi ve sosyolojik olarak çeşitlendirmesi." },
+    { "on": "Hall: yapısalcılıktan kodlama–kodaçımlamaya", "arka": "Sınırlı okuma fikrinden vazgeçip mesajların müzakereci okunabileceğini savundu." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-14-01",
+      "soru": "\"Bir metin farklı insanlar için farklı koşullarda farklı anlamlara sahip olabilir.\" görüşü kime aittir?",
+      "secenekler": ["Hall", "Evans", "Höijer", "Storey", "Morley"],
+      "cevap": 3,
+      "aciklama": "Bu görüş Storey'e (2000) aittir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-14-02",
+      "soru": "Morley'in aktarımına göre izleyicinin daima aktif olduğunu ve medya içeriğinin çokanlamlı olduğunu vurgulayan isim kimdir?",
+      "secenekler": ["Storey", "Evans", "Halloran", "Katz", "Radway"],
+      "cevap": 1,
+      "aciklama": "Evans bu iki noktayı vurgular: izleyici daima aktiftir ve medya içeriği yoruma açıktır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-14-03",
+      "soru": "Hall'un \"sınırlı anlamlar\" yerine önerdiği \"çokanlamlılık\" kavramı neyi ifade eder?",
+      "secenekler": [
+        "Bir metnin tek bir doğru anlamı olmasını",
+        "Metinlerin anlamsız olmasını",
+        "Yalnızca yazarın niyetini",
+        "Metnin yalnızca uzmanlarca anlaşılmasını",
+        "Alımlamayı etkileyen birçok faktörün etkisiyle ortaya çıkan farklı okumaları"
+      ],
+      "cevap": 4,
+      "aciklama": "Çokanlamlılık, izleyicilerin alımlamasını etkileyen faktörlerden doğan farklı okumalardır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-14-04",
+      "soru": "Aşağıdakilerden hangisi Höijer'in alımlama tanımında sayılan etkinliklerden biri **değildir**?",
+      "secenekler": ["Yorumlama", "Deşifre etme", "Mesajı edilgen biçimde tüketme", "Anlam üretme", "Kavrama"],
+      "cevap": 2,
+      "aciklama": "Alımlama, mesajın edilgen tüketildiği değil, etkin olarak yeniden üretildiği andır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-14-05",
+      "soru": "Kitle iletişim araçlarını kullanmanın nedeninin toplumsal ve psikolojik sorunları gidermek ya da azaltmak olduğunu anlatan kavram hangisidir?",
+      "secenekler": ["Kullanışlar", "Doyumlar", "Gözetme", "Alımlama", "Kodaçımlama"],
+      "cevap": 0,
+      "aciklama": "Bu kavram \"kullanışlar\"dır. Doyumlar ise gereksinim ya da güdüden doğan ve araç kullanmadan önce gelen tatmin arayışıdır.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-14-06",
+      "soru": "McQuail, Blumler ve Brown'ın sınıflandırmasında \"arkadaşlık ve toplumsal yarar\" hangi doyum türüne karşılık gelir?",
+      "secenekler": ["Vakit geçirme", "Gözetme", "Kişisel özdeşlik", "Kişisel ilişki", "Kaçış"],
+      "cevap": 3,
+      "aciklama": "Arkadaşlık ve toplumsal yarar kişisel ilişki doyumudur.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-14-07",
+      "soru": "\"Toplumla ilgili olaylar hakkında bilgi alma, değerleri destekleme, gerçekleri arama\" hangi doyum türünün kapsamındadır?",
+      "secenekler": ["Vakit geçirme", "Kişisel özdeşlik (kimlik)", "Kişisel ilişki", "Gözetme", "Eğlenme"],
+      "cevap": 1,
+      "aciklama": "Bunlar kişisel özdeşlik (kimlik) doyumunun kapsamındadır. Çevreyi tanıma ve tüketim ürünleri hakkında bilgi ise gözetmedir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-14-08",
+      "soru": "Aktif izleyici savına göre izleyici izlediklerinden yeterli doyumu alamazsa ne yapar?",
+      "secenekler": [
+        "Medyayı tamamen bırakır.",
+        "Hiçbir şey yapmaz.",
+        "Gereksinim ve çıkarlarını gerçekleştirmek için isteklerde bulunur.",
+        "Medya kuruluşlarını suçlar ve dava açar.",
+        "Yalnızca reklam izler."
+      ],
+      "cevap": 2,
+      "aciklama": "Aktif izleyici doyum alamazsa gereksinimlerini karşılamak için talepte bulunur.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-14-09",
+      "soru": "Ünitede aydınlatmanın temel amacı olarak ne gösterilir?",
+      "secenekler": [
+        "Yalnızca enerji tasarrufu sağlamak",
+        "Oyuncuları ısıtmak",
+        "Görüntüyü siyah-beyaza çevirmek",
+        "Sesi güçlendirmek",
+        "Çevremizi algılayışımızı yönlendirmek (manipüle etmek) ve dile getirmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Herbert Zettl'e göre aydınlatma aydınlık ve karanlık bölgeleri düzenlemektir; temel amacı algıyı yönlendirip dile getirmektir.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-14-10",
+      "soru": "Işık–gölge karşıtlığının yoğun olduğu, ışığın aydınlık ve karanlık lekeler oluşturmak için kullanıldığı ve ekranda üçüncü boyutun yaratılmasına yardım eden aydınlatma hangisidir?",
+      "secenekler": ["Chiaroscuro aydınlatma", "Düz aydınlatma", "Notan aydınlatma", "Yaygın aydınlatma", "Önden aydınlatma"],
+      "cevap": 0,
+      "aciklama": "Chiaroscuro aydınlatma görüntüye gerçekçi bir anlam katar. Düz aydınlatmada ise estetik kaygı yoktur.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-14-11",
+      "soru": "Aydınlatmanın sert, parlak, yumuşak, monoton ya da soğuk olması izleyicide neyi etkiler ve bu psikolojik özellikler neye göre belirlenir?",
+      "secenekler": [
+        "Sesin netliğini; kameranın türüne göre",
+        "Yayın süresini; reklam süresine göre",
+        "Renklerin parlaklığını; ekran boyutuna göre",
+        "Mutluluk, üzüntü, rahatsızlık, huzur gibi duyguları algılamasını; ışığın yönü, miktarı ve türüne göre",
+        "Oyuncuların performansını; senaryoya göre"
+      ],
+      "cevap": 3,
+      "aciklama": "Parramon'a göre aydınlatmanın psikolojik özellikleri ışığın yönü, miktarı ve türüne göre belirlenir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-14-12",
+      "soru": "Görüntüleme sürecinde kullanılacak çekim ölçekleri neye bağlı olarak değişir?",
+      "secenekler": [
+        "Yalnızca yönetmenin keyfine",
+        "Konu ve görüntü alanına",
+        "Yalnızca yayın saatine",
+        "Yalnızca bütçeye",
+        "Yalnızca oyuncu sayısına"
+      ],
+      "cevap": 1,
+      "aciklama": "Çekim ölçekleri konuya ve görüntü alanına göre değişir; televizyonda estetik düzen çekim ölçeklerine bağlı çerçevelemeyle sağlanır (Sarıoğlu).",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-14-13",
+      "soru": "Mercek türleriyle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Geniş açılı mercek – derinlik yanılsaması",
+        "Geniş açılı mercek – binaları daha yüksek gösterme",
+        "Normal açılı mercek – hatları doğru gösterme",
+        "Dar açılı mercek – mesafeleri daha kısa gösterme",
+        "Dar açılı mercek – koridorları daha uzun gösterme"
+      ],
+      "cevap": 4,
+      "aciklama": "Koridorları daha uzun göstermek geniş açılı merceğin etkisidir. Dar açılı mercek mesafeleri kısaltır ve hareketi ağırlaştırır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-14-14",
+      "soru": "Göstergebilime göre okur metnin anlamlandırılmasına nasıl katkıda bulunur?",
+      "secenekler": [
+        "Hiçbir katkıda bulunmaz; anlamı yalnızca yazar belirler.",
+        "Yalnızca metni ezberleyerek",
+        "Kendi deneyimlerini, tutumlarını ve duygularını metne taşıyarak",
+        "Yalnızca eleştirmenleri dinleyerek",
+        "Metni değiştirerek"
+      ],
+      "cevap": 2,
+      "aciklama": "Okur deneyim, tutum ve duygularını metne taşıyarak anlamın oluşmasına doğrudan katkıda bulunur; bu yüzden göstergebilim \"alıcı\" yerine \"okur\" der.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-14-15",
+      "soru": "Ünitede bir göstergenin varlığının neye bağlı olduğu belirtilir?",
+      "secenekler": [
+        "Kullanıcıların onu bir gösterge olarak kabul etmelerine",
+        "Fiziksel büyüklüğüne",
+        "Rengine",
+        "Devlet onayına",
+        "Yazılı olmasına"
+      ],
+      "cevap": 0,
+      "aciklama": "Gösterge, başka bir şeye gönderme yapan ve duyularla kavranan fiziksel bir şeydir; varlığı kullanıcıların kabulüne bağlıdır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-14-16",
+      "soru": "Toplumsal yaşamın uzlaşımsal olan ya da toplum üyelerince kabul edilen kurallarla yönetilen tüm görünümleri nasıl nitelenebilir?",
+      "secenekler": ["Doğal", "Rastlantısal", "Bireysel", "Kodlanmış", "Ölçülebilir"],
+      "cevap": 3,
+      "aciklama": "Bu görünümler \"kodlanmış\"tır; kod, kültürel mutabakatla oluşan bir anlam sistemidir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-14-17",
+      "soru": "Barthes'ın ikinci anlamlandırma düzeyinde göstergelerin işlediği üç yoldan birini anlatan ve göstergenin kullanıcıların duygu ve kültürel değerleriyle buluşmasını ifade eden kavram hangisidir?",
+      "secenekler": ["Düzanlam", "Yananlam", "Gönderge", "Kod", "Format"],
+      "cevap": 1,
+      "aciklama": "Bu kavram yananlamdır. Düzanlam ise birinci düzeydeki apaçık anlamdır.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-14-18",
+      "soru": "Toplumsal cinsiyet kalıpları için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca biyolojik farkları anlatır.",
+        "Toplumsal bir etkisi yoktur.",
+        "Her toplumda aynıdır.",
+        "Yalnızca giyimle ilgilidir.",
+        "Bizi yalnızca farklılaştırmaz; toplumda nerede duracağımızı ve güç ile kaynakların paylaşımını da belirler."
+      ],
+      "cevap": 4,
+      "aciklama": "Toplumsal cinsiyet kalıpları güç ve kaynak paylaşımını da belirler; \"sex\" biyolojik, \"gender\" toplumsal ve eşitsiz bölünmedir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-14-19",
+      "soru": "Kültürel Çalışmalar ile ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "1964'te Richard Hoggart'ın kurduğu Birmingham'daki merkezde gelişmiştir.",
+        "Tam olarak ne bir toplumsal teori ne de kitle iletişim teorisidir.",
+        "Britanya kökenlidir.",
+        "Amerika'da Frankfurt Okulu kuramcılarınca kurulmuştur.",
+        "İzleyiciye ve alımlamaya önem verir."
+      ],
+      "cevap": 3,
+      "aciklama": "Kültürel Çalışmalar Britanya kökenlidir ve Frankfurt Okulu'nun karşısında konumlanır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-14-20",
+      "soru": "Televizyonun ya da basının etkisini reddetmeyen, halkın çoğu zaman reklamın etkisi altında kaldığını kabul eden Kültürel Çalışmalar kuramcısı kimdir?",
+      "secenekler": ["Stuart Hall", "John Fiske", "Richard Hoggart", "Raymond Williams", "Douglas Kellner"],
+      "cevap": 2,
+      "aciklama": "Bu görüş Richard Hoggart'a aittir; Hoggart değişimin geleneksel kültürün belirlediği yönde olduğunu da ekler.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-14-21",
+      "soru": "Stuart Hall'a göre bir kitle iletişim aracının ideolojik etkileri çözümlenirken aşağıdakilerden hangileriyle yüzleşilmelidir?\nI. Metin\nII. Metni üreten kurum\nIII. İzleyicilerin sosyal tarihi",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Hall, ideolojik etkinin yalnızca mesajlardan çözümlenemeyeceğini; metin, kurum ve izleyicinin sosyal tarihiyle birlikte ele alınması gerektiğini söyler.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-14-22",
+      "soru": "Kültürel Çalışmaların gücü ve özgünlüğü neye dayanır?",
+      "secenekler": [
+        "Medyanın gücü sorunsalını görecelileştirmesine ve ona sosyolojik olarak çeşitlendirilmiş bir içerik vermesine",
+        "Medyayı her şeye kadir görmesine",
+        "Yalnızca ampirik ölçümlere",
+        "İzleyiciyi edilgen saymasına",
+        "Ekonomik indirgemeciliğe"
+      ],
+      "cevap": 0,
+      "aciklama": "Bu değerlendirme Mattelart ve Neveu'ya aittir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-14-23",
+      "soru": "Stuart Hall'un yapısalcı döneminden \"Kodlama–Kodaçımlama\" dönemine geçişinde değişen nedir?",
+      "secenekler": [
+        "İzleyiciyi tamamen yok saymaya başlaması",
+        "Her metnin sınırlı sayıda okuması olduğu fikrinden vazgeçip mesajların müzakereci biçimde okunabileceğini savunması",
+        "Saussure'ü yeniden benimsemesi",
+        "Kullanımlar ve doyumlar yaklaşımına geçmesi",
+        "Yalnızca reklamları incelemeye başlaması"
+      ],
+      "cevap": 1,
+      "aciklama": "Hall önce Saussure etkisiyle yapısalcıydı; Kodlama–Kodaçımlama'da bu tutumdan vazgeçti. Kültürel Çalışmaların \"okuma\" ve \"metin\" terimleri izleyici–içerik ilişkisini üretimsel paradigma içinde tanımlar.",
+      "onemli": ["4.5"]
+    }
+  ]
+}

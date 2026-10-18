@@ -1,0 +1,128 @@
+[
+  {
+    "slug": "ikna",
+    "ad": "İkna Teorileri ve Retorik",
+    "kisa": "İkna",
+    "uniteler": [
+      "İkna Kavramı ve İkna Süreci",
+      "İknada Kaynağın Özellikleri",
+      "İknada Hedef Kitle (Dinleyici) Özellikleri",
+      "Retorik",
+      "Kitle Psikolojisi",
+      "Tutum ve Davranış",
+      "Motivasyon ve Güdülenme",
+      "Hedonizm ve Etki-Tepki Kuramı",
+      "Kişilik Analizi Yapan Kuramlar",
+      "Kişilik Kuramları II",
+      "Kişilik Kuramları III",
+      "İhtiyaç Kuramları",
+      "İhtiyaç Kuramları II",
+      "İkna Stratejileri"
+    ]
+  },
+  {
+    "slug": "imaj",
+    "ad": "Kişisel İmaj Yönetimi ve İmaj Danışmanlığı",
+    "kisa": "Kişisel İmaj",
+    "uniteler": [
+      "Kişisel İmaj ve Etkileşim",
+      "Algıla(n)ma ve İmaj Yönetimi",
+      "İlk İzlenim",
+      "İlk İzlenimin Psikolojisi",
+      "Sağlıklı Bir Kişisel İmaj",
+      "Profesyonel Bir İzlenim Oluşturmak",
+      "İş Etiketi ve Sosyal Yaşam Etiketi",
+      "İzlenim Yönetimine Kavramsal Bakış",
+      "Farklı Sektörlerde Giyim",
+      "Kişisel İmaj Yönetiminde Sözsüz İletişim",
+      "Kişisel İmaj Yönetiminde Beden Dili",
+      "Kişisel İmaj Yönetiminde Beden Dili 2",
+      "Sözsüz İletişimin Sesli ve Nesnel Yönü 1",
+      "Sözsüz İletişimin Sesli ve Nesnel Yönü 2: Proksemi, Haptik ve Kronemi"
+    ]
+  },
+  {
+    "slug": "kurumsal",
+    "ad": "Kurumsal İletişim",
+    "kisa": "Kurumsal İletişim",
+    "uniteler": [
+      "Kurumsal İletişime Giriş ve Temel Kavramlar",
+      "İletişim, Kültür ve Toplumsallık: Kurumsal Kültür",
+      "Kitle Toplumundan Postmodern Dünyaya Şirketler ve Klasik Kurum Yaklaşımları",
+      "Kurumsal İletişimi Planlamak: Strateji ve Taktik",
+      "Kurumsal Kültür, Felsefe ve İmaj: Yapay Zekâ Çağında Yeni Dinamikler",
+      "Kurumsal İletişim Ağ Modelleri ve Ağ Toplumu Teorisi",
+      "Kurumsal İmaj, Marka ve Algı Yönetimi",
+      "Kurumsal İletişimde Teknik ve Araçlar: Dijital Dönüşüm",
+      "Kurumsal İletişimde Araştırma, Ölçümleme ve Değerlendirme",
+      "Medya ile İlişkiler ve Kurumsal İletişimde Araştırma",
+      "Stratejik Kurumsal İletişimde Reklam ve Reklam Yönetimi",
+      "Enformasyon Çağında Kriz İletişimi, Risk ve Sorun Yönetimi",
+      "Sosyal Medya Çağında Kurumsal Sosyal Sorumluluk",
+      "Kurum İçi İletişim, Liderlik ve Sürdürülebilir İlişki Yönetimi"
+    ]
+  },
+  {
+    "slug": "saglik",
+    "ad": "Sağlık Yönetiminde İletişim",
+    "kisa": "Sağlık İletişimi",
+    "uniteler": [
+      "Sosyal-Psikolojik Bir Kavram Olarak İletişim ve Ottawa Sözleşmesi",
+      "Sağlık Alanında Kamusal ve Kurumsal Düzen ve Sağlık İletişiminin Yeri",
+      "Neoliberal Küresel Dinamikler ve Sağlık Alanına Etkisi",
+      "Sağlıkta Eşitsizlik",
+      "Osmanlı'da ve Türkiye'de Sağlık Alanının Gelişimi 1",
+      "Türkiye'de Sağlık Alanının Gelişimi 2",
+      "Kapitalizm ve Sağlık Hizmetleri Piyasası",
+      "Sağlık İletişiminin Tarihsel Gelişimi",
+      "Sağlık İletişimi Alanının Kurumsallaşması ve Araştırma Alanları",
+      "Tutum ve Davranış Değişikliğine İlişkin Sağlık İletişimi Kuramları",
+      "Anaakım Medyada Sağlık Alanı",
+      "Sağlık İletişiminde Medyada Savunuculuk Yaklaşımı",
+      "Sağlık İletişiminde Sağlık Okuryazarlığı Yaklaşımı",
+      "Sağlık İletişiminde Etik Yaklaşım"
+    ]
+  },
+  {
+    "slug": "tv",
+    "ad": "Televizyon Analizi ve Eleştirisi",
+    "kisa": "TV Analizi",
+    "uniteler": [
+      "Televizyon Nedir?",
+      "Televizyonun Anlatı Yapısı",
+      "Televizyonda Program Türleri",
+      "Reality Show",
+      "Nitel Televizyon",
+      "Haber Programları ve Belgesel Türü",
+      "Televizyon İzleyicisi ve Alımlama",
+      "Televizyonda Görsel Anlatım Öğeleri 1",
+      "Televizyonda Görsel Anlatım Öğeleri 2",
+      "İdeoloji ve Anlamlar",
+      "Toplumsal Cinsiyetin Kurulması",
+      "Kültürel Çalışmalar",
+      "Temsil",
+      "Genel Tekrar"
+    ]
+  },
+  {
+    "slug": "yazim",
+    "ad": "Yazım Teknikleri",
+    "kisa": "Yazım Teknikleri",
+    "uniteler": [
+      "Haber",
+      "Haber Toplama",
+      "Habercilik",
+      "Haber Üretiminin Aşamaları",
+      "Haberin Dili",
+      "Haberin Yapısı",
+      "Haber Yazma Kuralları",
+      "Noktalama İşaretleri",
+      "Haber Yazarken",
+      "Haber Örnekleri",
+      "Tanımlar",
+      "Yazım Kılavuzu",
+      "Bunlar Yazılmamalı ve Söylenmemeli",
+      "Konuşmak"
+    ]
+  }
+]

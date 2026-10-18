@@ -1,0 +1,309 @@
+{
+  "unite": 10,
+  "kartlar": [
+    { "on": "Göstergebilim", "arka": "Göstergelerin ve onların çalışma biçimlerinin araştırılması." },
+    { "on": "Göstergebilimin üç çalışma alanı", "arka": "Göstergenin kendisi; kodlar/sistemler; kod ve göstergelerin işlediği kültür." },
+    { "on": "Göstergebilim neden \"alıcı\" yerine \"okur\" der?", "arka": "Çünkü okuma öğrenilen bir şeydir ve okurun kültürel deneyimiyle belirlenir; okur etkindir." },
+    { "on": "Anlam çalışmalarının üç ögesi", "arka": "Gösterge, göstergenin gönderme yaptığı şey, göstergenin kullanıcıları." },
+    { "on": "Gösterge nedir?", "arka": "Kendisi dışında bir şeye gönderme yapan, duyularla kavranan fiziksel şey; varlığı kullanıcıların kabulüne bağlı." },
+    { "on": "Anlamlandırma için en kullanışlı fiil", "arka": "Müzakere etme." },
+    { "on": "Kod", "arka": "Kültürel mutabakatla oluşan anlam sistemi. Hukuki kodlar davranışsal kod örneğidir." },
+    { "on": "Düzanlam / yananlam", "arka": "Düzanlam: neyin fotoğraflandığı (apaçık anlam).\nYananlam: nasıl fotoğraflandığı (duygu ve kültürel değerler)." },
+    { "on": "Barthes'a göre mit", "arka": "Bir kültürün gerçekliği ya da doğayı açıklamasını/anlamasını sağlayan öykü; ilişkili kavramlar zinciri." },
+    { "on": "İlkel mitler / sofistike mitler", "arka": "İlkel: yaşam-ölüm, insan-tanrı, iyi-kötü.\nSofistike: erillik-dişillik, aile, başarı, bilim." },
+    { "on": "Yananlam ve mitin farkı", "arka": "Yananlam gösterenin, mit gösterilenin ikinci düzeydeki anlamıdır." },
+    { "on": "Raymond Williams'a göre ideolojinin üç kullanımı", "arka": "1) Sınıf/gruba özgü inançlar sistemi\n2) Yanlış bilinç\n3) Anlam ve fikir üretiminin genel süreci" },
+    { "on": "Habermas'a göre ideoloji", "arka": "Çarpıtılmış bir iletişim biçimi." },
+    { "on": "Fiske'nin \"Food and Population\" çözümlemesi", "arka": "BBC, 1 Mart 1979. Derin karşıtlık: bilim ↔ bilim olmayan. \"Biz, onlara göre ne isek, bilim de bilim olmayana göre odur.\"" }
+  ],
+  "sorular": [
+    {
+      "id": "tv-10-01",
+      "soru": "Göstergelerin ve onların çalışma biçimlerinin araştırılmasına ne ad verilir?",
+      "secenekler": ["Göstergebilim", "Anlatıbilim", "Toplumbilim", "Dilbilgisi", "Kültürbilim"],
+      "cevap": 0,
+      "aciklama": "Göstergebilimin temel ilgi alanının merkezinde gösterge vardır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-10-02",
+      "soru": "Aşağıdakilerden hangileri göstergebilimin üç temel çalışma alanı arasındadır?\nI. Göstergenin kendisi\nII. Göstergelerin düzenlendiği kodlar ya da sistemler\nIII. Kodların ve göstergelerin içinde işlediği kültür",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Üçü de göstergebilimin temel çalışma alanlarıdır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-10-03",
+      "soru": "Doğrusal süreç modellerinden farklı olarak göstergebilim dikkatini öncelikle neye yöneltir?",
+      "secenekler": ["Kanala", "Göndericiye", "Metne", "Gürültüye", "Geri bildirime"],
+      "cevap": 2,
+      "aciklama": "Göstergebilim dikkatini öncelikle metne yöneltir; doğrusal süreç modelleri ise metne diğer süreçlerden fazla önem vermez.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-10-04",
+      "soru": "Göstergebilim fotoğraf ve resimde bile \"alıcı\" yerine hangi terimi tercih eder ve neden?",
+      "secenekler": [
+        "\"İzleyici\"; çünkü görme duyusunu öne çıkarır.",
+        "\"Tüketici\"; çünkü medya bir ekonomidir.",
+        "\"Dinleyici\"; çünkü ses önemlidir.",
+        "\"Okur\"; çünkü okuma öğrenilen ve okurun kültürel deneyimiyle belirlenen bir şeydir.",
+        "\"Kodlayıcı\"; çünkü anlamı o üretir."
+      ],
+      "cevap": 3,
+      "aciklama": "\"Okur\" çok daha önemli bir etkinliği anlatır; okur deneyim, tutum ve duygularını metne taşıyarak anlamın oluşmasına katkıda bulunur.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-10-05",
+      "soru": "Göstergebilime göre süreç modellerinin çoğu okurun rolünü olduğundan küçük görür. Bu konuda istisna olarak anılan model kime aittir?",
+      "secenekler": ["Lasswell", "Gerbner", "Shannon", "Lippmann", "Jakobson"],
+      "cevap": 1,
+      "aciklama": "Ünitede okurun etkin rolü konusunda Gerbner'in modelinin bir istisna olduğu belirtilir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-10-06",
+      "soru": "Anlam çalışmalarında karşımıza çıkan üç öge hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Gönderici, kanal, alıcı",
+        "Ses, görüntü, kurgu",
+        "Kodlama, kodaçımlama, geri bildirim",
+        "Düzanlam, yananlam, mit",
+        "Gösterge, göstergenin gönderme yaptığı şey, göstergenin kullanıcıları"
+      ],
+      "cevap": 4,
+      "aciklama": "Anlam çalışmalarının üç ögesi gösterge, göstergenin gönderme yaptığı şey ve göstergenin kullanıcılarıdır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-10-07",
+      "soru": "Bir müzayedede kulak memesini çekmenin fiyatı artırmak anlamına gelmesi örneği aşağıdakilerden hangisini açıklar?",
+      "secenekler": [
+        "Bir göstergenin varlığının, kullanıcıların onu gösterge olarak kabul etmesine bağlı olduğunu",
+        "Göstergelerin doğal ve evrensel olduğunu",
+        "Anlamın iletide sabit olarak paketlendiğini",
+        "Kodların kültürden bağımsız olduğunu",
+        "Göstergelerin duyularla kavranamayacağını"
+      ],
+      "cevap": 0,
+      "aciklama": "Gösterge, duyularla kavranan ve başka bir şeye gönderme yapan fiziksel bir şeydir; ama ancak kullanıcılar onu böyle kabul ederse gösterge olur.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-10-08",
+      "soru": "Göstergebilimcilerin anlamlandırma sürecini anlatmak için kullandığı fiillerden, kişi ile ileti arasındaki alışverişi ifade ettiği için en kullanışlı olanı hangisidir?",
+      "secenekler": ["Aktarma", "Kopyalama", "Müzakere etme", "Taşıma", "Saklama"],
+      "cevap": 2,
+      "aciklama": "Göstergebilimciler yaratma, üretme ve müzakere etme fiillerini kullanır; bunların en kullanışlısı müzakere etmedir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-10-09",
+      "soru": "Göstergebilime göre anlam için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İletide düzgünce paketlenmiş, mutlak ve sabit bir kavramdır.",
+        "Gösterge, yorumlayıcı ve nesne arasındaki etkileşimin sonucudur; tarihsel olarak konumlanmıştır ve zamanla değişebilir.",
+        "Yalnızca gönderici tarafından belirlenir.",
+        "Her kültürde aynıdır.",
+        "Yalnızca sözcüklerle üretilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Anlam mutlak ve sabit değildir; anlamlandırma etkin bir süreçtir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-10-10",
+      "soru": "Belli bir kültürel mutabakat sonucu oluşan anlam sistemine ne ad verilir?",
+      "secenekler": ["Gösterge", "Mit", "Düzanlam", "Kod", "Gönderge"],
+      "cevap": 3,
+      "aciklama": "Kod bir anlam sistemidir ve kültürel mutabakatla oluşur. Tüm kültürel ve toplumsal etkinliklerimiz kodlanmıştır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-10-11",
+      "soru": "Ünitede \"hukuki kodlar\" hangi tür kodlara örnek olarak verilir?",
+      "secenekler": ["Davranışsal kodlar", "Anlamlandırma kodları", "Görsel kodlar", "Estetik kodlar", "Teknik kodlar"],
+      "cevap": 0,
+      "aciklama": "Anlamlandırma kodlarının yanında hukuki kodlar gibi davranışsal kodlar da vardır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-10-12",
+      "soru": "Barthes'a göre anlamlandırmanın birinci düzeyi olan ve göstergenin ortak duyusal, apaçık anlamına gönderme yapan kavram hangisidir?",
+      "secenekler": ["Yananlam", "Mit", "İdeoloji", "Simge", "Düzanlam"],
+      "cevap": 4,
+      "aciklama": "Düzanlam, göstereni ile gösterileni ve göstergenin dış gerçeklikteki göndergesiyle ilişkisini anlatan birinci düzeydir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-10-13",
+      "soru": "Göstergenin, kullanıcıların duygu ve heyecanlarıyla ve kültürel değerleriyle buluştuğunda meydana gelen etkileşimi anlatan kavram hangisidir?",
+      "secenekler": ["Düzanlam", "Yananlam", "Gönderge", "Kod", "Okuma"],
+      "cevap": 1,
+      "aciklama": "Yananlam, Barthes'ın ikinci anlamlandırma düzeyinde göstergelerin işlediği yollardan biridir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-10-14",
+      "soru": "Fotoğraf örneği üzerinden düzanlam ve yananlam farkı nasıl özetlenir?",
+      "secenekler": [
+        "Düzanlam fotoğrafın rengi, yananlam boyutudur.",
+        "Düzanlam fotoğrafçının duygusu, yananlam nesnenin kendisidir.",
+        "Düzanlam neyin fotoğraflandığı, yananlam nasıl fotoğraflandığıdır.",
+        "İkisi de aynı şeydir.",
+        "Düzanlam ışık seçimi, yananlam film türüdür."
+      ],
+      "cevap": 2,
+      "aciklama": "Düzanlam nesnenin filme mekanik olarak yeniden üretilmesidir; yananlam ise çerçeve, odak, ışık, kamera açısı gibi insani seçimlerdir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-10-15",
+      "soru": "Aynı sokak aynı anda biri renkli film ve yumuşak odakla, diğeri siyah-beyaz film ve sert kontrastla fotoğraflanırsa iki fotoğraf için ne söylenebilir?",
+      "secenekler": [
+        "Düzanlamları da yananlamları da farklıdır.",
+        "Düzanlamları farklı, yananlamları aynıdır.",
+        "İkisinin de anlamı yoktur.",
+        "Düzanlamları aynıdır; aradaki farkı yaratan yananlamlardır.",
+        "Yalnızca mitleri farklıdır, başka fark yoktur."
+      ],
+      "cevap": 3,
+      "aciklama": "İki fotoğraf da aynı sokağı gösterdiği için düzanlamları aynıdır; biri sıcak bir oyun alanı, diğeri soğuk bir mekân gibi görünür: Bu fark yananlamdır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-10-16",
+      "soru": "Barthes'a göre bir kültürün gerçekliğin ya da doğanın bazı görünümlerini açıklamasını ya da anlamasını sağlayan öyküye ne ad verilir?",
+      "secenekler": ["Mit", "Düzanlam", "Kod", "Gösterge", "Bildiri"],
+      "cevap": 0,
+      "aciklama": "Mit, Barthes'ın ikinci düzeydeki üç yolundan ikincisidir; Barthes onu birbiriyle ilişkili kavramlar zinciri olarak düşünür.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-10-17",
+      "soru": "Aşağıdakilerden hangisi ünitede \"bizim sofistike mitlerimiz\" arasında **sayılmaz**?",
+      "secenekler": ["Erillik ve dişillik", "Aile", "Başarı", "Bilim", "Yaşam ve ölüm"],
+      "cevap": 4,
+      "aciklama": "Yaşam ve ölüm, insan ve tanrılar, iyi ve kötü ilkel mitlerin konusudur. Sofistike mitlerimiz erillik-dişillik, aile, başarı ve bilim üzerinedir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-10-18",
+      "soru": "Yananlam gösterenin ikinci düzeydeki anlamıysa, mit neyin ikinci düzeydeki anlamıdır?",
+      "secenekler": ["Kodun", "Okurun", "Gösterilenin", "Göndericinin", "Kanalın"],
+      "cevap": 2,
+      "aciklama": "Yananlam gösterenin, mit gösterilenin ikinci düzeydeki anlamıdır.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "tv-10-19",
+      "soru": "Ünitede anlam üretimi için aşağıdakilerden hangisi söylenmektedir?",
+      "secenekler": [
+        "Yalnızca metin tarafından belirlenir.",
+        "Yalnızca izleyici tarafından belirlenir.",
+        "Yayıncı kuruluş tarafından belirlenir.",
+        "Metin ile izleyici arasındaki etkileşimde üretilir; ikisi de eşit biçimde katkıda bulunur.",
+        "Devlet tarafından denetlenir."
+      ],
+      "cevap": 3,
+      "aciklama": "Anlam üretimi, metin ve izleyicinin eşit katkıda bulunduğu dinamik bir eylemdir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-10-20",
+      "soru": "Bir fotoğrafın yeğlenen okumasıyla gerilim yaşayan, örneğin polis, gençlik ve şiddet hakkındaki mitleri çoğunluktan farklı olan izleyiciler kodaçımını nasıl yapabilir?",
+      "secenekler": [
+        "Yalnızca başat kodlarla",
+        "Karşıt ya da müzakereli kodlarla",
+        "Hiç kodaçımı yapmadan",
+        "Yalnızca düzanlam düzeyinde",
+        "Yalnızca mit düzeyinde"
+      ],
+      "cevap": 1,
+      "aciklama": "Metinle aynı kültürü paylaşmayanlar kodaçımını \"kolay\" başat kodlarla değil, karşıt ya da müzakereli kodlarla yapabilir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-10-21",
+      "soru": "Ünitede yeğlenen anlamın nasıl üretildiği ve ideolojinin nerede devreye girdiği nasıl açıklanır?",
+      "secenekler": [
+        "Yeğlenen anlamı yalnızca yayıncı üretir; ideoloji reklamda devreye girer.",
+        "Yeğlenen anlam rastlantısaldır; ideolojiyle ilgisi yoktur.",
+        "Yeğlenen anlamı yalnızca okur üretir; ideoloji yoktur.",
+        "Yeğlenen anlam yalnızca düzanlamdır.",
+        "Yeğlenen anlamı okur ile metin birlikte üretir; okur başat değer sistemine bağlı biri olarak inşa edildiğinde ideoloji devreye girer."
+      ],
+      "cevap": 4,
+      "aciklama": "Fotoğraf okuru belli bir toplumsal kimliği kabullenmeye davet eder; bu işbirliğinde okur başat değer sistemine bağlı biri olarak inşa edilir.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-10-22",
+      "soru": "Aşağıdakilerden hangisi Raymond Williams'ın (1977) belirlediği ideolojinin üç temel kullanımı arasında **yer almaz**?",
+      "secenekler": [
+        "Belli bir sınıf ya da gruba özgü inançlar sistemi",
+        "Yanlış fikirler ya da yanlış bilinç",
+        "Anlam ve fikir üretiminin genel süreci",
+        "Çarpıtılmış bir iletişim biçimi",
+        "Doğru ya da bilimsel bilgiyle çelişebilecek aldatıcı inançlar sistemi"
+      ],
+      "cevap": 3,
+      "aciklama": "\"Çarpıtılmış bir iletişim biçimi\" Habermas'ın tanımıdır. B ve E, Williams'ın ikinci kullanımını (yanlış bilinç) anlatır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-10-23",
+      "soru": "İdeolojiyi \"çarpıtılmış bir iletişim biçimi\" olarak ifade eden düşünür kimdir?",
+      "secenekler": ["Habermas", "Raymond Williams", "Barthes", "Fiske", "Gerbner"],
+      "cevap": 0,
+      "aciklama": "Bu tanım Habermas'a aittir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-10-24",
+      "soru": "1 Mart 1979'da BBC'de yayınlanan \"Food and Population\" (Yiyecek ve Nüfus) programını, ideolojinin göstergeler aracılığıyla nasıl işlediğini göstermek için çözümleyen isim kimdir?",
+      "secenekler": ["Barthes", "Habermas", "Fiske", "Raymond Williams", "Stuart Hall"],
+      "cevap": 2,
+      "aciklama": "Bu çözümleme Fiske'ye (1979) aittir.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-10-25",
+      "soru": "Fiske'ye göre \"Food and Population\" programını yapılandıran derin ikili karşıtlık hangisidir?",
+      "secenekler": ["Zengin ↔ yoksul", "Bilim ↔ bilim olmayan", "Kadın ↔ erkek", "Doğu ↔ Batı", "Eski ↔ yeni"],
+      "cevap": 1,
+      "aciklama": "Programdaki bütün karşıtlıkların altında yatan derin ikili karşıtlık bilim ile bilim olmayan arasındadır.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-10-26",
+      "soru": "Aşağıdakilerden hangisi Fiske'nin \"Food and Population\" programında saptadığı karşıtlıklar arasında **yer almaz**?",
+      "secenekler": [
+        "Bilimsel tarım – geleneksel çiftçilik",
+        "Piyasa ekonomisi – geçim ekonomisi",
+        "Kent çocukları – taşra çocukları",
+        "Değişim – gelenek",
+        "Demokrasi – diktatörlük"
+      ],
+      "cevap": 4,
+      "aciklama": "Ünitedeki karşıtlıklar bilimsel tarım/geleneksel çiftçilik, piyasa/geçim ekonomisi, kent/taşra çocukları, besleme/çalıştırma, gelişme/durgunluk ve değişim/gelenektir.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-10-27",
+      "soru": "Fiske'ye göre \"Food and Population\" programının derin yapısı, yani ideolojik çerçevesi nasıl ifade edilir?",
+      "secenekler": [
+        "\"Herkes eşittir, bilim herkese aittir.\"",
+        "\"Gelenek bilimden üstündür.\"",
+        "\"Onlar bizden daha bilimseldir.\"",
+        "\"Biz, onlara göre ne isek, bilim de bilim olmayana göre odur.\"",
+        "\"Açlığın nedeni yalnızca iklimdir.\""
+      ],
+      "cevap": 3,
+      "aciklama": "Programın ideolojik çerçevesi, \"biz\"i bilimle, \"onlar\"ı bilim olmayanla özdeşleştirir.",
+      "onemli": ["4.6"]
+    }
+  ]
+}

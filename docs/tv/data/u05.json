@@ -1,0 +1,313 @@
+{
+  "unite": 5,
+  "kartlar": [
+    { "on": "Nitel (quality) televizyon nedir?", "arka": "1980'lerde network yapımlarından daha iyi, sofistike ve sanatsal yeni programcılık biçimi. Kesin tanımı yoktur." },
+    { "on": "Ken Tucker ve \"Picket Fences\"", "arka": "1992'nin en kötü beş şovundan biri saydığı hâlde \"quality drama\" dedi → quality TV estetik onaydan çok türsel bir terimdir." },
+    { "on": "Quality TV en doğru nasıl tanımlanır?", "arka": "Ne olmadığıyla: alışılmış (regular) televizyon değildir." },
+    { "on": "Türleri dönüştüren / yeni anlatı alanı açan diziler", "arka": "Dönüştüren: Moonlighting (Mavi Ay).\nYeni anlatı alanı: Thirtysomething, Twin Peaks." },
+    { "on": "Quality onayı alan ve alamayan yapımlar", "arka": "Aldı: Sayles – Shannon's Deal, Lynch – Twin Peaks.\nAlamadı: Spielberg – SeaQuest." },
+    { "on": "Quality TV'nin hedef izleyicisi", "arka": "Yüksek kâr marjlı: lüks tüketen, eğitimli, şehirli, genç." },
+    { "on": "\"Quality TV'nin belleği vardır\"", "arka": "Önceki bölümlere gönderme yapar; karakterler gelişir ve değişir." },
+    { "on": "Northern Exposure (Kuzey'de Bir Yer)", "arka": "Eski türleri karıştırıp yeni tür yaratmanın örneği (Betsy Williams). Quality şovlar komedi ile trajediyi bütünleştirir." },
+    { "on": "St. Elsewhere", "arka": "Konusu AIDS olan ilk prime time dizisi; quality TV'nin gerçekçilik ve tartışmalı konu arzusunun örneği." },
+    { "on": "Jane Feuer'in iki görüşü", "arka": "\"Quality TV liberal TV'dir.\"\nSitcomlar stereotiplere ihtiyaç duyduğu için asla quality olamaz." },
+    { "on": "Quality TV hangi sinema türünün TV versiyonudur?", "arka": "Sanat filmi." },
+    { "on": "Quality formülünün başlıca özellikleri", "arka": "Düşünce dolu yazı, yenilikçi hikâyeler, güçlü performanslar." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-05-01",
+      "soru": "1980'lerde mevcut ağ (network) yapımlarından daha iyi, daha sofistike ve daha sanatsal yeni bir programcılık biçimine verilen ad aşağıdakilerden hangisidir?",
+      "secenekler": ["Reality TV", "Kamu yayıncılığı", "Nitel (quality) televizyon", "Prime time", "Soap opera"],
+      "cevap": 2,
+      "aciklama": "Bu yeni programcılık biçimi \"nitel (quality) televizyon\" olarak adlandırılmıştır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-05-02",
+      "soru": "Nitel (quality) televizyonun tanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kesin bir tanımı yapılamaz; insanlar onu ancak gördüklerinde tanır.",
+        "Sözlükteki \"mükemmellik\" anlamıyla birebir aynıdır.",
+        "60 dakikalık her kaliteli şov quality TV'dir.",
+        "Yalnızca yüksek bütçeli yapımları kapsar.",
+        "Yalnızca haber programları için kullanılır."
+      ],
+      "cevap": 0,
+      "aciklama": "Quality TV'nin kesin tanımı yoktur. \"Mükemmellik, üstünlük\" anlamları terimin parçası olsa da terim farklı bir duruma karşılık gelir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-05-03",
+      "soru": "Ken Tucker'ın \"Picket Fences\" dizisini 1992'nin en kötü beş şovundan biri saydığı hâlde \"quality drama\" olarak tanımlaması neyi gösterir?",
+      "secenekler": [
+        "Eleştirmenlerin quality TV'yi hiç izlemediğini",
+        "Quality TV'nin yalnızca komedi olduğunu",
+        "Kötü şovların hepsinin quality olduğunu",
+        "Picket Fences'ın sinema filmi olduğunu",
+        "Quality TV'nin estetik bir onaydan çok türsel bir terim olduğunu"
+      ],
+      "cevap": 4,
+      "aciklama": "Bir şov kötü bulunsa bile \"quality\" sayılabiliyorsa, terim estetik bir övgü değil türsel bir adlandırmadır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-05-04",
+      "soru": "Aşağıdakilerden hangisi bir quality dizinin özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Öğretir ve zenginleştirir.",
+        "Düşünceyi kışkırtmaktan kaçınır.",
+        "Zekâya yönelir ve hislere dokunur.",
+        "Konsantrasyon ve dikkat gerektirir.",
+        "Risk almayı göze alır."
+      ],
+      "cevap": 1,
+      "aciklama": "Quality dizi düşünceyi kışkırtır; kaçınmaz. Ayrıca öğretir, zenginleştirir, meydan okur, risk alır ve dikkat ister.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-05-05",
+      "soru": "Üzerinde uzlaşılan özelliklere göre quality TV en doğru biçimde nasıl tanımlanır?",
+      "secenekler": [
+        "Reyting sıralamasıyla",
+        "Yapım bütçesiyle",
+        "Yayın saatiyle",
+        "Ne olmadığıyla: alışılmış (regular) televizyon değildir",
+        "Oyuncularının ünüyle"
+      ],
+      "cevap": 3,
+      "aciklama": "Quality TV en doğru biçimde ne olmadığıyla tanımlanır: alışılmış televizyon değildir. Twin Peaks daha önce görülen hiçbir şeye benzemediği için övgü almıştır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-05-06",
+      "soru": "Polisiye, doktor ve dedektif hikâyeleri gibi geleneksel türleri dönüştürerek kuralları yıkan quality dizi aşağıdakilerden hangisidir?",
+      "secenekler": ["SeaQuest", "Moonlighting (Mavi Ay)", "Picket Fences", "St. Elsewhere", "Shannon's Deal"],
+      "cevap": 1,
+      "aciklama": "Moonlighting (Mavi Ay) geleneksel türleri dönüştürerek kuralları yıkmıştır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-05-07",
+      "soru": "Standart türsel kalıplara meydan okuyarak televizyonun daha önce keşfetmediği yeni bir anlatı alanı tanımlayan diziler hangileridir?",
+      "secenekler": [
+        "Thirtysomething ve Twin Peaks",
+        "SeaQuest ve Picket Fences",
+        "Moonlighting ve SeaQuest",
+        "St. Elsewhere ve Shannon's Deal",
+        "Northern Exposure ve SeaQuest"
+      ],
+      "cevap": 0,
+      "aciklama": "Thirtysomething ve Twin Peaks standart tür kalıplarına meydan okuyarak yeni bir anlatı alanı tanımlamıştır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-05-08",
+      "soru": "Aşağıdakilerden hangisi eleştirmenlerin çoğundan quality onayı **alamamış** yapımdır?",
+      "secenekler": [
+        "John Sayles'ın Shannon's Deal'i",
+        "David Lynch'in Twin Peaks'i",
+        "Steven Spielberg'in SeaQuest'i",
+        "Thirtysomething",
+        "Northern Exposure"
+      ],
+      "cevap": 2,
+      "aciklama": "Sayles'ın Shannon's Deal'i ve Lynch'in Twin Peaks'i quality onayı alırken Spielberg'in SeaQuest'i alamamıştır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-05-09",
+      "soru": "Quality TV'nin \"nitelikli şecere\" özelliğine göre quality TV yapma şansı en yüksek olan yönetmenler hangileridir?",
+      "secenekler": [
+        "Blockbuster film yönetmenleri",
+        "Haber programı yönetmenleri",
+        "Reklam filmi yönetmenleri",
+        "Yarışma programı yönetmenleri",
+        "Düşük bütçeli sanat filmlerinin yönetmenleri"
+      ],
+      "cevap": 4,
+      "aciklama": "Düşük bütçeli sanat filmlerinin yönetmenleri, blockbuster yönetmenlerinden daha fazla quality TV yapma şansına sahiptir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-05-10",
+      "soru": "Quality TV'nin çekmeyi arzuladığı, yüksek kâr marjı sağlayan izleyici kitlesinin özellikleri hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Yaşlı, kırsal, düşük gelirli",
+        "Çocuk ve ergen izleyiciler",
+        "Yalnızca ev kadınları",
+        "Lüks tüketen, eğitimli, şehirli ve genç",
+        "Yalnızca emekliler"
+      ],
+      "cevap": 3,
+      "aciklama": "Quality TV lüks tüketen, eğitimli, şehirli ve genç reklam izleyicilerini diğer şovlardan daha yüksek oranda çekmek ister.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-05-11",
+      "soru": "Quality dizilerin yayını sırasında en sert kavgaların kimler/neler arasında yaşandığı belirtilir?",
+      "secenekler": [
+        "Sanat ile ticaret; yaratıcı yazar-yapımcılar ile kâr odaklı yöneticiler arasında",
+        "Oyuncular ile seyirciler arasında",
+        "Devlet ile reklamcılar arasında",
+        "Sinema ile tiyatro arasında",
+        "Haber ve spor programları arasında"
+      ],
+      "cevap": 0,
+      "aciklama": "Quality şovlar kâr peşindeki ağlarla mücadele eder; sanat ile ticaret arasındaki en sert kavgalar bu dizilerde yaşanmıştır. Bu şovlar nadiren blockbuster olmuştur.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-05-12",
+      "soru": "Quality TV'nin büyük bir kast topluluğuna sahip olmaya yatkın olması neyi mümkün kılar?",
+      "secenekler": [
+        "Bölümlerin kısa tutulmasını",
+        "Yapım maliyetinin düşmesini",
+        "Bakış açılarının çeşitliliğini",
+        "Tek bir olay örgüsü kurulmasını",
+        "Reklam süresinin artmasını"
+      ],
+      "cevap": 2,
+      "aciklama": "Bütün karakterlerin yer aldığı çoklu olay örgüleri kurulduğunda karakter çeşitliliği bakış açısı çeşitliliği sağlar.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-05-13",
+      "soru": "\"Quality TV'nin belleği vardır\" ifadesiyle anlatılmak istenen nedir?",
+      "secenekler": [
+        "Dizilerin arşivlerde saklanması",
+        "Önceki bölümlere gönderme yapılması; karakterlerin dizi boyunca gelişip değişmesi",
+        "Her bölümün öncekilerden bağımsız olması",
+        "Tarihsel olayların anlatılması",
+        "Bölümlerin tekrar yayınlanması"
+      ],
+      "cevap": 1,
+      "aciklama": "Quality şovlar önceki bölümlere gönderme yapar; önceki olay ve ayrıntılar sonraki bölümlerde kullanılır, karakterler gelişir ve değişir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-05-14",
+      "soru": "Betsy Williams'ın \"Northern Exposure\" (Kuzey'de Bir Yer) için yaptığı çözümleme quality TV'nin hangi özelliğine örnektir?",
+      "secenekler": [
+        "Belleğinin olması",
+        "Değerli izleyiciye seslenmesi",
+        "Kâr peşindeki ağlarla mücadelesi",
+        "Gerçekçilik arzusu",
+        "Eski türleri karıştırarak yeni bir tür yaratması"
+      ],
+      "cevap": 4,
+      "aciklama": "Northern Exposure, melodram, sitcom, \"magicom\" ve tıbbi hikâye gibi türleri karıştıran melez (creolized) bir yapıya örnektir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-05-15",
+      "soru": "Ünitede belirtildiğine göre bütün quality şovlar, Aristoteles'in asla onaylamayacağı biçimde neyi bütünleştirir?",
+      "secenekler": ["Komedi ile trajediyi", "Haber ile reklamı", "Sinema ile radyoyu", "Belgesel ile yarışmayı", "Müzik ile dansı"],
+      "cevap": 0,
+      "aciklama": "Quality şovlar türleri karıştırırken komedi ile trajediyi bütünleştirir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-05-16",
+      "soru": "Quality TV'nin yazıyla ilişkisi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yazı diğer türlere göre daha basittir.",
+        "Senaryo kullanılmaz, her şey doğaçlamadır.",
+        "Yalnızca oyunculara dayanır.",
+        "Edebi ve yazar temellidir; yazı diğer program türlerinden daha karmaşıktır.",
+        "Yazarlar adlarını gizler."
+      ],
+      "cevap": 3,
+      "aciklama": "Quality TV edebi ve yazar temelli olmaya yatkındır; yazı genellikle diğer türlerden daha karmaşıktır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-05-17",
+      "soru": "\"Mavi Ay\"ın sık sık tekrar gösterilmesine dair bir sahnede Eugene O'Neill'ın bir oyununa gizli gönderme yapması quality TV'nin hangi özelliğine örnektir?",
+      "secenekler": [
+        "Geniş kast topluluğuna sahip olması",
+        "Nitelikli şecereye sahip olması",
+        "Kendinin farkında olması",
+        "Gerçekçilik arzusu",
+        "Kâr peşindeki ağlarla mücadelesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Quality TV kendinin farkındadır: yüksek ve popüler kültüre, en çok da televizyonun kendisine göndermeler yapar.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-05-18",
+      "soru": "Konusu AIDS olan ilk prime time dizisi olarak quality TV'nin \"gerçekçilik\" arzusuna örnek gösterilen dizi hangisidir?",
+      "secenekler": ["Twin Peaks", "St. Elsewhere", "Moonlighting", "Picket Fences", "SeaQuest"],
+      "cevap": 1,
+      "aciklama": "St. Elsewhere, AIDS konulu ilk prime time dizisidir. Quality diziler kürtaj, eşcinsellik, ırkçılık, din gibi tartışmalı konuları da işler.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-05-19",
+      "soru": "Jane Feuer'in \"MTM: Quality Television\" adlı çalışmasındaki değerlendirmesine göre quality TV nasıl bir televizyondur?",
+      "secenekler": ["Muhafazakâr TV", "Liberal TV", "Devlet TV'si", "Eğitim TV'si", "Çocuk TV'si"],
+      "cevap": 1,
+      "aciklama": "Quality dizilerin mesajı neredeyse her zaman liberal hümanizmdir; Feuer \"Quality TV liberal TV'dir\" der.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "tv-05-20",
+      "soru": "1990'lara gelindiğinde quality TV ile ilgili hangi gelişme yaşanmıştır?",
+      "secenekler": [
+        "Tamamen ortadan kalkmıştır.",
+        "Yalnızca sinemada yapılır olmuştur.",
+        "Reality show'a dönüşmüştür.",
+        "Kendi başına bir tür olmuş; tahmin edilemezliği tahmin edilebilir hâle gelmiştir.",
+        "Devlet tekeline girmiştir."
+      ],
+      "cevap": 3,
+      "aciklama": "1990'larda quality TV kendi kalıp karakterlerini üreten bir tür oldu; onu tanımlanabilir kılan yenilikler zamanla tahmin edilebilir hâle geldi.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-05-21",
+      "soru": "Ünitede quality TV, basitçe hangi türün televizyon versiyonu olarak nitelendirilir?",
+      "secenekler": ["Sanat filmi", "Blockbuster", "Belgesel film", "Reklam filmi", "Müzikal"],
+      "cevap": 0,
+      "aciklama": "Ciddi romanlar ve filmler nasıl popüler ürünlerden ayrılıyorsa, quality TV de \"sanat filmi\"nin televizyon versiyonudur.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-05-22",
+      "soru": "Quality programlar, ticari olarak desteklenen bir kitle iletişim aracında hangi gerilimi açığa çıkarmıştır?",
+      "secenekler": [
+        "Radyo ile televizyon arasındaki",
+        "Haber ile eğlence arasındaki",
+        "Sanat ile kâr arasındaki",
+        "Kamu ile özel yayıncılık arasındaki",
+        "Yerli ile yabancı yapım arasındaki"
+      ],
+      "cevap": 2,
+      "aciklama": "Quality programlar, ticari bir araçta sanat ile kâr arasındaki gerilimi görünür kılmıştır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-05-23",
+      "soru": "Jane Feuer'e göre sitcomlar (durum komedileri) neden hiçbir zaman \"quality\" olamayacaktır?",
+      "secenekler": [
+        "Çok kısa oldukları için",
+        "Gündüz yayınlandıkları için",
+        "Sinemadan uyarlandıkları için",
+        "Gerçek kişilerle çekildikleri için",
+        "Güldürmek için psikolojik gerçekliği olmayan stereotip karakterlere ihtiyaç duydukları için"
+      ],
+      "cevap": 4,
+      "aciklama": "Feuer'e göre psikolojik gerçekliği olmayan stereotip karakterler quality TV'nin bakışına terstir; sitcomlar güldürmek için bunlara muhtaçtır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-05-24",
+      "soru": "Aşağıdakilerden hangileri quality programcılığın formülünün başlıca özellikleri arasında sayılır?\nI. Düşünce dolu yazı\nII. Yenilikçi hikâyeler\nIII. Güçlü performanslar",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve III", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Formülün başlıca özellikleri düşünce dolu yazı, yenilikçi hikâyeler ve güçlü performanslardır.",
+      "onemli": ["4.5"]
+    }
+  ]
+}

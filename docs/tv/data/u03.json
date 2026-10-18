@@ -1,0 +1,327 @@
+{
+  "unite": 3,
+  "kartlar": [
+    { "on": "\"Tür\" sözcüğünün kökeni", "arka": "Fransızca \"genre\" sözcüğünün karşılığıdır; genre'nin genel anlamı \"cins\"tir." },
+    { "on": "TDK'ya göre tür", "arka": "İçerik, biçim ve amaç yönünden özellik gösteren sanat çeşidi." },
+    { "on": "Televizyon program türleri", "arka": "Haber, belgesel, drama, yarışma, sohbet (talk show)." },
+    { "on": "Özön'e göre sınıflandırma ölçütleri", "arka": "Ele alış açısı, işleyişteki tutum, kullanılan gereç, ögelerin kullanılış tarzı." },
+    { "on": "Haberler dışında en çok izlenen tür", "arka": "Yerli dramalar (diziler). Bir dönem Türk filmlerine duyulan ilginin yerini aldılar." },
+    { "on": "Dizilerin rekabet unsuru olduğu yıl", "arka": "1995'ten itibaren." },
+    { "on": "Seriyal", "arka": "Her gün/hafta içi her gün yayınlanır; kapanmayan ana öykü, çok karakter; anlatı zamanı gerçek zamana metaforik olarak eşdeğer." },
+    { "on": "Dizi", "arka": "Zaman sürekli ve çizgisel; her bölümde bir öykü başlar ve biter; bölümler herhangi bir sırayla gösterilebilir." },
+    { "on": "Epizodik izleyici", "arka": "Bazı bölümleri kaçıran, sürekli izleyemeyen izleyici. Yeni format onu her bölümde kapanan yan olaylarla çeker." },
+    { "on": "Kaplan'a göre dizisel (serial) form", "arka": "Televizyon programcılığının paradigmatik biçimi; dizisellik yapım ve yayın mantığını düzenler." },
+    { "on": "En popüler dizi alt türü", "arka": "Polisiye diziler." },
+    { "on": "Newcomb'un komedi ayrımı", "arka": "Durum komedileri: gülmece ağırlıklı.\nAile komedileri: duygusal, insani sıcaklık." },
+    { "on": "Soap opera adı nereden gelir?", "arka": "Sabun ve temizlik maddesi üreten firmaların sponsorluğundan. Hedef kitle ev kadınları." },
+    { "on": "Prime time", "arka": "Ana yayın kuşağı: 20:00–23:00." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-03-01",
+      "soru": "Sanatsal bir kavram olan \"tür\" sözcüğü dilimize hangi sözcüğün karşılığı olarak yerleşmiştir?",
+      "secenekler": ["Latince \"genus\"", "İngilizce \"type\"", "Fransızca \"genre\"", "Almanca \"Gattung\"", "İtalyanca \"genere\""],
+      "cevap": 2,
+      "aciklama": "\"Tür\", Fransızca kökenli \"genre\" sözcüğünün karşılığıdır. Genre'nin genel anlamı \"cins\"tir; sanat alanında \"tür\" kullanılır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-03-02",
+      "soru": "Türk Dil Kurumu sözlüğüne göre \"tür\" nasıl tanımlanır?",
+      "secenekler": [
+        "İçerik, biçim ve amaç yönünden özellik gösteren sanat çeşidi",
+        "Yalnızca sinema filmlerinin sınıflandırılması",
+        "Bir programın yayınlandığı saat dilimi",
+        "Bir yapımın bütçesine göre belirlenen kategori",
+        "İzleyicinin bir programa yüklediği anlam"
+      ],
+      "cevap": 0,
+      "aciklama": "TDK'ya göre tür, içerik, biçim ve amaç yönünden özellik gösteren sanat çeşididir (Abisel, 1995).",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-03-03",
+      "soru": "Türü \"tüm sanatsal faaliyetler için geçerli olan ve sanatsal etkinliklerin belli özelliklerine göre ayrıldığı kategoriler\" olarak tanımlayan isim aşağıdakilerden hangisidir?",
+      "secenekler": ["Özön", "Kejanlıoğlu", "Kaplan", "Mutlu", "Binark"],
+      "cevap": 3,
+      "aciklama": "Bu genel tanım Mutlu'ya (1991) aittir. TDK tanımı ise \"içerik, biçim ve amaç\" vurgusu yapar.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-03-04",
+      "soru": "Aşağıdakilerden hangisi ünitede sayılan televizyon program türlerinden biri **değildir**?",
+      "secenekler": ["Haber", "Reklam", "Belgesel", "Yarışma", "Sohbet (talk show)"],
+      "cevap": 1,
+      "aciklama": "Program türleri haber, belgesel, drama, yarışma ve sohbet (talk show) olarak sıralanır. Reklam bu listede yer almaz.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-03-05",
+      "soru": "Özön'e göre program türlerinin sınıflandırılmasında aşağıdakilerden hangisi göz önüne **alınmaz**?",
+      "secenekler": [
+        "Konuyu ele alış açısı",
+        "Konuyu işlerken takınılan tutum",
+        "Konuyu vermek için kullanılan gereç",
+        "Filmin ögelerinin kullanılış tarzı",
+        "Yapımın bütçesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Özön ele alış açısı, tutum, kullanılan gereç ve ögelerin kullanılış tarzını sayar. Bütçe bir sınıflandırma ölçütü değildir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-03-06",
+      "soru": "Kejanlıoğlu'na göre televizyon türleri daha çok nasıl açıklanmaktadır?",
+      "secenekler": [
+        "Yalnızca reyting oranlarına bakılarak",
+        "Aracın özgüllüğünden gelen farklar ele alınarak sinema–televizyon karşılaştırmasıyla",
+        "Radyo programlarıyla karşılaştırılarak",
+        "Sponsor firmalara göre",
+        "Yayın saatlerine göre"
+      ],
+      "cevap": 1,
+      "aciklama": "Kejanlıoğlu'na göre televizyon türleri sinema–televizyon karşılaştırmasıyla açıklanır; çözümlemede ise film türlerindeki gibi anlatı üzerinde durulur.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-03-07",
+      "soru": "Haberler ve haber programları dışarıda tutulursa, Türkiye'de en beğenilen ve en çok izlenen program türü aşağıdakilerden hangisidir?",
+      "secenekler": ["Yerli dramalar (diziler)", "Yarışma programları", "Talk show'lar", "Belgeseller", "Reality show'lar"],
+      "cevap": 0,
+      "aciklama": "En çok izlenen tür yerli dramalardır. Bunlar bir dönem Türk filmlerine duyulan ilginin yerini almıştır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-03-08",
+      "soru": "Yerli televizyon dizilerinin bir dönem Türk filmlerinin yerini alması, Tanrıöver ve Eyüboğlu'na göre neyin göstergesidir?",
+      "secenekler": [
+        "Sinema salonlarının sayısının arttığının",
+        "İzleyicinin kurmacadan uzaklaştığının",
+        "Haber programlarının önemini yitirdiğinin",
+        "Yerli dizilerin sinema geleneğine uygun bir format sunduğunun",
+        "Yabancı dizilerin daha çok izlendiğinin"
+      ],
+      "cevap": 3,
+      "aciklama": "Bu durum hem izleyicinin kurmaca ve dramaya ilgisini hem de yerli dizilerin sinema geleneğine uygun bir format sunduğunu gösterir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-03-09",
+      "soru": "Dramaların yüksek izlenme oranları hangi yıldan itibaren televizyon kanalları arasında ciddi bir rekabet unsuru hâline gelmiştir?",
+      "secenekler": ["1980", "1985", "1990", "1995", "2000"],
+      "cevap": 3,
+      "aciklama": "Diziler 1995'ten itibaren kanallar arasında ciddi bir rekabet unsuru olmuştur. Yerli dizilerin prime time'da artışı ise 1980'lerde başlamıştır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-03-10",
+      "soru": "Aşağıdakilerden hangileri Türkiye'de televizyonda dramalara ağırlık verilmesinin nedenleri arasında gösterilir?\nI. Özel televizyon yayıncılığının başlaması\nII. Program akışında belli oranda yerli yapıma yer verme zorunluluğu\nIII. Sinema salonlarının kapatılması",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "I ve III", "I, II ve III"],
+      "cevap": 2,
+      "aciklama": "Özel televizyon yayıncılığı ve yerli yapım zorunluluğu dramalara ağırlık verilmesine yol açmıştır. Sinema salonlarının kapatılması ünitede geçmez.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-03-11",
+      "soru": "ABD'de yapılan çalışmalarda süreğen dramalar hangi iki format hâlinde sınıflandırılmıştır?",
+      "secenekler": [
+        "Haber ve belgesel",
+        "Dizi ve seriyal",
+        "Durum komedisi ve aile komedisi",
+        "Soap opera ve polisiye",
+        "Drama ve yarışma"
+      ],
+      "cevap": 1,
+      "aciklama": "Süreğen dramalar dizi ve seriyal olarak ikiye ayrılmıştır. Eskiden net olan bu ayrım günümüzde yumuşamıştır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-03-12",
+      "soru": "Dizi ve seriyalin birleşmesiyle doğan yeni formatta her bölümde \"görece\" kapanan yan olaylar sunulmasının amacı nedir?",
+      "secenekler": [
+        "Ana öyküyü bir bölümde bitirmek",
+        "Karakter sayısını azaltmak",
+        "Yapım maliyetini düşürmek",
+        "Reklam süresini artırmak",
+        "Bazı bölümleri kaçıran epizodik izleyicinin ilgisini çekmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Yeni format, kapanmayan ana öykü ve çoğul karakterle merakı canlı tutar; görece kapanan yan olaylarla da bölüm kaçıran epizodik izleyiciyi çeker.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-03-13",
+      "soru": "Kaplan'a göre dizisel (serial) form, televizyon programcılığının hangi biçimidir?",
+      "secenekler": ["Sözdizimsel (syntagmatic)", "Epizodik", "Çizgisel", "Paradigmatik (paradigmatic)", "Belgesel"],
+      "cevap": 3,
+      "aciklama": "Kaplan'a göre dizisel form televizyon programcılığının paradigmatik biçimidir; dizisellik, yapım ve yayın mantığını düzenler.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-03-14",
+      "soru": "Seriyallerde kullanılan anlatı zamanı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Gerçek zamana metaforik düzlemde eşdeğerdir.",
+        "Her bölümde sıfırlanır.",
+        "Gerçek zamandan bağımsızdır ve hep geçmişte geçer.",
+        "Bölümün süresiyle sınırlıdır.",
+        "Yalnızca geleceği anlatır."
+      ],
+      "cevap": 0,
+      "aciklama": "Seriyalde anlatı zamanı gerçek zamana metaforik düzlemde eşdeğerdir; izleyici anlatının geçmişini, şimdisini ve geleceğini onunla birlikte yaşar ve özdeşleşir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-03-15",
+      "soru": "Tanrıöver ve Eyüboğlu'na göre seriyallerin ana öykü kapanmadığı için çok uzun sürebilmesi hangi riski doğurur?",
+      "secenekler": [
+        "Karakter sayısının azalmasını",
+        "Reklam gelirlerinin düşmesini",
+        "Bölüm kaçıran izleyicinin olayları takip edememesini ve programdan kopmasını",
+        "Bölümlerin herhangi bir sırayla yayınlanabilmesini",
+        "Prime time dışına çıkarılmasını"
+      ],
+      "cevap": 2,
+      "aciklama": "Ana öykü kapanmadığı için bir ya da birkaç bölümü kaçıran izleyici olay örgüsünü takip etmekte zorlanır ve programdan kopabilir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-03-16",
+      "soru": "Aşağıdakilerden hangisi dizilerin özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Zaman sürekli ve çizgiseldir.",
+        "Her bölümde bir öykü başlar ve biter.",
+        "Bölümler herhangi bir sırayla gösterilebilir.",
+        "Karakterlerin öyküdeki yaşamı bölümün süresiyle sınırlıdır.",
+        "Ana öykü hiç kapanmaz ve öyküler sonsuz biçimde sürer."
+      ],
+      "cevap": 4,
+      "aciklama": "Kapanmayan ana öykü ve sonsuz süren öyküler seriyalin özelliğidir. Dizide her bölümde bir öykü başlar ve biter.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-03-17",
+      "soru": "Barbier ve Lavenir'e göre televizyon dizilerinin, bakış ekrana sabitlenmeden de anlaşılabilmesini sağlayan özellik nedir?",
+      "secenekler": [
+        "Hızlı kurgu ve sessiz sahneler",
+        "Yavaş tempoları ve sesin ön planda olması",
+        "Altyazı kullanılması",
+        "Görüntünün sesten daha önemli olması",
+        "Bölümlerin çok kısa olması"
+      ],
+      "cevap": 1,
+      "aciklama": "Dizilerin yavaşlığı ve sesin önde gelmesi, ekrana bakmadan da anlaşılmalarını sağlar. Görüntünün sesten önemli olması ise sinemaya özgüdür.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-03-18",
+      "soru": "Televizyon dizilerinin en popüler alt türü aşağıdakilerden hangisidir?",
+      "secenekler": ["Doktor dizileri", "Avukat dizileri", "Polisiye diziler", "Gazeteci dizileri", "Aile komedileri"],
+      "cevap": 2,
+      "aciklama": "Avukat, doktor ve gazeteci dizileri de vardır, ama hiçbiri polisiye diziler kadar ilgi görmemiştir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-03-19",
+      "soru": "Aşağıdakilerden hangisi polisiye diziler ile avukat, doktor, gazeteci gibi profesyonellerin dünyasını anlatan dizilerin ortak özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Kapanmayan ana öykü ve çok sayıda karakter",
+        "İyi–kötü karşıtlığı üzerine kurulmaları",
+        "Anlatının tek bir olay üzerine kurulması",
+        "Ana karakter sayısının iki, en fazla üç olması",
+        "Toplam karakter sayısının onu geçmemesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Kapanmayan ana öykü ve çok sayıda karakter seriyalin özelliğidir. Bu diziler tek olaya, iyi–kötü karşıtlığına ve az sayıda karaktere dayanır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-03-20",
+      "soru": "Televizyonun gülmece dünyasının başat biçimi olan ve önceden belirlenmiş bir süre içinde çözüme bağlanan bir çatışma üzerine kurulan tür hangisidir?",
+      "secenekler": ["Soap opera", "Polisiye", "Talk show", "Durum komedisi", "Belgesel"],
+      "cevap": 3,
+      "aciklama": "Durum komedisi televizyon mizahının başat biçimidir ve sorunların var olan düzen içinde çözülebileceğini ima eder.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-03-21",
+      "soru": "Mutlu'ya göre durum komedileri, kimi Marksist ve eleştirel yorumcuların iddiasının aksine ne olmaya çalışır?",
+      "secenekler": [
+        "Halkın afyonlu ilacı",
+        "Halkın etkin bir öğretmeni ve eğiticisi",
+        "Yalnızca bir reklam aracı",
+        "Devletin propaganda aracı",
+        "Seçkinlere yönelik bir sanat"
+      ],
+      "cevap": 1,
+      "aciklama": "Mutlu'ya göre durum komedileri \"halkın afyonlu ilacı\" değil, halkın etkin bir öğretmeni ve eğiticisi olmaya çalışır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-03-22",
+      "soru": "Televizyon komedi dramalarını, gülmece ağırlıklı \"durum komedileri\" ve daha duygusal, insani sıcaklığı yansıtan \"aile komedileri\" olarak ikiye ayıran isim kimdir?",
+      "secenekler": ["Horace Newcomb", "Muriel Cantor", "Mintz", "Erol Mutlu", "Kaplan"],
+      "cevap": 0,
+      "aciklama": "Bu ayrım Horace Newcomb'a aittir. Mintz ise iki tür arasındaki farkın bir derece meselesi olduğunu söyler (2. ünite).",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-03-23",
+      "soru": "\"Soap opera\" türünün bu adı almasının nedeni nedir?",
+      "secenekler": [
+        "Opera sanatçılarının rol alması",
+        "Akşam saatlerinde yayınlanması",
+        "Konularının temizlik üzerine olması",
+        "Yalnızca radyoda yayınlanması",
+        "Sabun ve temizlik maddesi üreten firmaların sponsorluğunda yapılması"
+      ],
+      "cevap": 4,
+      "aciklama": "Bu gündüz seriyalleri sabun ve temizlik maddesi üreticilerinin sponsorluğunda yapıldığı için \"soap\" (sabun) opera denmiştir.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-03-24",
+      "soru": "Soap opera ile ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Gündüz saatlerinde yayınlanır.\nII. Hedef kitlesi kadınlar, özellikle ev kadınlarıdır.\nIII. Haftada bir gün yayınlanır.",
+      "secenekler": ["Yalnız I", "Yalnız III", "I ve III", "I ve II", "I, II ve III"],
+      "cevap": 3,
+      "aciklama": "Soap opera gündüz kadın izleyicilere yönelik yayınlanır, ama haftada bir değil haftanın beş günü ekrandadır.",
+      "onemli": ["5.1", "5.2"]
+    },
+    {
+      "id": "tv-03-25",
+      "soru": "\"Prime time\" olarak adlandırılan ana yayın kuşağı hangi saat aralığıdır?",
+      "secenekler": ["18:00–20:00", "19:00–22:00", "20:00–23:00", "21:00–24:00", "12:00–17:00"],
+      "cevap": 2,
+      "aciklama": "Ana yayın kuşağı (prime time) 20:00–23:00 arasıdır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-03-26",
+      "soru": "Muriel Cantor ve Susan Pingree'ye göre ana yayın kuşağında yayınlanan seriyaller neyin ürünüdür?",
+      "secenekler": [
+        "Film endüstrisi ile yayıncılık arasındaki birleşmenin",
+        "Radyo ile tiyatronun birleşmesinin",
+        "Devlet televizyonunun kamu yayıncılığı anlayışının",
+        "Gazete ile televizyonun ortaklığının",
+        "İzleyici araştırmalarının"
+      ],
+      "cevap": 0,
+      "aciklama": "Cantor ve Pingree, gündüz ve prime time seriyallerinin üretim ve içerik bakımından farklı olduğunu söyler; prime time seriyalleri film endüstrisi ile yayıncılığın birleşmesinin ürünüdür.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-03-27",
+      "soru": "Binark'a göre soap operaları ana yayın kuşağı seriyallerinden belirgin biçimde ayıran en önemli özellik nedir?",
+      "secenekler": [
+        "Her bölümde öykünün kapanması",
+        "Erkek izleyicilere yönelik olması",
+        "Sinema oyuncularıyla çekilmesi",
+        "Haftada bir yayınlanması",
+        "Anlatının gerçek zamanla eşzamanlı ilerlemesi ve olayların bütün bir yıla yayılması"
+      ],
+      "cevap": 4,
+      "aciklama": "Binark'a göre soap operanın anlatı örüntüsü gerçek zamanla eşzamanlı gider ve olayların gelişimi bütün bir yıla dağılır.",
+      "onemli": ["5.4"]
+    }
+  ]
+}

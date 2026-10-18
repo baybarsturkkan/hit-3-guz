@@ -1,0 +1,122 @@
+{
+  "ikna": {
+    "pdf": "İKNA TEORİLERİ",
+    "ilk_sayfa": 9,
+    "uniteler": [
+      { "baslik": "İkna Kavramı ve İkna Süreci", "ara": "1. İKNA KAVRAMI" },
+      { "baslik": "İknada Kaynağın Özellikleri", "ara": "2. İKNADA KAYNAĞIN" },
+      { "baslik": "İknada Hedef Kitle (Dinleyici) Özellikleri", "ara": "3. İKNADA (DİNLEYİCİ)" },
+      { "baslik": "Retorik", "ara": "4. RETORİK" },
+      { "baslik": "Kitle Psikolojisi", "ara": "5. KİTLE PSİKOLOJİSİ" },
+      { "baslik": "Tutum ve Davranış", "ara": "6. TUTUM VE DAVRANIŞ" },
+      { "baslik": "Motivasyon ve Güdülenme", "ara": "7. MOTİVASYON VE" },
+      { "baslik": "Hedonizm ve Etki-Tepki Kuramı", "ara": "8. HEDONİZM" },
+      { "baslik": "Kişilik Analizi Yapan Kuramlar", "ara": "9. KİŞİLİK ANALİZİ" },
+      { "baslik": "Kişilik Kuramları II", "ara": "10. KİŞİLİK KURAMLARI II" },
+      { "baslik": "Kişilik Kuramları III", "ara": "11. KİŞİLİK KURAMLARI III" },
+      { "baslik": "İhtiyaç Kuramları", "ara": "12. İHTİYAÇ KURAMLARI" },
+      { "baslik": "İhtiyaç Kuramları II", "ara": "13. İHTİYAÇ KURAMLARI II" },
+      { "baslik": "İkna Stratejileri", "ara": "14. İKNA STRATEJİLERİ" }
+    ]
+  },
+  "imaj": {
+    "pdf": "KİŞİSEL İMAJ",
+    "ilk_sayfa": 3,
+    "uniteler": [
+      { "baslik": "Kişisel İmaj ve Etkileşim", "ara": "1. Kişisel İmaj Ve Etkileşim" },
+      { "baslik": "Algıla(n)ma ve İmaj Yönetimi", "ara": "2. Algıla" },
+      { "baslik": "İlk İzlenim", "ara": "3. İlk İzlenim" },
+      { "baslik": "İlk İzlenimin Psikolojisi", "ara": "4. İlk İzlenimin" },
+      { "baslik": "Sağlıklı Bir Kişisel İmaj", "ara": "5. Sağlıklı Bir" },
+      { "baslik": "Profesyonel Bir İzlenim Oluşturmak", "ara": "6. Profesyonel Bir" },
+      { "baslik": "İş Etiketi ve Sosyal Yaşam Etiketi", "ara": "7. İş Etiketi" },
+      { "baslik": "İzlenim Yönetimine Kavramsal Bakış", "ara": "8. İzlenim Yönetimine" },
+      { "baslik": "Farklı Sektörlerde Giyim", "ara": "9. Farklı Sektörlerde" },
+      { "baslik": "Kişisel İmaj Yönetiminde Sözsüz İletişim", "ara": "10. Kişisel İmaj" },
+      { "baslik": "Kişisel İmaj Yönetiminde Beden Dili", "ara": "11. Kişisel İmaj" },
+      { "baslik": "Kişisel İmaj Yönetiminde Beden Dili 2", "ara": "12. Kişisel İmaj" },
+      { "baslik": "Sözsüz İletişimin Sesli ve Nesnel Yönü 1", "ara": "13. Kişisel İmaj" },
+      { "baslik": "Sözsüz İletişimin Sesli ve Nesnel Yönü 2: Proksemi, Haptik ve Kronemi", "ara": "14. Kişisel İmaj" }
+    ]
+  },
+  "kurumsal": {
+    "pdf": "KURUMSAL İLETİŞİM",
+    "ilk_sayfa": 4,
+    "uniteler": [
+      { "baslik": "Kurumsal İletişime Giriş ve Temel Kavramlar", "ara": "1. KURUMSAL İLETİŞİME" },
+      { "baslik": "İletişim, Kültür ve Toplumsallık: Kurumsal Kültür", "ara": "2. İLETİŞİM, KÜLTÜR" },
+      { "baslik": "Kitle Toplumundan Postmodern Dünyaya Şirketler ve Klasik Kurum Yaklaşımları", "ara": "3. MODERN KİTLE" },
+      { "baslik": "Kurumsal İletişimi Planlamak: Strateji ve Taktik", "ara": "4. KURUMSAL İLETİŞİMİ" },
+      { "baslik": "Kurumsal Kültür, Felsefe ve İmaj: Yapay Zekâ Çağında Yeni Dinamikler", "ara": "5. KURUMSAL KÜLTÜR" },
+      { "baslik": "Kurumsal İletişim Ağ Modelleri ve Ağ Toplumu Teorisi", "ara": "6. KURUMSAL İLETİŞİM AĞ" },
+      { "baslik": "Kurumsal İmaj, Marka ve Algı Yönetimi", "ara": "7. KURUMSAL İMAJ" },
+      { "baslik": "Kurumsal İletişimde Teknik ve Araçlar: Dijital Dönüşüm", "ara": "8. KURUMSAL İLETİŞİMDE" },
+      { "baslik": "Kurumsal İletişimde Araştırma, Ölçümleme ve Değerlendirme", "ara": "9. KURUMSAL İLETİŞİMDE" },
+      { "baslik": "Medya İle İlişkiler ve Kurumsal İletişimde Araştırma", "ara": "10. MEDYA İLE" },
+      { "baslik": "Stratejik Kurumsal İletişimde Reklam ve Reklam Yönetimi", "ara": "11. STRATEJİK" },
+      { "baslik": "Enformasyon Çağında Kriz İletişimi, Risk ve Sorun Yönetimi", "ara": "12. ENFORMASYON" },
+      { "baslik": "Sosyal Medya Çağında Kurumsal Sosyal Sorumluluk", "ara": "13. SOSYAL MEDYA" },
+      { "baslik": "Kurum İçi İletişim, Liderlik ve Sürdürülebilir İlişki Yönetimi", "ara": "14. İÇ PAYDAŞLARDAN" }
+    ]
+  },
+  "saglik": {
+    "pdf": "SAĞLIK YÖNETİMİNDE",
+    "ilk_sayfa": 3,
+    "uniteler": [
+      { "baslik": "Sosyal-Psikolojik Bir Kavram Olarak İletişim ve Ottawa Sözleşmesi", "ara": "1. Sosyal - Psikolojik" },
+      { "baslik": "Sağlık Alanında Kamusal ve Kurumsal Düzen ve Sağlık İletişiminin Yeri", "ara": "2. İşler Bir Sağlık" },
+      { "baslik": "Neoliberal Küresel Dinamikler ve Sağlık Alanına Etkisi", "ara": "3. Neoliberal" },
+      { "baslik": "Sağlıkta Eşitsizlik", "ara": "4. Sağlıkta Eşitsizlik" },
+      { "baslik": "Osmanlı'da ve Türkiye'de Sağlık Alanının Gelişimi 1", "ara": "5. Osmanlı" },
+      { "baslik": "Türkiye'de Sağlık Alanının Gelişimi 2", "ara": "6. Türkiye’de Sağlık" },
+      { "baslik": "Kapitalizm ve Sağlık Hizmetleri Piyasası", "ara": "7. Kapitalizm" },
+      { "baslik": "Sağlık İletişiminin Tarihsel Gelişimi", "ara": "8. Sağlık İletişiminin" },
+      { "baslik": "Sağlık İletişimi Alanının Kurumsallaşması ve Araştırma Alanları", "ara": "9. Sağlık İletişimi Alanının" },
+      { "baslik": "Tutum ve Davranış Değişikliğine İlişkin Sağlık İletişimi Kuramları", "ara": "10. Tutum ve Davranış" },
+      { "baslik": "Anaakım Medyada Sağlık Alanı", "ara": "11. Anaakım" },
+      { "baslik": "Sağlık İletişiminde Medyada Savunuculuk Yaklaşımı", "ara": "12. Sağlık İletişiminde" },
+      { "baslik": "Sağlık İletişiminde Sağlık Okuryazarlığı Yaklaşımı", "ara": "13. Sağlık İletişiminde" },
+      { "baslik": "Sağlık İletişiminde Etik Yaklaşım", "ara": "14. Sağlık İletişiminde" }
+    ]
+  },
+  "tv": {
+    "pdf": "TELEVİZYON ANALİZİ",
+    "ilk_sayfa": 3,
+    "uniteler": [
+      { "baslik": "Televizyon Nedir?", "ara": "1. Televizyon Nedir" },
+      { "baslik": "Televizyonun Anlatı Yapısı", "ara": "2. Televizyonun Anlatı" },
+      { "baslik": "Televizyonda Program Türleri", "ara": "3. Televizyonda Program" },
+      { "baslik": "Reality Show", "ara": "4. Real" },
+      { "baslik": "Nitel Televizyon", "ara": "5. Nitel" },
+      { "baslik": "Haber Programları ve Belgesel Türü", "ara": "6. Haber Programları" },
+      { "baslik": "Televizyon İzleyicisi ve Alımlama", "ara": "7. Televizyon İzleyicisi" },
+      { "baslik": "Televizyonda Görsel Anlatım Öğeleri 1", "ara": "8. Televizyonda Görsel" },
+      { "baslik": "Televizyonda Görsel Anlatım Öğeleri 2", "ara": "9. Televizyonda Görsel" },
+      { "baslik": "İdeoloji ve Anlamlar", "ara": "10. İdeoloji" },
+      { "baslik": "Toplumsal Cinsiyetin Kurulması", "ara": "11. Toplumsal Cinsiyet" },
+      { "baslik": "Kültürel Çalışmalar", "ara": "12. Kültürel Çalışmalar" },
+      { "baslik": "Temsil", "ara": "13. Temsil" },
+      { "baslik": "Genel Tekrar", "ara": "14. Genel Tekrar" }
+    ]
+  },
+  "yazim": {
+    "pdf": "YAZIM TEKNİKLERİ",
+    "ilk_sayfa": 3,
+    "uniteler": [
+      { "baslik": "Haber", "ara": "1. Haber" },
+      { "baslik": "Haber Toplama", "ara": "2. Haber Toplama" },
+      { "baslik": "Habercilik", "ara": "3. Habercilik" },
+      { "baslik": "Haber Üretiminin Aşamaları", "ara": "4. Haber Üretiminin" },
+      { "baslik": "Haberin Dili", "ara": "5. Haberin Dili" },
+      { "baslik": "Haberin Yapısı", "ara": "6. Haberin Yapısı" },
+      { "baslik": "Haber Yazma Kuralları", "ara": "7. Haber Yazma" },
+      { "baslik": "Noktalama İşaretleri", "ara": "8. Noktalama" },
+      { "baslik": "Haber Yazarken", "ara": "9. Haber Yazarken" },
+      { "baslik": "Haber Örnekleri", "ara": "10. Haber Örnekleri" },
+      { "baslik": "Tanımlar", "ara": "11. Tanımlar" },
+      { "baslik": "Yazım Kılavuzu", "ara": "12. Yazım Kılavuzu" },
+      { "baslik": "Bunlar Yazılmamalı ve Söylenmemeli", "ara": "13. Bunlar" },
+      { "baslik": "Konuşmak", "ara": "14. Konuşmak" }
+    ]
+  }
+}

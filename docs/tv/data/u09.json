@@ -1,0 +1,334 @@
+{
+  "unite": 9,
+  "kartlar": [
+    { "on": "Çekim ölçekleri", "arka": "Çok uzak, uzak, orta, yakın, çok yakın." },
+    { "on": "TV'de nadiren kullanılan çekim", "arka": "Çok uzak çekim; çünkü televizyon ekranı küçüktür." },
+    { "on": "Orta çekim", "arka": "Oyuncular dizlerinin üstünden ya da bellerinin aşağısından görüntülenir." },
+    { "on": "Yakın çekim", "arka": "TV'de çok sık kullanılır; baş ve omuzları içine alır." },
+    { "on": "Şekil–zemin ilişkisi", "arka": "Algının başlıca örgütleyici eğilimi; renk ve kontrast düzenlemesiyle yönlendirilir." },
+    { "on": "Geniş / normal / dar açılı mercek", "arka": "Geniş: derinlik yanılsaması, mesafeler uzun.\nNormal: hatlar doğru.\nDar: mesafeler kısa, hareket ağır." },
+    { "on": "Ses–görüntü ilişkisinin üç işlevi", "arka": "Bilgi sağlamak; ruh durumu ve estetik yapıyı kurmak (müzik); ses ritmi (görsel devamlılık)." },
+    { "on": "Nesnel zaman / öznel zaman", "arka": "Nesnel: ölçülebilir, geçmiş-gelecek görüntüleri.\nÖznel: şimdiki zaman, izleyicinin hissettiği." },
+    { "on": "Görüntüde hareketi oluşturan üç öge", "arka": "Nesne/insan hareketi, kamera hareketi, kurgu." },
+    { "on": "Kesme / zincirleme", "arka": "Kesme: anında geçiş.\nZincirleme: olayın yoğunluğu, mekân-zaman arasında köprü." },
+    { "on": "Silinme / bindirme", "arka": "Silinme: ikinci görüntü birinciyi iter.\nBindirme: iki görüntü aynı anda; algı eksikliği yaratabilir." },
+    { "on": "Bütüncül kurgu", "arka": "Yapımın düşünsel yönüyle ilgili; temayı güçlendirir, zaman sırasını değiştirebilir." },
+    { "on": "Kamera açı türleri", "arka": "Öznel açı, nesnel açı, bakış açısı." },
+    { "on": "Kamera hareketleri", "arka": "Çevrinme, kaydırma, dikey yükselme–düşey alçalma, optik kaydırma." },
+    { "on": "Doğal mekân / yapay mekân", "arka": "Doğal: atmosferi en iyi yansıtan gerçek mekân.\nYapay: araç-gereçle hazırlanan mekân." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-09-01",
+      "soru": "Sarıoğlu'na göre televizyonda görüntünün estetik düzenlemesi neyle sağlanır?",
+      "secenekler": ["Yalnızca renk ayarıyla", "Ses efektleriyle", "Çekim ölçeklerine bağlı çerçevelemeyle", "Oyuncu sayısıyla", "Yayın saatiyle"],
+      "cevap": 2,
+      "aciklama": "Televizyonda estetik düzenlemeler çekim ölçeklerine bağlı çerçeveleme ile sağlanır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-09-02",
+      "soru": "Olayın geçeceği alanı izleyiciye tümüyle göstermek için kullanılan, ancak televizyon ekranı küçük olduğu için televizyonda nadiren kullanılan çekim ölçeği hangisidir?",
+      "secenekler": ["Çok uzak çekim", "Uzak çekim", "Orta çekim", "Yakın çekim", "Çok yakın çekim"],
+      "cevap": 0,
+      "aciklama": "Çok uzak çekim alanın tamamını gösterir; ekranın küçüklüğü nedeniyle televizyonda nadiren tercih edilir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-09-03",
+      "soru": "Yeri, kişileri ve nesneleri göstererek izleyicinin görüntülenen tüm alanı ve alan içindeki hareketleri görmesini sağlayan çekim ölçeği hangisidir?",
+      "secenekler": ["Çok yakın çekim", "Yakın çekim", "Orta çekim", "Uzak çekim", "Detay çekim"],
+      "cevap": 3,
+      "aciklama": "Uzak çekim ölçeği tüm alanı ve alandaki hareketleri gösterir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-09-04",
+      "soru": "Oyuncuların dizlerinin üzerinden veya bellerinin aşağısından görüntülendiği ve nesnenin çekim içinde daha baskın bir konuma geldiği çekim ölçeği hangisidir?",
+      "secenekler": ["Çok uzak çekim", "Uzak çekim", "Yakın çekim", "Çok yakın çekim", "Orta çekim"],
+      "cevap": 4,
+      "aciklama": "Bu tanım orta çekim ölçeğine aittir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-09-05",
+      "soru": "Televizyonda çok sık kullanılan, baş ile omuzları içine alan ve nesneyi ön plana çıkaran çekim ölçeği hangisidir?",
+      "secenekler": ["Orta çekim", "Yakın çekim", "Uzak çekim", "Çok uzak çekim", "Genel çekim"],
+      "cevap": 1,
+      "aciklama": "Yakın çekim baş ve omuzları içine alır; nesnenin yapısı ve niteliği belirginleşir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-09-06",
+      "soru": "Görüntülerde gerçek dışı bir etki, yüksek bir dramatik görünüm ve alışılmışın dışında bir gerçeklik izlenimi yaratan çekim ölçeği hangisidir?",
+      "secenekler": ["Uzak çekim", "Orta çekim", "Çok yakın çekim", "Çok uzak çekim", "Yakın çekim"],
+      "cevap": 2,
+      "aciklama": "Çok yakın çekim gerçek dışı bir etki ve yüksek dramatik görünüm yaratır.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-09-07",
+      "soru": "İnsan algısındaki başlıca örgütleyici eğilimlerden biri olan, sürekli değişen ve ekranın iç ışığındaki renk ve kontrast düzenlemeleriyle yönlendirilebilen ilişki hangisidir?",
+      "secenekler": ["Şekil–zemin ilişkisi", "Ses–görüntü ilişkisi", "Zaman–hareket ilişkisi", "Oyuncu–mekân ilişkisi", "Kamera–ışık ilişkisi"],
+      "cevap": 0,
+      "aciklama": "Şekil–zemin ilişkisi ekrandaki ögelerin yoğunlaştırılmasını ve keskinleştirilmesini sağlar (Kılıç, 1994).",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-09-08",
+      "soru": "Gökçe'ye göre ışık ve gölge ayarlaması dışında izleyiciye derinlik (üçüncü boyut) duygusu kazandırmanın bir yolu nedir?",
+      "secenekler": [
+        "Müzik kullanmak",
+        "Bindirme yapmak",
+        "Yayın süresini uzatmak",
+        "Çerçevedeki nesneleri ön, orta ve arka planlar gözetilerek düzenlemek",
+        "Siyah-beyaz çekmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Nesnelerin ön, orta ve arka plana göre düzenlenmesi derinlik yaratır. Ayrıca merceklerin optik özelliklerinden de yararlanılabilir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-09-09",
+      "soru": "İnsanları durdukları yerden daha uzakta, koridorları daha uzun, binaları daha yüksek göstererek derinlik yanılsaması yaratan mercek türü hangisidir?",
+      "secenekler": ["Dar açılı mercek", "Normal açılı mercek", "Zoom mercek", "Makro mercek", "Geniş açılı mercek"],
+      "cevap": 4,
+      "aciklama": "Geniş açılı mercekler derinlik yanılsaması yaratır ve çekimin dramatik kalitesini güçlendirir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-09-10",
+      "soru": "Yatay ve düşey hatları daha düşey ve doğru olarak gösterme özelliğine sahip mercek türü hangisidir?",
+      "secenekler": ["Geniş açılı mercek", "Normal açılı mercek", "Dar açılı mercek", "Balıkgözü mercek", "Tele mercek"],
+      "cevap": 1,
+      "aciklama": "Normal açılı mercekler hatları doğru gösterir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-09-11",
+      "soru": "Gerçekte çok uzun olan mesafeleri daha kısa ve hareketleri ağırlaşmış olarak göstermekte kullanılan mercek türü hangisidir?",
+      "secenekler": ["Geniş açılı mercek", "Normal açılı mercek", "Dar açılı mercek", "Optik kaydırma", "Yan ışık"],
+      "cevap": 2,
+      "aciklama": "Dar açılı mercekler uzun mesafeleri kısaltır ve hareketleri ağırlaştırır; geniş açılı mercekler ise tersine mesafeleri uzun gösterir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-09-12",
+      "soru": "Aşağıdakilerden hangileri ses–görüntü ilişkisinin üç temel işlevi arasındadır?\nI. Bilgi sağlamak\nII. Ruh durumunu ve estetik yapıyı kurmak\nIII. Ses ritmiyle görsel devamlılığı sağlamak",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Üçü de ses–görüntü ilişkisinin temel işlevleridir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-09-13",
+      "soru": "Ses–görüntü ilişkisinde ruh durumunu ve estetik yapıyı kurma işlevi ancak neyle sağlanır?",
+      "secenekler": ["Müzikle", "Diyalogla", "Sessizlikle", "Altyazıyla", "Spiker anlatımıyla"],
+      "cevap": 0,
+      "aciklama": "Ruh durumu ve estetik yapı ancak görüntüde kullanılan müzikle sağlanır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-09-14",
+      "soru": "Görsel devamlılık için önemli bir yapısal öge olan ve izleyicinin çekim ve sahneleri bir bütünlük içinde algılamasını sağlayan ses işlevi hangisidir?",
+      "secenekler": ["Bilgi sağlamak", "Efekt", "Diyalog", "Ses ritmi", "Seslendirme"],
+      "cevap": 3,
+      "aciklama": "Ses ritmi görsel devamlılığı sağlar; izleyici olayların ritmik yapısından etkilenir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-09-15",
+      "soru": "Sesin işlevleri sayesinde görüntüyü güçlendirdiğini, devamlılığını sağladığını ve izleyicinin ilgisinin sürmesini sağladığını belirten isim kimdir (1982)?",
+      "secenekler": ["Kılıç", "Büker", "Ellis", "Gökçe", "Özön"],
+      "cevap": 2,
+      "aciklama": "Bu görüş Ellis'e (1982) aittir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-09-16",
+      "soru": "Televizyon yapımlarında kullanılan zaman türlerinden \"nesnel zaman\" için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Geçmiş ve gelecek zamanın görüntüleridir ve ölçülebilir.",
+        "İzleyicinin hissettiği şimdiki zamandır.",
+        "Ölçülemez ve kişiden kişiye değişir.",
+        "Yalnızca canlı yayınlarda vardır.",
+        "Oyunculuk hızına bağlıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Nesnel zaman ölçülebilir; geçmiş ve geleceğin görüntüleridir. İzleyicinin hissettiği şimdiki zaman öznel zamandır.",
+      "onemli": ["4.1", "4.2"]
+    },
+    {
+      "id": "tv-09-17",
+      "soru": "Aşağıdakilerden hangisi nesnel zamanın gruplandırıldığı süreler arasında **yer almaz**?",
+      "secenekler": ["Yayın süresi", "Program süresi", "Sekans süresi", "Çekim süresi", "İzleyicinin hissettiği süre"],
+      "cevap": 4,
+      "aciklama": "Nesnel zaman yayın, program, öykü, çekim, sahne ve sekans süresi olarak gruplanır. İzleyicinin hissettiği süre öznel zamandır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-09-18",
+      "soru": "Öznel zaman için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Saat zamanıyla birebir aynıdır.",
+        "Geçmiş ve geleceğin ölçülebilir görüntüleridir.",
+        "Yalnızca belgesellerde görülür.",
+        "Şimdiki zamana aittir; izleyicinin hissettiği zamandır ve konu yoğunluğu, akış, tempo ve oyunculuk hızına bağlıdır.",
+        "Sekans süresiyle ölçülür."
+      ],
+      "cevap": 3,
+      "aciklama": "Öznel zaman şimdiki zamana aittir; konu ne kadar yoğunsa izleyici o kadar yapımın anına çekilir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-09-19",
+      "soru": "Aşağıdakilerden hangileri görüntüde hareketi oluşturan temel ögelerdendir?\nI. Canlı–cansız nesnelerin ve insanların hareketi\nII. Kameranın hareketi\nIII. Çekimlerin art arda gelmesi (kurgu)",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Görüntüde hareket bu üç temel ögenin ilişkisinden doğar (Kılıç, 1994).",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-09-20",
+      "soru": "Ekrandaki çekimlerin birbiri ardına gelmesi, yani dizileme işlemi olarak ifade edilen ve \"süreklilik kurgusu\" da denen öge hangisidir?",
+      "secenekler": ["Çerçeveleme", "Kurgu", "Aydınlatma", "Mizansen", "Çekim ölçeği"],
+      "cevap": 1,
+      "aciklama": "Kurgu, çekimlerin art arda dizilmesidir ve süreklilik kurgusu olarak da adlandırılır.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "tv-09-21",
+      "soru": "Bir çekimden diğerine anında geçiş yöntemine ne ad verilir?",
+      "secenekler": ["Kesme", "Zincirleme", "Bindirme", "Silinme", "Açılma–kararma"],
+      "cevap": 0,
+      "aciklama": "Kesme anında geçiştir; öyküyü geliştirmek, ritim sağlamak, dramatik etki yaratmak ve zaman-mekân değişimi için kullanılır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-09-22",
+      "soru": "Bir olayın yoğunluğunu vermek, süreklilik ve ritmi düzenlemek, mekân ve zaman değişiminde köprü kurmak amacıyla kullanılan geçiş yöntemi hangisidir?",
+      "secenekler": ["Kesme", "Silinme", "Zincirleme", "Bindirme", "Özel efekt"],
+      "cevap": 2,
+      "aciklama": "Bu tanım zincirlemeye aittir.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-09-23",
+      "soru": "Televizyon yapımlarında açılma–kararma geçişi ne amaçla kullanılır?",
+      "secenekler": [
+        "İki görüntüyü aynı anda göstermek için",
+        "Görüntüyü yavaşlatmak için",
+        "Bir görüntünün diğerini itmesi için",
+        "Bir sahnenin ya da bölümün başlangıcını veya sonunu belirtmek için",
+        "Sesi kesmek için"
+      ],
+      "cevap": 3,
+      "aciklama": "Açılma–kararma bir sahnenin ya da bölümün başlangıcını veya sonunu belirtir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "tv-09-24",
+      "soru": "İki görüntünün aynı anda ekranda görülmesi olan ve izleyicide algı eksikliğine neden olabilen geçiş yöntemi hangisidir?",
+      "secenekler": ["Silinme", "Bindirme", "Kesme", "Zincirleme", "Açılma"],
+      "cevap": 1,
+      "aciklama": "Bindirmede iki görüntü aynı anda görünür; bu da görüntünün anlamını tam vermeyebilir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "tv-09-25",
+      "soru": "İkinci görüntünün birinci görüntüyü iterek görülmesine ne ad verilir?",
+      "secenekler": ["Bindirme", "Kesme", "Kararma", "Zincirleme", "Silinme"],
+      "cevap": 4,
+      "aciklama": "Silinmede ikinci görüntü birinciyi iterek ekrana gelir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "tv-09-26",
+      "soru": "Televizyonda kullanılan özel efekt türlerinin en bilineni aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Bindirme",
+        "Renk değişimi",
+        "Görüntünün hızında yapılan değişiklikler (yavaşlatılmış ve hızlandırılmış hareket)",
+        "Kesme",
+        "Ses kısma"
+      ],
+      "cevap": 2,
+      "aciklama": "Özel efektlerin en bilineni görüntü hızındaki değişikliklerdir; yoğunluk sağlamak ve hareketi yönlendirmek için kullanılır.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "tv-09-27",
+      "soru": "Yapımın düşünsel yönüyle ilgili olan, ekrandaki temayı güçlendirip derinleştiren ve gerektiğinde zaman sıralamasını değiştirerek bir olayın geçmişini ve geleceğini gösterebilen kurgu hangisidir?",
+      "secenekler": ["Bütüncül kurgu", "Süreklilik kurgusu", "Kesme", "Zincirleme", "Özel efekt"],
+      "cevap": 0,
+      "aciklama": "Bütüncül kurgu temayı güçlendirir ve anlatılmak isteneni bir kalıba sokar.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "tv-09-28",
+      "soru": "Görüntüleme sürecinde kameranın asıl görevi nedir?",
+      "secenekler": [
+        "Görüntüyü renklendirmek",
+        "Sesi kaydetmek",
+        "Oyuncuları yönetmek",
+        "Görüntülenecek nesne ya da olayı gerçeğe uygun olarak yansıtmak",
+        "Reklam süresini belirlemek"
+      ],
+      "cevap": 3,
+      "aciklama": "Kameranın asıl görevi nesne ya da olayı gerçeğe uygun yansıtmaktır; bunu yaparken konuya bakmak, içine girmek ve onu yeniden yaratmak gibi iletişim işlevleri de üstlenir.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "tv-09-29",
+      "soru": "Televizyonda kullanılan kamera açı türleri hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Geniş, normal, dar",
+        "Öznel açı, nesnel açı, bakış açısı",
+        "Uzak, orta, yakın",
+        "Kesme, zincirleme, bindirme",
+        "Çevrinme, kaydırma, optik kaydırma"
+      ],
+      "cevap": 1,
+      "aciklama": "Kamera açı türleri öznel, nesnel ve bakış açısıdır. Kamera ayrıca alt açı, üst açı ve normal göz seviyesinde konumlandırılır.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "tv-09-30",
+      "soru": "Aşağıdakilerden hangisi kamera hareketleri arasında **yer almaz**?",
+      "secenekler": ["Çevrinme", "Kaydırma", "Dikey yükselme–düşey alçalma", "Optik kaydırma", "Bindirme"],
+      "cevap": 4,
+      "aciklama": "Bindirme bir kurgu/geçiş yöntemidir. Kamera hareketleri çevrinme, kaydırma, dikey yükselme–düşey alçalma ve optik kaydırmadır.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "tv-09-31",
+      "soru": "Büker'e göre kamera hareketleri görüntüde neden tercih edilen bir yöntemdir?",
+      "secenekler": [
+        "Maliyeti düşürdüğü için",
+        "Oyunculara kolaylık sağladığı için",
+        "Gerçeği iyi yakalayıp gerçek dünyadaki sürekliliği koruduğu ve olayları doğal akışıyla verdiği için",
+        "Işığa ihtiyacı azalttığı için",
+        "Sesi daha net kaydettiği için"
+      ],
+      "cevap": 2,
+      "aciklama": "Kamera hareketleri doğal dünyaya ait süreklilik ve gerçeklik izlenimi yaratır.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "tv-09-32",
+      "soru": "Televizyon programlarında kameranın önündeki en önemli nesnelerden biri olan ve görünüşü, davranışı, oyunu ve sesiyle görüntüde belirli bir amacı gerçekleştiren öge hangisidir?",
+      "secenekler": ["Oyuncu ya da sunucu", "Dekor", "Işık kaynağı", "Mikrofon", "Kamera"],
+      "cevap": 0,
+      "aciklama": "Oyuncu ya da sunucu görüntünün canlı ögesi ve temelidir (Özön).",
+      "onemli": ["6.4"]
+    },
+    {
+      "id": "tv-09-33",
+      "soru": "Olayın geçtiği atmosferi izleyiciye en iyi şekilde yansıtan gerçek mekânlara ne ad verilir?",
+      "secenekler": ["Yapay mekân", "Stüdyo mekânı", "Sanal mekân", "Doğal mekân", "Dekor mekânı"],
+      "cevap": 3,
+      "aciklama": "Doğal mekânlar gerçek mekânlardır; yapay mekânlar ise araç-gereçle hazırlanır (Özön, 1985).",
+      "onemli": ["6.5"]
+    }
+  ]
+}

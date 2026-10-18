@@ -1,0 +1,330 @@
+{
+  "unite": 11,
+  "kartlar": [
+    { "on": "Cinsiyet (sex) / toplumsal cinsiyet (gender) — Ann Oakley", "arka": "Sex: biyolojik erkek-kadın ayrımı.\nGender: erkeklik ve kadınlık arasındaki toplumsal bakımdan eşitsiz bölünme." },
+    { "on": "Berktay'a göre toplumsal cinsiyet", "arka": "Toplumdan topluma ve tarihsel olarak değişen cinsiyet konumu/cins kimliği; eşitsiz güç ilişkilerini de belirtir." },
+    { "on": "Delaney'e göre ataerkillik", "arka": "Yalnızca erkeği değil, erkeği \"baba\" olarak yüceltir." },
+    { "on": "Cinsel kimlik", "arka": "Bireyin biyolojik cinsini bilmesi ve başkalarının cinsiyetini tanıma yeteneği." },
+    { "on": "Çocuk kendi cinsini kaç yaşında tanır?", "arka": "Yaklaşık iki yaşında; ama cinsiyeti giysi, rol gibi yüzeysel etmenlerle belirler." },
+    { "on": "Cinsiyetin değişmezliği bilgisi ne zaman kesinleşir?", "arka": "Beş-altı yaşında." },
+    { "on": "Önyargı", "arka": "Bir topluluğun başka bir topluluğa karşı, gerçeklikle sınanmamış, kalıplaşmış olumsuz inançları." },
+    { "on": "Önyargının kaynağı", "arka": "Öznel deneyimler, kanaatler, söylentiye dayalı haberler." },
+    { "on": "Önyargının tipik özellikleri", "arka": "Aşırı genelleştirme, peşin hüküm, bireysel farkları reddetme, klişelerle düşünme." },
+    { "on": "Önyargı ve ayrımcılık", "arka": "Önyargı biz–onlar ayrımının sonucudur ve ayrımcılığın temelidir. Ayrımcılık ötekine karşı davranıştır." },
+    { "on": "Dahrendorf'a göre cinsiyet rollerinin öğrenilmesi", "arka": "Toplumsallaşma/içselleştirme yoluyla; mekanizmalar: pekiştirme-ceza ve taklit." },
+    { "on": "Toplumsal öğrenme kuramı / bilişsel kuram", "arka": "Toplumsal öğrenme: aynı cinsten ebeveyn model alınır.\nBilişsel: belli bilişsel düzeyde sırayla öğrenilir; önyargılar da öğrenilir." },
+    { "on": "Kadın-erkek eşitsizliğinin tarihsel kökeni", "arka": "İşbölümünün başlaması; artı değerin aile mülkiyetine geçmesi." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-11-01",
+      "soru": "Kadınlık ve erkekliğin kültürel olarak inşa edildiği yaklaşımına göre toplumsal cinsiyet kalıpları bizi farklılaştırmanın yanında neyi de belirler?",
+      "secenekler": [
+        "Yalnızca giyim tarzımızı",
+        "Yalnızca biyolojik özelliklerimizi",
+        "Toplumda nerede ve nasıl duracağımızı, dolayısıyla güç ve kaynakların paylaşımını",
+        "Yalnızca meslek seçimimizi",
+        "Hiçbir şeyi"
+      ],
+      "cevap": 2,
+      "aciklama": "Toplumsal cinsiyet kalıpları güç ve kaynakların nasıl paylaşılacağını da belirler.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-11-02",
+      "soru": "\"Cinsiyet\"in (sex) biyolojik erkek-kadın ayrımını, \"toplumsal cinsiyet\"in (gender) ise erkeklik ve kadınlık arasındaki toplumsal bakımdan eşitsiz bölünmeyi anlattığını belirten isim kimdir?",
+      "secenekler": ["Ann Oakley", "Delaney", "Dahrendorf", "Berktay", "Kirman"],
+      "cevap": 0,
+      "aciklama": "Bu ayrım Ann Oakley'e aittir (Marshall, 1998).",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-11-03",
+      "soru": "Ann Oakley'e göre \"toplumsal cinsiyet\" (gender) neye gönderme yapar?",
+      "secenekler": [
+        "Biyolojik erkek-kadın ayrımına",
+        "Yaş gruplarına",
+        "Etnik kökene",
+        "Erkeklik ve kadınlık arasındaki toplumsal bakımdan eşitsiz bölünmeye",
+        "Meslek gruplarına"
+      ],
+      "cevap": 3,
+      "aciklama": "Biyolojik ayrım \"cinsiyet\"tir (sex); toplumsal cinsiyet erkeklik ve kadınlık arasındaki eşitsiz toplumsal bölünmeyi anlatır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-11-04",
+      "soru": "Berktay'a göre toplumsal cinsiyet için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Biyolojik olarak belirlenir ve hiç değişmez.",
+        "Her toplumda aynı içeriğe sahiptir.",
+        "Yalnızca cinsiyet farklarını belirler, güç ilişkileriyle ilgisi yoktur.",
+        "Yalnızca erkekleri ilgilendirir.",
+        "Toplumdan topluma ve tarihsel olarak değişebilen bir cinsiyet konumudur ve cinsler arasındaki eşitsiz güç ilişkilerini de belirtir."
+      ],
+      "cevap": 4,
+      "aciklama": "Berktay'a göre toplumsal cinsiyet toplumsal ve kültürel olarak belirlenen bir cinsiyet konumu ya da cins kimliğidir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-11-05",
+      "soru": "Cinsiyet rolleri, kadınlar ile erkekler arasındaki fark ve ilişkileri neyin ürünü olarak gören bir bakışla kavramlaştırılmıştır?",
+      "secenekler": ["Biyolojinin", "Toplumsallaşmanın", "Genetiğin", "İklimin", "Rastlantının"],
+      "cevap": 1,
+      "aciklama": "Cinsiyet rolleri farkları biyolojinin değil toplumsallaşmanın ürünü olarak görür; bu yüzden zamana ve mekâna göre değişir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-11-06",
+      "soru": "Delaney'e göre ataerkillik nedir?",
+      "secenekler": [
+        "Kadınların toplumsal iktidarı",
+        "Yalnızca fizyolojik üremeyle ilgili bir durum",
+        "Yalnızca erkeği değil, erkeği \"baba\" olarak yücelten sistem",
+        "Çocukların aile içindeki egemenliği",
+        "Eşitlikçi bir aile modeli"
+      ],
+      "cevap": 2,
+      "aciklama": "Delaney'e göre erkeğin belirleyici konumu ataerkil gücün parçasıdır; sistem erkeği \"baba\" olarak yüceltir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-11-07",
+      "soru": "Berktay'a göre ataerkillik için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Her toplumda tamamen aynı biçimde örgütlenir.",
+        "Yalnızca modern toplumlarda görülür.",
+        "Kadın iktidarı anlamına gelir.",
+        "Genelde erkek iktidarı anlamına gelse de örgütlenmesi ve uygulaması tarihsel ve kültürel olarak farklılık gösterir.",
+        "Biyolojik bir zorunluluktur."
+      ],
+      "cevap": 3,
+      "aciklama": "Ataerkillik genelde erkek iktidarıdır; ama örgütlenmesi tarihsel ve kültürel olarak farklıdır.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-11-08",
+      "soru": "Ünitede toplumsal cinsiyetin inşa sürecinin ilk adımı olarak hangi örnek verilir?",
+      "secenekler": [
+        "Anne-babanın doğacak çocuk için hazırladığı eşyanın renk ve biçimini seçmesi",
+        "Çocuğun okula başlaması",
+        "Çocuğun meslek seçmesi",
+        "Çocuğun evlenmesi",
+        "Çocuğun televizyon izlemeye başlaması"
+      ],
+      "cevap": 0,
+      "aciklama": "Daha doğmadan yapılan renk ve biçim tercihleri inşanın ilk adımıdır; giysi, saç, hitap, oyuncak ve meslek beklentileri sonraki aşamalardır.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "tv-11-09",
+      "soru": "Bireyin biyolojik açıdan belli bir cinsten olduğuna ilişkin bilgisine ve diğer insanların cinsiyetlerini tanıma yeteneğine ne ad verilir?",
+      "secenekler": ["Toplumsal cinsiyet", "Cinsiyet rolü", "Önyargı", "Ataerkillik", "Cinsel kimlik"],
+      "cevap": 4,
+      "aciklama": "Bu tanım cinsel kimliğe aittir; oluşumu yaşamın çok erken döneminde başlar.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-11-10",
+      "soru": "İki yaş civarındaki çocukların cinsel kimlik anlayışı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Cinsiyetin değişmez olduğunu kesin olarak bilirler.",
+        "Kendi cinslerini tanırlar; ama cinsiyeti biyolojik özelliklerden çok giysi, rol gibi yüzeysel etmenlerle belirlerler.",
+        "Hiçbir cinsiyet ayrımının farkında değildirler.",
+        "Cinsiyet rolü önyargılarını tamamen öğrenmişlerdir.",
+        "Yalnızca annelerinin cinsiyetini bilirler."
+      ],
+      "cevap": 1,
+      "aciklama": "İki yaşındaki çocukların çoğu kendi cinsini tanır; ama anlayışları tam değildir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-11-11",
+      "soru": "Çocukların, cinsiyetin değişmez olduğunu (kız ya da erkek doğanın ömür boyu öyle kaldığını) kavrayışı kaç yaşında kesin bir bilgiye dönüşür?",
+      "secenekler": ["1–2", "2–3", "3–4", "5–6", "9–10"],
+      "cevap": 3,
+      "aciklama": "Bu kavrayış yavaş yavaş gelişir ve ancak beş-altı yaşında kesinleşir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-11-12",
+      "soru": "Cinsel kimlik belirlendikten sonra gelişen iki cinse ilişkin inançlar hangi iki boyutta şekillenir?",
+      "secenekler": [
+        "Biyolojik ve genetik",
+        "Hukuki ve ekonomik",
+        "Cinsel önyargılar ve ideal kadın ile erkek arasında olması gerektiğine inanılan farklılıklar",
+        "Dini ve ahlaki",
+        "Eğitsel ve meslekî"
+      ],
+      "cevap": 2,
+      "aciklama": "İlk boyut cinsel önyargılar, ikinci boyut ideal kadın ile erkek arasında bulunması gerektiğine inanılan farklardır; bu ikincisi bireyin görmek istediklerini temsil eder.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-11-13",
+      "soru": "Bir topluluğun üyelerinin başka bir topluluğun üyelerine karşı sahip olduğu, gerçeklik karşısında sınanmamış, stereotipleşmiş olumsuz inanç ve düşüncelere ne ad verilir?",
+      "secenekler": ["Önyargı", "Rol", "Cinsel kimlik", "Kod", "Yananlam"],
+      "cevap": 0,
+      "aciklama": "Bu tanım önyargıya aittir (Marshall, 1999).",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-11-14",
+      "soru": "Ünitede önyargının kaynağı olarak hangileri gösterilir?",
+      "secenekler": [
+        "Bilimsel araştırmalar ve istatistikler",
+        "Resmî belgeler",
+        "Yasalar ve yönetmelikler",
+        "Ders kitapları",
+        "Öznel deneyimler, kanaatler ve söylentiye dayalı haberler"
+      ],
+      "cevap": 4,
+      "aciklama": "Önyargının kaynağı öznel deneyimler, kanaatler ve söylentiye dayalı haberlerdir; zamanla aktarıla aktarıla toplumsal boyut kazanabilir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-11-15",
+      "soru": "Aşağıdakilerden hangisi önyargının tipik özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Aşırı genelleştirme",
+        "Nesnel kanıtlara dayanma",
+        "Peşin hüküm",
+        "Bireysel farklılıkları dikkate almayı reddetme",
+        "Klişelerle düşünme"
+      ],
+      "cevap": 1,
+      "aciklama": "Önyargı gerçeklikle sınanmamıştır; nesnel kanıtlara dayanmaz.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-11-16",
+      "soru": "Ünitede önyargı neyin sonucu olarak gösterilir?",
+      "secenekler": ["Eğitimin", "Bilimsel düşüncenin", "Hoşgörünün", "Biz–onlar ayrımının", "Adalet duygusunun"],
+      "cevap": 3,
+      "aciklama": "Önyargı biz–onlar ayrımının sonucudur; akıllılık, adalet ve hoşgörü gibi normları ihlal etme eğilimindedir.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-11-17",
+      "soru": "Önyargı ile ayrımcılık arasındaki ilişki nasıl açıklanır?",
+      "secenekler": [
+        "Ayrımcılık önyargının temelidir.",
+        "İkisi arasında hiçbir ilişki yoktur.",
+        "Önyargı ayrımcılığın temelini oluşturur; ayrımcılık ötekine karşı oluşan davranıştır.",
+        "Önyargı bir davranış, ayrımcılık bir inançtır.",
+        "Ayrımcılık yalnızca bireyler arasında olur."
+      ],
+      "cevap": 2,
+      "aciklama": "Önyargı bir inançtır ve ayrımcılığın temelidir; ayrımcılık ise ötekine yönelik davranıştır.",
+      "onemli": ["3.4", "3.5"]
+    },
+    {
+      "id": "tv-11-18",
+      "soru": "Ayrımcılık kavramı sosyolojide daha çok hangi bağlamda kullanılır?",
+      "secenekler": ["Etnik ve ırk ilişkileri", "Ekonomik büyüme", "Kentleşme", "Teknoloji", "Eğitim politikası"],
+      "cevap": 0,
+      "aciklama": "Ayrımcılık sosyolojide daha çok etnik ve ırk ilişkileri bağlamında kullanılır; öteki herhangi bir birey ya da topluluk olabilir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-11-19",
+      "soru": "Ünitede rolün tanımları için ortak nokta ve rolün niteliği nasıl açıklanır?",
+      "secenekler": [
+        "Rol yalnızca bireysel bir tercihtir.",
+        "Tanımlar toplumun bireyden istediği davranışı vurgular; rol toplumsallığın bireyde davranışa dönüşmesidir.",
+        "Rol yalnızca biyolojik bir özelliktir.",
+        "Rol yalnızca tiyatroda geçerlidir.",
+        "Rolün toplumsal bir boyutu yoktur."
+      ],
+      "cevap": 1,
+      "aciklama": "Rolün bir boyutu toplumsal, bir boyutu bireyseldir (Tan, 1979).",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-11-20",
+      "soru": "Sosyolog ve sosyal psikologların çoğuna göre toplumların yaptığı en eski ayrım hangi özelliklere dayanır?",
+      "secenekler": ["Gelir ve meslek", "Din ve dil", "Eğitim ve kültür", "Kent ve köy", "Yaş ve cinsiyet"],
+      "cevap": 4,
+      "aciklama": "Yaş ve cinsiyete dayalı sınıflama toplumların en eski ayrımıdır; topluma katılımı, işbölümünü ve sorumlulukları belirler (Evrim, 1972).",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-11-21",
+      "soru": "Dahrendorf'a göre cinsiyet rollerinin öğrenilmesi hangi yolla gerçekleşir?",
+      "secenekler": ["Kalıtım", "Rastlantı", "Yalnızca okul eğitimi", "Toplumsallaşma veya içselleştirme", "Yalnızca medya"],
+      "cevap": 3,
+      "aciklama": "Dahrendorf'a göre cinsiyet rolleri, başka her şey nasıl öğreniliyorsa öyle, toplumsallaşma ya da içselleştirme yoluyla öğrenilir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-11-22",
+      "soru": "Dahrendorf'un öğrenmeyi temel alan yaklaşımında cinsiyet rollerinin öğrenilmesindeki iki temel mekanizma hangileridir?",
+      "secenekler": [
+        "Pekiştirme-ceza ve taklit",
+        "Kalıtım ve içgüdü",
+        "Okuma ve yazma",
+        "Unutma ve hatırlama",
+        "Yasa ve gelenek"
+      ],
+      "cevap": 0,
+      "aciklama": "Çocuklar cinslerine uygun davranışlar için pekiştirilir, uymayanlar için cezalandırılır; ayrıca başkalarını taklit eder.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-11-23",
+      "soru": "Toplumsal öğrenme kuramına göre çocuklar cinsiyet rollerini öğrenirken kimi daha uygun model olarak görür?",
+      "secenekler": [
+        "Karşı cinsten ebeveyni",
+        "Yalnızca öğretmenlerini",
+        "Kendileriyle aynı cinsten ebeveyni",
+        "Yalnızca televizyon karakterlerini",
+        "Kardeşlerini"
+      ],
+      "cevap": 2,
+      "aciklama": "Toplumsal öğrenme kuramına göre çocuklar aynı cinsten ebeveyni daha uygun model olarak görür; ama başka modeller de vardır.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-11-24",
+      "soru": "Bilişsel kurama göre cinsiyet rollerinin gelişimi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Doğuştan tamamen hazırdır.",
+        "Yalnızca ceza yoluyla öğrenilir.",
+        "Önce kalıplaşmış tutumlar, sonra cinsel kimlik öğrenilir.",
+        "Çocuk hiçbir zaman önyargı öğrenmez.",
+        "Çocuk belli bir bilişsel düzeye ulaşınca önce kendi, sonra başkalarının cinsel kimliğini, ardından kalıplaşmış tutumları öğrenir; cinsiyet rolü önyargılarını da öğrenir."
+      ],
+      "cevap": 4,
+      "aciklama": "Bilişsel kurama göre doğru rolü benimseyen çocuğun ayrıca pekiştirmeye ihtiyacı kalmaz.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "tv-11-25",
+      "soru": "Pek çok sosyal bilimciye göre kadın-erkek ayrımcılığının tarihsel temeli nedir?",
+      "secenekler": [
+        "Yazının bulunması",
+        "İşbölümünün başlaması ve artı değerin aile mülkiyetine geçmesi",
+        "Sanayi devrimi",
+        "Televizyonun icadı",
+        "Kentlerin kurulması"
+      ],
+      "cevap": 1,
+      "aciklama": "Metallerin bulunması, hayvancılık, dokumacılık ve tarla kültürüyle ortaya çıkan artı değer aile mülkiyetine geçince eşitlik bozulmuş, kadınlar ev içine kapanmıştır.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "tv-11-26",
+      "soru": "Rol–toplumsal cinsiyet uyarlamalarında ana fikir nedir ve bu yüzden kaç cinsiyet rolü olmuştur?",
+      "secenekler": [
+        "Bireyin yaşı; üç rol",
+        "Bireyin mesleği; çok sayıda rol",
+        "Bireyin eğitimi; tek rol",
+        "Bireyin erkek ya da kadın oluşu; eril ve dişil olmak üzere iki rol",
+        "Bireyin geliri; dört rol"
+      ],
+      "cevap": 3,
+      "aciklama": "Ana fikir bireyin erkek ya da kadın oluşudur; bu yüzden her zaman iki cinsiyet rolü olmuştur: eril rol ve dişil rol.",
+      "onemli": ["4.2"]
+    }
+  ]
+}

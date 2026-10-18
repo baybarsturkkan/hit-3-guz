@@ -1,0 +1,457 @@
+{
+  "unite": 7,
+  "kartlar": [
+    { "on": "Alımlama nedir?", "arka": "Mesajın edilgen tüketildiği an değil, etkin olarak yeniden üretildiği an." },
+    { "on": "Radway'e göre metnin anlamını oluşturan en özsel nitelik", "arka": "İzleyicinin toplumsal dünyadaki verili özne konumu." },
+    { "on": "Evans'ın iki vurgusu", "arka": "İzleyici daima aktiftir; medya içeriği çokanlamlıdır." },
+    { "on": "Hall (2001): \"sınırlı anlamlar\" yerine…", "arka": "Çokanlamlılık. Mesajlar direnişçi biçimde okunabilir." },
+    { "on": "Katz (1959) ne önerdi?", "arka": "Araçların halka ne yaptığından çok, izleyicinin araçlarla ne yaptığına bakılmalı." },
+    { "on": "McQuail, Blumler, Brown'un 4 doyumu", "arka": "Vakit geçirme, kişisel ilişki, kişisel özdeşlik (kimlik), gözetme." },
+    { "on": "Gözetme doyumu", "arka": "Çevreyi bilip tanıma; olaylar ve tüketim ürünleri hakkında bilgi edinme." },
+    { "on": "James Halloran'ın tanımı", "arka": "Kullanımlar ve doyumlar, televizyonun insanlara ne yaptığına değil, insanların televizyonla ne yaptığına bakar." },
+    { "on": "Aktif izleyici savının iki sonucu", "arka": "1) İzleyici seçiminin sonuçlarından sorumludur.\n2) Doyum alamazsa talepte bulunur." },
+    { "on": "Kullanımlar ve doyumların dayandığı denge kuramları", "arka": "Heider'in denge, Newcomb'un ABX, Osgood-Tannenbaum'un uyum, Festinger'in bilişsel uyumsuzluk kuramları." },
+    { "on": "Katz ve Liebes'in Dallas bulgusu", "arka": "Milliyet, etnik köken, sınıf ve cinsiyet alımlamayı etkiler; dizi ile izleyici arasında aktif müzakere vardır." },
+    { "on": "Stuart Hall", "arka": "Birmingham Kültür Çalışmaları Merkezi'nin eski başkanı; \"Kodlama ve Kodaçımlama\" yeni izleyici araştırmalarının temeli." },
+    { "on": "Kodlama / kodaçımlama", "arka": "Kodlama verilecek anlamı, kodaçımlama alınacak anlamı taşır." },
+    { "on": "Hall'un üç okuma biçimi", "arka": "Hakim (hegemonik): tam denklik.\nPazarlıklı: kısmi uzlaşma.\nMuhalif: tümden ret." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-07-01",
+      "soru": "Medya içeriğinin ve etkisinin, medya iletilerinin üretildikleri ve alımlandıkları toplumsal çevre tarafından biçimlendirildiğini varsayan isim aşağıdakilerden hangisidir (1980)?",
+      "secenekler": ["Radway", "Storey", "Hall", "Höijer", "Katz"],
+      "cevap": 2,
+      "aciklama": "Bu varsayım Hall'a (1980) aittir. Farklı kültürel ve sosyal yapılardan gelen izleyiciler aynı programı farklı yorumlar.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-07-02",
+      "soru": "İzleyicinin toplumsal dünya içindeki verili özne konumunun, metnin anlamını oluşturan en özsel nitelik olduğunu belirten isim kimdir?",
+      "secenekler": ["Radway", "Ang", "Morley", "Halloran", "Abercrombie"],
+      "cevap": 0,
+      "aciklama": "Bu görüş Radway'e (1984) aittir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-07-03",
+      "soru": "\"Bir metin, okuyucusunun deneyim ve yaşam koşulları içinde anlam kazanır; farklı insanlar için farklı koşullarda farklı anlamlara sahip olabilir.\" Bu görüş kime aittir?",
+      "secenekler": ["McGuire", "Katz", "Hall", "Radway", "Storey"],
+      "cevap": 4,
+      "aciklama": "Bu görüş Storey'e (2000) aittir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-07-04",
+      "soru": "Morley'in aktardığına göre Evans izleyici hakkında hangi iki noktayı vurgular?",
+      "secenekler": [
+        "İzleyici edilgendir; medya içeriği tek anlamlıdır.",
+        "İzleyici daima aktiftir; medya içeriği çokanlamlıdır.",
+        "İzleyici yalnızca haber izler; içerik ideolojiktir.",
+        "İzleyici reklamlardan etkilenmez; içerik nesneldir.",
+        "İzleyici kodaçımlamanın bilincindedir; içerik sınırlıdır."
+      ],
+      "cevap": 1,
+      "aciklama": "Evans'a göre izleyici daima aktiftir ve medya içeriği çokanlamlıdır, yani yoruma açıktır.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-07-05",
+      "soru": "Hall (2001), medya mesajlarının izleyici tarafından direnişçi biçimde okunabileceğini belirterek medya metinlerinin \"sınırlı anlamları\" yerine hangi kavramı ortaya atar?",
+      "secenekler": ["Tek anlamlılık", "Hegemonya", "Simülasyon", "Çokanlamlılık", "Dizisellik"],
+      "cevap": 3,
+      "aciklama": "Hall, \"sınırlı anlamlar\" yerine \"çokanlamlılık\" kavramını önerir. Çokanlamlılık, alımlamayı etkileyen pek çok faktörden doğan farklı okumalardır.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-07-06",
+      "soru": "Ünitede \"alımlama\" nasıl tanımlanmaktadır?",
+      "secenekler": [
+        "Mesajın edilgen biçimde tüketildiği an değil, etkin olarak yeniden üretildiği an",
+        "Mesajın yalnızca teknik olarak iletilmesi",
+        "Programın reyting ölçümü",
+        "Yayıncının mesajı kodlaması",
+        "İzleyicinin televizyonu kapatması"
+      ],
+      "cevap": 0,
+      "aciklama": "Alımlama, iletişim mesajının edilgen tüketildiği an değil, o mesajın etkin olarak yeniden üretildiği andır.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-07-07",
+      "soru": "Alımlamayı, izleyicilerin metinleri yorumlamalarını, deşifre etmelerini, okumalarını, anlam üretmelerini, algılamalarını ve kavramalarını dile getiren bir terim olarak tanımlayan isim kimdir?",
+      "secenekler": ["Stuart Hall", "James Halloran", "Brigitte Höijer", "Ien Ang", "Elihu Katz"],
+      "cevap": 2,
+      "aciklama": "Bu tanım Brigitte Höijer'e aittir.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "tv-07-08",
+      "soru": "1960'larda iletişim çalışmalarında yeni yollar arayarak çözümü izleyiciyi ön plana almakta bulan araştırmacılar hangi seçenekte verilmiştir?",
+      "secenekler": [
+        "Hall, Morley ve Ang",
+        "Radway, Storey ve Höijer",
+        "Heider, Newcomb ve Festinger",
+        "McQuail, Blumler ve Brown",
+        "Lazarsfeld, Katz ve Klapper"
+      ],
+      "cevap": 4,
+      "aciklama": "1960'larda Lazarsfeld, Katz ve Klapper çözümü izleyiciyi ön plana almakta buldu (Erdoğan ve Alemdar, 1990).",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-07-09",
+      "soru": "Katz'ın 1959'da yaptığı öneri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Medyanın yalnızca etkileri incelenmelidir.",
+        "İletişim araçlarının halka ne yaptığından çok, izleyicinin bu araçlarla ne yaptığına bakılmalıdır.",
+        "İzleyici araştırmaları tamamen bırakılmalıdır.",
+        "Yalnızca haber programları incelenmelidir.",
+        "Medya içeriği devlet tarafından denetlenmelidir."
+      ],
+      "cevap": 1,
+      "aciklama": "Katz (1959), odağın medyanın halka ne yaptığından izleyicinin medyayla ne yaptığına kaydırılmasını önerdi.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-07-10",
+      "soru": "Kullanımlar ve doyumlar yaklaşımına göre insanlar gereksinimlerini ne zaman kitle iletişim araçlarıyla karşılar?",
+      "secenekler": [
+        "Her zaman, başka seçenekleri olsa bile",
+        "Yalnızca reklam izlediklerinde",
+        "Yalnızca toplu hâldeyken",
+        "Kişisel ve çevresel olanaklar olmadığında ya da yetersiz kaldığında",
+        "Devlet bunu zorunlu tuttuğunda"
+      ],
+      "cevap": 3,
+      "aciklama": "Gereksinimleri karşılamaya kişisel ve çevresel olanaklar yetmeyince kişiler kitle iletişim araçlarına başvurur; böylece gerginlikler azalır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-07-11",
+      "soru": "McGuire'a (1974) göre iletişim araçları yalnız olan kişiler için nasıl bir işlev görür?",
+      "secenekler": [
+        "Gerçek insan ilişkisinin yerini alarak hizmet eder.",
+        "Onları tamamen yalnızlaştırır.",
+        "Yalnızca haber kaynağıdır.",
+        "Hiçbir işlev görmez.",
+        "Onları kamusal alana çeker."
+      ],
+      "cevap": 0,
+      "aciklama": "McGuire'a göre iletişim araçları yalnız kişilerde bir bakıma gerçek insan ilişkisinin yerini alır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-07-12",
+      "soru": "Rosengren (1973) ve Windahl'ın bulgusu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Eğitimli kişiler televizyonu hiç izlemez.",
+        "Kadınlar erkeklerden daha az televizyon izler.",
+        "İnsanlarla ilişkisi az olanlar iletişim araçlarıyla daha fazla ilişkiye girer.",
+        "Çocuklar yalnızca çizgi film izler.",
+        "Yaşlılar haber programlarından uzak durur."
+      ],
+      "cevap": 2,
+      "aciklama": "Rosengren ve Windahl, insanlarla ilişkisi az olanların iletişim araçlarıyla daha çok ilişki kurduğunu bulmuştur.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-07-13",
+      "soru": "Kullanımlar ve doyumlar yaklaşımında \"doyumlar\" için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Araç kullanıldıktan sonra rastlantısal olarak ortaya çıkar.",
+        "Yalnızca ekonomik nedenlere dayanır.",
+        "Medya kuruluşları tarafından belirlenir.",
+        "İzleyicinin gereksinimiyle ilgisi yoktur.",
+        "Gereksinim ya da güdüden çıkar ve araç kullanma davranışından önce gelir."
+      ],
+      "cevap": 4,
+      "aciklama": "Aranan doyumlar gereksinim ya da güdüden doğar ve araç kullanma davranışından önce gelir. Kullanışlar ise toplumsal ve psikolojik sorunları gidermeye yöneliktir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-07-14",
+      "soru": "Aşağıdakilerden hangisi McQuail, Blumler ve Brown'ın (1972) sınıflandırdığı dört doyum türünden biri **değildir**?",
+      "secenekler": ["Vakit geçirme", "Kişisel ilişki", "Statü kazanma", "Kişisel özdeşlik (kimlik)", "Gözetme"],
+      "cevap": 2,
+      "aciklama": "Dört doyum vakit geçirme, kişisel ilişki, kişisel özdeşlik (kimlik) ve gözetmedir.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-07-15",
+      "soru": "McQuail, Blumler ve Brown'ın sınıflandırmasında \"çevreyi bilip tanıma, olaylar ve tüketim ürünleri hakkında bilgi edinme\" hangi doyum türüdür?",
+      "secenekler": ["Vakit geçirme", "Gözetme", "Kişisel ilişki", "Kişisel özdeşlik", "Kaçış"],
+      "cevap": 1,
+      "aciklama": "Bu doyum gözetmedir. Vakit geçirme günlük sorunlardan kaçmayı, kişisel ilişki arkadaşlığı, kişisel özdeşlik değerleri desteklemeyi ve bilgi almayı kapsar.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-07-16",
+      "soru": "Kullanımlar ve doyumlar yaklaşımı, izleyicilerin televizyon izleme etkinliğini hangi perspektiften geliştirilmiş bir tipolojiyle tanımlar?",
+      "secenekler": ["Marksist", "Yapısalcı", "Psikanalitik", "Feminist", "İşlevselci (fonksiyonalist)"],
+      "cevap": 4,
+      "aciklama": "Yaklaşım işlevselci perspektiften geliştirilmiş bir tipolojiyle izlemeyi edilgen değil, etkin olarak katılınan bir süreç olarak tanımlar.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "tv-07-17",
+      "soru": "Kullanımlar ve doyumlar yaklaşımını \"televizyonun insanlara ne yaptığına değil, insanların televizyonla ne yaptığına bakar\" diye tanımlayan isim kimdir?",
+      "secenekler": ["Stuart Hall", "James Halloran", "Janice Radway", "Ien Ang", "David Morley"],
+      "cevap": 1,
+      "aciklama": "Bu tanım James Halloran'a aittir. Aynı odak değişimini Katz 1959'da önermiştir.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "tv-07-18",
+      "soru": "\"Aktif izleyici\" savına göre kitle iletişim araçlarını içerikleri ve etkileri nedeniyle eleştirmek neden haksızlıktır?",
+      "secenekler": [
+        "Çünkü medya devlet denetimindedir.",
+        "Çünkü içerikler her zaman nesneldir.",
+        "Çünkü izleyici edilgendir.",
+        "Çünkü izleyici bu içeriği seçip seçmemekte özgürdür.",
+        "Çünkü medya kâr amacı gütmez."
+      ],
+      "cevap": 3,
+      "aciklama": "Aktif izleyici savına göre izleyici içeriği seçmekte özgür olduğundan, medyayı içerik ve etkisi nedeniyle eleştirmek haksızdır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-07-19",
+      "soru": "Aşağıdakilerden hangileri \"aktif izleyici\" savının ortaya koyduğu sonuçlar arasındadır?\nI. İzleyici seçiminin sonuçlarından kendisi sorumludur.\nII. Kitle iletişim örgütleri \"etki–neden\" konusunda sorumlu tutulamaz.\nIII. İzleyici doyuma ulaşamazsa gereksinimleri için talepte bulunur.",
+      "secenekler": ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Üçü de aktif izleyici savının sonuçlarıdır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-07-20",
+      "soru": "Ünitede aktarıldığına göre kapitalist toplumlarda özgürlük ne demektir?",
+      "secenekler": [
+        "Mülkiyet artı para",
+        "Eğitim artı kültür",
+        "Oy hakkı artı ifade hakkı",
+        "Emek artı dayanışma",
+        "Bilgi artı teknoloji"
+      ],
+      "cevap": 0,
+      "aciklama": "Kapitalist toplumlarda özgürlük mülkiyet artı para demektir; mülkü ve parası olmayan halk medyayı kullanamaz. Bu yüzden aktif kişiler ve üniversite hocaları yanıt hakkı arayan halk çıkar grupları kurmuştur.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-07-21",
+      "soru": "\"Kullanışlar ve doyumlar\"ın tek bir kurama bağlanmadığını söyleyen araştırmacılar hangi seçenekte verilmiştir?",
+      "secenekler": [
+        "Lazarsfeld, Katz ve Klapper",
+        "McQuail, Blumler ve Brown",
+        "Katz, Blumler ve Gurevitch",
+        "Osgood ve Tannenbaum",
+        "Newcomb ve Hirsch"
+      ],
+      "cevap": 2,
+      "aciklama": "Katz, Blumler ve Gurevitch (1974), yaklaşımın tek bir kurama bağlı olmadığını ama fonksiyonalist yaklaşımın yansımalarını taşıdığını söyler.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-07-22",
+      "soru": "Aşağıdakilerden hangisi kullanımlar ve doyumlar kuramının dayandığı kuramlar arasında **sayılmaz**?",
+      "secenekler": [
+        "Heider'in denge kuramı",
+        "Newcomb'un ABX kuramı",
+        "Osgood ve Tannenbaum'un uyum kuramı",
+        "Ekme (kültürleme) kuramı",
+        "Festinger'in bilişsel uyumsuzluk kuramı"
+      ],
+      "cevap": 3,
+      "aciklama": "Yaklaşım Heider'in denge, Newcomb'un ABX, Osgood-Tannenbaum'un uyum ve Festinger'in bilişsel uyumsuzluk kuramlarına dayanır. Ekme kuramı bu listede yoktur.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-07-23",
+      "soru": "Kullanımlar ve doyumların dayandığı denge ve uyum kuramlarının hepsi fonksiyonalizmin hangi görüşüne dayanır?",
+      "secenekler": ["Çatışma", "Denge", "Sınıf mücadelesi", "Hegemonya", "Yapısöküm"],
+      "cevap": 1,
+      "aciklama": "Bu kuramların hepsi fonksiyonalizmin \"denge\" görüşüne dayanır: Kişiler, gruplar ve ilişkiler dengeyi arayan ve sağlayan sistemler oluşturur.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-07-24",
+      "soru": "Mutlu'ya (2005) göre izleyicilerin metnin mesajını alımlamaları neye dayanır?",
+      "secenekler": [
+        "Yalnızca yaşlarına",
+        "Yalnızca programın türüne",
+        "Yayın saatine",
+        "Sunucunun ses tonuna",
+        "Kültürel ve siyasi eğilimlerine, iktidar bağlamlarına ve teknolojiye erişebilmelerine"
+      ],
+      "cevap": 4,
+      "aciklama": "Mutlu'ya göre alımlama, izleyicinin kültürel ve siyasi eğilimlerine, genel iktidar bağlamlarına ve kitlesel üretilen teknolojiye erişimine dayanır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-07-25",
+      "soru": "Morley'e (1980) göre anlam üretim sürecinde izleyicinin hangi özelliği önemlidir?",
+      "secenekler": [
+        "Kültür birikimi ve toplumsal tarihi",
+        "Televizyon cihazının markası",
+        "Yalnızca gelir düzeyi",
+        "Yalnızca boş zamanı",
+        "Kanal tercihi"
+      ],
+      "cevap": 0,
+      "aciklama": "Morley, anlam üretiminde izleyicinin kültür birikiminin ve toplumsal tarihinin önemini vurgular.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-07-26",
+      "soru": "Katz ve Liebes'in Dallas dizisi üzerine farklı ülkelerden izleyicilerle yaptığı çalışmaya göre alımlamada etkili olan faktörler hangileridir?",
+      "secenekler": [
+        "Yayın saati ve reklam süresi",
+        "Ekran boyutu ve görüntü kalitesi",
+        "Milliyet, etnik köken, sınıf ve cinsiyet",
+        "Yalnızca yaş",
+        "Yalnızca eğitim düzeyi"
+      ],
+      "cevap": 2,
+      "aciklama": "Katz ve Liebes, milliyet, etnik köken, sınıf ve cinsiyetin alımlamayı etkilediğini ve dizi ile izleyici arasında aktif bir müzakere olduğunu gösterdi.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-07-27",
+      "soru": "Ang'ın (1996) Dallas üzerine yaptığı araştırmada ortaya çıkan bulgu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İzleyiciler diziyi hiç anlamamıştır.",
+        "İzleyiciler Amerikan kültürünü olduğu gibi benimsemiştir.",
+        "Dizi yalnızca Amerika'da izlenmiştir.",
+        "İzleyiciler ithal kültürel içeriği olduğu gibi almaz, kendi yaşamlarıyla ilişkilendirerek anlam kurar.",
+        "İzleyiciler diziyi yalnızca reklamlar için izlemiştir."
+      ],
+      "cevap": 3,
+      "aciklama": "Ang'a göre izleyiciler başka bir kültürden gelen içeriği kendi yaşamlarıyla ilişkilendirerek anlamlandırır.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-07-28",
+      "soru": "İzleyicilerin televizyonu kendi deneyimleriyle bağlantılandırarak yorumladığını saptayan isim kimdir (1996)?",
+      "secenekler": ["Lazarsfeld", "Abercrombie", "Saussure", "Klapper", "Festinger"],
+      "cevap": 1,
+      "aciklama": "Bu saptama Abercrombie'ye (1996) aittir.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "tv-07-29",
+      "soru": "Aşağıdakilerden hangisi ünitede izleyicinin alımlamasını etkileyen faktörler arasında **sayılmaz**?",
+      "secenekler": [
+        "Toplumsal faktörler",
+        "Demografik faktörler",
+        "Psikolojik faktörler",
+        "Kültürel ve siyasi eğilimler",
+        "Kanal logosunun rengi"
+      ],
+      "cevap": 4,
+      "aciklama": "Toplumsal, demografik ve psikolojik faktörler ile kültürel-siyasi eğilimler alımlamayı etkiler. Logonun rengi böyle bir faktör değildir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-07-30",
+      "soru": "Kullanımlar ve doyumlar yaklaşımına göre televizyon programları ve izleyiciler nasıl tanımlanır?",
+      "secenekler": [
+        "Programlar izleyicinin beğenisine sunulan birer \"mal\", izleyiciler ise etkin \"tüketiciler\"dir.",
+        "Programlar ideolojik silah, izleyiciler edilgen kurbanlardır.",
+        "Programlar sanat eseri, izleyiciler eleştirmendir.",
+        "Programlar kamu hizmeti, izleyiciler vatandaştır.",
+        "Programlar eğitim aracı, izleyiciler öğrencidir."
+      ],
+      "cevap": 0,
+      "aciklama": "Bu yaklaşımda belirleyici öge izleyicidir: Programlar birer mal, izleyiciler ise liberal ekonominin tanımladığı bilinçli ve akılcı etkin tüketicilerdir. Televizyonu tahakküm aracı, izleyiciyi edilgen gören eleştirel bakıştır.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "tv-07-31",
+      "soru": "Yeni izleyici araştırmalarının temelini oluşturan \"Kodlama ve Kodaçımlama\" çalışmasının sahibi Stuart Hall, hangi kurumun başkanlığını yapmıştır?",
+      "secenekler": [
+        "Frankfurt Toplumsal Araştırmalar Enstitüsü",
+        "Columbia Üniversitesi Uygulamalı Sosyal Araştırmalar Bürosu",
+        "BBC Yayın Kurulu",
+        "Birmingham Kültür Çalışmaları Merkezi",
+        "Dünya Belgesel Birliği"
+      ],
+      "cevap": 3,
+      "aciklama": "Stuart Hall, Birmingham Kültür Çalışmaları Merkezi'nin başkanlığını yapmıştır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-07-32",
+      "soru": "Stuart Hall'un başlangıçtaki yaklaşımı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kullanımlar ve doyumlar yaklaşımını savunuyordu.",
+        "Her metnin sonsuz sayıda okuması olduğunu düşünüyordu.",
+        "Saussure'ün etkisiyle yapısalcıydı ve her metnin sınırlı sayıda okuması olduğunu savunuyordu.",
+        "Psikanalitik bir yaklaşımı benimsiyordu.",
+        "İzleyici araştırmalarını gereksiz buluyordu."
+      ],
+      "cevap": 2,
+      "aciklama": "Hall başlangıçta Saussure etkisiyle yapısalcıydı; ideolojik anlamın metnin sınırlı sayıda okumasına dayandığını savunuyordu. Kodlama ve Kodaçımlama'da bu tutumdan vazgeçti.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-07-33",
+      "soru": "Hall'un modelinde kodlama ve kodaçımlama için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İkisi de izleyicinin işidir.",
+        "Kodlama verilecek anlamı, kodaçımlama alınacak anlamı taşır.",
+        "Kodlama alınacak, kodaçımlama verilecek anlamı taşır.",
+        "İkisi her zaman aynı anlamı taşır.",
+        "Kodaçımlama yalnızca teknik bir işlemdir."
+      ],
+      "cevap": 1,
+      "aciklama": "Kodlama verilecek, kodaçımlama alınacak anlamı taşır. Amaç, verilen ile alınan anlamın örtüşüp örtüşmediğini çözümlemektir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "tv-07-34",
+      "soru": "Hall'un modeliyle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Bir metnin kodlanması profesyonel normlara, kurumsal ilişkilere ve teknik donanıma bağlıdır.\nII. Kodlama ve kodaçımlama taraflarındaki evreler simetriktir.\nIII. Simgesel olarak kodlanan mesaj, izleyicinin okuma stratejilerine açık hâle gelir.",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "I ve III", "I, II ve III"],
+      "cevap": 3,
+      "aciklama": "I ve III doğrudur. II yanlıştır: Evreler aynı terimlerle anlatılsa da simetrik değildir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "tv-07-35",
+      "soru": "Hall'a göre metnin, mesajın önerdiği anlamla yorumlandığı ve kodlama ile kodaçımlama arasında tam bir denklik bulunan okuma biçimi hangisidir?",
+      "secenekler": ["Hakim (hegemonik) okuma", "Pazarlıklı okuma", "Muhalif okuma", "Direnişçi okuma", "Çokanlamlı okuma"],
+      "cevap": 0,
+      "aciklama": "Hakim (hegemonik) okumada izleyici mesajın önerdiği anlamı tam olarak kabul eder.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "tv-07-36",
+      "soru": "Kodlanan mesaj ile izleyicinin yorumu arasında, sonunda bir ölçüde uzlaşmaya varan bir çatışma sürecini dile getiren okuma biçimi hangisidir?",
+      "secenekler": ["Hakim okuma", "Hegemonik okuma", "Muhalif okuma", "Yapısalcı okuma", "Pazarlıklı okuma"],
+      "cevap": 4,
+      "aciklama": "Pazarlıklı okumada izleyici mesajla kısmen uzlaşır.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "tv-07-37",
+      "soru": "Metnin hakim ve hegemonik okumasını tümden reddetmek anlamına gelen okuma biçimi hangisidir?",
+      "secenekler": ["Pazarlıklı okuma", "Hakim okuma", "Muhalif okuma", "Müzakereci okuma", "Hegemonik okuma"],
+      "cevap": 2,
+      "aciklama": "Muhalif okuma, metnin hakim okumasını tümden reddetmektir.",
+      "onemli": ["5.8"]
+    },
+    {
+      "id": "tv-07-38",
+      "soru": "Ünitede izleyicilerin kodaçımlama süreciyle ilişkisi hakkında ne söylenmektedir?",
+      "secenekler": [
+        "Kodaçımlamayı her zaman bilinçli yaparlar.",
+        "Kodaçımlama sürecinin bilincinde değildirler, çünkü programdan anlam çıkarmak sürekli yaptıkları gündelik bir şeydir.",
+        "Kodaçımlamayı yalnızca uzmanlar yapabilir.",
+        "Kodaçımlama yalnızca haber programlarında olur.",
+        "İzleyiciler hiçbir zaman anlam üretmez."
+      ],
+      "cevap": 1,
+      "aciklama": "İzleyiciler programa anlam aramak, çıkarmak ve üretmek için bakar; ama bu gündelik bir alışkanlık olduğu için kodaçımlamanın bilincinde değildirler.",
+      "onemli": ["5.9"]
+    }
+  ]
+}

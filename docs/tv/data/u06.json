@@ -1,0 +1,346 @@
+{
+  "unite": 6,
+  "kartlar": [
+    { "on": "Orhon'a göre haber", "arka": "Olayların doğru, hızlı ve çok boyutlu aktarımı." },
+    { "on": "\"News\" sözcüğü (kitaba göre)", "arka": "North, east, west, south sözcüklerinin baş harflerinden oluşan kısaltma." },
+    { "on": "Haber programı neden var?", "arka": "Bültenler kısa, ayrıntısız ve yorumsuzdur; haber programı önemli bir haberi nedenleri, gelişmesi ve sonuçlarıyla ayrıntılı ele alır." },
+    { "on": "Televizyon haberinin beş yaklaşımı", "arka": "İnşa, yönlendirme, yansıtma, simülasyon (taklit), gösteri işi." },
+    { "on": "\"Haber dünyaya açılan bir penceredir\"", "arka": "Haber bir yansıtmadır yaklaşımı." },
+    { "on": "Haber programlarının üç türü", "arka": "Tartışma programları, haber belgeseli, haber magazin programları." },
+    { "on": "Açık oturum, panel", "arka": "Tartışma programlarının diğer adları; bütün görüşleri temsil eden kişiler karşıt fikirleri tartışır." },
+    { "on": "Haber belgeselinin üç işlevi", "arka": "Alımlamayı duyarlı kılmak, uyarmak, yaşadığımız zamanı kaydetmek." },
+    { "on": "Haber belgeselinin etkisi neyle doğru orantılı?", "arka": "Gerçek belgelere dayanmasıyla." },
+    { "on": "İlk resmî belgesel", "arka": "Robert Flaherty – Nanook of the North (1922); Eskimo ailesi, etnografik bakış." },
+    { "on": "Lumière kardeşlerin belgesel sayılan filmleri", "arka": "Trenin Gara Girişi, Fabrika İşçilerinin Paydosu." },
+    { "on": "Grierson'a göre belgesel", "arka": "Olguların kurmaca malzeme katılmadan, oldukları gibi sunulması." },
+    { "on": "Belgeselin iki yapısal sınırı", "arka": "1) Kamera olayın her evresinde bulunamaz.\n2) Kamera ve ekip doğal ortamı bozabilir." },
+    { "on": "Genel ilgilenim belgeseli", "arka": "En tipik örneği seyahat filmleri; toplumsal yorum ve öznel bakıştan yoksun." },
+    { "on": "Dolaysız sinema (Cinema-Verite)", "arka": "Dziga Vertov'un Kino-Pravda (Film Hakikat) dizisi: gerçek insanları gerçek ortamında saptar, kurguyla yeniden yaratır." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-06-01",
+      "soru": "Ünitede verilen bilgiye göre İngilizce \"news\" (haber) sözcüğü hangi sözcüklerin baş harflerinden oluşan bir kısaltmadır?",
+      "secenekler": [
+        "New, entertainment, world, story",
+        "Notice, event, word, speech",
+        "Now, every, where, said",
+        "North, east, west, south",
+        "Nation, empire, war, society"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre \"news\", kuzey, doğu, batı ve güney anlamına gelen north, east, west, south sözcüklerinin baş harflerinden oluşur.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-06-02",
+      "soru": "Orhon'a göre haber nasıl tanımlanır?",
+      "secenekler": [
+        "Olayların doğru, hızlı ve çok boyutlu aktarımı",
+        "Olayların yorumlanarak eğlenceli biçimde sunulması",
+        "Yalnızca yurt içi olayların kaydı",
+        "Kurmaca olayların dramatize edilmesi",
+        "Reklam kuşakları arasındaki bilgilendirme"
+      ],
+      "cevap": 0,
+      "aciklama": "Orhon (2004), haberi her yerden derlenen olayların doğru, hızlı ve çok boyutlu aktarımı olarak tanımlar.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-06-03",
+      "soru": "Televizyondaki haber programları hangi eksikliği kapatmak için hazırlanır?",
+      "secenekler": [
+        "Reklam gelirlerinin azlığını",
+        "Dizilerin uzunluğunu",
+        "Haber bültenlerinin kısa, ayrıntısız ve yorumsuz olmasını",
+        "Yarışma programlarının azlığını",
+        "Canlı yayın yapılamamasını"
+      ],
+      "cevap": 2,
+      "aciklama": "Bültenler olayları kısa sürede, ayrıntıya girmeden ve yorumsuz verir; haber programları önemli bir haberi nedenleri, gelişmesi ve sonuçlarıyla ayrıntılı inceler.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-06-04",
+      "soru": "\"Haber, belli etkiler ve zorunluluklar altında habercilerin kurduğu bir yapıdır; olayların dramatik sunumu, kurgusu ve müzikle süslenmesi yeni bir yapı oluşturur.\" Bu ifade televizyon haberine ilişkin hangi yaklaşımı anlatır?",
+      "secenekler": ["Haber bir yansıtmadır", "Haber bir inşadır", "Haber bir simülasyondur", "Haber bir gösteri işidir", "Haber bir yönlendirmedir"],
+      "cevap": 1,
+      "aciklama": "Habercilerin olayı dramatik sunum, kurgu ve müzikle yeniden kurması \"haber bir inşadır\" yaklaşımıdır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-06-05",
+      "soru": "\"Karşımıza gelen haber olayın kendisi değil, ona yönelik bir bakışın ele alınışıdır.\" Bu görüş hangi yaklaşıma aittir?",
+      "secenekler": ["Haber bir inşadır", "Haber bir yansıtmadır", "Haber bir gösteri işidir", "Haber bir simülasyondur", "Haber bir yönlendirmedir"],
+      "cevap": 4,
+      "aciklama": "\"Haber bir yönlendirmedir\" yaklaşımına göre kültürel ürünler teknik ve ideolojik etkenlerle birleşerek algımıza yönelik ürünler oluşturur.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-06-06",
+      "soru": "Haberi, ideolojik bir yapı olmanın yanında \"dünyaya açılan bir pencere\" olarak gören yaklaşım hangisidir?",
+      "secenekler": ["Haber bir yansıtmadır", "Haber bir inşadır", "Haber bir gösteri işidir", "Haber bir yönlendirmedir", "Haber bir simülasyondur"],
+      "cevap": 0,
+      "aciklama": "\"Haber bir yansıtmadır\" yaklaşımı haberi dünyaya açılan bir pencere olarak görür.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-06-07",
+      "soru": "Gerçek olayın işaret ve parçalarının yerini televizyonun işaret ve parçalarının aldığı, haberin olayın ekrandaki sembolleşmiş hâli olduğu yaklaşım hangisidir?",
+      "secenekler": ["Haber bir inşadır", "Haber bir yönlendirmedir", "Haber bir yansıtmadır", "Haber bir simülasyondur (taklittir)", "Haber bir gösteri işidir"],
+      "cevap": 3,
+      "aciklama": "Simülasyon yaklaşımında haber, yeniden üretilmiş bir taklit ya da benzetmedir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-06-08",
+      "soru": "Amacı olabildiğince çok izleyici çekmek ve tutmak olan, bunun için halkın ilgisini çeken ve eğlenceli bulduğu şeyi saptamaya çalışan haber anlayışı hangi yaklaşımla ifade edilir?",
+      "secenekler": ["Haber bir yansıtmadır", "Haber bir simülasyondur", "Haber bir gösteri işidir", "Haber bir inşadır", "Haber bir yönlendirmedir"],
+      "cevap": 2,
+      "aciklama": "\"Haber bir gösteri işidir\" yaklaşımında amaç izleyiciyi çekmek ve tutmaktır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-06-09",
+      "soru": "Ünitede iyi bir haber programı için aşağıdakilerden hangisi belirtilmektedir?",
+      "secenekler": [
+        "Yalnızca bant yayını olarak hazırlanmalıdır.",
+        "Sunucunun konuyu bilmesi gerekmez.",
+        "Hiç röportaj içermemelidir.",
+        "Yalnızca dış haberleri ele almalıdır.",
+        "İyi ve dinamik programlar canlı yayınlanır; yöneten kişi konuya hâkim olmalı ve röportaj tekniğini iyi bilmelidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Haber programları bant yayını da olabilir; ama iyi ve dinamik olanlar canlı yayınlanır ve yönetici konuya hâkim, röportaj tekniğini bilen biri olmalıdır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-06-10",
+      "soru": "Haberlerde dramatik ve kurgusal ögelerin giderek daha çok kullanılması neye yol açmıştır?",
+      "secenekler": [
+        "Haberlerin daha nesnel olmasına",
+        "Magazinleşmiş ürünlerin ortaya çıkmasına",
+        "Haber bültenlerinin kaldırılmasına",
+        "Belgesellerin yasaklanmasına",
+        "Canlı yayının sona ermesine"
+      ],
+      "cevap": 1,
+      "aciklama": "Haberlerin dramatik sunulması ve kurgusal ögelerin kullanılması magazinleşmiş ürünler ortaya çıkarmıştır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-06-11",
+      "soru": "Aşağıdakilerden hangisi haber programlarının üç türü arasında **yer almaz**?",
+      "secenekler": ["Tartışma programları", "Haber belgeseli", "Haber magazin programları", "Belgesel-drama", "Bunların hepsi haber programı türüdür"],
+      "cevap": 3,
+      "aciklama": "Haber programları tartışma programları, haber belgeseli ve haber magazin programları olarak üçe ayrılır. Belgesel-drama, televizyon filmi başlığı altında değerlendirilen bir türdür.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-06-12",
+      "soru": "Açık oturum ya da panel gibi adlarla da anılan, konuyla ilgili bütün görüşleri temsil eden kişilerin karşıt fikirleri tartışarak bir sonuca varmaya çalıştığı haber programı türü hangisidir?",
+      "secenekler": ["Tartışma programları", "Haber magazin programları", "Haber belgeseli", "Haber bülteni", "Haber filmi"],
+      "cevap": 0,
+      "aciklama": "Tartışma programları güncel bir konuyu çeşitli açılardan inceler ve konunun farklı yönlerini ortaya çıkarmayı amaçlar.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-06-13",
+      "soru": "Haber belgeselinin amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Reklam gelirini artırmak",
+        "İzleyiciyi eğlendirmek",
+        "Toplumun bireyleri arasındaki sosyal bağı güçlendirmek ve bozulan bağların yeniden kurulmasına yardım etmek",
+        "Olayları sansasyonel biçimde sunmak",
+        "Kurmaca öyküler anlatmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Haber belgeseli olayı yalın ve yorumsuz verir; amacı toplumdaki sosyal bağı güçlendirmektir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-06-14",
+      "soru": "Ünitede \"gerçekliğin yeniden kurgulanması\" olarak tanımlanan kavram hangisidir?",
+      "secenekler": ["Simülasyon", "Drama", "Reality show", "Haber bülteni", "Belgesel"],
+      "cevap": 4,
+      "aciklama": "Belgesel, gerçekliğin yeniden kurgulanması demektir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-06-15",
+      "soru": "İzleyiciyi yeni bir konuya duyarlı hâle getirmek veya bilinen bir konunun gizli kalmış yönünü göstermek, haber belgeselinin hangi işlevidir?",
+      "secenekler": ["Uyarmak", "Yaşadığımız zamanı kaydetmek", "İzleyicinin alımlamasını duyarlı kılmak", "Eğlendirmek", "Sansasyonelleştirmek"],
+      "cevap": 2,
+      "aciklama": "Bu, \"izleyicinin alımlamasını duyarlı kılmak\" işlevidir. Diğer iki işlev uyarmak ve yaşadığımız zamanı kaydetmektir.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "tv-06-16",
+      "soru": "İnsanlığın yakın geçmişinin tarihini ve çağın tarihî kişiliklerini derinlemesine araştırıp inandırıcı biçimde göstermek ve arşivlemek, haber belgeselinin hangi işlevidir?",
+      "secenekler": ["Uyarmak", "Yaşadığımız zamanı kaydetmek", "Alımlamayı duyarlı kılmak", "Yönlendirmek", "Kişiselleştirmek"],
+      "cevap": 1,
+      "aciklama": "Bu işlev \"yaşadığımız zamanı kaydetmek\"tir.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "tv-06-17",
+      "soru": "Haber belgeselinin etkisi aşağıdakilerden hangisiyle doğru orantılıdır?",
+      "secenekler": [
+        "Müzik kullanımıyla",
+        "Yayın saatiyle",
+        "Sunucunun ünüyle",
+        "Gerçek belgelere dayanmasıyla",
+        "Reklam süresiyle"
+      ],
+      "cevap": 3,
+      "aciklama": "Haber belgeselinin etkisi gerçek belgelere dayanmasıyla doğru orantılıdır; zekâya seslenir ve nesnel olmalıdır.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "tv-06-18",
+      "soru": "Bültenlerdeki haberler arasında ayrıntılı ele alınması gereken konuları haftanın ya da ayın belirli gün ve saatlerinde işleyen haber programı türü hangisidir?",
+      "secenekler": ["Haber magazin programları", "Tartışma programları", "Haber belgeseli", "Haber bülteni", "Uzmanlık filmleri"],
+      "cevap": 0,
+      "aciklama": "Haber magazin programları belirli gün ve saatlerde, ayrıntı gerektiren konuları ele alır.",
+      "onemli": ["3.8"]
+    },
+    {
+      "id": "tv-06-19",
+      "soru": "Mutlu'ya göre belgesel-drama ve mini dizi türleri, çoğu eleştirmen tarafından hangi başlık altında değerlendirilir?",
+      "secenekler": ["Haber programı", "Reality show", "Soap opera", "Nitel televizyon", "Televizyon filmi"],
+      "cevap": 4,
+      "aciklama": "Bu türler birkaç bölümde verilse de kendi içinde başlayıp çözüme bağlanan bütünlüklü bir anlatıya sahiptir; bu yüzden \"Televizyon Filmi\" başlığı altında değerlendirilir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-06-20",
+      "soru": "Amerika ve Fransa'da hiçbir kurmaca anlatı olmadan çekilen ilk belgeseller arasında aşağıdakilerden hangisi **sayılmaz**?",
+      "secenekler": ["Kısa haber filmleri", "Eğitici resimler", "Müzikal filmler", "Günlük olay kayıtları", "Seyahat filmleri"],
+      "cevap": 2,
+      "aciklama": "İlk belgeseller kısa haber filmleri, eğitici resimler, günlük olay kayıtları ve seyahat filmleridir. Müzikal filmler bunlar arasında yoktur.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-06-21",
+      "soru": "Lumière kardeşlerin gerçek anlamda belgesel sayılabilecek ilk filmlerinden biri aşağıdakilerden hangisidir?",
+      "secenekler": ["Nanook of the North", "Trenin Gara Girişi", "Kino-Pravda", "Twin Peaks", "Picket Fences"],
+      "cevap": 1,
+      "aciklama": "Lumière kardeşlerin \"Trenin Gara Girişi\" ve \"Fabrika İşçilerinin Paydosu\" filmleri gerçek anlamda belgesel sayılır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-06-22",
+      "soru": "İlk resmî belgesel (kurmaca olmayan film) olarak kabul edilen ve Kanada'da yaşayan bir Eskimo ailesini etnografik bir bakışla anlatan film hangisidir?",
+      "secenekler": [
+        "Robert Flaherty – Nanook of the North (1922)",
+        "Lumière kardeşler – Fabrika İşçilerinin Paydosu",
+        "Dziga Vertov – Kino-Pravda",
+        "John Grierson – Seyahat Filmi",
+        "David Lynch – Twin Peaks"
+      ],
+      "cevap": 0,
+      "aciklama": "İlk resmî belgesel Robert Flaherty'nin 1922 tarihli \"Nanook of the North\" filmidir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-06-23",
+      "soru": "Televizyon program türü olarak \"belgesel\" köken olarak hangi kitle iletişim aracına dayanır?",
+      "secenekler": ["Radyo", "Gazete", "Tiyatro", "Sinema", "Dergi"],
+      "cevap": 3,
+      "aciklama": "Belgesel (documentary) kavramı sinema kökenlidir.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-06-24",
+      "soru": "Belgeseli \"olguların hiçbir kurmaca malzemeyle katıştırılmadan, oldukları gibi sunulması\" olarak niteleyen isim kimdir?",
+      "secenekler": ["Robert Flaherty", "Dziga Vertov", "Erol Mutlu", "Lumière kardeşler", "John Grierson"],
+      "cevap": 4,
+      "aciklama": "Bu niteleme John Grierson'a aittir.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "tv-06-25",
+      "soru": "1948'de belgeseli \"aslına sadık kalarak yeniden kurulup yorumlanan gerçekliğin herhangi bir yönünü, akla ya da duygulara hitap edecek şekilde film üzerine kaydetme yöntemlerinin tümü\" olarak tanımlayan kuruluş hangisidir?",
+      "secenekler": ["UNESCO", "Dünya Belgesel Birliği", "Avrupa Yayın Birliği", "Radyo ve Televizyon Üst Kurulu", "Amerikan Film Akademisi"],
+      "cevap": 1,
+      "aciklama": "Bu tanım Dünya Belgesel Birliği'nin 1948 tanımıdır.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "tv-06-26",
+      "soru": "Aşağıdakilerden hangileri belgesel yapımının yapısal sınırlamaları arasında yer alır?\nI. Kameranın bir olayın bütün evrelerinde bulunamaması\nII. Kameranın ve çekim ekibinin varlığının doğal ortamı bozabilmesi\nIII. Belgeselde hiçbir şekilde kurgu yapılamaması",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 2,
+      "aciklama": "İki yapısal sınırlama I ve II'dir. III yanlıştır: Belgesellerde çekimler kurgulanır; dolaysız sinema bile malzemeyi kurguyla yeniden yaratır.",
+      "onemli": ["4.8"]
+    },
+    {
+      "id": "tv-06-27",
+      "soru": "Tekrarı olmayan bir etkinlik ya da olayın saptanmasında çalışan ve haber olan konuları malzeme olarak kullanan belgesel türü hangisidir?",
+      "secenekler": ["Genel ilgilenim", "Uzmanlık filmi", "Doğa belgeseli", "Haber filmi", "Tanıtım-reklam belgeseli"],
+      "cevap": 3,
+      "aciklama": "Bu tanım haber filmine aittir.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "tv-06-28",
+      "soru": "En tipik örneği seyahat filmleri olan, toplumsal yorumdan ve öznel bakış açısından yoksun belgesel türü hangisidir?",
+      "secenekler": ["Genel ilgilenim", "Toplumsal içerikli belgesel", "Dolaysız sinema", "Haber filmi", "Uzmanlık filmi"],
+      "cevap": 0,
+      "aciklama": "Genel ilgilenim filmlerinin en tipik örneği seyahat filmleridir.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-06-29",
+      "soru": "Belgesel türleriyle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Doğa belgeseli – hayvanlar âlemi ve bitkiler",
+        "Toplumsal içerikli belgesel – birey-toplum karşıtlığı",
+        "Tanıtım-reklam belgeseli – halkla ilişkiler çalışması",
+        "Uzmanlık filmleri – görsel ders kitabı",
+        "Genel ilgilenim – adalet-adaletsizlik karşıtlığı"
+      ],
+      "cevap": 4,
+      "aciklama": "Adalet–adaletsizlik gibi karşıtlıklar toplumsal içerikli belgeselin konusudur. Genel ilgilenim toplumsal yorumdan yoksundur.",
+      "onemli": ["5.3", "5.4"]
+    },
+    {
+      "id": "tv-06-30",
+      "soru": "Bir ürünün ya da kurumun halkla ilişkiler çalışmasının parçası olarak yapılan belgesel türü hangisidir?",
+      "secenekler": ["Haber filmi", "Tanıtım-reklam amaçlı belgesel", "Doğa belgeseli", "Dolaysız sinema", "Genel ilgilenim"],
+      "cevap": 1,
+      "aciklama": "Tanıtım ve reklam amaçlı belgeseller bir ürün ya da kurumun halkla ilişkiler çalışmasının parçasıdır.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "tv-06-31",
+      "soru": "Genellikle teknik kuralları eğitim amacıyla aktaran ve görsel bir ders kitabı niteliği taşıyan belgesel türü hangisidir?",
+      "secenekler": ["Haber filmi", "Genel ilgilenim", "Uzmanlık filmleri", "Toplumsal içerikli belgesel", "Doğa belgeseli"],
+      "cevap": 2,
+      "aciklama": "Uzmanlık filmleri teknik kuralları eğitim amacıyla aktarır.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "tv-06-32",
+      "soru": "Dziga Vertov'un \"Kino-Pravda\" (Film Hakikat) başlığıyla anılan belgeseller dizisi hangi türün örneğidir?",
+      "secenekler": ["Genel ilgilenim", "Haber filmi", "Tanıtım-reklam belgeseli", "Dolaysız sinema (Cinema-Verite)", "Uzmanlık filmi"],
+      "cevap": 3,
+      "aciklama": "Kino-Pravda, kurmaca olmayan bir tür olan dolaysız sinemanın (Cinema-Verite) örneğidir.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "tv-06-33",
+      "soru": "Dolaysız sinemanın (Cinema-Verite) iki temel özelliği hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Profesyonel oyuncu kullanmak ve stüdyoda çekmek",
+        "Kurmaca öykü anlatmak ve müzik kullanmak",
+        "Yalnızca doğa görüntüleri çekmek ve seslendirme yapmak",
+        "Reklam amaçlı çekmek ve ürün tanıtmak",
+        "Gerçek insanları gerçek ortam ve koşulları içinde saptamak ve bu malzemeyi kurguyla yeniden yaratmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Dolaysız sinema gerçek insanları gerçek ortamında saptar ve bu malzemeyi kurguyla yeniden yaratır.",
+      "onemli": ["5.7"]
+    }
+  ]
+}

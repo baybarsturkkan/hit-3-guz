@@ -1,0 +1,305 @@
+{
+  "unite": 12,
+  "kartlar": [
+    { "on": "Kültürel Çalışmalar nerede ve kim tarafından kuruldu?", "arka": "1964, Richard Hoggart, Birmingham Üniversitesi Çağdaş Kültürel Çalışmalar Merkezi (Britanya)." },
+    { "on": "Kültürel Çalışmaların konumu", "arka": "Ne tam toplumsal teori ne kitle iletişim teorisi; izleyiciye önem verdiği için hem işlevselci okulun hem Frankfurt Okulu'nun karşısında." },
+    { "on": "Hoggart – The Uses of Literacy", "arka": "Kurucu eser; Adorno'nun medyanın gerçek ile temsil arasında bulanıklık yarattığı görüşünü reddeder." },
+    { "on": "Williams – Culture and Society", "arka": "\"Kitle kültürü/kitle toplumu\" terimlerini eleştirir; \"kitle\" tanımadığımız kalabalık için kullanılır." },
+    { "on": "Kültürel Çalışmaları etkileyen iki kavram", "arka": "Althusser: Devletin İdeolojik Aygıtları.\nGramsci: Hegemonya." },
+    { "on": "Williams'a göre kültür", "arka": "Gündelik yaşama dair alan; hegemonya çatışmalarının yaşandığı kültürel çatışma alanı." },
+    { "on": "Fiske'ye göre popüler", "arka": "Latin Amerika'daki anlamıyla halktan gelen ve halka ait olan; izleyicilerin kültür endüstrisi ürünleriyle yaptıkları şey." },
+    { "on": "Popüler iyimserlik", "arka": "Popülere yüklenen mücadeleci, olumlu anlam (Kellner)." },
+    { "on": "Hall'a göre ideolojik etki nasıl çözümlenir?", "arka": "Yalnızca mesajlardan değil; metin, üreten kurum ve izleyicinin sosyal tarihiyle birlikte." },
+    { "on": "1980'ler", "arka": "Kültürel Çalışmalar için dönüm noktası; etnografik dönüm, Britanya'nın ekonomik-politik atmosferi." },
+    { "on": "İngiliz ve Amerikan araştırma farkı", "arka": "İngiliz: iletişimi tarihsel süreçlerle birlikte anlamak.\nAmerikan: ampirik etki araştırmaları." },
+    { "on": "Hall (Marx'ın terimleriyle) dolaşım ve alımlama", "arka": "Televizyonda üretim sürecinin anlarıdır; geribeslemeyle üretime yeniden katılır." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-12-01",
+      "soru": "Kültürel Çalışmalar geleneğine ait pek çok araştırmanın yapıldığı Birmingham Üniversitesi Çağdaş Kültürel Çalışmalar Merkezi'ni 1964'te kuran isim kimdir?",
+      "secenekler": ["Stuart Hall", "Richard Hoggart", "Raymond Williams", "John Fiske", "Theodor Adorno"],
+      "cevap": 1,
+      "aciklama": "Merkezi 1964'te Richard Hoggart kurmuştur. Stuart Hall daha sonra merkezin başkanlığını yapmıştır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-12-02",
+      "soru": "Kültürel Çalışmaların kuramsal konumu için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kesin bir kitle iletişim teorisidir.",
+        "Frankfurt Okulu'nun devamıdır.",
+        "İşlevselci okulun bir koludur.",
+        "Ne tam bir toplumsal teori ne de kitle iletişim teorisidir; izleyiciye ve alımlamaya verdiği önem nedeniyle hem işlevselci okulun hem Frankfurt Okulu'nun karşısında yer alır.",
+        "Yalnızca edebiyat eleştirisidir."
+      ],
+      "cevap": 3,
+      "aciklama": "Kültürel Çalışmalar izleyiciye ve alımlamaya önem verdiği için iki okulun da karşısında konumlanır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-12-03",
+      "soru": "Hoggart'ın Kültürel Çalışmalar geleneğinin kurucu eserlerinden olan \"The Uses of Literacy\" (Okuryazarlığın İşlevleri) adlı kitabı hangi görüşü reddeder?",
+      "secenekler": [
+        "Adorno'nun, medyanın gerçek dünya ile temsil edilen dünya arasında bir bulanıklık yarattığı görüşünü",
+        "Gramsci'nin hegemonya kavramını",
+        "Fiske'nin popüler kültür anlayışını",
+        "Hall'un kodlama–kodaçımlama modelini",
+        "Williams'ın kültür tanımını"
+      ],
+      "cevap": 0,
+      "aciklama": "Hoggart, Adorno'nun bu görüşünü reddeder; gelenek Frankfurt Okulu'ndan esinlenen kültürel karamsarlığı sahiplenmez.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-12-04",
+      "soru": "\"Culture and Society\" (Kültür ve Toplum) adlı kitabında \"kitle kültürü\" ve \"kitle toplumu\" terimlerinin kullanımını eleştirerek \"kitle\" sözcüğünü tanımadığımız kalabalığı anlatmak için kullandığımızı söyleyen isim kimdir?",
+      "secenekler": ["Richard Hoggart", "Louis Althusser", "Stuart Hall", "John Fiske", "Raymond Williams"],
+      "cevap": 4,
+      "aciklama": "Bu eleştiri Raymond Williams'a aittir (Béaud vd., 1997).",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-12-05",
+      "soru": "Kültürel Çalışmalar kuramcılarını çok etkileyen kavramlarla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "secenekler": [
+        "Adorno – Hegemonya",
+        "Gramsci – Devletin İdeolojik Aygıtları",
+        "Althusser – Devletin İdeolojik Aygıtları",
+        "Hoggart – Hegemonya",
+        "Fiske – Devletin İdeolojik Aygıtları"
+      ],
+      "cevap": 2,
+      "aciklama": "\"Devletin İdeolojik Aygıtları\" Althusser'in, \"Hegemonya\" Gramsci'nin kavramıdır.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-12-06",
+      "soru": "Raymond Williams ve Richard Hoggart'ın kültürel geleneğinde örneklendiği gibi Kültürel Çalışmalar neye karşı çıkar?",
+      "secenekler": ["İzleyici araştırmalarına", "Ekonomik indirgemeciliğe", "Popüler kültürün incelenmesine", "Televizyon çalışmalarına", "Edebiyat teorilerine"],
+      "cevap": 1,
+      "aciklama": "Kültürel Çalışmalar ekonomik indirgemeciliğe karşıdır; medyayı, karmaşık gerçeklik parçalarını birleştirerek bir toplumsal totalite anlayışı üretmeye yardım ettiği için önemli görür.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-12-07",
+      "soru": "Raymond Williams'ın kültür anlayışına göre kültür nasıl bir alandır?",
+      "secenekler": [
+        "Yalnızca seçkinlere ait yüksek sanat alanı",
+        "Ekonominin doğrudan yansıması",
+        "Yalnızca edebiyattan oluşan alan",
+        "Değişmeyen gelenekler bütünü",
+        "Gündelik yaşama dair, hegemonya çatışmalarının yaşandığı bir \"kültürel çatışma\" alanı"
+      ],
+      "cevap": 4,
+      "aciklama": "Williams kültürün gündelik yaşama dair olduğunu vurgular; bu yaklaşımda kültür hegemonya mücadelelerinin yaşandığı bir alandır (Türkoğlu, 2003).",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-12-08",
+      "soru": "Kültürel Çalışmalar yaklaşımıyla birlikte kültür incelemelerinde hangi değişim yaşanmıştır?",
+      "secenekler": [
+        "Yüksek ve aşağı kültür ayrımı ortadan kalkmış; filmler, televizyon ve popüler müzik inceleme konusu olmuştur.",
+        "Yalnızca klasik edebiyat incelenmeye başlanmıştır.",
+        "Popüler kültür incelemelerden çıkarılmıştır.",
+        "Edebiyat teorileri tamamen terk edilmiştir.",
+        "Gündelik yaşam inceleme dışı bırakılmıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "Kültür incelemeleri tutucu bakıştan sıyrılıp gündelik yaşamı kapsamış; bu kültürel biçimleri incelemek için edebiyat teorileri kullanılmıştır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-12-09",
+      "soru": "John Fiske'e göre \"popüler olan\" nedir?",
+      "secenekler": [
+        "En çok satan ürünler",
+        "Seçkinlerin beğendiği sanat",
+        "Devletin desteklediği kültür",
+        "İzleyicilerin kültür endüstrisi ürünleriyle yaptıkları şey",
+        "Yalnızca reklamlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Fiske'e göre popüler, izleyicilerin kültür endüstrisi ürünleriyle yaptığı şeydir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-12-10",
+      "soru": "Fiske'in kullandığı anlamıyla \"popüler\" sözcüğü, uzun zamandır hangi bölgede kullanılan \"halktan gelen, halka ait sanat\" anlamına dayanır?",
+      "secenekler": ["Kuzey Amerika", "İskandinavya", "Latin Amerika", "Orta Doğu", "Uzak Doğu"],
+      "cevap": 2,
+      "aciklama": "Fiske'in kullandığı anlam Latin Amerika'daki kullanımdan gelir; \"popüler güçler\" de baskı ve egemenliğe karşı savaşan halk kesimleridir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-12-11",
+      "soru": "\"Popüler\" kelimesine yüklenen mücadeleci ve olumlu anlama Kellner'in verdiği ad nedir?",
+      "secenekler": ["Kültürel karamsarlık", "Popüler iyimserlik", "Ekonomik indirgemecilik", "Kültürel emperyalizm", "Hegemonik okuma"],
+      "cevap": 1,
+      "aciklama": "Bu olumlu bakış \"popüler iyimserlik\"tir (Kellner, 2006). Yine de Kültürel Çalışmalar medya kültürünün hegemonik tarafını inkâr etmez.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-12-12",
+      "soru": "Stuart Hall, bir kitle iletişim aracının ideolojik etkilerinin yalnızca yaydığı mesajlardan çözümlenebileceği fikrine karşı çıkarak ne önerir?",
+      "secenekler": [
+        "Yalnızca reyting verilerine bakmayı",
+        "Yalnızca yapımcılarla görüşmeyi",
+        "Yalnızca reklamları incelemeyi",
+        "Mesajları tamamen göz ardı etmeyi",
+        "Metinle, onu üreten kurumla ve izleyicilerin sosyal tarihiyle yüzleşmeyi"
+      ],
+      "cevap": 4,
+      "aciklama": "Hall, metin, üretici kurum ve izleyicinin sosyal tarihinin birlikte ele alınmasını önerir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-12-13",
+      "soru": "Hoggart'ın medyanın etkisine ilişkin görüşü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Medyanın etkisini reddetmez; ama halk sınıfı değişmişse bile bu değişim geleneksel kültürün ilkelerinin belirlediği yönde olmuştur.",
+        "Medyanın hiçbir etkisi yoktur.",
+        "Medya halkı tamamen dönüştürmüştür.",
+        "Reklamlar halkı hiç etkilemez.",
+        "Geleneksel kültür tamamen yok olmuştur."
+      ],
+      "cevap": 0,
+      "aciklama": "Hoggart, halkın çoğu zaman reklamın etkisinde kaldığını kabul eder; ama değişimin yönünü geleneksel kültürün belirlediğini söyler.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-12-14",
+      "soru": "Kültürel Çalışmalar açısından 1980'ler için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Çalışmaların tamamen durduğu bir dönemdir.",
+        "Yalnızca radyonun incelendiği bir dönemdir.",
+        "Amerika'da merkezin kurulduğu dönemdir.",
+        "Televizyon üzerinden medya içeriği incelemelerinin hızlandığı bir dönüm noktasıdır; bu etnografik dönüm Britanya'nın ekonomik ve politik atmosferinden bağımsız düşünülemez.",
+        "Kültürel Çalışmaların işlevselci okula katıldığı dönemdir."
+      ],
+      "cevap": 3,
+      "aciklama": "1980'ler bir dönüm noktasıdır; dönemin ekonomik ve politik atmosferi çalışmaları şekillendirmiştir (Mattelart ve Neveu, 2003).",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-12-15",
+      "soru": "Ünitede, Amerika'da 1970'lerden itibaren gelişen Kullanımlar ve Doyumlar yaklaşımının izleyici/müşteri anlayışı nasıl nitelenir?",
+      "secenekler": ["Marksist", "Yapısalcı", "İşlevselci", "Feminist", "Psikanalitik"],
+      "cevap": 2,
+      "aciklama": "K&D aktif izleyici fikrini getirmiştir; ama medya ürünleriyle ihtiyaçlarını karşılayan izleyici/müşteri anlayışı işlevselci bir bakıştır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-12-16",
+      "soru": "Kültürel Çalışmaların izleyiciye yönelen anlayışında inceleme alanı nedir?",
+      "secenekler": [
+        "Televizyon cihazlarının teknik özellikleri",
+        "Medyanın egemen ideolojik tanımların ve temsillerin dolaşımında ve sağlamlaştırılmasında oynadığı rol",
+        "Yalnızca reklam gelirleri",
+        "Yayın saatlerinin düzenlenmesi",
+        "Sinema salonlarının sayısı"
+      ],
+      "cevap": 1,
+      "aciklama": "Bu anlayışın temelinde mesajların kodlanması ve farklı biçimlerde kodaçımına uğrayabilmesi düşüncesi vardır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-12-17",
+      "soru": "İngiliz kültür araştırmalarını Amerikan araştırma geleneğinden ayıran temel fark nedir?",
+      "secenekler": [
+        "İngiliz araştırmaları iletişimi parçası olduğu tarihsel süreçlerle birlikte anlamaya çalışır; Amerikan geleneği ise medya, içerik ve etkiler üzerine ampirik araştırmalardan oluşur.",
+        "İngiliz araştırmaları yalnızca ampiriktir.",
+        "Amerikan geleneği tarihsel süreçlere odaklanır.",
+        "İkisi arasında fark yoktur.",
+        "İngiliz araştırmaları izleyiciyi hiç incelemez."
+      ],
+      "cevap": 0,
+      "aciklama": "Bu fark Hardt'a (1999) göre aktarılır.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-12-18",
+      "soru": "Mattelart ve Neveu'ya göre Kültürel Çalışmaların gücü ve özgünlüğü nereden kaynaklanır?",
+      "secenekler": [
+        "Yalnızca istatistik kullanmasından",
+        "Medyayı her şeye kadir görmesinden",
+        "İzleyiciyi tamamen edilgen kabul etmesinden",
+        "Ekonomik indirgemeci olmasından",
+        "Medyanın gücü sorunsalını görecelileştirmesinden ve ona sosyolojik olarak çeşitlendirilmiş bir içerik vermesinden"
+      ],
+      "cevap": 4,
+      "aciklama": "Kültürel Çalışmalar medyanın gücünü mutlak görmez; onu görecelileştirir ve sosyolojik çeşitlilik kazandırır.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-12-19",
+      "soru": "Stuart Hall'un Saussure etkisindeki ilk yapısalcı yaklaşımı için ünitede ne söylenir?",
+      "secenekler": [
+        "İzleyiciyi en etkin biçimde konumlandıran yaklaşımdır.",
+        "Kullanımlar ve doyumların bir türüdür.",
+        "Çokanlamlılığı savunur.",
+        "Her metnin sınırlı sayıda okunma olanağı olduğunu söyler; izleyiciyi edilgen konumlandırır ve etkiler yaklaşımının yapısalcı bir versiyonunu sunar.",
+        "Muhalif okumayı temel alır."
+      ],
+      "cevap": 3,
+      "aciklama": "Hall sonradan \"Kodlama–Kodaçımlama\"da bu tutumdan vazgeçer ve mesajların müzakereci okunabileceğini söyler.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-12-20",
+      "soru": "Mutlu'ya göre Kültürel Çalışmaların literatüre kattığı \"okuma\" ve \"metin\" terimleri izleyici ile medya içeriği arasındaki ilişkiyi nasıl tanımlar?",
+      "secenekler": [
+        "Etkiler paradigması içinde",
+        "İşlevselci paradigma içinde",
+        "Üretimsel paradigma içinde",
+        "Ekonomik paradigma içinde",
+        "Teknolojik paradigma içinde"
+      ],
+      "cevap": 2,
+      "aciklama": "Bu terimler izleyici–içerik ilişkisini üretimsel bir paradigma içinde, yani anlam üretimi olarak tanımlar (Mutlu, 1999).",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-12-21",
+      "soru": "Hall'un modeline göre tarihsel bir olay televizyon söyleminin parçası olduğunda ne olur?",
+      "secenekler": [
+        "Olay anlamını tamamen yitirir.",
+        "O aracın kendi anlam üretme sistemine tabi hâle gelir; olayın iletişimsel bir olay olabilmesi için de tarihe ya da habere dönüşmesi gerekir.",
+        "Olay hiçbir şekilde değişmeden aktarılır.",
+        "Olay yalnızca izleyicinin hayal gücüne bağlı kalır.",
+        "Olay kurmacaya dönüşür ve tarihle bağı kopar."
+      ],
+      "cevap": 1,
+      "aciklama": "Paradoksal biçimde, bir olay ancak tarihe ya da habere dönüştüğünde iletişimsel olay olabilir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-12-22",
+      "soru": "Hall, Marx'ın terimlerini kullanarak televizyonda dolaşım ve alımlama için ne söyler?",
+      "secenekler": [
+        "Dolaşım ve alımlama televizyonda \"üretim sürecinin\" anlarıdır ve geribesleme yoluyla üretim sürecine yeniden katılır.",
+        "Dolaşım ve alımlama üretimden tamamen bağımsızdır.",
+        "Alımlama yalnızca ekonomik bir tüketimdir.",
+        "Dolaşım yalnızca teknik bir iletimdir.",
+        "Geribesleme televizyonda yoktur."
+      ],
+      "cevap": 0,
+      "aciklama": "Hall'a göre televizyonun üretim yapıları kapalı bir sistem değildir; dolaşım ve alımlama üretimin anlarıdır (Hall, 1997).",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-12-23",
+      "soru": "Hall'a göre bir mesajın etki oluşturabilmesi, bir ihtiyacı karşılayabilmesi ve bir kullanıma hizmet edebilmesi için öncelikle ne gerekir?",
+      "secenekler": [
+        "Yalnızca uzun süre yayınlanması",
+        "Yalnızca ünlü sunucular tarafından okunması",
+        "Reklam kuşağına alınması",
+        "Söylem olarak uygun hâle getirilip anlamlı biçimde kodlanması",
+        "Sansürden geçmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Kodlanmış anlamlar algı, duygu, ideoloji ve davranışta karmaşık sonuçlarla etki yaratır, eğlendirir ya da ikna eder; Hall televizyon mesajının çok karmaşık olduğunu vurgular.",
+      "onemli": ["4.5"]
+    }
+  ]
+}

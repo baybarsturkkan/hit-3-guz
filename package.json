@@ -1,0 +1,17 @@
+{
+  "name": "hit3-guz-calisma",
+  "private": true,
+  "type": "module",
+  "description": "AUZEF Halkla İlişkiler ve Tanıtım 3. sınıf güz dönemi için gönüllü, gayriresmî ders çalışma sitesi",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "kontrol": "node scripts/kontrol.mjs"
+  },
+  "devDependencies": {
+    "gray-matter": "4.0.3",
+    "vitepress": "1.6.4",
+    "vue": "3.5.44"
+  }
+}

@@ -1,0 +1,273 @@
+{
+  "unite": 8,
+  "kartlar": [
+    { "on": "Işığın birincil ve ikincil görevi", "arka": "Birincil: nesneleri algılamamızı sağlamak.\nİkincil: nesnelerin uzamdaki konumunu ortaya çıkarmak." },
+    { "on": "İç ışık / dış ışık", "arka": "Dış ışık: kamera önündeki aydınlatma ışığı.\nİç ışık: elektronik görüntüyü oluşturan ışık." },
+    { "on": "Nesnenin konumunu asıl ne ortaya çıkarır?", "arka": "Işık değil, ışığın oluşturduğu gölgeler." },
+    { "on": "Herbert Zettl'e göre aydınlatma", "arka": "Işık ve gölgelerin estetik amaçlarla kullanılması; aydınlık ve karanlık bölgelerin düzenlenmesi." },
+    { "on": "Televizyon ekranı oranı", "arka": "3:4, iki boyutlu. Aydınlatma üçüncü boyutun algılanmasını sağlar." },
+    { "on": "Düz (notan) aydınlatma", "arka": "Her yer aynı renkte, karşıtlık azaltılır; estetik kaygı yoktur." },
+    { "on": "Chiaroscuro aydınlatma", "arka": "Yoğun ışık–gölge karşıtlığı; hacim ve dramatik etki; ışık düzeyi düşük. Türleri: Rembrandt, Cameo, Silüet." },
+    { "on": "Cameo aydınlatması", "arka": "Dikkati bir noktada toplar; arka alan tamamen karanlık; güçlü nokta ışık." },
+    { "on": "Silüet aydınlatması", "arka": "Zıtlığın en yüksek olduğu tür: arka alan aydınlık, nesne tamamen karanlık." },
+    { "on": "Üstten gelen ışık", "arka": "Uzun gölgeler, kasvetli etki; doğaüstü konular, sonsuzluk, Tanrı, ölüm." },
+    { "on": "Zayıf ışık / güçlü ışık", "arka": "Zayıf: acı, mutsuzluk, çaresizlik.\nGüçlü: mutluluk, güç, başarı, güzellik." },
+    { "on": "Aydınlatmanın üç nedeni", "arka": "Teknik, estetik, psikolojik." },
+    { "on": "Üç nokta aydınlatma", "arka": "Sinemada doğdu, TV'ye geçti; klasik Hollywood aydınlatması." },
+    { "on": "Gölgenin dramatik öge olarak ilk kullanımı", "arka": "Chaplin – Parisli Kadın (1923): tren hiç gösterilmeden gölgelerle anlatılır." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-08-01",
+      "soru": "Ünitede ışığın birincil görevi olarak hangisi gösterilir?",
+      "secenekler": [
+        "Nesnelerin uzamdaki konumunu ortaya çıkarmak",
+        "Çevremizdeki nesneleri algılamamızı sağlamak",
+        "Görüntüye renk vermek",
+        "Sahneyi ısıtmak",
+        "Dekoru süslemek"
+      ],
+      "cevap": 1,
+      "aciklama": "Işığın birincil görevi nesneleri algılamamızı sağlamak, ikincil görevi ise nesnelerin uzamdaki konumunu ortaya çıkarmaktır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-08-02",
+      "soru": "Yönetmenin ışık anlayışının insanın davranış ve tutumunu, nesneleri gerçek ortamında fark edilir kılarak ve onları bilim insanlarının fiziksel gerçeğinden kurtararak iki biçimde etkilediğini söyleyen sanat kuramcısı kimdir?",
+      "secenekler": ["Herbert Zettl", "Parramon", "Algan", "Rudolf Arnheim", "Charlie Chaplin"],
+      "cevap": 3,
+      "aciklama": "Bu görüş Rudolf Arnheim'a aittir; sanatçı ışıkla nesnenin farklı algılanmasını sağlayabilir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-08-03",
+      "soru": "Elektronik görüntüyü oluşturan ışığa ne ad verilir?",
+      "secenekler": ["İç ışık", "Dış ışık", "Yaygın ışık", "Yan ışık", "Dolgu ışığı"],
+      "cevap": 0,
+      "aciklama": "Elektronik görüntüyü oluşturan ışık iç ışıktır. Kamera önünde aydınlatma amacıyla kullanılan ise dış ışıktır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-08-04",
+      "soru": "Kılıç'a göre nesnelerin konumunu asıl ortaya çıkaran nedir?",
+      "secenekler": ["Kamera açısı", "Nesnelerin rengi", "Işığın kendisi", "Mekânın büyüklüğü", "Işığın oluşturduğu gölgeler"],
+      "cevap": 4,
+      "aciklama": "Aydınlatma denince gölgeler akla gelir; çünkü nesnelerin konumunu ortaya çıkaran ışık değil, ışığın oluşturduğu gölgelerdir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-08-05",
+      "soru": "Herbert Zettl'e göre elektronik görüntü açısından aydınlatma ne demektir?",
+      "secenekler": [
+        "Yalnızca sahneyi görünür kılmak",
+        "Renkleri doygunlaştırmak",
+        "Aydınlık (ışıklı) ve karanlık (gölgeli) bölgeleri düzenlemek",
+        "Kamerayı hareket ettirmek",
+        "Görüntüyü kurgulamak"
+      ],
+      "cevap": 2,
+      "aciklama": "Zettl'e göre aydınlatma, ışık ve gölgelerin estetik amaçlarla kullanılması, yani aydınlık ve karanlık bölgelerin düzenlenmesidir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-08-06",
+      "soru": "Televizyon ekranı ve aydınlatma ilişkisi için ünitede ne söylenir?",
+      "secenekler": [
+        "Ekran 3:4 oranında ve iki boyutludur; aydınlatma üçüncü boyutun algılanmasını sağlar.",
+        "Ekran üç boyutludur; aydınlatmaya gerek yoktur.",
+        "Ekran 16:9 oranındadır; aydınlatma yalnızca renk verir.",
+        "Ekran iki boyutludur; üçüncü boyut hiçbir yolla verilemez.",
+        "Aydınlatma yalnızca gece sahnelerinde kullanılır."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre televizyon ekranı 3:4 oranında ve iki boyutludur; aydınlatma bu düzlemde üçüncü boyutun algılanmasını sağlar.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "tv-08-07",
+      "soru": "Her tarafın aynı renkte görülmesini ve ışıklı–gölgeli kısımlar arasındaki karşıtlığın azaltılmasını sağlayan, estetik kaygı taşımayan aydınlatma türü hangisidir?",
+      "secenekler": ["Chiaroscuro aydınlatma", "Cameo aydınlatması", "Silüet aydınlatması", "Düz (notan) aydınlatma", "Rembrandt aydınlatması"],
+      "cevap": 3,
+      "aciklama": "Düz ya da notan aydınlatmanın amacı yalnızca nesnelerin algılanmasını sağlamaktır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-08-08",
+      "soru": "Chiaroscuro aydınlatmayla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Işık–gölge karşıtlığı yoğundur.",
+        "Ekranda üçüncü boyutun yaratılmasına yardımcı olur.",
+        "Hacim ve dramatik etki yaratmada kullanılır.",
+        "Görüntüye gerçekçi bir anlam katar.",
+        "Işık düzeyi yüksektir."
+      ],
+      "cevap": 4,
+      "aciklama": "Chiaroscuro aydınlatmada ışık düzeyi düşüktür. Diğer ifadeler doğrudur.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-08-09",
+      "soru": "Chiaroscuro aydınlatmada \"iç uyum\" neyi sağlar?",
+      "secenekler": [
+        "Sahnenin canlı ve gerçekçi görünmesini",
+        "Anlatılan öyküye ya da konuya dikkat çekilmesini",
+        "Renklerin doğru görünmesini",
+        "Sesin netleşmesini",
+        "Kameranın hareketini"
+      ],
+      "cevap": 1,
+      "aciklama": "İç uyum anlatılan öyküye ya da konuya dikkat çeker; dış uyum ise sahnenin canlı ve gerçekçi görünmesini sağlar.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-08-10",
+      "soru": "Görüntüdeki konunun belli yerleri aydınlatılırken geri kalan yerlerin tam ya da yarı karanlık kaldığı ve temel özelliği zayıf bir aydınlatma olması olan chiaroscuro türü hangisidir?",
+      "secenekler": ["Silüet aydınlatması", "Cameo aydınlatması", "Rembrandt aydınlatması", "Düz aydınlatma", "Notan aydınlatma"],
+      "cevap": 2,
+      "aciklama": "Bu tanım Rembrandt aydınlatmasına aittir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-08-11",
+      "soru": "Dikkati görüntü alanında belli bir noktada toplayan, arka alanın tamamen karanlık olduğu ve güçlü nokta ışık kaynaklarının kullanıldığı aydınlatma türü hangisidir?",
+      "secenekler": ["Cameo aydınlatması", "Silüet aydınlatması", "Rembrandt aydınlatması", "Düz aydınlatma", "Yaygın aydınlatma"],
+      "cevap": 0,
+      "aciklama": "Cameo aydınlatmasında arka alan tamamen karanlıktır; ön alanda yalnızca istenen yerler aydınlatılır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-08-12",
+      "soru": "Chiaroscuro aydınlatma içinde aydınlık–karanlık zıtlığının en yüksek olduğu, arka alanın aydınlık ve öndeki nesnenin tamamen karanlık olduğu biçim hangisidir?",
+      "secenekler": ["Rembrandt aydınlatması", "Cameo aydınlatması", "Düz aydınlatma", "Üç nokta aydınlatma", "Silüet aydınlatması"],
+      "cevap": 4,
+      "aciklama": "Silüet aydınlatmasında nesne aydınlık fon önünde kara bir leke gibi görünür.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-08-13",
+      "soru": "Parramon'a göre aydınlatmanın görüntü üzerindeki psikolojik özellikleri neye göre belirlenir?",
+      "secenekler": [
+        "Kameranın markasına göre",
+        "Oyuncuların kostümlerine göre",
+        "Yayın saatine göre",
+        "Işığın yönü, miktarı ve türüne göre",
+        "Dekorun büyüklüğüne göre"
+      ],
+      "cevap": 3,
+      "aciklama": "Aydınlatmanın psikolojik özellikleri ışığın yönü, miktarı ve türüne göre belirlenir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-08-14",
+      "soru": "Hacim ve derinlik duygusu veren, yüzdeki kırışıklıkları, burun biçimini ve çene kemiklerini belirginleştiren ışık yönü hangisidir?",
+      "secenekler": ["Önden gelen ışık", "Üstten gelen ışık", "Yanal önden gelen ışık", "Alttan gelen ışık", "Yaygın ışık"],
+      "cevap": 2,
+      "aciklama": "Yanal önden gelen ışık hacim ve derinlik duygusu verir ve konuyu ortaya koyan bir ifade aracıdır. Önden gelen ışıkta hacim ve derinlik azdır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-08-15",
+      "soru": "Arkadan ışıklandırmanın temel özelliği nedir?",
+      "secenekler": [
+        "Kasvet ve karanlık yaratmak",
+        "Saydamlığı ve tazeliği vurgulamak",
+        "Hacmi tamamen ortadan kaldırmak",
+        "Yüz hatlarını gizlemek",
+        "Her yeri aynı renkte göstermek"
+      ],
+      "cevap": 1,
+      "aciklama": "Arkadan ve yarı arkadan gelen ışık derinliği en çok vurgular; temel özelliği saydamlık ve tazeliği vurgulamaktır. Nesnenin önünde zayıf ikinci bir ışık gerekir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-08-16",
+      "soru": "Uzun gölgeler oluşturan, doğaüstü konularda güçlü bir etki için kullanılan ve çoğunlukla sonsuzluk, Tanrı ve ölümle ilgili konularda tercih edilen ışık yönü hangisidir?",
+      "secenekler": ["Üstten gelen ışık", "Önden gelen ışık", "Yanal önden gelen ışık", "Arkadan gelen ışık", "Yarı arkadan gelen ışık"],
+      "cevap": 0,
+      "aciklama": "Üstten gelen ışığın etkisi kasvetli ve karanlıktır (Yolcu, 2001).",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "tv-08-17",
+      "soru": "Aşağıdakilerden hangisi zayıf ışıkla anlatılan ifadeler arasında **yer almaz**?",
+      "secenekler": ["Acı", "Mutsuzluk", "Çaresizlik", "Üzüntü", "Başarı"],
+      "cevap": 4,
+      "aciklama": "Zayıf ışık acı, mutsuzluk, üzüntü ve çaresizliği anlatır. Başarı güçlü ve parlak ışıkla anlatılır.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-08-18",
+      "soru": "Güçlü ve parlak ışıkla genellikle hangi ifadeler anlatılır?",
+      "secenekler": [
+        "Acı ve çaresizlik",
+        "Korku ve gerilim",
+        "Kasvet ve ölüm",
+        "Mutluluk, güç, başarı ve güzellik",
+        "Yalnızlık ve hüzün"
+      ],
+      "cevap": 3,
+      "aciklama": "Güçlü ışık nesneyi bütünüyle gösterir; mutluluk, güç, başarı ve güzellik gibi ifadeleri anlatır.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "tv-08-19",
+      "soru": "Sert gölgeler ve parlamalarla güçlü etkiler yarattığı için derin tutkuların ve trajik duyguların anlatımında kullanılan ışık türü hangisidir?",
+      "secenekler": ["Yaygın ışık", "Zayıf ışık", "Direkt (doğrudan) ışık", "Notan ışık", "İç ışık"],
+      "cevap": 2,
+      "aciklama": "Direkt ışık sert gölgeler ve parlamalar yaratır. Işığın diğer türü nesneler üzerine dağınık gelen yaygın ışıktır.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "tv-08-20",
+      "soru": "Aşağıdakilerden hangileri sinema ve televizyonda aydınlatmanın nedenleri arasındadır?\nI. Teknik: nesnenin görünür olması ve kaydedilebilmesi\nII. Estetik: iki boyutlu yüzeyde üçüncü boyutun oluşturulması\nIII. Psikolojik: duygu ve düşünceleri yansıtacak bir ortam yaratılması",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Aydınlatmanın teknik, estetik ve psikolojik olmak üzere üç nedeni vardır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-08-21",
+      "soru": "Şen'e göre fotoğrafçıların en çok tercih ettiği, doku ve hacim etkisini en iyi veren ışık hangisidir?",
+      "secenekler": ["Yan ışık", "Önden ışık", "Üstten ışık", "Yaygın ışık", "Alttan ışık"],
+      "cevap": 0,
+      "aciklama": "Yan ışık nesnenin bir yüzünü parlak, diğerini gölgeli bıraktığı için yüksek kontrast ve kuvvetli hacim duygusu verir.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-08-22",
+      "soru": "Üç nokta aydınlatma tekniği için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Televizyonda doğmuş, sonra sinemaya geçmiştir.",
+        "Yalnızca haber stüdyolarında kullanılır.",
+        "Tek bir ışık kaynağıyla yapılır.",
+        "Sinemada ortaya çıkmış, televizyona geçmiştir ve Hollywood'un klasik aydınlatma biçimidir.",
+        "Estetik kaygı taşımayan bir aydınlatmadır."
+      ],
+      "cevap": 3,
+      "aciklama": "Üç nokta aydınlatma sinemadan televizyona geçmiştir; derinlik için nesnenin her yüzeyine farklı yoğunlukta ışık verilir (Algan, 1999).",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-08-23",
+      "soru": "Film türleri ve aydınlatma ilişkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Melodramlar güçlü ve parlak ışıkla çekilir.",
+        "Komedi ve müzikallerde güçlü ışık; melodram ve polisiyelerde zayıf ışık ve bol gölge kullanılır.",
+        "Polisiyelerde gölge hiç kullanılmaz.",
+        "Bütün türlerde aynı aydınlatma kullanılır.",
+        "Müzikaller silüet aydınlatmasıyla çekilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Her film türünün belli bir aydınlatma biçimi vardır: komedi ve müzikallerde güçlü ışık, melodram ve polisiyelerde zayıf ışık ve gölgeli ortam.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-08-24",
+      "soru": "Sinemada gölgenin dramatik bir öge olarak ilk kez kullanıldığı ve trenin hiç gösterilmeden gölge–ışık hareketleriyle anlatıldığı film hangisidir?",
+      "secenekler": ["Trenin Gara Girişi", "Nanook of the North", "Chaplin'in \"Parisli Kadın\" (1923)", "Twin Peaks", "Kino-Pravda"],
+      "cevap": 2,
+      "aciklama": "Gölgenin ilk dramatik kullanımı Chaplin'in \"Parisli Kadın\" (1923) filmindedir (Onaran, 1994).",
+      "onemli": ["4.5"]
+    }
+  ]
+}

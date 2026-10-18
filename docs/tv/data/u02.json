@@ -1,0 +1,257 @@
+{
+  "unite": 2,
+  "kartlar": [
+    { "on": "Format nedir?", "arka": "Bir iletişim aracını diğerlerinden ayıran, konuları izleyiciye sunmak için kullanılan formüller. Televizyon içerikleri format kurallarına uymak zorundadır." },
+    { "on": "Televizyon radyodan ne aldı?", "arka": "Geniş kitlelere ulaşabilme özelliğini ve program yapılarını." },
+    { "on": "Televizyon sinemadan ne aldı?", "arka": "Ekranı ve anlatı özelliklerini." },
+    { "on": "Televizyon tiyatrodan ne aldı?", "arka": "Diyalog ve oyunculuk gibi özellikleri." },
+    { "on": "Radyonun yarattığı ve televizyona geçen formatlar", "arka": "Soap opera, yarışma programları, haber programları." },
+    { "on": "Sinema ile televizyonun anlatı benzerliğinin nedeni", "arka": "Türsel süreklilik." },
+    { "on": "Kejanlıoğlu'na göre tür ayrımı", "arka": "Bir çözümleme aracı olarak işlevselliğini korur; ama türler kolayca sınıflanamaz." },
+    { "on": "ABD ve İngiltere'de program seçimi", "arka": "ABD: türsel beklenti, seçim türün içinden.\nİngiltere: toplumsal-kültürel beklenti, seçim türler arasında." },
+    { "on": "Mintz'in durum komedisi–aile komedisi saptaması", "arka": "Aradaki ayrım bir derece meselesidir; kesin ayrım zorlama olur. Türkiye için de geçerlidir." },
+    { "on": "Filmsel iletişim modelinde \"alıcı\"nın karşılığı", "arka": "Okuyucu (reader). Model, Jakobson'un konuşma olayı modelinin filme uygulanmasıdır." },
+    { "on": "Filmsel anlatının iki kanalı", "arka": "Ses (insan sesi, müzik, efekt) ve görüntü (çekim, kurgulama)." },
+    { "on": "Walter Lippmann", "arka": "Medya içeriği ile gerçek dünya ilişkisini sistemli olarak ilk araştıran isim; medya gerçeği çarpıtarak yansıtır." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-02-01",
+      "soru": "Mutlu'ya göre bir kitle iletişim aracının ilettiği içeriğin anlaşılabilmesi için öncelikle neyin bilinmesi gerekir?",
+      "secenekler": [
+        "İzleyicilerin demografik özelliklerinin",
+        "Yayın kuruluşunun sahiplik yapısının",
+        "Aracın biçiminin ve yapısının, yani formatının",
+        "Programın reyting değerinin",
+        "Yayının teknik altyapısının"
+      ],
+      "cevap": 2,
+      "aciklama": "Mutlu'ya göre iletiler araç tarafından dolayımlanarak izleyiciye ulaşır; bu yüzden aracın biçimi, yapısı, yani formatı bilinmelidir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-02-02",
+      "soru": "Türkiye'de televizyon programlarının biçim ve içeriğinde önemli değişikliklere ve yeni program türlerinin ortaya çıkmasına yol açan gelişme aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Özel televizyon yayıncılığına geçilmesi",
+        "Renkli yayına geçilmesi",
+        "Uydu yayıncılığının başlaması",
+        "Radyo yayıncılığının sona ermesi",
+        "İnternet yayıncılığının yaygınlaşması"
+      ],
+      "cevap": 0,
+      "aciklama": "Özel televizyon yayıncılığına geçişle programlarda biçim ve içerik değişmiş, yeni program türleri doğmuştur.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-02-03",
+      "soru": "Bir iletişim aracını diğerlerinden ayıran ve çeşitli konuları izleyiciye sunmak için kullanılan formüllere ne ad verilir?",
+      "secenekler": ["Tür", "Saymaca", "Düzgü", "Bağlam", "Format"],
+      "cevap": 4,
+      "aciklama": "Format, her aracı diğerlerinden ayıran ve içeriği sunmak için kullanılan formüllerdir. Televizyondaki içerikler de bu format kurallarına uymak zorundadır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-02-04",
+      "soru": "Televizyonun kendinden önceki araçlardan aldığı özelliklerle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Radyo – geniş kitlelere ulaşabilme",
+        "Sinema – diyalog ve oyunculuk",
+        "Sinema – ekran ve anlatı özellikleri",
+        "Radyo – program yapıları",
+        "Tiyatro – oyunculuk"
+      ],
+      "cevap": 1,
+      "aciklama": "Diyalog ve oyunculuk tiyatrodan alınmıştır. Sinemadan alınanlar ekran ve anlatı özellikleridir.",
+      "onemli": ["2.1", "2.2", "2.3"]
+    },
+    {
+      "id": "tv-02-05",
+      "soru": "Televizyonun sinemadan aldığı temel özellik aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Geniş kitlelere ulaşabilme",
+        "Diyalog",
+        "Program yapıları",
+        "Ekran ve anlatı özellikleri",
+        "Yarışma formatı"
+      ],
+      "cevap": 3,
+      "aciklama": "Sinemadan ekran ve anlatı özellikleri alınmıştır. Geniş kitleye ulaşma ve program yapıları radyodan, diyalog tiyatrodan gelir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-02-06",
+      "soru": "Aşağıdakilerden hangisi radyonun yarattığı ve televizyona aktarılan formatlardan biridir?",
+      "secenekler": ["Reality show", "Belgesel", "Soap opera", "Video klip", "Sinema filmi"],
+      "cevap": 2,
+      "aciklama": "Soap opera, yarışma programları ve haber programları radyonun yarattığı ve televizyona aktarılan formatlardır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-02-07",
+      "soru": "Aşağıdakilerden hangileri radyonun yarattığı formatlar arasında yer alır?\nI. Soap opera\nII. Yarışma programları\nIII. Haber programları",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Üçü de radyonun yarattığı ve sonra televizyona aktarılan formatlardır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-02-08",
+      "soru": "Sinema ile televizyon arasında dramatik anlatı saymacaları bakımından büyük benzerlik bulunmasının nedeni nedir?",
+      "secenekler": [
+        "Aynı yapımcılar tarafından üretilmeleri",
+        "İki araç arasındaki türsel süreklilik",
+        "Aynı izleyici kitlesine seslenmeleri",
+        "Devlet denetimine tabi olmaları",
+        "Aynı teknik ekipmanı kullanmaları"
+      ],
+      "cevap": 1,
+      "aciklama": "İki araç aynı temel anlatım tekniklerine dayanır; bunun nedeni aralarındaki türsel sürekliliktir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "tv-02-09",
+      "soru": "Televizyon kuruluşlarını hazır formatları kullanmaya iten, televizyon yayıncılığının belirleyici özelliği hangisidir?",
+      "secenekler": [
+        "Devlet tekelinde olması",
+        "Yalnızca canlı yayın yapması",
+        "Sinemadan bağımsız gelişmesi",
+        "Sürekli malzeme üretimi ve tüketimi",
+        "Uluslararası standartlara bağlı olması"
+      ],
+      "cevap": 3,
+      "aciklama": "Televizyon sürekli içerik üretip tükettiği için kuruluşlar hazır formatlara yönelmiştir.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "tv-02-10",
+      "soru": "Kejanlıoğlu'na göre tür ayrımı için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Bir çözümleme aracı olarak işlevselliğini korur.",
+        "Televizyon çözümlemesinde tamamen işlevsizdir.",
+        "Yalnızca sinema filmleri için geçerlidir.",
+        "Uluslararası tek bir standarda bağlıdır.",
+        "Programları kesin biçimde sınıflandırmayı sağlar."
+      ],
+      "cevap": 0,
+      "aciklama": "Kejanlıoğlu, tür ayrımının bir çözümleme aracı olarak işlevini koruduğunu söyler; ama televizyonda türlerin kolayca sınıflanamadığını da vurgular.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-02-11",
+      "soru": "Kejanlıoğlu'nun aktardığına göre İngiltere'de televizyon programlarının seçimi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Türsel beklenti geçerlidir ve seçim türün içinden yapılır.",
+        "Seçimi yalnızca reklam verenler belirler.",
+        "Toplumsal ve kültürel beklenti başattır ve seçim türler arasında yapılır.",
+        "Uluslararası bir standart uygulanır.",
+        "Seçim yalnızca haber programları arasında yapılır."
+      ],
+      "cevap": 2,
+      "aciklama": "İngiltere'de toplumsal-kültürel beklenti başattır ve seçim türler arasında yapılır. Türsel beklenti ve türün içinden seçim ise ABD'ye özgüdür.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-02-12",
+      "soru": "Mintz'in ABD televizyonları için yaptığı ve Türkiye için de geçerli görülen saptamaya göre durum komedileri ile aile komedileri arasındaki ayrım nasıldır?",
+      "secenekler": [
+        "Kesin ve nettir.",
+        "Yalnızca yapım bütçesine dayanır.",
+        "Sadece yayın saatine göre yapılır.",
+        "Hiçbir benzerlik taşımazlar.",
+        "Bir derece meselesidir; kesin bir ayrım zorlama olur."
+      ],
+      "cevap": 4,
+      "aciklama": "Mintz'e göre bu iki tür arasındaki fark bir derece meselesidir. Diziler çoğu zaman birden fazla türün özelliğini taşır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-02-13",
+      "soru": "Jakobson'un konuşma olayı modeli filmsel iletişime uygulandığında, modeldeki \"alıcı\" sözcüğünün yerine hangi sözcük kullanılır?",
+      "secenekler": ["İzleyici", "Okuyucu", "Seyirci", "Dinleyici", "Gönderilen"],
+      "cevap": 1,
+      "aciklama": "Filmsel iletişim modelinde \"alıcı\" (receiver) yerine \"okuyucu\" (reader) kullanılır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-02-14",
+      "soru": "Konuşma olayı modeli filme uygulandığında filmsel iletişim modelinin ortaya çıktığı iletişim modeli kime aittir?",
+      "secenekler": ["Walter Lippmann", "Roger Silverstone", "Mintz", "Roman Jakobson", "Kejanlıoğlu"],
+      "cevap": 3,
+      "aciklama": "Filmsel iletişim modeli, Roman Jakobson'un konuşma olayı modelinin filmsel iletişime uygulanmasıyla ortaya çıkar.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-02-15",
+      "soru": "Jakobson'un modelindeki kavramlarla ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Düzgü – kod",
+        "Bildiri – ileti",
+        "Bağlam – dış gerçek",
+        "Oluk – kanal",
+        "Düzgü – fiziksel destek"
+      ],
+      "cevap": 4,
+      "aciklama": "Fiziksel destek \"oluk\"un (kanalın) karşılığıdır. Düzgü ise kod, yani kurallar bütünüdür.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-02-16",
+      "soru": "Filmsel anlatının toplandığı iki temel kanal aşağıdakilerden hangisidir?",
+      "secenekler": ["Ses ve görüntü", "Metin ve fotoğraf", "Işık ve renk", "Diyalog ve müzik", "Çekim ve oyunculuk"],
+      "cevap": 0,
+      "aciklama": "Filmsel anlatı ses (insan sesi, müzik, efekt) ve görüntü (çekim ve kurgulama) olmak üzere iki kanalda toplanır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-02-17",
+      "soru": "Ampirik çalışmalar televizyon izleyicileri hakkında neyi ortaya koymaktadır?",
+      "secenekler": [
+        "İzleyicilerin televizyondaki her şeyi gerçek sandığını",
+        "İzleyicilerin kurmaca programları hiç izlemediğini",
+        "İzleyicilerin televizyon ile gerçek hayat arasındaki farkın ayırdında olduğunu",
+        "İzleyicilerin yalnızca haber programlarına güvendiğini",
+        "İzleyicilerin televizyondan hiç etkilenmediğini"
+      ],
+      "cevap": 2,
+      "aciklama": "Kurmaca ile gerçek arasındaki sınır belirsizleşse de ampirik çalışmalar izleyicilerin bu farkın ayırdında olduğunu gösterir; Silverstone bu farkındalığı medyayla ilişkimizin temel taşı sayar.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "tv-02-18",
+      "soru": "Ünitede drama nasıl tanımlanmaktadır?",
+      "secenekler": [
+        "Gerçekliğin olduğu gibi aktarılması",
+        "Gerçekliğin abartılarak yeniden üretilmesi sanatı",
+        "Yalnızca tiyatroya özgü bir anlatım biçimi",
+        "Haber programlarının alt türü",
+        "Belgesel çekim tekniği"
+      ],
+      "cevap": 1,
+      "aciklama": "Drama, gerçekliğin abartılarak yeniden üretilmesi sanatıdır ve televizyonun doğasına uygundur. Televizyonun dünyası da gerçekliğin abartılmış, basmakalıp ve simgesel bir kopyasıdır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-02-19",
+      "soru": "Televizyonun zaman içinde en etkili toplumsallaştırma aracı hâline gelmesinin nedeni olarak ünitede ne gösterilmektedir?",
+      "secenekler": [
+        "Yayınların ücretsiz olması",
+        "Devletin yayınları denetlemesi",
+        "Program sayısının az olması",
+        "İzleyicilerin sürekli tekrarlanan dramatize dünyayı gerçek sanması",
+        "Haber programlarının çoğalması"
+      ],
+      "cevap": 3,
+      "aciklama": "Televizyon gerçekliği dramatize edip abartarak sürekli tekrarlar; izleyiciler bu dünyayı gerçek sandığı için televizyon en etkili toplumsallaştırma aracı olur.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-02-20",
+      "soru": "Modern kitle iletişim araçlarının içeriği ile gerçek dünya arasındaki ilişkiyi sistemli olarak ilk kez araştıran ve bu araçların gerçek dünyayı çarpıtarak yansıttığını savunan isim kimdir?",
+      "secenekler": ["Walter Lippmann", "Roman Jakobson", "Roger Silverstone", "Erol Mutlu", "Mintz"],
+      "cevap": 0,
+      "aciklama": "Walter Lippmann'a göre kitle iletişim araçları gerçek dünyayı çarpıtarak yansıtır ve bu çarpık algı insanların gerçek hayata doğru müdahalesini engeller.",
+      "onemli": ["5.4"]
+    }
+  ]
+}

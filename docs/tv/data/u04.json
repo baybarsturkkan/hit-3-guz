@@ -1,0 +1,226 @@
+{
+  "unite": 4,
+  "kartlar": [
+    { "on": "Aksop'a göre reality show", "arka": "Haber ve eğlencenin özelliklerini taşıyan, üçüncü sayfa haberciliğinden yola çıkan, özel alandaki kişisel öyküleri sansasyonel sunan, ticari izlenme kaygılı tür." },
+    { "on": "Bugün reality show kapsamı", "arka": "Dramalar ve televizyon filmleri dışındaki tüm kurmaca olmayan programlar: haber, tartışma, sohbet, belgesel, hava durumu." },
+    { "on": "Türkiye'de reality show'un doğuşu", "arka": "1990, ilk özel kanal Star 1 ve ticari yayıncılığa geçiş. Ad ilk kez \"Sıcağı Sıcağına\" (1993) ile anıldı." },
+    { "on": "Çelenk'e göre reality show hangi söylemlerle doğdu?", "arka": "Çok seslilik, tarafsızlık, haberde gerçekçilik." },
+    { "on": "Şiddet en yoğun nerede? (araştırmalar)", "arka": "Kurmacaya dayalı dramalarda; reality show'lardan çok daha yoğun." },
+    { "on": "Günümüz reality show örnekleri", "arka": "Gelinim Olur musun?, O Ses Türkiye, Survivor, Yemekteyiz. Çoğunlukla yarışma biçiminde." },
+    { "on": "Reality show'un temel motifleri", "arka": "Aşk, ihanet, kıskançlık, cinayet: orta sınıf kültürünün yüzyıllardır tükettiği motifler." },
+    { "on": "Aksop'un beş stratejisi", "arka": "Sansasyonelleştirme, geciktirim, kurbanlaştırma, duygusallaştırma, kişiselleştirme." },
+    { "on": "Sansasyonelleştirme örneği", "arka": "Haberlerin arasına serpiştirilen \"az sonra\" bölümleri; yavaşlatılmış/hızlandırılmış çekimler." },
+    { "on": "Gizemlileştirme ve geciktirim", "arka": "Çatışmanın çözümü ertelenir; sunucu dedektif gibi suçlunun peşine düşer, izleyici katılır." },
+    { "on": "Kurbanlaştırma", "arka": "Konuları kurban/saldırgan ikiliğine dayandırma; abartı ve basmakalıp yargılarla yapılır." },
+    { "on": "Kişiselleştirme", "arka": "Özel alandaki trajik olayın kişisel niteliklerin sonucu olduğunu vurgulama." },
+    { "on": "Duygusallaştırma", "arka": "Duygusal çağrışımların sonsuz tekrarı; sözlü ifadeler ve görsel kodlar (slow-motion)." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-04-01",
+      "soru": "Haber ve eğlence programlarının özelliklerini taşıyan, gazetelerin üçüncü sayfa haberciliğinden yola çıkılarak hazırlanan, özel alandaki kişisel öyküleri sansasyonel bir üslupla sunan ve ticari izlenme kaygısının egemen olduğu program türü hangisidir?",
+      "secenekler": ["Soap opera", "Belgesel", "Durum komedisi", "Reality show", "Talk show"],
+      "cevap": 3,
+      "aciklama": "Bu tanım Aksop'un (1998) reality show tanımıdır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-04-02",
+      "soru": "Günümüzde reality show kapsamında değerlendirilen program türleri arasında aşağıdakilerden hangisi **yer almaz**?",
+      "secenekler": ["Haberler", "Tartışma programları", "Belgeseller", "Hava durumu", "Dramalar (diziler)"],
+      "cevap": 4,
+      "aciklama": "Bugün dramalar ve televizyon filmleri dışındaki, yani kurmaca olmayan bütün programlar reality show kapsamında değerlendirilir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-04-03",
+      "soru": "Türkiye'de reality show türü hangi gelişmeyle birlikte ortaya çıkmıştır?",
+      "secenekler": [
+        "1990'da ilk özel kanal Star 1'in yayına başlaması ve ticari yayıncılığa geçiş",
+        "TRT'nin renkli yayına geçmesi",
+        "Uydu yayıncılığının başlaması",
+        "İnternet yayıncılığının yaygınlaşması",
+        "Radyo yayıncılığının sona ermesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Tür Türkiye'de 1990'da ilk özel kanal Star 1'in yayına başlaması ve tecimsel yayıncılığa geçişle ortaya çıkmıştır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-04-04",
+      "soru": "Türkiye'de \"reality show\" adının ilk kez anıldığı program aşağıdakilerden hangisidir?",
+      "secenekler": ["Survivor", "Yemekteyiz", "Sıcağı Sıcağına", "O Ses Türkiye", "Gelinim Olur musun?"],
+      "cevap": 2,
+      "aciklama": "\"Reality show\" adı ilk kez 1993'te yayınlanan \"Sıcağı Sıcağına\" programıyla anılmıştır. Diğerleri türün günümüzdeki örnekleridir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-04-05",
+      "soru": "Çelenk'e göre reality show, devlet tekelini kıran ticari yayıncılığın hangi söylemlerinin ortaya çıkardığı yeni bir program türüdür?",
+      "secenekler": [
+        "Millî birlik, kalkınma, eğitim",
+        "Çok seslilik, tarafsızlık, haberde gerçekçilik",
+        "Kamu yararı, sansür, denetim",
+        "Sanat, estetik, yaratıcılık",
+        "Eğlence, tüketim, moda"
+      ],
+      "cevap": 1,
+      "aciklama": "Çelenk (2005), reality show'u ticari yayıncılığın \"çok seslilik\", \"tarafsızlık\" ve \"haberde gerçekçilik\" söylemlerinin ürünü olarak görür.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-04-06",
+      "soru": "Reality show programlarının en tipik özelliklerinden biri olan ve Avrupa ile Türkiye'de kamuoyu tepkisine, devlet ve uluslararası örgütlerin sınırlamalarına yol açan özellik hangisidir?",
+      "secenekler": ["Uzun reklam kuşakları", "Yabancı yapım olmaları", "Gece geç saatte yayınlanmaları", "Yoğun şiddet gösterimi", "Ünlü sunucularla yapılmaları"],
+      "cevap": 3,
+      "aciklama": "Reality show'ların en tipik özelliklerinden biri yoğun şiddet gösterimidir; bu yüzden tepki görmüş ve yapımcılar şiddeti sınırlamak zorunda kalmıştır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-04-07",
+      "soru": "Şiddetle ilgili araştırmalar televizyon programları hakkında neyi ortaya koymuştur?",
+      "secenekler": [
+        "Kurmacaya dayalı dramaların reality show'lardan çok daha yoğun şiddet içerdiğini",
+        "Reality show'ların hiç şiddet içermediğini",
+        "Haber programlarının en çok şiddet içeren tür olduğunu",
+        "Şiddetin yalnızca yabancı yapımlarda görüldüğünü",
+        "Yarışma programlarının en yoğun şiddet içeren tür olduğunu"
+      ],
+      "cevap": 0,
+      "aciklama": "Araştırmalar, reality show'lardan çok kurmacaya dayalı dramaların daha yoğun şiddet içerdiğini göstermiştir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "tv-04-08",
+      "soru": "Reality show formatı şiddetin düz biçimde sunulmasına hangi yollarla olanak tanır?",
+      "secenekler": ["Animasyon ve müzik", "Altyazı ve dublaj", "Canlandırmalar ve gizli kamera", "Stüdyo seyircisi ve alkış", "Jüri ve oylama"],
+      "cevap": 2,
+      "aciklama": "Reality show, canlandırmalar ve gizli kamera yoluyla şiddetin düz biçimde sunulmasına imkân veren bir formattır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-04-09",
+      "soru": "Haber izlencesi niteliğindeki reality show'larla ilgili aşağıdakilerden hangileri doğrudur?\nI. Gerçeği canlandırarak \"gerçek habercilik\" yaptıklarını iddia ederler.\nII. Olayları dramatize edilmiş kurgusal yöntemlerle sunarak reklam gelirini artırmayı amaçlarlar.\nIII. Kamusal vicdan ve duygu sömürüsünü ilke edinmişlerdir.",
+      "secenekler": ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Üç ifade de doğrudur: Bu programlar gerçek habercilik iddiasıyla olayları dramatize eder, reklam gelirini hedefler ve duygu sömürüsünü ilke edinir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "tv-04-10",
+      "soru": "Ünitede, ilk dönemdeki yoğun şiddet ve acıyı taşımayan günümüz reality show örnekleri arasında sayılan program aşağıdakilerden hangisidir?",
+      "secenekler": ["Sıcağı Sıcağına", "Bir polisiye dizi", "Yemekteyiz", "Bir durum komedisi", "Bir soap opera"],
+      "cevap": 2,
+      "aciklama": "Gelinim Olur musun?, O Ses Türkiye, Survivor ve Yemekteyiz günümüz örnekleridir. Sıcağı Sıcağına türün ilk dönem örneğidir; diğerleri kurmaca türlerdir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-04-11",
+      "soru": "Günümüzdeki reality show'lar çoğunlukla hangi biçimde karşımıza çıkmaktadır?",
+      "secenekler": ["Belgesel", "Yarışma programı", "Haber bülteni", "Durum komedisi", "Soap opera"],
+      "cevap": 1,
+      "aciklama": "Yeni reality show'lar çoğunlukla yarışma programı biçimindedir; birinciye verilecek yüklü para ya da hediyeler özendiricidir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "tv-04-12",
+      "soru": "Günümüz reality show'larındaki katılımcılar için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Türün ilk dönemlerindeki acı, gözyaşı ve dram unsurlarına yine gönderme yaparlar.",
+        "Özel hayatlarından hiç söz etmezler.",
+        "Yalnızca profesyonel oyunculardır.",
+        "İzleyiciyle özdeşleşmeleri istenmez.",
+        "Ödül kazanmayı amaçlamazlar."
+      ],
+      "cevap": 0,
+      "aciklama": "Yoğun şiddet olmasa da katılımcılar bugün de türün ilk dönemindeki acı, gözyaşı ve dram unsurlarına gönderme yapar.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "tv-04-13",
+      "soru": "Reality show'larda anlatının temel unsurları olan öykü ve söylemle birlikte, türün anlatı yapısının çözümlenmesinde önemli rol oynayan öge hangisidir?",
+      "secenekler": ["Sponsor", "Anlatıcı", "Reklam kuşağı", "Yayın saati", "Jüri"],
+      "cevap": 1,
+      "aciklama": "Reality show kendi anlatı dünyasını anlatıcı tipleri ve söylemsel ögelerle kurar; anlatıcı, öykü ve söylemle birlikte çözümlemede önemli rol oynar.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-04-14",
+      "soru": "Reality show'ların seslendiği orta sınıf kültürünün yüzyıllardır tükettiği temel motifler arasında aşağıdakilerden hangisi **sayılmaz**?",
+      "secenekler": ["Aşk", "İhanet", "Kıskançlık", "Cinayet", "Bilimsel buluş"],
+      "cevap": 4,
+      "aciklama": "Aşk, ihanet, kıskançlık ve cinayet temel motiflerdir; reality show bunlarla melodramatik ve bildik bir dünya kurar.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-04-15",
+      "soru": "Reality show'ların izleyiciye sunduğu melodramatik ve bildik dünya hangi tür stratejilerle kurulur?",
+      "secenekler": [
+        "Belgesel ve eğitim temelli stratejilerle",
+        "Bilimsel kanıt temelli stratejilerle",
+        "Sessiz ve durağan anlatım stratejileriyle",
+        "Gerçekçilik ve haz temelli metinsel stratejilerle",
+        "Yalnızca müzik temelli stratejilerle"
+      ],
+      "cevap": 3,
+      "aciklama": "Bu bildik dünya televizyonun teknik olanaklarıyla, gerçekçilik ve haz temelli metinsel stratejilerle kurulur.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-04-16",
+      "soru": "Aşağıdakilerden hangisi Aksop'un reality show'lar için saydığı stratejik yönelimlerden biri **değildir**?",
+      "secenekler": ["Sansasyonelleştirme", "Geciktirim", "Kurbanlaştırma", "Nesnelleştirme", "Kişiselleştirme"],
+      "cevap": 3,
+      "aciklama": "Aksop'un (2000) saydığı stratejiler sansasyonelleştirme, geciktirim, kurbanlaştırma, duygusallaştırma ve kişiselleştirmedir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-04-17",
+      "soru": "Haberlerin arasına serpiştirilen ve görüntülerin yavaşlatılmış ya da hızlandırılmış çekimlerle çekici hâle getirildiği \"az sonra\" bölümleri hangi stratejinin örneğidir?",
+      "secenekler": ["Sansasyonelleştirme", "Kişiselleştirme", "Kurbanlaştırma", "Nesnelleştirme", "Geciktirim"],
+      "cevap": 0,
+      "aciklama": "Sansasyonel üslup, sözcük ve tümce kalıpları ile film/televizyon hileleriyle sağlanır; \"az sonra\" bölümleri bunun örneğidir.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "tv-04-18",
+      "soru": "Sunucunun ya da program ekibinin bir dedektif gibi \"suçlunun\" peşine düştüğü, çatışmanın çözümünün ertelendiği strateji aşağıdakilerden hangisidir?",
+      "secenekler": ["Duygusallaştırma", "Kurbanlaştırma", "Gizemlileştirme ve geciktirim", "Kişiselleştirme", "Sansasyonelleştirme"],
+      "cevap": 2,
+      "aciklama": "Gizemlileştirme ve geciktirimde anlatım gizemli kılınır ve çözüm geciktirilir; böylece izleyicinin katılımı desteklenir.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "tv-04-19",
+      "soru": "Reality show'ların en karakteristik özelliklerinden biri olan ve ele alınan konuları kurban/saldırgan ikiliğine dayandıran strateji hangisidir?",
+      "secenekler": ["Sansasyonelleştirme", "Geciktirim", "Duygusallaştırma", "Kişiselleştirme", "Kurbanlaştırma"],
+      "cevap": 4,
+      "aciklama": "Kurbanlaştırma, konuları kurban/saldırgan ikiliğine dayandırır ve çoğunlukla abartı ile basmakalıp yargılarla yapılır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "tv-04-20",
+      "soru": "Reality show'larda kurban olarak sunulan gruplar arasında aşağıdakilerden hangisi **sayılmaz**?",
+      "secenekler": ["Kadınlar", "Ünlüler", "Yaşlılar", "İşçiler", "Çocuklar"],
+      "cevap": 1,
+      "aciklama": "Kurban olarak sunulanlar kadınlar, çocuklar, sakatlar, yaşlılar, eşcinseller, işçiler ve memurlar gibi gruplardır.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "tv-04-21",
+      "soru": "Soyut bir insan doğası anlayışına dayanan geleneksel anlatı kalıplarını yeniden üreten ve özel alandaki trajik olayın kişisel niteliklerin sonucu olduğunu vurgulayan strateji hangisidir?",
+      "secenekler": ["Sansasyonelleştirme", "Geciktirim", "Kurbanlaştırma", "Kişiselleştirme", "Duygusallaştırma"],
+      "cevap": 3,
+      "aciklama": "Kişiselleştirme, trajik olayın nedenini kişisel özelliklerde arar.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "tv-04-22",
+      "soru": "Hemen bütün reality show'ların ortak özelliği olan, duygusal çağrışım yaratan olayların sonsuz biçimde tekrarına dayanan ve görüntülerin yavaşlatılması (slow-motion) gibi kodlarla yapılan strateji hangisidir?",
+      "secenekler": ["Kurbanlaştırma", "Duygusallaştırma", "Kişiselleştirme", "Geciktirim", "Gizemlileştirme"],
+      "cevap": 1,
+      "aciklama": "Duygusallaştırma hem doğrudan sözlü ifadelerle hem de slow-motion gibi görsel kodlarla yapılır.",
+      "onemli": ["5.6"]
+    }
+  ]
+}

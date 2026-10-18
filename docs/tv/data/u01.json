@@ -1,0 +1,194 @@
+{
+  "unite": 1,
+  "kartlar": [
+    { "on": "\"Sürekli akış\" kavramı kime aittir?", "arka": "Raymond Williams (1974). Televizyonu \"bir teknoloji ve kültürel biçim\" olarak ele alır." },
+    { "on": "\"Parçalı akış\" ve \"eve ait bir araç\" fikri kime aittir?", "arka": "John Ellis (1982). Williams'ın sürekli akış görüşüne itiraz etmiştir." },
+    { "on": "Williams ve Ellis'in yaklaşımlarını \"büyük anlatı\" olarak niteleyen kimdir?", "arka": "Christine Geraghty. Bu yaklaşımların özgül anlatı formlarına odaklanmayı zorlaştırdığını söyler." },
+    { "on": "Erol Mutlu'nun önerisi nedir?", "arka": "Toplumbilimsel yaklaşımlar kısıtlıdır; bu kısır döngüden çıkmak için bir televizyon estetiği geliştirilmelidir." },
+    { "on": "\"Televizyon\" sözcüğünün kökeni ve anlamı", "arka": "Latince kökenlidir; \"uzağı görmek\" demektir." },
+    { "on": "\"Televizyon nedir?\" sorusunun iki güçlüğü", "arka": "1) Kültürel değer sorunu\n2) Popüler olanla gerilim" },
+    { "on": "Televizyon teknolojinin yanında hangi biçimlerdir?", "arka": "Toplumsal, kültürel ve endüstriyel bir biçimdir. Eleştirilerin çoğu da bu biçimine yöneliktir." },
+    { "on": "Zillmann'a göre bilgi kapasitesi neye hizmet ediyor?", "arka": "İş kadar, belki daha da fazla eğlenceye." },
+    { "on": "Çağımızı \"Eğlence Çağı\" olarak adlandıranlar", "arka": "Pazar analistleri ve medya araştırmacıları (Çakır, 2005)." },
+    { "on": "Televizyonun hayatı doğrudan ve dolaylı temsili", "arka": "Doğrudan: haber, belgesel, reality show\nDolaylı: film, dizi, kurgusal canlandırma" },
+    { "on": "Postman'a göre televizyon neden tarihsel bakış kazandıramaz?", "arka": "Şimdiki zamanı merkeze alır ve bütünden çok parçaya, imaja önem verir." }
+  ],
+  "sorular": [
+    {
+      "id": "tv-01-01",
+      "soru": "Televizyonu \"bir teknoloji ve kültürel biçim\" olarak ele alan ve \"sürekli akış\" kavramını geliştiren kuramcı aşağıdakilerden hangisidir?",
+      "secenekler": ["John Ellis", "Raymond Williams", "Christine Geraghty", "Neil Postman", "Erol Mutlu"],
+      "cevap": 1,
+      "aciklama": "Sürekli akış kavramı Raymond Williams'a (1974) aittir. John Ellis bu görüşe itiraz edip parçalı akışı önermiştir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "tv-01-02",
+      "soru": "Williams'ın görüşüne itiraz ederek televizyonu \"eve ait bir araç\" olarak tanımlayan ve \"parçalı akış\" kavramını öneren kuramcı kimdir?",
+      "secenekler": ["Raymond Williams", "Dolf Zillmann", "Neil Postman", "John Ellis", "Christine Geraghty"],
+      "cevap": 3,
+      "aciklama": "John Ellis (1982), televizyonu eve ait bir araç olarak görür ve yayının parçalı bir akıştan oluştuğunu savunur.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "tv-01-03",
+      "soru": "Williams ve Ellis'in yaklaşımlarının televizyona ilişkin \"büyük anlatılar\" olduğunu ve televizyonun özgül anlatı formlarına odaklanmaya kolayca izin vermediğini belirten isim aşağıdakilerden hangisidir?",
+      "secenekler": ["Erol Mutlu", "Neil Postman", "Raymond Williams", "Dolf Zillmann", "Christine Geraghty"],
+      "cevap": 4,
+      "aciklama": "Bu eleştiri Christine Geraghty'ye (2003) aittir. İki yaklaşım da televizyonu bütünüyle açıklamaya çalıştığı için tek tek program türlerini geri planda bırakır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "tv-01-04",
+      "soru": "\"Televizyon nedir?\" sorusu üzerine düşünürken karşılaşılan **ilk** güçlük aşağıdakilerden hangisidir?",
+      "secenekler": ["Kültürel değer sorunu", "Reyting ölçümlerinin güvenilmezliği", "Popüler olanla yaşanan gerilim", "Yayın akışının denetlenmesi", "İzleyici sayısının belirsizliği"],
+      "cevap": 0,
+      "aciklama": "İlk güçlük kültürel değer sorunudur. Popüler olanla gerilim ise ikinci güçlük olarak anılır.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "tv-01-05",
+      "soru": "Erol Mutlu'ya göre televizyona toplumbilimsel yaklaşımlarla bakmanın yarattığı kısır döngüden kurtulmak için ne yapılmalıdır?",
+      "secenekler": [
+        "Yayınlar devlet denetimine alınmalıdır.",
+        "Psikanalitik çözümlemeye ağırlık verilmelidir.",
+        "Bir televizyon estetiği geliştirmeye çaba harcanmalıdır.",
+        "İzleyici araştırmalarından vazgeçilmelidir.",
+        "Sürekli akış kavramı terk edilmelidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Mutlu (1991), toplumbilimsel yaklaşımların kısıtlı olduğunu söyler ve çıkış yolu olarak televizyon estetiğinin geliştirilmesini önerir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "tv-01-06",
+      "soru": "Latince kökenli \"televizyon\" sözcüğünün anlamı aşağıdakilerden hangisidir?",
+      "secenekler": ["Görüntüyü kaydetmek", "Sesi uzağa iletmek", "Işıkla yazmak", "Uzağı görmek", "Kitleye seslenmek"],
+      "cevap": 3,
+      "aciklama": "Televizyon \"uzağı görmek\" demektir ve insanın görme duyusunun ulaştığı en ileri aşama olarak görülür.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "tv-01-07",
+      "soru": "Televizyonla ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Görselliği evlere getiren ilk kitle iletişim aracıdır.\nII. Televizyona yöneltilen eleştirilerin çoğu teknolojik yapısına yöneliktir.\nIII. Televizyon programları ancak izleyiciyle etkileşim içinde gerçekleşir.",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve III", "II ve III", "I, II ve III"],
+      "cevap": 2,
+      "aciklama": "I ve III doğrudur. II yanlıştır: eleştirilerin çoğu televizyonun teknolojisine değil, toplumsal, kültürel ve endüstriyel biçimine yöneliktir.",
+      "onemli": ["2.2", "2.4"]
+    },
+    {
+      "id": "tv-01-08",
+      "soru": "Televizyona yöneltilen eleştirilerin büyük bölümü neye yöneliktir?",
+      "secenekler": [
+        "Yayın teknolojisinin yetersizliğine",
+        "Toplumsal, kültürel ve endüstriyel biçimine",
+        "Görüntü kalitesine",
+        "Vericilerin kapsama alanına",
+        "Cihazların fiyatına"
+      ],
+      "cevap": 1,
+      "aciklama": "Televizyon yalnızca teknolojik bir yapı değil; toplumsal, kültürel ve endüstriyel bir biçimdir. Eleştirilerin çoğu da bu biçimine yöneliktir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "tv-01-09",
+      "soru": "Aşağıdakilerden hangisi televizyonu dilsel bir metin ya da doku olarak gören düşünürlerin sorduğu sorulardan biri **değildir**?",
+      "secenekler": [
+        "Her medya aracına özgü dilbilgisel kodların kökleri nelerdir?",
+        "Bu kodlar yüz yüze görüşmelerde kullanılan kodlarla ne ölçüde örtüşür?",
+        "Medya sahipliği ve kontrolü içeriği nasıl etkiler?",
+        "Metni oluşturan estetik ögeler algı üzerinde nasıl bir rol oynar?",
+        "Dilbilgisel manipülasyonlar duygusal tepkileri nasıl etkiler?"
+      ],
+      "cevap": 2,
+      "aciklama": "Medya sahipliği ve kontrolü sorusu içeriğe odaklanan tartışmalara aittir. Diğerleri televizyonu dilsel bir metin olarak görenlerin sorularıdır.",
+      "onemli": ["3.1", "3.2"]
+    },
+    {
+      "id": "tv-01-10",
+      "soru": "Televizyon içeriğine odaklanan tartışmalarda aşağıdaki sorulardan hangisi yer alır?",
+      "secenekler": [
+        "Her araca özgü dilbilgisel kodlar nasıl ortaya çıkarılır?",
+        "Estetik ögeler içeriğin algılanmasını nasıl etkiler?",
+        "Yayın vericileri hangi frekansta çalışmalıdır?",
+        "Dilbilgisel kodlar yüz yüze iletişim kodlarıyla örtüşür mü?",
+        "İçeriğin belirlenmesinde ekonomik, ideolojik ve politik güçlerin rolü nedir?"
+      ],
+      "cevap": 4,
+      "aciklama": "İçeriğe odaklanan tartışmalar; içeriğin oluşumu, sahiplik, gerçeklikle ilişki, izleyici yorumu ve ekonomik-ideolojik-politik güçlerin rolü gibi konuları sorar. Kodlar ve estetik ögeler dilsel yaklaşımın sorularıdır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "tv-01-11",
+      "soru": "Zillmann'a göre günümüzdeki büyük bilgi üretme ve aktarma kapasitesi için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "İş kadar, belki daha da fazla eğlenceye hizmet etmektedir.",
+        "Yalnızca iş ve üretim alanına hizmet etmektedir.",
+        "Eğlenceyi tamamen ortadan kaldırmıştır.",
+        "Sadece haber programlarını çoğaltmıştır.",
+        "Kamusal toplantıları güçlendirmiştir."
+      ],
+      "cevap": 0,
+      "aciklama": "Zillmann, \"bilgi çağı\" adlandırmasını tümden reddetmez; ama bu kapasitenin iş kadar, belki daha fazla eğlenceye hizmet ettiğinin gözden kaçtığını söyler.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "tv-01-12",
+      "soru": "Pazar analistleri ve medya araştırmacıları içinde yaşadığımız çağı nasıl adlandırmaktadır?",
+      "secenekler": ["Bilgi Çağı", "Gösteri Çağı", "İmaj Çağı", "Eğlence Çağı", "Sanayi Çağı"],
+      "cevap": 3,
+      "aciklama": "İnsanların medyada en çok eğlenceyi araması nedeniyle hem pazar analistleri hem medya araştırmacıları çağımızı \"Eğlence Çağı\" olarak adlandırır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "tv-01-13",
+      "soru": "Elektronik kitle iletişim araçlarının ortaya çıkışıyla eğlence ve oyunun doğası nasıl değişmiştir?",
+      "secenekler": [
+        "Görsel bir gösteriden katılım faaliyetine dönüşmüştür.",
+        "Bir katılım faaliyetinden görsel bir gösteriye dönüşmüştür.",
+        "Evden kamusal toplantı mekânlarına taşınmıştır.",
+        "Toplumsal bir etkinlik olma özelliğini güçlendirmiştir.",
+        "Hiçbir değişikliğe uğramamıştır."
+      ],
+      "cevap": 1,
+      "aciklama": "Eğlence ve oyun, insanların katıldığı bir etkinlikten izlenen bir görsel gösteriye dönüşmüş; büyük ölçüde evde, özel alanda yaşanır olmuştur.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "tv-01-14",
+      "soru": "Aşağıdaki yapımlardan hangileri televizyonun hayatı **doğrudan** temsil etme iddiasındaki örnekleridir?\nI. Belgesel\nII. Dizi\nIII. Reality show\nIV. Film",
+      "secenekler": ["I ve III", "I ve II", "II ve IV", "III ve IV", "I, III ve IV"],
+      "cevap": 0,
+      "aciklama": "Haber programları, belgeseller ve reality show'lar hayatı doğrudan; filmler, diziler ve kurgusal canlandırmalar dolaylı temsil eder.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "tv-01-15",
+      "soru": "Postman'a göre televizyonun insanlara tarihsel bir bakış açısı kazandıramamasının en önemli nedeni nedir?",
+      "secenekler": [
+        "Yayınların çok pahalı olması",
+        "İzleyicinin pasif olması",
+        "Devlet denetiminin yoğunluğu",
+        "Reklam sürelerinin uzunluğu",
+        "Bütünden çok parçaya ve imaja önem vermesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Postman'a göre televizyon şimdiki zamanı merkeze alır ve bütünden çok parçaya, imaja önem verir; bu yüzden tarihsel perspektif kazandıramaz.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "tv-01-16",
+      "soru": "Postman televizyonu eleştirirken onun hangi özelliğine dikkat çeker?",
+      "secenekler": [
+        "Sürekli tüketim, sürekli yenilik ve sürekli anındalık",
+        "Tarihsel derinlik ve bütünlük",
+        "Geçmişe dönük anlatım ve kalıcılık",
+        "Yavaş tempo ve ayrıntılı çözümleme",
+        "Katılımcı ve etkileşimli yapı"
+      ],
+      "cevap": 0,
+      "aciklama": "Postman, televizyonun sürekli tüketim, yenilik ve anındalık (şimdilik) özelliğini vurgular: Her görüntü ya da haber bir sonrakiyle hemen eskir.",
+      "onemli": ["4.5"]
+    }
+  ]
+}
