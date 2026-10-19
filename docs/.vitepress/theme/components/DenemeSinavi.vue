@@ -1,11 +1,14 @@
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue'
+import { computed, nextTick, onMounted, ref, useId } from 'vue'
 import TestOyna from './TestOyna.vue'
 import { DERSLER, VIZE_SON_UNITE, dersBul } from '../../dersler'
 import { denemeKaydet, durum, yukle } from '../store'
 import { cikmisVarMi, cikmisYukle, dengeliSec, karistir, sorulariYukle, uniteVarMi, type KonumluSoru } from '../veri'
 
 type Kaynak = 'cikmis' | 'unite' | 'karisik'
+
+const uid = useId()
+const ayarBaslik = ref<HTMLElement | null>(null)
 
 const ders = ref(DERSLER[0].slug)
 const tur = ref<'vize' | 'final'>('vize')
@@ -61,6 +64,12 @@ async function baslat() {
   window.scrollTo({ top: 0 })
 }
 
+/** Teste geçince odak TestOyna'da ilk sorunun başlığına gider; dönüşte ayarların başına. */
+function ayarlaraDon() {
+  basladi.value = false
+  nextTick(() => ayarBaslik.value?.focus())
+}
+
 function bitti(s: { dogru: number; toplam: number; sureSn: number }) {
   denemeKaydet({ ders: ders.value, tur: tur.value, dogru: s.dogru, toplam: s.toplam, sureSn: s.sureSn, tarih: Date.now() })
 }
@@ -73,56 +82,55 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
 <template>
   <div class="kutu-bilesen">
     <template v-if="!basladi">
-      <div class="form-satir">
-        <span class="etiket">Ders</span>
+      <h2 ref="ayarBaslik" class="sr-only" tabindex="-1">Deneme ayarları</h2>
+      <fieldset class="form-satir">
+        <legend class="etiket">Ders</legend>
         <div class="secim-grup">
-          <button
-            v-for="d in DERSLER"
-            :key="d.slug"
-            type="button"
-            class="cip"
-            :class="{ aktif: ders === d.slug }"
-            @click="ders = d.slug"
-          >
-            {{ d.kisa }}
-          </button>
+          <label v-for="d in DERSLER" :key="d.slug" class="cip" :class="{ aktif: ders === d.slug }">
+            <input v-model="ders" class="cip-girdi" type="radio" :name="`${uid}-ders`" :value="d.slug" />
+            {{ d.kisa }}<span v-if="d.ad !== d.kisa" class="sr-only"> ({{ d.ad }})</span>
+          </label>
         </div>
-      </div>
-      <div class="form-satir">
-        <span class="etiket">Sınav</span>
+      </fieldset>
+      <fieldset class="form-satir">
+        <legend class="etiket">Sınav</legend>
         <div class="secim-grup">
-          <button type="button" class="cip" :class="{ aktif: tur === 'vize' }" @click="tur = 'vize'">
-            Vize (Ünite 1–{{ VIZE_SON_UNITE }})
-          </button>
-          <button type="button" class="cip" :class="{ aktif: tur === 'final' }" @click="tur = 'final'">
-            Final (Ünite 1–14)
-          </button>
+          <label class="cip" :class="{ aktif: tur === 'vize' }">
+            <input v-model="tur" class="cip-girdi" type="radio" :name="`${uid}-tur`" value="vize" />
+            <span aria-hidden="true">Vize (Ünite 1–{{ VIZE_SON_UNITE }})</span>
+            <span class="sr-only">Vize, ünite 1 ile {{ VIZE_SON_UNITE }} arası</span>
+          </label>
+          <label class="cip" :class="{ aktif: tur === 'final' }">
+            <input v-model="tur" class="cip-girdi" type="radio" :name="`${uid}-tur`" value="final" />
+            <span aria-hidden="true">Final (Ünite 1–14)</span>
+            <span class="sr-only">Final, ünite 1 ile 14 arası</span>
+          </label>
         </div>
-      </div>
-      <div class="form-satir">
-        <span class="etiket">Soru sayısı</span>
+      </fieldset>
+      <fieldset class="form-satir">
+        <legend class="etiket">Soru sayısı</legend>
         <div class="secim-grup">
-          <button v-for="n in [10, 20, 30, 40]" :key="n" type="button" class="cip" :class="{ aktif: adet === n }" @click="adet = n">
-            {{ n }}
-          </button>
+          <label v-for="n in [10, 20, 30, 40]" :key="n" class="cip" :class="{ aktif: adet === n }">
+            <input v-model.number="adet" class="cip-girdi" type="radio" :name="`${uid}-adet`" :value="n" />
+            {{ n }}<span class="sr-only"> soru</span>
+          </label>
         </div>
-      </div>
-      <div v-if="cikmisVar" class="form-satir">
-        <span class="etiket">Soru kaynağı</span>
+      </fieldset>
+      <fieldset v-if="cikmisVar" class="form-satir">
+        <legend class="etiket">Soru kaynağı</legend>
         <div class="secim-grup">
-          <button
+          <label
             v-for="k in (['cikmis', 'unite', 'karisik'] as Kaynak[])"
             :key="k"
-            type="button"
             class="cip"
             :class="{ aktif: kaynak === k }"
-            @click="kaynak = k"
           >
+            <input v-model="kaynak" class="cip-girdi" type="radio" :name="`${uid}-kaynak`" :value="k" />
             {{ kaynakAdi[k] }}
-          </button>
+          </label>
         </div>
-      </div>
-      <label class="form-satir satir-ici"><input v-model="sureli" type="checkbox" /> Süreli (soru başına 1 dakika: {{ adet }} dk)</label>
+      </fieldset>
+      <label class="form-satir satir-ici"><input v-model="sureli" type="checkbox" /> Süreli (soru başına 1 dakika: {{ adet }}<span aria-hidden="true"> dk</span><span class="sr-only"> dakika</span>)</label>
       <label v-if="cikmisVar && etkinKaynak !== 'unite'" class="form-satir satir-ici">
         <input v-model="eskiDahil" type="checkbox" /> Güncel e-kitapta artık yer almayan eski konulardaki çıkmış soruları da kat
       </label>
@@ -148,9 +156,9 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
       </button>
 
       <template v-if="gecmis.length">
-        <h3>Son denemelerin</h3>
+        <h2 class="bilesen-h2">Son denemelerin</h2>
         <table class="tablo">
-          <thead><tr><th>Tarih</th><th>Ders</th><th>Tür</th><th>Puan</th></tr></thead>
+          <thead><tr><th scope="col">Tarih</th><th scope="col">Ders</th><th scope="col">Tür</th><th scope="col">Puan</th></tr></thead>
           <tbody>
             <tr v-for="g in gecmis" :key="g.tarih">
               <td>{{ tarih(g.tarih) }}</td>
@@ -168,16 +176,50 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
         <strong>{{ dersBul(ders)?.ad }}</strong> · {{ turAdi[tur] }} denemesi ·
         {{ kaynakAdi[etkinKaynak].toLocaleLowerCase('tr') }} · {{ sorular.length }} soru
         <span v-if="sorular.length < adet">(havuzda {{ havuz }} soru vardı)</span>
-        · <a href="#" @click.prevent="basladi = false">Ayarlara dön</a>
+        · <button type="button" class="metin-dugme" @click="ayarlaraDon">Ayarlara dön</button>
       </p>
       <TestOyna
         :sorular="sorular"
         mod="sinav"
         :sure-sn="sureli ? sorular.length * 60 : 0"
         etiket-goster
+        :baslik-duzeyi="2"
+        oto-odak
         @bitti="bitti"
         @yeniden="baslat"
       />
     </template>
   </div>
 </template>
+
+<style scoped>
+/* fieldset/legend tarayıcı varsayılanları sıfırlanır: görünüm eski etiket+düğme satırıyla aynı. */
+fieldset.form-satir {
+  border: 0;
+  padding: 0;
+  min-width: 0;
+}
+legend.etiket {
+  padding: 0;
+}
+/* Radyo düğmesi görünmez; seçim çipi onun görsel karşılığı ve odak halkasını taşır. */
+label.cip {
+  position: relative;
+  display: inline-block;
+  user-select: none;
+}
+/* Girdi çipin tamamını kaplar ama görünmez: dokunmatik ekran okuyucuda çipe dokunmak radyoyu bulur. */
+.cip-girdi {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  opacity: 0;
+  cursor: pointer;
+}
+label.cip:has(> input:focus-visible) {
+  outline: 3px solid var(--hit-odak);
+  outline-offset: 2px;
+}
+</style>

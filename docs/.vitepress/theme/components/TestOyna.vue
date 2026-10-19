@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onBeforeUnmount, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue'
 import { withBase } from 'vitepress'
 import { cevapKaydet, durum, yukle } from '../store'
 import { HARFLER, bicimle, uniteVarMi, type KonumluSoru } from '../veri'
@@ -12,13 +12,21 @@ const props = withDefaults(
     mod?: 'aninda' | 'sinav'
     sureSn?: number
     etiketGoster?: boolean
+    /** Bileşen içi başlıkların düzeyi (sayfadaki üst başlığa göre). */
+    baslikDuzeyi?: 2 | 3 | 4
+    /** Bileşen görünür olduğunda odak ilk sorunun başlığına taşınsın mı (ör. "Başlat" düğmesinden sonra). */
+    otoOdak?: boolean
   }>(),
-  { mod: 'aninda', sureSn: 0, etiketGoster: false },
+  { mod: 'aninda', sureSn: 0, etiketGoster: false, baslikDuzeyi: 3, otoOdak: false },
 )
 const emit = defineEmits<{
   bitti: [sonuc: { dogru: number; toplam: number; sureSn: number }]
   yeniden: []
 }>()
+
+const uid = useId()
+const hBaslik = computed(() => `h${props.baslikDuzeyi}`)
+const hAlt = computed(() => `h${Math.min(6, props.baslikDuzeyi + 1)}`)
 
 const sira = ref(0)
 const cevaplar = ref<(number | null)[]>([])
@@ -29,27 +37,81 @@ const gecen = ref(0)
 const cikanlar = ref(new Set<string>())
 let zamanlayici: ReturnType<typeof setInterval> | undefined
 
+// ---- Odak ve ekran okuyucu duyuruları ----
+const kok = ref<HTMLElement | null>(null)
+const soruBaslik = ref<HTMLElement | null>(null)
+const sonucBaslik = ref<HTMLElement | null>(null)
+/** Kalıcı, boş başlayan aria-live bölgesinin içeriği. */
+const duyuru = ref('')
+let duyuruSayac = 0
+
+/** Metni live bölgeye bir kez yazar: önce boşaltır, sonra yazar (aynı metin de yeniden okunur). */
+function duyur(metin: string) {
+  const no = ++duyuruSayac
+  duyuru.value = ''
+  setTimeout(() => {
+    if (no === duyuruSayac) duyuru.value = metin
+  }, 60)
+}
+function duyuruTemizle() {
+  duyuruSayac++
+  duyuru.value = ''
+}
+function odakla(hedef: typeof soruBaslik) {
+  nextTick(() => hedef.value?.focus())
+}
+/** Odak bu bileşenin içinde mi (ya da kayboldu mu)? Dışarıdaki bir kontrolden odak çalınmaz. */
+function odakBizde() {
+  if (typeof document === 'undefined') return false
+  const a = document.activeElement
+  return !a || a === document.body || !!kok.value?.contains(a)
+}
+/** bicimle() biçimini düz metne çevirir (duyurular için). */
+const duz = (m: string) =>
+  m
+    .replace(/\*\*(.+?)\*\*/g, '$1')
+    .replace(/\s*\n+\s*/g, ' ')
+    .trim()
+const cumle = (m: string) => {
+  const t = duz(m)
+  return /[.!?…:]$/.test(t) ? t : `${t}.`
+}
+
 function baslat() {
+  const odakIcerde = odakBizde()
   sira.value = 0
   cevaplar.value = props.sorular.map(() => null)
   bitti.value = false
   sadeceYanlis.value = false
   cikanlar.value = new Set()
   gecen.value = 0
+  duyuruTemizle()
   clearInterval(zamanlayici)
   zamanlayici = setInterval(() => {
     if (bitti.value) return
     gecen.value++
-    if (props.sureSn && gecen.value >= props.sureSn) bitir(true)
+    if (props.sureSn) {
+      const kalan = props.sureSn - gecen.value
+      if (kalan <= 0) bitir(true)
+      else if (kalan === 300 && props.sureSn > 300) duyur('Sınavın bitmesine 5 dakika kaldı.')
+      else if (kalan === 60 && props.sureSn > 60) duyur('Sınavın bitmesine 1 dakika kaldı.')
+    }
   }, 1000)
+  return odakIcerde
 }
 
 onMounted(() => {
   yukle()
   baslat()
+  if (props.otoOdak) odakla(soruBaslik)
 })
 onBeforeUnmount(() => clearInterval(zamanlayici))
-watch(() => props.sorular, baslat)
+watch(
+  () => props.sorular,
+  () => {
+    if (baslat()) odakla(soruBaslik)
+  },
+)
 
 const soru = computed(() => props.sorular[sira.value])
 const secili = computed(() => cevaplar.value[sira.value] ?? null)
@@ -60,22 +122,40 @@ const kalanSn = computed(() => Math.max(0, props.sureSn - gecen.value))
 const yuzde = computed(() => (props.sorular.length ? Math.round((dogruSayisi.value / props.sorular.length) * 100) : 0))
 
 function sec(i: number) {
+  // Kilitli şıklar aria-disabled: odaklanabilir ve okunur, ama tıklama yok sayılır.
   if (kilitli.value) return
   cevaplar.value[sira.value] = i
   if (props.mod === 'aninda') {
-    const id = soru.value.id
+    const s = soru.value
+    const id = s.id
     const listedeydi = !!durum.tekrar[id]
-    cevapKaydet(id, i === soru.value.cevap)
+    const dogru = i === s.cevap
+    cevapKaydet(id, dogru)
     if (listedeydi && !durum.tekrar[id]) cikanlar.value.add(id)
+    let not = ''
+    if (!dogru) not = ' Soru tekrar listene eklendi.'
+    else if (cikanlar.value.has(id)) not = ' Art arda ikinci doğru: soru tekrar listesinden çıktı.'
+    else if (durum.tekrar[id]) not = ' Soru tekrar listende; bir doğru daha ve çıkıyor.'
+    const bas = dogru
+      ? 'Doğru.'
+      : `Yanlış. Doğru cevap ${HARFLER[s.cevap]} şıkkı: ${cumle(s.secenekler[s.cevap])}`
+    duyur(`${bas} ${cumle(s.aciklama)}${not}`)
   }
 }
 
+function soruyaGit(i: number) {
+  if (i < 0 || i >= props.sorular.length) return
+  duyuruTemizle()
+  sira.value = i
+  odakla(soruBaslik)
+}
 function ileri() {
-  if (sira.value < props.sorular.length - 1) sira.value++
+  if (sira.value < props.sorular.length - 1) soruyaGit(sira.value + 1)
   else if (props.mod === 'aninda') bitir()
+  else duyur('Bu son soru. Sınavı bitirmek için "Sınavı bitir" düğmesini kullan.')
 }
 function geri() {
-  if (sira.value > 0) sira.value--
+  if (sira.value > 0) soruyaGit(sira.value - 1)
 }
 
 function bitir(sureDoldu = false) {
@@ -91,12 +171,23 @@ function bitir(sureDoldu = false) {
   bitti.value = true
   clearInterval(zamanlayici)
   emit('bitti', { dogru: dogruSayisi.value, toplam: props.sorular.length, sureSn: gecen.value })
+  const toplam = props.sorular.length
+  const bosKismi = props.mod === 'sinav' ? `, ${toplam - cevaplanan.value} boş` : ''
+  duyur(
+    `${sureDoldu ? 'Süre doldu. ' : ''}Test bitti. ${toplam} sorudan ${dogruSayisi.value} doğru${bosKismi}. ` +
+      `Puan: 100 üzerinden ${yuzde.value}.`,
+  )
+  odakla(sonucBaslik)
 }
 
 function tus(e: KeyboardEvent) {
   if (bitti.value || !soru.value) return
-  const hedef = e.target as HTMLElement
+  if (e.ctrlKey || e.altKey || e.metaKey) return
+  const hedef = e.target as HTMLElement | null
   if (hedef && ['INPUT', 'TEXTAREA', 'SELECT'].includes(hedef.tagName)) return
+  // Odaklı düğme/bağlantıda Enter ve Space tarayıcının kendi işi: çift tetiklemeyi önle.
+  const etkilesimli = !!hedef?.closest?.('button, a, label, summary, [role="button"]')
+  if ((e.key === 'Enter' || e.key === ' ') && etkilesimli) return
   const harf = HARFLER.indexOf(e.key.toUpperCase())
   const rakam = Number(e.key) - 1
   if (harf >= 0) sec(harf)
@@ -126,6 +217,9 @@ const sonucListesi = computed(() =>
     .map((s, i) => ({ s, i, c: cevaplar.value[i] }))
     .filter((x) => !sadeceYanlis.value || x.c !== x.s.cevap),
 )
+watch(sadeceYanlis, () => {
+  if (bitti.value) duyur(`${sonucListesi.value.length} soru gösteriliyor.`)
+})
 
 function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: boolean) {
   return {
@@ -134,10 +228,24 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
     yanlis: goster && c === i && i !== s.cevap,
   }
 }
+/** Şıkkın durumu: renge ek olarak görünür etiket ve ekran okuyucu metni. */
+function secenekDurumu(i: number, s: KonumluSoru, c: number | null, goster: boolean) {
+  if (!goster) return null
+  if (i === s.cevap) return { sinif: 'iyi', isaret: '✓', metin: 'Doğru cevap', ek: c === i ? ', senin cevabın' : '' }
+  if (c === i) return { sinif: 'kotu', isaret: '✗', metin: 'Senin cevabın', ek: ', yanlış' }
+  return null
+}
+function sonucDurumu(c: number | null, s: KonumluSoru) {
+  if (c === null) return { sinif: 'notr', metin: 'Boş' }
+  return c === s.cevap ? { sinif: 'iyi', metin: 'Doğru' } : { sinif: 'kotu', metin: 'Yanlış' }
+}
 </script>
 
 <template>
-  <div class="test" tabindex="-1" @keydown="tus">
+  <div ref="kok" class="test" tabindex="-1" @keydown="tus">
+    <!-- Kalıcı duyuru bölgesi: boş başlar, yalnız olaylarda (cevap, süre uyarısı, sonuç) dolar. -->
+    <div class="sr-only" aria-live="polite" aria-atomic="true">{{ duyuru }}</div>
+
     <template v-if="!sorular.length">
       <p class="test-bos">Bu bölüm için henüz soru yok.</p>
     </template>
@@ -145,40 +253,62 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
     <!-- Soru çözme ekranı -->
     <template v-else-if="!bitti && soru">
       <div class="test-ust">
-        <span>Soru {{ sira + 1 }} / {{ sorular.length }}</span>
+        <component :is="hBaslik" :id="`${uid}-konum`" ref="soruBaslik" class="test-baslik" tabindex="-1">
+          <span aria-hidden="true">Soru {{ sira + 1 }} / {{ sorular.length }}</span>
+          <span class="sr-only">Soru {{ sira + 1 }}, toplam {{ sorular.length }}</span>
+        </component>
         <span v-if="mod === 'aninda'">Doğru: {{ dogruSayisi }}</span>
         <span v-else>Cevaplanan: {{ cevaplanan }} / {{ sorular.length }}</span>
-        <span v-if="mod === 'sinav' && sureSn" class="sure" :class="{ az: kalanSn < 60 }">⏱ {{ sureYazi(kalanSn) }}</span>
+        <span v-if="mod === 'sinav' && sureSn" class="sure" :class="{ az: kalanSn < 60 }">
+          <span aria-hidden="true">⏱ </span><span class="sr-only">Kalan süre: </span>{{ sureYazi(kalanSn) }}
+        </span>
       </div>
-      <div class="ilerleme"><div :style="{ width: ((sira + 1) / sorular.length) * 100 + '%' }" /></div>
+      <div class="ilerleme" aria-hidden="true"><div :style="{ width: ((sira + 1) / sorular.length) * 100 + '%' }" /></div>
 
       <p v-if="etiketGoster" class="soru-etiket">{{ etiket(soru) }}</p>
-      <p class="soru-metin" v-html="bicimle(soru.soru)" />
-      <div class="secenekler" role="group" aria-label="Seçenekler">
+      <p :id="`${uid}-kok`" class="soru-metin" v-html="bicimle(soru.soru)" />
+      <div class="secenekler" role="group" :aria-labelledby="`${uid}-konum ${uid}-kok`">
         <button
           v-for="(sec_, i) in soru.secenekler"
           :key="i"
           type="button"
           class="secenek"
-          :class="secenekSinifi(i, soru, secili, mod === 'aninda' && secili !== null)"
-          :aria-pressed="secili === i"
-          :disabled="kilitli && secili !== i && i !== soru.cevap"
+          :class="[
+            secenekSinifi(i, soru, secili, mod === 'aninda' && secili !== null),
+            { pasif: kilitli && secili !== i && i !== soru.cevap },
+          ]"
+          :aria-pressed="secili === i ? 'true' : 'false'"
+          :aria-disabled="kilitli ? 'true' : undefined"
           @click="sec(i)"
         >
-          <span class="harf">{{ HARFLER[i] }}</span><span v-html="bicimle(sec_)" />
+          <span class="harf" aria-hidden="true">{{ HARFLER[i] }}</span>
+          <span class="secenek-metin">
+            <span class="sr-only">{{ HARFLER[i] }} şıkkı: </span><span v-html="bicimle(sec_)" />
+            <template v-for="d in [secenekDurumu(i, soru, secili, mod === 'aninda' && secili !== null)]" :key="'d' + i">
+              <span v-if="d" class="durum-etiketi" :class="d.sinif">
+                <span class="sr-only">. </span><span aria-hidden="true">{{ d.isaret }}</span> {{ d.metin }}<span
+                  v-if="d.ek"
+                  class="sr-only"
+                  >{{ d.ek }}</span
+                >
+              </span>
+            </template>
+          </span>
         </button>
       </div>
 
       <div v-if="mod === 'aninda' && secili !== null" class="geri-bildirim" :class="secili === soru.cevap ? 'iyi' : 'kotu'">
         <strong>{{ secili === soru.cevap ? 'Doğru!' : `Yanlış — doğru cevap ${HARFLER[soru.cevap]}.` }}</strong>
         <span v-if="secili !== soru.cevap" class="not"> Tekrar listene eklendi.</span>
-        <span v-else-if="cikanlar.has(soru.id)" class="not"> Art arda 2. doğru: tekrar listesinden çıktı ✓</span>
+        <span v-else-if="cikanlar.has(soru.id)" class="not"> Art arda 2. doğru: tekrar listesinden çıktı <span aria-hidden="true">✓</span></span>
         <span v-else-if="tekrardaMi(soru.id)" class="not"> Tekrar listesinde: bir doğru daha ve çıkıyor.</span>
         <p v-html="bicimle(soru.aciklama)" />
       </div>
 
       <div class="test-alt">
-        <button type="button" class="dugme ikincil" :disabled="sira === 0" @click="geri">← Önceki</button>
+        <button type="button" class="dugme ikincil" :disabled="sira === 0" @click="geri">
+          <span aria-hidden="true">← </span>Önceki<span class="sr-only"> soru</span>
+        </button>
         <button v-if="mod === 'sinav'" type="button" class="dugme ikincil" @click="bitir()">Sınavı bitir</button>
         <button
           type="button"
@@ -186,17 +316,20 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
           :disabled="mod === 'aninda' && secili === null"
           @click="ileri"
         >
-          {{ sira < sorular.length - 1 ? 'Sonraki →' : mod === 'aninda' ? 'Sonucu gör' : 'Son soru' }}
+          <template v-if="sira < sorular.length - 1">Sonraki<span class="sr-only"> soru</span><span aria-hidden="true"> →</span></template>
+          <template v-else>{{ mod === 'aninda' ? 'Sonucu gör' : 'Son soru' }}</template>
         </button>
       </div>
 
-      <div v-if="mod === 'sinav'" class="palet" aria-label="Soru listesi">
+      <div v-if="mod === 'sinav'" class="palet" role="group" aria-label="Soru listesi">
         <button
           v-for="(_, i) in sorular"
           :key="i"
           type="button"
           :class="{ aktif: i === sira, dolu: cevaplar[i] !== null }"
-          @click="sira = i"
+          :aria-label="`Soru ${i + 1}, ${cevaplar[i] !== null ? 'cevaplandı' : 'boş'}`"
+          :aria-current="i === sira ? 'true' : undefined"
+          @click="soruyaGit(i)"
         >
           {{ i + 1 }}
         </button>
@@ -206,7 +339,8 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
     <!-- Sonuç ekranı -->
     <template v-else>
       <div class="sonuc">
-        <div class="sonuc-puan">{{ yuzde }}<small>/100</small></div>
+        <component :is="hBaslik" ref="sonucBaslik" class="test-baslik" tabindex="-1">Sonuç</component>
+        <div class="sonuc-puan">{{ yuzde }}<small><span aria-hidden="true">/100</span><span class="sr-only"> puan, 100 üzerinden</span></small></div>
         <p>
           {{ sorular.length }} sorudan <strong>{{ dogruSayisi }}</strong> doğru<span v-if="mod === 'sinav'">,
           {{ sorular.length - cevaplanan }} boş</span>. Süre: {{ sureYazi(gecen) }}
@@ -220,20 +354,39 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
         </div>
       </div>
 
+      <component :is="hBaslik" class="sr-only">Cevapların</component>
       <label class="filtre"><input v-model="sadeceYanlis" type="checkbox" /> Sadece yanlış/boş olanları göster</label>
-      <ol class="inceleme">
+      <p v-if="!sonucListesi.length" class="not">Yanlış ya da boş soru yok.</p>
+      <ol v-else class="inceleme">
         <li v-for="x in sonucListesi" :key="x.s.id" :value="x.i + 1">
           <p v-if="etiketGoster || mod === 'sinav'" class="soru-etiket">
             <a :href="uniteLink(x.s)">{{ etiket(x.s) }}</a>
           </p>
-          <p class="soru-metin" v-html="bicimle(x.s.soru)" />
+          <component :is="hAlt" class="inceleme-baslik soru-metin">
+            <span class="sr-only">Soru {{ x.i + 1 }}: </span><span v-html="bicimle(x.s.soru)" />
+            <template v-for="d in [sonucDurumu(x.c, x.s)]" :key="'s' + x.i">
+              <span class="durum-etiketi" :class="d.sinif"><span class="sr-only">. </span>{{ d.metin }}</span>
+            </template>
+          </component>
           <ul class="secenekler salt">
             <li v-for="(sec_, i) in x.s.secenekler" :key="i" class="secenek" :class="secenekSinifi(i, x.s, x.c, true)">
-              <span class="harf">{{ HARFLER[i] }}</span><span v-html="bicimle(sec_)" />
+              <span class="harf" aria-hidden="true">{{ HARFLER[i] }}</span>
+              <span class="secenek-metin">
+                <span class="sr-only">{{ HARFLER[i] }} şıkkı: </span><span v-html="bicimle(sec_)" />
+                <template v-for="d in [secenekDurumu(i, x.s, x.c, true)]" :key="'d' + i">
+                  <span v-if="d" class="durum-etiketi" :class="d.sinif">
+                    <span class="sr-only">. </span><span aria-hidden="true">{{ d.isaret }}</span> {{ d.metin }}<span
+                      v-if="d.ek"
+                      class="sr-only"
+                      >{{ d.ek }}</span
+                    >
+                  </span>
+                </template>
+              </span>
             </li>
           </ul>
           <p v-if="x.c === null" class="not">Boş bırakıldı.</p>
-          <p class="aciklama" v-html="bicimle(x.s.aciklama)" />
+          <p class="aciklama"><span class="sr-only">Açıklama: </span><span v-html="bicimle(x.s.aciklama)" /></p>
           <p v-if="x.s.kaynak?.length" class="not kaynak-notu">
             <template v-if="sinavlar(x.s).length">Çıktığı sınav: {{ sinavlar(x.s).join(', ') }}</template>
             <template v-else>Ek soru: çıkmış soru bulunmayan bir konu için kitaptan hazırlandı.</template>
@@ -244,3 +397,16 @@ function secenekSinifi(i: number, s: KonumluSoru, c: number | null, goster: bool
     </template>
   </div>
 </template>
+
+<style scoped>
+/* Soru numarası başlığı üst satırdaki diğer bilgilerle aynı hizada kalır. */
+.test-ust .test-baslik {
+  display: inline;
+}
+/* İnceleme başlığı soru metninin görünümünü korur; üst boşluk liste ögesinden gelir. */
+.vp-doc .inceleme .inceleme-baslik.soru-metin {
+  font-size: 1.02rem;
+  font-weight: 600;
+  margin: 0.6rem 0 0.8rem;
+}
+</style>

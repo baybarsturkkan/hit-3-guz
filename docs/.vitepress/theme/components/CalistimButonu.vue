@@ -17,10 +17,21 @@ const sonraki = computed(() =>
 
 <template>
   <div class="calistim">
-    <button type="button" class="dugme" :class="{ tamam }" :aria-pressed="tamam" @click="calistimDegistir(id)">
+    <!-- Ad sabit kalır, durum aria-pressed ile okunur ("basılı" / "basılı değil"). -->
+    <button
+      type="button"
+      class="dugme"
+      :class="{ tamam }"
+      :aria-pressed="tamam"
+      aria-label="Bu üniteyi çalıştım"
+      @click="calistimDegistir(id)"
+    >
       {{ tamam ? '✓ Bu üniteyi çalıştım' : 'Bu üniteyi çalıştım olarak işaretle' }}
     </button>
-    <span v-if="skor" class="not">Ünite testi en iyi skorun: {{ skor.enIyi }}/100</span>
-    <a v-if="sonraki" class="not" :href="sonraki.link">Sonraki ünite: {{ sonraki.ad }} →</a>
+    <span v-if="skor" class="not">
+      <span aria-hidden="true">Ünite testi en iyi skorun: {{ skor.enIyi }}/100</span>
+      <span class="sr-only">Ünite testi en iyi skorun: 100 üzerinden {{ skor.enIyi }}</span>
+    </span>
+    <a v-if="sonraki" class="not" :href="sonraki.link">Sonraki ünite: {{ sonraki.ad }}<span aria-hidden="true"> →</span></a>
   </div>
 </template>

@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, onMounted, ref, watch } from 'vue'
+import { computed, nextTick, onMounted, ref, watch } from 'vue'
 import { withBase } from 'vitepress'
 import TestOyna from './TestOyna.vue'
 import { DERSLER, dersBul, iki } from '../../dersler'
@@ -12,6 +12,12 @@ const test = ref<KonumluSoru[] | null>(null)
 const testDers = ref<string | null>(null)
 const acik = ref<Record<string, boolean>>({})
 const sinir = ref(20)
+/** Listeye dönüşte / temizlemeden sonra odak buraya (liste başlığı ya da boş durum metni). */
+const listeBaslik = ref<HTMLElement | null>(null)
+const bosBaslik = ref<HTMLElement | null>(null)
+function listeyeOdakla() {
+  nextTick(() => (listeBaslik.value ?? bosBaslik.value)?.focus())
+}
 
 async function listeyiYukle() {
   const idler = Object.keys(durum.tekrar)
@@ -27,8 +33,11 @@ onMounted(() => {
   listeyiYukle()
 })
 // Liste test sırasında değişir; test bitince görünümü tazele.
-watch(test, (t) => {
-  if (!t) listeyiYukle()
+watch(test, (t, onceki) => {
+  if (!t) {
+    listeyiYukle()
+    if (onceki) listeyeOdakla()
+  }
 })
 
 const listedekiler = computed(() => sorular.value.filter((s) => durum.tekrar[s.id]))
@@ -48,11 +57,16 @@ function bitti(s: { dogru: number; toplam: number; sureSn: number }) {
 }
 
 function temizle(slug: string) {
-  if (window.confirm(`${dersBul(slug)?.ad} tekrar listesi silinsin mi?`)) tekrarTemizle(slug)
+  if (window.confirm(`${dersBul(slug)?.ad} tekrar listesi silinsin mi?`)) {
+    tekrarTemizle(slug)
+    listeyeOdakla()
+  }
 }
 
 const uniteLink = (s: KonumluSoru) =>
   withBase(s.unite && uniteVarMi(s.ders, s.unite) ? `/${s.ders}/${iki(s.unite)}` : `/${s.ders}/`)
+/** En fazla N soru sınırıyla teste girecek soru sayısı */
+const testAdet = (n: number) => (sinir.value ? Math.min(sinir.value, n) : n)
 const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak ? (s.kaynak.some((k) => k !== 'Ek soru') ? 'Çıkmış soru' : 'Ek soru') : ''].filter(Boolean).join(' · ')
 </script>
 
@@ -63,14 +77,22 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak
     <template v-else-if="test">
       <p class="not">
         <strong>{{ testDers ? dersBul(testDers)?.ad : 'Karışık' }}</strong> tekrar testi · {{ test.length }} soru ·
-        <a href="#" @click.prevent="test = null">Listeye dön</a>
+        <button type="button" class="metin-dugme" @click="test = null">Listeye dön</button>
       </p>
-      <TestOyna :sorular="test" mod="aninda" etiket-goster @bitti="bitti" @yeniden="test = null" />
+      <TestOyna
+        :sorular="test"
+        mod="aninda"
+        etiket-goster
+        :baslik-duzeyi="2"
+        oto-odak
+        @bitti="bitti"
+        @yeniden="test = null"
+      />
     </template>
 
     <template v-else-if="!listedekiler.length">
       <div class="bos-durum">
-        <p><strong>Tekrar listen boş.</strong></p>
+        <p ref="bosBaslik" tabindex="-1"><strong>Tekrar listen boş.</strong></p>
         <p class="not">
           Ünite sorularında, deneme sınavlarında ve tekrar testlerinde yanlış cevapladığın ya da boş bıraktığın
           sorular buraya otomatik eklenir.
@@ -80,6 +102,7 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak
     </template>
 
     <template v-else>
+      <h2 ref="listeBaslik" class="sr-only" tabindex="-1">Tekrar bekleyen sorular: {{ listedekiler.length }}</h2>
       <div class="tekrar-ozet">
         <div>
           <div class="sayi">{{ listedekiler.length }}</div>
@@ -96,27 +119,43 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak
             </select>
             soru
           </label>
-          <button type="button" class="dugme" @click="testBaslat(null)">Karışık tekrar testi</button>
+          <button type="button" class="dugme" @click="testBaslat(null)">
+            Karışık tekrar testi<span class="sr-only">: tüm derslerden {{ testAdet(listedekiler.length) }} soru</span>
+          </button>
         </div>
       </div>
       <p class="not">
-        Her doğru cevap serini 1 artırır (●), yanlış cevap sıfırlar. Seri {{ TEKRAR_CIKIS_SERISI }} olunca soru listeden çıkar.
+        Her doğru cevap serini 1 artırır<span aria-hidden="true"> (●)</span>, yanlış cevap sıfırlar. Seri {{ TEKRAR_CIKIS_SERISI }} olunca soru listeden çıkar.
       </p>
 
       <div v-for="x in dersBazinda" :key="x.d.slug" class="ders-tekrar">
         <div class="ders-tekrar-baslik">
-          <button type="button" class="acilir" :aria-expanded="!!acik[x.d.slug]" @click="acik[x.d.slug] = !acik[x.d.slug]">
-            {{ acik[x.d.slug] ? '▾' : '▸' }} {{ x.d.ad }} <span class="rozet">{{ x.sorular.length }}</span>
-          </button>
+          <h3 class="ders-tekrar-h">
+            <button
+              type="button"
+              class="acilir"
+              :aria-expanded="acik[x.d.slug] ? 'true' : 'false'"
+              :aria-controls="`tekrar-liste-${x.d.slug}`"
+              @click="acik[x.d.slug] = !acik[x.d.slug]"
+            >
+              <span aria-hidden="true">{{ acik[x.d.slug] ? '▾' : '▸' }} </span>{{ x.d.ad }}
+              <span class="rozet">{{ x.sorular.length }}<span class="sr-only"> soru</span></span>
+            </button>
+          </h3>
           <span class="ders-tekrar-dugmeler">
-            <button type="button" class="dugme kucuk" @click="testBaslat(x.d.slug)">Bu dersten test</button>
-            <button type="button" class="dugme kucuk ikincil" @click="temizle(x.d.slug)">Temizle</button>
+            <button type="button" class="dugme kucuk" @click="testBaslat(x.d.slug)">
+              Bu dersten test<span class="sr-only">: {{ x.d.ad }}, {{ testAdet(x.sorular.length) }} soru</span>
+            </button>
+            <button type="button" class="dugme kucuk ikincil" @click="temizle(x.d.slug)">
+              Temizle<span class="sr-only">: {{ x.d.ad }} tekrar listesi</span>
+            </button>
           </span>
         </div>
-        <ul v-if="acik[x.d.slug]" class="tekrar-liste">
+        <ul v-show="acik[x.d.slug]" :id="`tekrar-liste-${x.d.slug}`" class="tekrar-liste">
           <li v-for="s in x.sorular" :key="s.id">
             <span class="seri" :title="`Seri: ${durum.tekrar[s.id]?.seri ?? 0}/${TEKRAR_CIKIS_SERISI}`">
-              <span v-for="n in TEKRAR_CIKIS_SERISI" :key="n">{{ n <= (durum.tekrar[s.id]?.seri ?? 0) ? '●' : '○' }}</span>
+              <span v-for="n in TEKRAR_CIKIS_SERISI" :key="n" aria-hidden="true">{{ n <= (durum.tekrar[s.id]?.seri ?? 0) ? '●' : '○' }}</span>
+              <span class="sr-only">Seri {{ durum.tekrar[s.id]?.seri ?? 0 }} / {{ TEKRAR_CIKIS_SERISI }}. </span>
             </span>
             <span class="tekrar-soru">
               <span v-html="bicimle(s.soru)" />
