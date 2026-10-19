@@ -1,0 +1,341 @@
+{
+  "unite": 3,
+  "kartlar": [
+    { "on": "Klasik Kurum Teorisi", "arka": "Kurumsal davranış ve yapıyı açıklayan ilk sistematik çerçeve; Weber, Fayol ve Taylor'a dayanır." },
+    { "on": "Taylorizm", "arka": "Frederick W. Taylor'ın Bilimsel Yönetim İlkeleri (1911)." },
+    { "on": "Mekanik kurum modeli", "arka": "Kurum kusursuz bir makine, insan bir dişli; iletişim yukarıdan aşağıya emir kanalı." },
+    { "on": "İnsan İlişkileri Teorisi ne zaman, neye tepkiyle doğdu?", "arka": "1930'larda, klasik teorinin baskı ve katı düzenlemeye dayalı mekanik anlayışına tepki olarak." },
+    { "on": "Elton Mayo", "arka": "Western Electric çalışmalarıyla iş yerindeki informal ilişkilerin ve duygusal bağların önemini ortaya koydu." },
+    { "on": "W. Lloyd Warner", "arka": "Bir elektrik fabrikasında kültürel araştırmalar yaptı." },
+    { "on": "İnsan ilişkileri yaklaşımını geliştirenler", "arka": "Barnard (1938), Roethlisberger ve Dickson (1939), McGregor (1960), Likert (1961)." },
+    { "on": "Klasik teori vs insan ilişkileri: güdülenme", "arka": "Klasik: korku, denetim, ekonomik güdü.\nİnsan ilişkileri: kendini gerçekleştirme." },
+    { "on": "Doğan'a göre kurum kuramlarının üç kökü", "arka": "Uygulayıcı, sosyolojik (Weber), davranışçı (insan ilişkileri). Türkiye'de ağırlık: uygulayıcı + davranışçı." },
+    { "on": "\"Katı olan her şey buharlaşıyor\"", "arka": "Marshall Berman'ın modern deneyimi anlatan ifadesi." },
+    { "on": "Akışkan modernite", "arka": "Zygmunt Bauman'ın kavramı: katı, mekâna bağlı fabrika düzeninden esnek, dijital ağ yapılarına geçiş." },
+    { "on": "Postmodernitenin kurumsal iletişime dört etkisi", "arka": "Esnek ağ tipi kurumlar; üründen imaj ve sembole kayma; homojen kitlenin yıkılması; çok seslilik ve akışkan kimlik." }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-03-01",
+      "soru": "Kurumların yapısını ve davranışını açıklayan ilk sistematik kuramsal çerçeve sayılan yaklaşım hangisidir?",
+      "secenekler": [
+        "İnsan İlişkileri Teorisi",
+        "Klasik Kurum Teorisi",
+        "Sistem Teorisi",
+        "Ağ Toplumu Teorisi",
+        "Yeni Kurumsalcılık"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitle toplumu ve Fordizm döneminde doğan Klasik Kurum Teorisi ilk sistematik çerçeve kabul edilir (Kaya, 2003).",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "kurumsal-03-02",
+      "soru": "Örgütleri bir makineye benzeten Klasik Kurum Teorisi hangi isimlerin çalışmalarına dayanır?",
+      "secenekler": [
+        "Elton Mayo, Chester Barnard, Rensis Likert",
+        "Zygmunt Bauman, Marshall Berman, David Harvey",
+        "Max Weber, Henri Fayol, Frederick W. Taylor",
+        "Raymond Williams, Stuart Hall, James Lull",
+        "Douglas McGregor, W. Lloyd Warner, Roethlisberger"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Klasik teori Weber'in bürokrasi kuramına, Fayol'un yönetim çalışmalarına ve Taylor'ın Bilimsel Yönetim İlkeleri'ne dayanır. A ve E insan ilişkileri yaklaşımının isimleridir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "kurumsal-03-03",
+      "soru": "\"Bilimsel Yönetim İlkeleri\" (1911) adlı çalışma kime aittir?",
+      "secenekler": [
+        "Henri Fayol",
+        "Max Weber",
+        "Elton Mayo",
+        "Luther Gulick",
+        "Frederick Winslow Taylor"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bilimsel Yönetim İlkeleri Taylor'ındır ve Taylorizm adıyla anılır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "kurumsal-03-04",
+      "soru": "Klasik teorinin mekanik kurum modelinde bireyin rolü nasıl tanımlanır?",
+      "secenekler": [
+        "Makinenin bir dişlisi gibi kuralları harfiyen uygulamak",
+        "Kurum kültürünü yaratıcı biçimde yeniden üretmek",
+        "Kararlara eşit biçimde katılmak",
+        "Kendini gerçekleştirerek verimliliği artırmak",
+        "Kurumun dış paydaşlarla diyaloğunu yönetmek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Klasik model kurumu kusursuz bir makine, bireyi de onun dişlisi olarak görür; çalışanlar sisteme göre biçimlendirilir. D seçeneği insan ilişkileri yaklaşımına aittir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "kurumsal-03-05",
+      "soru": "Aşağıdakilerden hangisi klasik teorinin mekanik modelindeki temel faaliyetlerden biri **değildir**?",
+      "secenekler": [
+        "Kurumsal yapının tasarlanması",
+        "Katı planlama",
+        "Hiyerarşik denetim",
+        "Çalışanların katılımıyla çok sesli kültür üretimi",
+        "İşleyişin rasyonel bir düzen içinde sürdürülmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Çok seslilik postmodern kurum kültürünün özelliğidir. Klasik modelin faaliyetleri tasarım, katı planlama, hiyerarşik denetim ve rasyonel düzendir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "kurumsal-03-06",
+      "soru": "Klasik modeldeki iletişim anlayışı için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Çift yönlü ve ağ temellidir.",
+        "Esnek bir kurum kültürünü besler.",
+        "Katı, yukarıdan aşağıya ve yalnızca emir aktaran mekanik bir kanaldır.",
+        "Çalışanların duygusal ihtiyaçlarını merkeze alır.",
+        "Paydaşlarla sürekli müzakere edilen bir anlam üretimidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Klasik modelde iletişim dikey, duyarsız ve tek yönlüdür; esnek bir kurum kültüründen söz edilemez.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "kurumsal-03-07",
+      "soru": "İnsan İlişkileri ve İnsan Kaynakları Teorisi ne zaman ve neye tepki olarak doğmuştur?",
+      "secenekler": [
+        "1970'lerde neoliberalizme tepki olarak",
+        "1930'larda klasik teorinin baskı ve katı düzenlemeye dayalı mekanik anlayışına tepki olarak",
+        "1900'lerde merkantilizme tepki olarak",
+        "1990'larda dijitalleşmeye tepki olarak",
+        "1950'lerde sistem teorisine tepki olarak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İnsan ilişkileri yaklaşımı 1930'larda, insanı göz ardı eden klasik teoriye tepki olarak doğmuştur.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "kurumsal-03-08",
+      "soru": "Western Electric şirketinde yürüttüğü çalışmalarla iş yerindeki informal ilişkilerin ve duygusal bağların önemini ortaya koyan isim kimdir?",
+      "secenekler": [
+        "Frederick W. Taylor",
+        "W. Lloyd Warner",
+        "Henri Fayol",
+        "Elton Mayo",
+        "Douglas McGregor"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Elton Mayo'nun Western Electric çalışmaları kurum kültürü kavramının keşfinde kırılma noktasıdır. Warner ise bir elektrik fabrikasında kültürel araştırmalar yapmıştır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "kurumsal-03-09",
+      "soru": "Yönetim kurallarını Henri Fayol'un kuramsal çerçevesiyle birleştirerek kurum teorisinin yeniden tanımlanmasına katkı yapan isimler hangi seçenekte verilmiştir?",
+      "secenekler": [
+        "Luther Gulick, Lyndall Urwick, James Mooney",
+        "Max Weber, Karl Marx, Émile Durkheim",
+        "Marshall Berman, Zygmunt Bauman, David Harvey",
+        "Geert Hofstede, Edgar Schein, Charles Handy",
+        "Rensis Likert, Chester Barnard, Elton Mayo"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Gulick, Urwick ve Mooney yönetim kurallarını Fayol çerçevesiyle birleştirdi; Warner'ın kültürel araştırmalarıyla birlikte kurum kültürü bağımsız bir alan oldu.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "kurumsal-03-10",
+      "soru": "Çalışanı yalnızca ekonomik dürtülerle hareket eden bir varlık olarak gören anlayışı reddeden insan ilişkileri yaklaşımının gelişimine katkı yapan isimler arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Chester Barnard",
+        "Roethlisberger ve Dickson",
+        "Douglas McGregor",
+        "Rensis Likert",
+        "Frederick W. Taylor"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Taylor klasik teorinin (Bilimsel Yönetim) temsilcisidir. Diğerleri insan ilişkileri yaklaşımını geliştirmiştir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "kurumsal-03-11",
+      "soru": "İnsan ilişkileri yaklaşımı, insanın unutabilen, hata yapabilen ve mantık dışı davranabilen irrasyonel doğasını kabul ederken özellikle hangi düşünce geleneğinden etkilenmiştir?",
+      "secenekler": [
+        "Marksizm",
+        "Freud ve psikanaliz",
+        "Taylorizm",
+        "Merkantilizm",
+        "Weberci bürokrasi kuramı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap, insanın irrasyonel doğasının kabulünü özellikle Freud ve psikanalizin bulgularına bağlar.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "kurumsal-03-12",
+      "soru": "İnsan ilişkileri yaklaşımına göre kurumların insana ilgi göstermesinin asıl nedeni nedir?",
+      "secenekler": [
+        "İnsana verilen ahlaki değer",
+        "Yasal zorunluluklar",
+        "Böyle yapılırsa kurumsal verimliliğin artacağı inancı",
+        "Sendikaların baskısı",
+        "Devletin teşvikleri"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre insana yönelen ilgi, insana verilen değerden değil; kendini gerçekleştirme imkânı sunulursa motivasyon ve verimliliğin artacağı inancından kaynaklanır.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "kurumsal-03-13",
+      "soru": "Klasik teori ile insan ilişkileri teorisinin karşılaştırmasında aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Klasik teori – insan bir makine dişlisidir",
+        "İnsan ilişkileri – insan sosyal ve duygusal bir varlıktır",
+        "Klasik teori – korku, denetim ve ekonomik güdülenme",
+        "Klasik teori – karmaşık ve çift yönlü iletişim, ağın önemi",
+        "İnsan ilişkileri – kendini gerçekleştirme ve motivasyon"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Çift yönlü iletişim ve ağın önemi insan ilişkileri teorisine aittir; klasik teoride iletişim yukarıdan aşağıya, tek yönlü emirlerdir.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "kurumsal-03-14",
+      "soru": "Doğan'a (2007) göre kurum kuramlarının tarihsel olarak beslendiği üç temel kök hangi seçenekte verilmiştir?",
+      "secenekler": [
+        "Uygulayıcı, sosyolojik ve davranışçı kuramlar",
+        "Klasik, neoklasik ve modern kuramlar",
+        "Fonksiyonel, anlam merkezli ve birleştirici kuramlar",
+        "Eleştirel, liberal ve muhafazakâr kuramlar",
+        "Merkezi, zincir ve dairesel kuramlar"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Doğan'a göre kökler uygulayıcı (pratik rehberlik), sosyolojik (Weber kaynaklı) ve davranışçı (insan ilişkileri temelli) kuramlardır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "kurumsal-03-15",
+      "soru": "Kitaba göre Türkiye'deki yönetim ve kurum literatürü ağırlıklı olarak hangi kuramlar ekseninde gelişmiştir?",
+      "secenekler": [
+        "Sosyolojik ve eleştirel kuramlar",
+        "Yalnızca sosyolojik kuramlar",
+        "Postmodern ve ağ kuramları",
+        "Uygulayıcı ve davranışçı kuramlar",
+        "Marksist ve Weberci kuramlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Sanayileşme hamlelerinin faydacı ihtiyaçları yüzünden literatür ağırlıklı olarak uygulayıcı ve davranışçı kuramlar etrafında şekillenmiştir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "kurumsal-03-16",
+      "soru": "Modernite ile ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Sanayi Devrimi ile biçimlenen rasyonelliğe dayanır.",
+        "Fordist kitlesel üretimle ilişkilidir.",
+        "Katı bürokratik hiyerarşiler içerir.",
+        "Parçalanmış kimlikler ve çok sesli kurum kültürü üzerine kuruludur.",
+        "Homojen kitle toplumu varsayımına dayanır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Parçalanmış kimlikler ve çok seslilik postmodernitenin özellikleridir. Modernite homojen kitle varsayımına dayanır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "kurumsal-03-17",
+      "soru": "Katı ve mekâna bağlı fabrika düzeninden esnek, zamansız ve dijital ağlara dayalı yapılara geçişi anlatan \"akışkan modernite\" kavramı hangi düşünüre aittir?",
+      "secenekler": [
+        "Marshall Berman",
+        "David Harvey",
+        "Max Weber",
+        "Manuel Castells",
+        "Zygmunt Bauman"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Akışkan modernite Bauman'ın kavramıdır. \"Katı olan her şeyin buharlaşması\" ifadesi ise Marshall Berman'a aittir.",
+      "onemli": ["4.2", "4.3"]
+    },
+    {
+      "id": "kurumsal-03-18",
+      "soru": "Modern deneyimin özünde \"katı olan her şeyin buharlaşması\" süreci olduğunu ifade eden düşünür kimdir?",
+      "secenekler": [
+        "Zygmunt Bauman",
+        "Marshall Berman",
+        "Stuart Hall",
+        "Elton Mayo",
+        "Raymond Williams"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu ifade Marshall Berman'ın (All That Is Solid Melts Into Air, 1982) ifadesidir.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "kurumsal-03-19",
+      "soru": "Postmodernitenin sorguladığı ve yerine parçalanmış kimlikleri, sembolik tüketimi ve imaj egemenliğini koyduğu şeyler aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Evrensel doğrular, büyük anlatılar (meta-anlatı) ve homojen toplumsal yapılar",
+        "Dijital ağlar ve esnek çalışma modelleri",
+        "Marka imajı ve itibar yönetimi",
+        "Paydaş odaklı diyalojik iletişim",
+        "Proje bazlı çalışma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Postmodernite evrensel doğruları, katı hiyerarşileri, büyük anlatıları ve homojen yapıları sorgular. Diğer seçenekler postmodernitenin getirdiklerindendir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "kurumsal-03-20",
+      "soru": "Postmodern çağda şirketlerin yapısı ve kurum kültürü nasıl değişmiştir?",
+      "secenekler": [
+        "Weberci bürokratik hiyerarşi güçlenmiş, kültür merkezden dayatılan kurallara dönüşmüştür.",
+        "Ağ tipi, proje bazlı ve esnek modellere geçilmiş; kültür sürekli müzakere edilen bir değerler ağı olmuştur.",
+        "Fabrika büyüklüğü kurumsal gücün tek ölçüsü olmuştur.",
+        "Kurumlar tek tip kitleye tek tip mesaj vermeye başlamıştır.",
+        "İletişim yalnızca emir aktaran bir kanala indirgenmiştir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Postmodernitede katı hiyerarşiden ağ tipi, esnek yapılara geçilmiş; kültür müzakere edilen esnek bir ağa dönüşmüştür.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "kurumsal-03-21",
+      "soru": "Postmodernitede kurumsal gücün ölçüsü ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Fabrikanın fiziksel büyüklüğü belirleyicidir.",
+        "Yalnızca üretim kapasitesi önemlidir.",
+        "Vurgu sembolik tüketime, marka imajına ve itibar yönetimine kaymıştır; şirketler anlam ve yaşam tarzı üretir.",
+        "Çalışan sayısı tek ölçüttür.",
+        "Hammadde stokları kurumsal gücü belirler."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Modern dönemde güç fabrika büyüklüğüyle ölçülürken postmodernitede imaj, sembol ve itibar öne çıkmıştır.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "kurumsal-03-22",
+      "soru": "Homojen kitle anlayışının yıkılması kurumsal iletişimi nasıl etkilemiştir?",
+      "secenekler": [
+        "Kitlelere tek tip mesaj vermeyi kolaylaştırmıştır.",
+        "Kurumsal iletişimi gereksiz kılmıştır.",
+        "Yalnızca dikey iletişimi zorunlu kılmıştır.",
+        "Reklamı tamamen ortadan kaldırmıştır.",
+        "Tek tip mesajı imkânsız kılıp paydaş odaklı, kişiselleştirilmiş ve diyalojik iletişimi zorunlu hâle getirmiştir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitle farklı kimlik ve alt kültürlere parçalandığı için kişiselleştirilmiş ve diyalojik iletişim zorunlu olmuştur.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "kurumsal-03-23",
+      "soru": "Tek bir liderin ya da merkezin ürettiği monolojik söylem yerine farklı çalışan grupları ve dış paydaşların katılımına açık kurum kültürü nasıl nitelendirilir?",
+      "secenekler": [
+        "Mekanik",
+        "Bürokratik",
+        "Çok sesli (polyphonic) ve akışkan",
+        "Fordist",
+        "Homojen"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Postmodern kurum kültürü çok sesli ve akışkan bir nitelik kazanmıştır.",
+      "onemli": ["4.8"]
+    }
+  ]
+}

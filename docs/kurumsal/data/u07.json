@@ -1,0 +1,261 @@
+{
+  "unite": 7,
+  "kartlar": [
+    { "on": "İmaj sözcüğünün kökeni", "arka": "Fransızca \"image\"; Türkçede \"imge\" ile örtüşür." },
+    { "on": "Peltekoğlu'na göre imaj nötr müdür?", "arka": "Hayır. Pozitif–negatif, güçlü–zayıf, çekici–itici, belirgin–bulanık gibi niteliklerle derecelendirilir." },
+    { "on": "Öz algı imajı", "arka": "Yönetimin ya da kurucunun kendi kurumuna öznel, duygusal bakışı." },
+    { "on": "Yabancı imaj", "arka": "Kurumla doğrudan teması olmayan dış paydaşların izlenimi; öz algının zıddı." },
+    { "on": "Ürün imajı örneği", "arka": "Biscolata'nın imajının üreticisi Şölen Gıda'dan daha baskın olması." },
+    { "on": "Marka imajı", "arka": "Tüketici davranışını doğrudan yönlendiren en yaygın imaj türü (örnek: Apple)." },
+    { "on": "Şemsiye imaj örneği", "arka": "Arçelik, Beko, Yapı Kredi'nin Koç Holding çatısı altında birleşmesi." },
+    { "on": "Transfer imaj örneği", "arka": "Porsche → güneş gözlüğü; Calvin Klein → parfüm." },
+    { "on": "Ayna imaj", "arka": "Kurum mensuplarının, özellikle üst yöneticilerin, dış çevreyle temaslarında yansıttığı imaj." },
+    { "on": "Denetlenmesi en zor imaj", "arka": "Dış imaj: beş duyuyla deneyimlenen somut temas noktalarına dayanır." },
+    { "on": "İç imaj ihmal edilirse", "arka": "Düşük çalışan sadakati, yüksek iş gücü devri ve müşteri kayıpları." },
+    { "on": "British Airways örneği", "arka": "Olumsuz imaj, görsel kimlik yenilemesi ve kışkırtıcı reklamlarla olumluya dönüştürülebilir." },
+    { "on": "Hatch ve Schultz'un üçlü uyumu", "arka": "Vizyon (üst yönetim), kültür (çalışanlar), imaj (dış paydaşlar)." },
+    { "on": "Vizyon–kültür uyumunun tanılayıcı soruları", "arka": "Uygulama tutarlılığı, kapsayıcı motivasyon gücü, özgünlük ve ayrışma." }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-07-01",
+      "soru": "İmaj kavramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["Kökeni Almanca \"Bild\" sözcüğüdür.", "Kökeni Fransızca \"image\" sözcüğüdür ve Türkçede \"imge\" ile örtüşür.", "Yalnızca görsel tasarımları kapsar.", "Her zaman olumlu bir anlam taşır.", "Yalnızca ticari markalar için geçerlidir."],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İmaj Fransızca image kökenlidir; zihinlerde kalan genel izlenim ve zihinsel tasarımların bütünüdür. Siyasetçiden ulus devlete kadar geniş bir alanda geçerlidir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "kurumsal-07-02",
+      "soru": "Peltekoğlu'na göre imaj için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": ["Nötr bir kavramdır.", "Yalnızca kurumun kendisi tarafından belirlenir.", "Pozitif–negatif, güçlü–zayıf, çekici–itici gibi karşıt niteliklerle derecelendirilir.", "Değişmeyen sabit bir algıdır.", "Yalnızca rakiplerle kıyaslanarak ölçülür."],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Peltekoğlu'na göre imaj nötr değildir; karşıt niteliklerle derecelendirilir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "kurumsal-07-03",
+      "soru": "Okay'a göre kurumların imaj yönetimine hayati değer vermesinin temel nedeni nedir?",
+      "secenekler": ["İmajın yasal bir zorunluluk olması", "İmajın kuruma büyük finansal ve itibar kazancı sağlayabilmesi, ihmal edilirse telafisi güç kayıplara yol açabilmesi", "İmajın yalnızca reklam ajanslarını ilgilendirmesi", "İmajın hiçbir zaman değişmemesi", "İmajın yalnızca çalışan sayısına bağlı olması"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Okay (2000), imajın hem büyük kazanç hem de ihmal edildiğinde telafisi güç kayıp potansiyeli taşıdığını vurgular.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "kurumsal-07-04",
+      "soru": "Kişilerin kurumla bireysel, toplumsal ve dijital ortamlarda yaşadığı deneyimlerin toplumun belleğinde zamanla oturan toplam algısı nasıl adlandırılır?",
+      "secenekler": ["Kurumsal felsefe", "Kurumsal kültür", "Öz algı imajı", "Kurumsal imaj", "Kurumsal dizayn"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitap kurumsal imajı kamusal hafızada kristalleşen toplam algı kümesi olarak tanımlar.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "kurumsal-07-05",
+      "soru": "Bir kurumun üst yönetiminin ya da kurucusunun kendi organizasyonu hakkında sahip olduğu, genellikle öznel ve rasyonel değerlendirmeden uzak imaj türü hangisidir?",
+      "secenekler": ["Yabancı imaj", "Şemsiye imaj", "Transfer imaj", "Ayna imaj", "Öz algı imajı"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Öz algı imajı, ressamın kendi tablosuna bakışı gibi duygusal bağ taşır. Ayna imaj ise yöneticilerin dışarıya yansıttığı imajdır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "kurumsal-07-06",
+      "soru": "Kurumun ürettiği mal, hizmet ya da süreçlerle hiçbir doğrudan teması olmayan dış paydaşların zihnindeki izlenimlere ne ad verilir?",
+      "secenekler": ["Yabancı imaj", "Mevcut imaj", "Öz algı imajı", "Ayna imaj", "İstenen imaj"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yabancı imaj öz algının zıddıdır; güçlü markalarda ikisi birbirine yakın seyreder.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "kurumsal-07-07",
+      "soru": "Kurumun içinde bulunulan zaman dilimindeki güncel tablosunu ifade eden ve düzenli bilimsel araştırmalarla izlenebilen imaj türü hangisidir?",
+      "secenekler": ["İstenen imaj", "Transfer imaj", "Mevcut imaj", "Şemsiye imaj", "Pozitif imaj"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Mevcut imaj dinamiktir ve veri analiziyle izlenir. İstenen imaj ise gelecekte ulaşılmak istenen konumdur.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "kurumsal-07-08",
+      "soru": "Biscolata'nın tanınırlığının, onu üreten Şölen Gıda'nın kurumsal kimliğinden daha baskın olması hangi imaj türüne örnektir?",
+      "secenekler": ["Şemsiye imaj", "Ürün imajı", "Ayna imaj", "Transfer imaj", "Yabancı imaj"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ürün imajı bazen üretici firmanın önüne geçebilir; Biscolata–Şölen kitabın örneğidir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "kurumsal-07-09",
+      "soru": "Tüketici davranışlarını doğrudan yönlendiren en yaygın imaj türü hangisidir ve kitapta hangi örnekle açıklanır?",
+      "secenekler": ["Şemsiye imaj – Koç Holding", "Transfer imaj – Porsche", "Ürün imajı – Biscolata", "Marka imajı – Apple", "Ayna imaj – British Airways"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Marka imajı tüketici davranışını en çok yönlendirir; Apple ürünleri daha pahalı olsa bile öncelikli tercih edilir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "kurumsal-07-10",
+      "soru": "Arçelik, Beko ve Yapı Kredi gibi farklı sektörlerdeki markaların Koç Holding çatısı ve logosu altında bütünleştiği iletişim çalışmaları hangi imaj yapısını temsil eder?",
+      "secenekler": ["Ürün imajı", "Transfer imaj", "Şemsiye imaj", "Öz algı imajı", "Negatif imaj"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Şemsiye imaj, tüm alt markaları kapsayan üst düzey kurumsal duruştur ve çatı örgütün gücünü yansıtır.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "kurumsal-07-11",
+      "soru": "Otomotivdeki lüks algısı yüksek bir markanın bu prestijini kullanarak güneş gözlüğü ya da saat serisi üretmesi hangi imaj türüne örnektir?",
+      "secenekler": ["Ürün imajı", "Ayna imaj", "Mevcut imaj", "Negatif imaj", "Transfer imaj"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Transfer imaj, bir alanda kazanılan prestijin başka ürün grubuna aktarılmasıdır (Porsche güneş gözlüğü, Calvin Klein parfüm).",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "kurumsal-07-12",
+      "soru": "Yönetimin araştırma ve stratejik plan doğrultusunda gelecekte ulaşmayı hedeflediği algısal konum hangi imaj türüdür?",
+      "secenekler": ["İstenen imaj", "Mevcut imaj", "Yabancı imaj", "Ayna imaj", "Ürün imajı"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İstenen imaj ile mevcut imaj arasındaki sapma iletişim kampanyalarını ve yenilenme ihtiyacını şekillendirir.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "kurumsal-07-13",
+      "soru": "Kurum mensuplarının, özellikle üst kademe lider ve yöneticilerin dış çevreyle kurdukları temaslarda yansıttıkları imaj hangisidir?",
+      "secenekler": ["Öz algı imajı", "Ayna imaj", "Şemsiye imaj", "Yabancı imaj", "Transfer imaj"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ayna imajda her çalışanın kurumsal duruşu temsil etmesi ve kurum felsefesiyle uyumlu davranması beklenir.",
+      "onemli": ["2.9"]
+    },
+    {
+      "id": "kurumsal-07-14",
+      "soru": "Aşağıdakilerden hangisi negatif imajın kaynağı olarak kitapta sayılan durumlardan biri **değildir**?",
+      "secenekler": ["Kötü müşteri hizmetleri", "İlgisiz satış elemanı", "Çevreye zarar verme", "Etik dışı davranışlar", "Tatmin edici deneyimler ve olumlu temaslar"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Tatmin edici deneyimler pozitif imajı doğurur ve algısal koruma sağlar. Diğerleri negatif imaj kaynaklarıdır.",
+      "onemli": ["2.10"]
+    },
+    {
+      "id": "kurumsal-07-15",
+      "soru": "Dış imajla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": ["Kurum dışındaki hedef kitlelerin tutum ve algılarını kapsar.", "Amblem, ürün kalitesi, mağaza mimarisi gibi somut temas noktalarına dayanır.", "Temeli kurumsal kimlik, bütünleşik iletişim ve marka yönetimiyle atılır.", "Denetlenmesi en kolay imaj türüdür.", "Devlet kurumu için hedef kitle kamudur."],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitaba göre denetlenmesi en zor imaj dış imajdır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "kurumsal-07-16",
+      "soru": "İç imaj ile dış imaj arasındaki temel fark aşağıdakilerden hangisidir?",
+      "secenekler": ["İç imaj yalnızca logoyla, dış imaj çalışan maaşlarıyla ilgilidir.", "İç imajı müşteriler, dış imajı yöneticiler oluşturur.", "İç imaj çalışanların kuruma ilişkin algısını, dış imaj dış paydaşların algısını ifade eder.", "İkisi arasında hiçbir ilişki yoktur.", "Dış imaj tamamen kurumun kontrolündedir."],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İç imaj çalışanların bağlılığı ve algısı, dış imaj dış hedef kitlelerin algısıdır; iç imaj dış paydaşlara da yansır.",
+      "onemli": ["3.1", "3.2"]
+    },
+    {
+      "id": "kurumsal-07-17",
+      "soru": "İç imajın ihmal edilmesi aşağıdakilerden hangisine doğrudan yol açabilir?",
+      "secenekler": ["Yüksek iş gücü devri ve müşteri kayıplarına", "Çalışan sadakatinin artmasına", "İş gücü devrinin azalmasına", "Çalışan bağlılığının güçlenmesine", "Dış imajın kendiliğinden güçlenmesine"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İhmal edilen iç imaj düşük sadakat, yüksek iş gücü devri ve sonunda müşteri kayıpları getirir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "kurumsal-07-18",
+      "soru": "Aşağıdakilerden hangisi kitaba göre iç imajı güçlendirmenin anahtarlarından biri **değildir**?",
+      "secenekler": ["Kurumsal vizyonu çalışanlarla paylaşmak", "Şeffaf iletişim kanalları kurmak", "Performansı adil ödüllendirmek", "Bilgiyi yalnızca üst yönetimde tutmak", "Çalışan tatminini müşteri memnuniyetinin ön koşulu saymak"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bilgiyi saklamak şeffaflığa aykırıdır; iç imaj vizyon paylaşımı, şeffaf iletişim ve adil ödüllendirmeyle güçlenir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "kurumsal-07-19",
+      "soru": "Duygusal bağa ve sosyal sorumluluk algısına dayanan; itibar, güven, sadakat ve samimiyeti kapsayan imaj katmanı hangisidir?",
+      "secenekler": ["Dış imaj", "İç imaj", "Ürün imajı", "Soyut imaj", "Ayna imaj"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dış imaj somut temas noktalarına, iç imaj çalışan bağlılığına, soyut imaj duygusal bağ ve sosyal sorumluluğa dayanır.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "kurumsal-07-20",
+      "soru": "Aşağıdakilerden hangisi sürdürülebilir imaj oluşturmanın temel ilkelerinden biridir?",
+      "secenekler": ["Gerçekçi olmayan vaatlerde bulunmak", "Bilgi akışını yalnızca kriz dönemlerinde sağlamak", "Tüm paydaşlara zorunlu olarak aynı mesajı vermek", "Kurumun özgün değerlerini ve karakterini belirginleştirmek", "Sosyal sorumluluk projelerini kurum değerlerinden bağımsız seçmek"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Özgün değer vurgusu ilkelerden biridir. Diğer seçenekler dürüstlük, kesintisiz bilgi akışı, hedef kitle odaklılık ve sosyal sorumluluk uyumu ilkelerine aykırıdır.",
+      "onemli": ["3.5", "3.6"]
+    },
+    {
+      "id": "kurumsal-07-21",
+      "soru": "Stratejik sözcü kullanımında kurumların özellikle hangi unsuru dikkate alması gerekir?",
+      "secenekler": ["Sözcünün yalnızca takipçi sayısını", "Sağlayacağı fırsatların yanı sıra yaratabileceği itibar risklerini", "Sözcünün yalnızca medya görünürlüğünü", "Sözcünün kurumla hiçbir bağının olmamasını", "Sözcünün yalnızca reklamlarda kullanılmasını"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ünlü yüzler fırsat yarattığı gibi itibar krizlerine de yol açabilir; ikisi birlikte değerlendirilmelidir.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "kurumsal-07-22",
+      "soru": "British Airways'in kötü algıyı silmek amacıyla görsel kimliğini baştan yenileyip cesur, kışkırtıcı reklamlara başvurması neyi gösterir?",
+      "secenekler": ["Olumsuz imajın hiçbir zaman değiştirilemeyeceğini", "Dış algının yalnızca iç imajla düzeltilebileceğini", "Şemsiye imajın ürün imajından bağımsız olduğunu", "Görsel kimlik değişiminin önemsiz olduğunu", "İlk izlenimler güçlü olsa da bütünleşik müdahalelerle olumsuz algının olumluya dönüşebileceğini"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İmaj dinamiktir; profesyonel müdahalelerle olumsuz algı tersine çevrilebilir. Yine de hiçbir kurum imajını her zaman güvence altına alamaz.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "kurumsal-07-23",
+      "soru": "Şeffaflığı \"kurumun iç kimliğinin temel paydaş beklentilerini doğru yansıtması ve paydaş algılarının kurumun gerçek kimliğini tam temsil etmesi\" olarak tanımlayan isimler kimlerdir?",
+      "secenekler": ["Hatch ve Schultz", "Fombrun ve Rindova", "Van Riel ve Fombrun", "Roethlisberger ve Dickson", "Gulick ve Urwick"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Şeffaflık tanımı Fombrun ve Rindova'ya aittir. Hatch ve Schultz vizyon–kültür–imaj uyum modelini geliştirmiştir.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "kurumsal-07-24",
+      "soru": "Hatch ve Schultz'a göre itibarın korunması için uyum içinde olması gereken; sırasıyla yönetimin hedeflerini, çalışanların yaşadığı değerleri ve dış paydaş algısını anlatan üç bileşen hangisidir?",
+      "secenekler": ["Reklam – Satış – Müşteri", "Kurumsal kimlik – Amblem – Logo", "Vizyon – Kültür – İmaj", "Öz algı – Yabancı imaj – Transfer imaj", "Bütçe – Medya – Kanal"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hatch ve Schultz'a göre vizyon, kültür ve imaj tam uyum (alignment) içinde olmalıdır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "kurumsal-07-25",
+      "soru": "Hatch ve Schultz modelinde vizyon katmanının temel aktörü ve odak noktası hangisidir?",
+      "secenekler": ["Üst yönetim/liderler – gelecek hedefleri ve stratejik beyanlar", "Müşteriler – marka deneyimi", "Çalışanlar – günlük pratikler", "Medya – dış algı", "Tedarikçiler – operasyonel süreçler"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Vizyonun aktörü üst yönetimdir; kültürün aktörü çalışanlar, imajın aktörü dış paydaşlardır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "kurumsal-07-26",
+      "soru": "Aşağıdakilerden hangisi vizyon ile kültür arasındaki uyumsuzluğun olası sonuçlarından biridir?",
+      "secenekler": ["Kurumsal vaatlerin daha inandırıcı hâle gelmesi", "Çalışan bağlılığının kendiliğinden artması", "Kurumsal farklılaşmanın güçlenmesi", "Samimiyetsizlik algısı ve yüksek iş gücü devri", "Müşteri güveninin kesin olarak artması"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kültür katmanında uyumsuzluk izolasyon, samimiyetsizlik ve yüksek iş gücü devri doğurur.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "kurumsal-07-27",
+      "soru": "Hatch ve Schultz'un tablosuna göre imaj/itibar katmanında uyumsuzluk yaşanırsa hangi risk ortaya çıkar?",
+      "secenekler": ["Boykot, müşteri kaybı ve pazar payının düşmesi", "Yalnızca çalışanların izolasyonu", "Yalnızca liderlerin vaatlerinin gerçekleşmemesi", "Üretim kapasitesinin artması", "Hiçbir risk doğmaz"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Dış paydaş katmanındaki uyumsuzluk boykot, müşteri kaybı ve pazar payı düşüşüyle sonuçlanır.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "kurumsal-07-28",
+      "soru": "Hatch ve Schultz'un vizyon–kültür analizi temelde neyi ölçer?",
+      "secenekler": ["Kurumun yalnızca finansal performansı", "Rakiplerin reklam bütçeleri", "Yönetimin belirlediği vizyon ile çalışanların günlük deneyimi ve örgütsel kültür arasındaki uyum", "Kurumun yalnızca görsel kimliği", "Çalışanların bireysel tüketim alışkanlıkları"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Vizyon–kültür analizi, yönetim stratejisi ile çalışanların günlük gerçekliği arasındaki uyumu ölçer.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "kurumsal-07-29",
+      "soru": "Aşağıdakilerden hangisi Hatch ve Schultz'un vizyon–kültür uyumuna ilişkin tanılayıcı soru başlıklarından biri **değildir**?",
+      "secenekler": ["Uygulama tutarlılığı", "Kapsayıcı motivasyon gücü", "Özgünlük ve ayrışma", "Reklam bütçesinin büyüklüğü", "Bu üç sorunun birlikte vizyon–kültür uyumunu ölçmesi"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Tanılayıcı sorular uygulama tutarlılığı, kapsayıcı motivasyon gücü ile özgünlük ve ayrışmadır.",
+      "onemli": ["4.8"]
+    },
+    {
+      "id": "kurumsal-07-30",
+      "soru": "\"Özgünlük ve ayrışma\" sorusunun temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": ["Çalışanların günlük performansını ölçmek", "Finansal hedeflere ulaşılıp ulaşılmadığını belirlemek", "Medyada çıkan haber sayısını hesaplamak", "Reklam kampanyalarının başarısını ölçmek", "Kurumun rakiplerinden farklı ve özgün bir vizyon ve kültüre sahip olup olmadığını değerlendirmek"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu soru vizyon ve kültürün kurumu rakiplerinden belirgin biçimde ayıracak kadar özgün olup olmadığını sorar.",
+      "onemli": ["4.9"]
+    }
+  ]
+}

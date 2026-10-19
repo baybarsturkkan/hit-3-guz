@@ -1,0 +1,915 @@
+{
+  "unite": 14,
+  "kartlar": [
+    {
+      "on": "Ofiste ilk statü göstergesi",
+      "arka": "Masa: büyüdükçe mevki yükselir; kişiye ne kadar yaklaşılabileceğini de belirler. Koltuk arkalığı yükseldikçe statü artar."
+    },
+    {
+      "on": "Kare / yuvarlak / dikdörtgen masa",
+      "arka": "Kare: eşit statü, yardım sağdakinden, karşı çıkma karşıdakinden.\nYuvarlak: eşit otorite (Kral Arthur).\nDikdörtgen: sözsüz savaş; ortası ikincil egemenlik."
+    },
+    {
+      "on": "Oturma ve ilişki",
+      "arka": "Yan yana: işbirliği en yüksek. Yüz yüze: rakipler. Çapraz köşe: kayıtsızlık."
+    },
+    {
+      "on": "Dolmabahçe / Topkapı",
+      "arka": "Belirlenmiş alanlarla güç gösterisi: elçi kabul salonu içeride (Dolmabahçe); taş Arz Odası, ilgisizmiş gibi davranma (Topkapı)."
+    },
+    {
+      "on": "Hall'un beş dokunma türü",
+      "arka": "Fonksiyonel, sosyal, arkadaşça, samimi, seksüel."
+    },
+    {
+      "on": "Dokunmanın dört nedeni",
+      "arka": "Hoşlanma ve çekicilik, tanışıklık, güç ve statü belirtimi, saldırıya hazırlanma."
+    },
+    {
+      "on": "Henley: dokunma ve cinsiyet",
+      "arka": "Dokunma statüyle ilgili; erkekler kadınlara açık havada kapalı yerin iki katı dokunur."
+    },
+    {
+      "on": "Dokunmatik / kaçınan kültürler",
+      "arka": "Dokunmatik: Araplar, Latinler, Akdeniz, Türkler.\nKaçınan: Japonlar, Kanadalılar, Almanlar, İngilizler, İskandinavlar.\nOrta: Fransız, Çinli, İrlandalı, Hintli."
+    },
+    {
+      "on": "El sıkmanın kökeni",
+      "arka": "Silah tutan elin silahsız olduğunu göstermek: barış işareti."
+    },
+    {
+      "on": "El sıkma tarzlarının üç mesajı",
+      "arka": "Üstünlük (avuç yere bakar), eşitlik (eller dik), boyun eğme (avuç yukarı bakar)."
+    },
+    {
+      "on": "El sıkma stilleri",
+      "arka": "Eldiven (güvenilir görünme), ölü balık/pis mendil (gevşek, itici), parmak ezici/maço (saldırgan), kol kavrayıcı (içtenlik)."
+    },
+    {
+      "on": "Kroksemi",
+      "arka": "Zamanın kullanımıyla iletişim; adı zaman tanrısı Kronos'tan gelir."
+    },
+    {
+      "on": "Hall: kültürel zamanın üç alt dalı",
+      "arka": "Teknik (bilimsel, kesin), biçimsel (kültürün tanımı), biçimsel olmayan (\"yakında\", \"az sonra\")."
+    },
+    {
+      "on": "Psikolojik zamanın üç anlayışı",
+      "arka": "Geçmişe özlem, şimdiyi yaşayan, geleceğe odaklı. Geleceğe odaklı erkeklerin geliri yüksek (Gonzales ve Zimbardo)."
+    },
+    {
+      "on": "Tekli (M) / çoklu (P) zaman",
+      "arka": "M: sırayla tek iş, iş odaklı (Kuzey Avrupa, K. Amerika).\nP: aynı anda çok iş, insan odaklı (Latinler, Araplar, Asyalılar, Fransızlar, Türkler)."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-14-01",
+      "soru": "Mobilya gibi yeri değiştirilebilen eşyaların kişisel mesafe oluşturmasını ve statü göstergesi olarak kullanılmasını inceleyen alan türü hangisidir?",
+      "secenekler": [
+        "Kritik alan",
+        "Belirlenmiş alanlar",
+        "Yarı belirlenmiş alanlar",
+        "Kaçış alanı",
+        "Genel alan"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yarı belirlenmiş alanlar taşınabilir eşyalarla, belirlenmiş alanlar ise yerinden oynatılamayan eşyalarla (mimari) ilgilidir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-14-02",
+      "soru": "Ofis düzeninde ilk değerlendirilen statü göstergesi ve ilişkisi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Çalışma lambası – ışık yoğunluğu",
+        "Halı – rengi",
+        "Telefon – çalma sayısı",
+        "Masa – büyüdükçe mevki yükselir ve kişiye ne kadar yaklaşılabileceğini belirler",
+        "Perde – kalınlığı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Masa ilk statü göstergesidir; eni 80 cm olan masaya en çok 80 cm, 150 cm olan masaya 150 cm yaklaşılabilir (Cooper).",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-14-03",
+      "soru": "Koltuklarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Koltuk arkalığı alçaldıkça güç artar",
+        "Tekerlekli koltuklar statüyü düşürür",
+        "Sabit koltuklar döner koltuklardan daha fazla güç sağlar",
+        "Koltuk özelliklerinin statüyle ilgisi yoktur",
+        "Arkalığı yüksek koltuk ve döner koltuk daha fazla güç ve statü sağlar"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Arkalık yükseldikçe güç ve statü artar; döner, kolçaklı ve tekerlekli koltuklar daha belirgin statü göstergesidir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-14-04",
+      "soru": "Misafiri masanın tam karşısına oturtmak ile masadan uzakta yan yana oturulan bir sofada ağırlamak sırasıyla neyi yansıtır?",
+      "secenekler": [
+        "Rekabet pozisyonu – olumlu iletişim ortamı",
+        "Olumlu iletişim ortamı – rekabet pozisyonu",
+        "Eşitlik – baskı",
+        "Samimiyet – resmiyet",
+        "Hiçbir şey ifade etmez"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Masanın karşısı rekabet pozisyonudur; misafir köşesinde yan yana oturmak iletişim iklimini güvenilir ve başarılı kılar.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-14-05",
+      "soru": "Ofis düzenlemelerindeki kültürel farklılıklarla ilgili eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Batı – yönetici masası ve misafir sandalyeleri yüz yüze/dik açıyla",
+        "Japonya – özel ofis tercih edilir, herkes ayrı odada oturur",
+        "Fransa – yönetici masasını ortaya, astları çevresine yerleştirir",
+        "Çin – yan yana dizilim",
+        "Batı – statü arttıkça oda büyür ve üst katlara çıkar"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Japonlar özel ofisi uygun görmez, açık ofis uygular; yalnızca en üst yönetici tek başına oturur.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "imaj-14-06",
+      "soru": "Masada oturma konumlarına göre işbirliğinin en yüksek olduğu oturuş biçimi hangisidir?",
+      "secenekler": [
+        "Yüz yüze",
+        "Çapraz köşe",
+        "Yan yana",
+        "Karşılıklı uzak uçlar",
+        "Üçüncü kişi ortada"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yan yana oturunca işbirliği en yüksektir. Rakipler yüz yüze, ilgisizler çapraz köşelerde oturur.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "imaj-14-07",
+      "soru": "Kare bir masada en fazla yardımın ve en fazla karşı koymanın geldiği kişiler sırasıyla kimlerdir?",
+      "secenekler": [
+        "Karşıdaki – sağdaki",
+        "Soldaki – sağdaki",
+        "Tam karşıdaki – soldaki",
+        "Sağdaki – tam karşıdaki",
+        "Yanındaki – çaprazdaki"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kare masada en fazla yardım büyük olasılıkla sağ yandakinden, en fazla karşı koyma ve rekabet tam karşıdakinden gelir.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "imaj-14-08",
+      "soru": "Camelot efsanesindeki Kral Arthur ve 12 şövalyesini örnek gösterilen, eşit otorite ve statüyü simgeleyen masa hangisidir?",
+      "secenekler": [
+        "Kare masa",
+        "Çalışma masası",
+        "Dikdörtgen masa",
+        "Oval masa",
+        "Yuvarlak masa"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yuvarlak masa eşit statüyü ve rahat, teklifsiz ortamı simgeler; üst yönetici oturuyorsa güç sağından başlayarak azalır.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "imaj-14-09",
+      "soru": "Dikdörtgen toplantı masasında \"ikincil egemenlik noktası\" neresidir ve en zayıf yerler hangileridir?",
+      "secenekler": [
+        "Masanın ortası – iki güç arasında kalanlar",
+        "Masanın ucu – lidere en yakın olanlar",
+        "Kapının yanı – uçtakiler",
+        "Masanın ortası – lidere en yakın olanlar",
+        "Pencere önü – ortadakiler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Masanın ortası ikincil egemenlik noktasıdır (liderin fikrine karşı çıkmak için); en zayıf yerler iki güç arasında kalanlardır.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "imaj-14-10",
+      "soru": "Her yöneticinin astlarını yanına topladığı, mevkinin kişinin kendi yöneticisi ile arasındaki koltuk sayısıyla belirlendiği masada mevki düzenine ne ad verilir?",
+      "secenekler": [
+        "Yuvarlak masa düzeni",
+        "Çoklu Kral Düzeni",
+        "Egemen yer düzeni",
+        "Çapraz köşe düzeni",
+        "Karşılıklı düzen"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Cooper'a göre üçüncü masa düzeni Çoklu Kral Düzeni'dir.",
+      "onemli": [
+        "1.10"
+      ]
+    },
+    {
+      "id": "imaj-14-11",
+      "soru": "Elçi kabul salonunun sarayın iç tarafında olması nedeniyle elçilerin sarayın büyük bölümünden geçirildiği saray ve elçi kabul odasının taştan yapılmış \"Arz Odası\" olduğu saray sırasıyla hangileridir?",
+      "secenekler": [
+        "Topkapı – Dolmabahçe",
+        "Beylerbeyi – Yıldız",
+        "Dolmabahçe – Topkapı",
+        "Yıldız – Topkapı",
+        "Dolmabahçe – Beylerbeyi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Dolmabahçe Sarayı'nda elçiler padişah görüşmesi öncesi etkilenmek için dolaştırılırdı; Topkapı Sarayı'nda kabul odası Arz Odası'dır.",
+      "onemli": [
+        "1.11"
+      ]
+    },
+    {
+      "id": "imaj-14-12",
+      "soru": "Ünitede kültürel açıdan alan, mekân ve kişisel alan kullanımında en geniş alan ihtiyacı olan toplum hangisi olarak gösterilir?",
+      "secenekler": [
+        "Türkler",
+        "Japonlar",
+        "Hintliler",
+        "Amerikalılar",
+        "Endonezyalılar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Amerikalılar kültürel açıdan en geniş alan ihtiyacı olanlardır; Türkiye'de ise yollar dar, evler birbirine yakındır.",
+      "onemli": [
+        "1.12"
+      ]
+    },
+    {
+      "id": "imaj-14-13",
+      "soru": "Dokunma duyusuyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Deri ile ilgisi yoktur",
+        "Beş duyu arasında son sıradadır",
+        "En duyarlı bölge kalça ve sırttır",
+        "Yalnızca avuç içi ile algılanır",
+        "Beş duyu arasında birinci sırada yer alır; en duyarlı bölge parmak uçlarıdır"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dokunma birinci sıradadır; parmak uçlarından sonra yüz, avuç içi ve dudaklar duyarlıdır; kalça, sırt ve karın ise daha duyarsızdır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-14-14",
+      "soru": "İletişim korkusu yaşayan kişinin dokunmayla ilgili davranışı hangisidir?",
+      "secenekler": [
+        "Dokunmaktan ve dokunulmaktan kaçınır; gerildikçe kendi bedenine dokunur",
+        "Herkese sıkça dokunur",
+        "Yalnızca el sıkışmaya dokunur",
+        "Dokunma davranışı değişmez",
+        "Sürekli sarılır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İletişim korkusu arttıkça kişi dokunmaktan kaçınır; gerildiğinde yüzüne, kollarına dokunur ya da eşyaya sarılır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-14-15",
+      "soru": "Dokunma üzerine yapılan araştırmalarda hastalarla iletişim kurarken onlara dokunan hangi meslek grubunun iyileşme hızını artırdığı görülmüştür?",
+      "secenekler": [
+        "Hekimler",
+        "Hemşireler",
+        "Eczacılar",
+        "Teknisyenler",
+        "Sekreterler"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hastalara dokunan hemşireler iyileşme hızını artırmıştır; dokunma terapötik etkiyle özdeşleştirilir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-14-16",
+      "soru": "Dokunmanın sözsüz iletişimdeki dört temel nedeni hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Hoşlanma ve çekicilik, tanışıklık, güç ve statü belirtimi, saldırıya hazırlanma",
+        "Fonksiyonel, sosyal, arkadaşça, samimi",
+        "Üstünlük, eşitlik, boyun eğme, kayıtsızlık",
+        "Tanışma, vedalaşma, kutlama, taziye",
+        "Mahrem, kişisel, sosyal, genel"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Dokunmanın dört nedeni bunlardır. B şıkkı Hall'un türlerine aittir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-14-17",
+      "soru": "İş ortamında üst pozisyondaki kişilerin astlarına dokunma biçimi hakkında hangisi doğrudur?",
+      "secenekler": [
+        "Çok sık dokunurlar",
+        "Yalnızca sırta vururlar",
+        "Hiç el sıkmazlar",
+        "Daha az dokunurlar; dokunma el sıkmada, takdirde omuza dokunma, nadiren sırt sıvazlama biçimindedir",
+        "Dokunma statüyle ilgisizdir"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Üst konumdakiler daha az dokunur; omuza dokunma üstten bastırma, sırt sıvazlama ise nadiren eşitlik mesajıdır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-14-18",
+      "soru": "Hall'un dokunma sınıflandırması hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Teknik, biçimsel, biçimsel olmayan",
+        "Mahrem, kişisel, sosyal ve genel",
+        "Öpüşme, sarılma, tokalaşma",
+        "Üstünlük, eşitlik, boyun eğme",
+        "Fonksiyonel, sosyal, arkadaşça, samimi ve seksüel"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Hall dokunmayı ilişkinin türüne göre fonksiyonel, sosyal, arkadaşça, samimi ve seksüel olarak sınıflar.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "imaj-14-19",
+      "soru": "Fizyoterapist, diş doktoru ve kuaförlerin karşıdaki kişiyi insan değil obje olarak görüp rahatsız etmemek için başvurduğu dokunma türü hangisidir?",
+      "secenekler": [
+        "Fonksiyonel dokunma",
+        "Samimi dokunma",
+        "Sosyal dokunma",
+        "Seksüel dokunma",
+        "Arkadaşça dokunma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Fonksiyonel dokunmada karşıdaki kişi obje olarak görülür; uygunsuz davranış iş ahlakı ihlali, hatta suçtur.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "imaj-14-20",
+      "soru": "İlk karşılaşma ve vedalaşmadaki nezaket dokunuşlarını ifade eden, en iyi örneği el sıkışma olan dokunma türü hangisidir?",
+      "secenekler": [
+        "Fonksiyonel",
+        "Sosyal",
+        "Samimi",
+        "Arkadaşça",
+        "Seksüel"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sosyal dokunma kültürel olarak üzerinde fikir birliği olan, kamusal alandaki nezaket dokunuşudur.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "imaj-14-21",
+      "soru": "Dokunmanın statü ve cinsiyetle ilişkisini inceleyen Harvard'lı psikolog Nancy H. Henley'e göre erkekler kadınlara açık havada kapalı yerlere göre ne kadar dokunur?",
+      "secenekler": [
+        "Yarısı kadar",
+        "Aynı sıklıkta",
+        "İki kat daha fazla",
+        "Üç kat daha fazla",
+        "Hiç dokunmaz"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Erkekler kadınlara açık havada kapalı yerlerin iki katı dokunur; kadınlar ise kapalı–açık ayrımı gözetmeden erkeklere eşit sıklıkta dokunur.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "imaj-14-22",
+      "soru": "Mehrabian'ın ayrımına göre aşağıdakilerden hangisi dokunmaktan kaçınan kültürler arasında **yer almaz**?",
+      "secenekler": [
+        "Japonlar",
+        "Almanlar",
+        "İngilizler",
+        "Türkler",
+        "İskandinavlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Türkler Araplar, Latin Amerikalılar, İtalyanlar gibi dokunmatik kültürlerdendir. Fransızlar, Çinliler, İrlandalılar ve Hintliler ise ortadadır.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "imaj-14-23",
+      "soru": "Tayland'da dokunma kurallarıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kimsenin başına dokunulmaz; baş ruhun tahtıdır",
+        "Ayakların birinin arkasına gelecek biçimde kaldırılması ağır hakarettir",
+        "Sunulan şey sağ elle alınır",
+        "Sol el tuvalet temizliğinde kullanıldığı için pis sayılır",
+        "Kadınlar din adamlarının yanına oturabilir ve kıyafetlerine dokunabilir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kadınlar din adamlarına ve kıyafetlerine dokunamaz, otobüs ya da trende yanlarına oturamaz.",
+      "onemli": [
+        "2.11"
+      ]
+    },
+    {
+      "id": "imaj-14-24",
+      "soru": "Öpüşmenin kökeniyle ilgili ünitede hangi görüş yer alır?",
+      "secenekler": [
+        "Hayvanlardaki beslenme eylemine (besini ağızdan ağza verme) dayanır; Jane Goodall yetişkin şempanzelerin selam olarak dudak değdirdiğini göstermiştir",
+        "Yalnızca Fransız kültürüne özgüdür",
+        "Modern çağda ortaya çıkmıştır",
+        "Savaşlardaki barış töreninden gelir",
+        "Hiçbir hayvanda görülmez"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Anne kuşlar ve primatlar besini ağızdan ağza verir; Goodall'a göre yetişkin şempanzeler karşılaşınca dudaklarını birbirine değdirir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-14-25",
+      "soru": "Selamlaşmada yanaktan öpmeyle ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "secenekler": [
+        "Fransızlar 2 kez, Türkler 3 kez, Ruslar yanaktan",
+        "Fransızlar 3 kez, Türkler 2 kez, Ruslar dudaktan",
+        "Fransızlar dudaktan, Türkler 3 kez, Ruslar 2 kez",
+        "Hepsi tek kez",
+        "Hepsi dudaktan"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Fransızlar \"la bise\" ile yanaktan 3 kez, Türkler yanaktan 2 kez, Ruslar dudaktan öper; üçü de cinsiyet gözetmez.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-14-26",
+      "soru": "Kutuplarda yaşayan toplumlar, Afrika'nın bazı kesimleri, Asya ve Pasifik ülkelerinde yaygın olan selamlaşma biçimi hangisidir?",
+      "secenekler": [
+        "Yanak öpme",
+        "Bilek tutma",
+        "Burunları birbirine sürtme",
+        "Omuza vurma",
+        "Baş eğme"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Burun sürtme bu bölgelerde yaygın bir dokunma biçimidir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-14-27",
+      "soru": "Ruslarda güçlü bir el sıkıştan sonra yapılan sarılma biçimi nasıl adlandırılır?",
+      "secenekler": [
+        "Kaz sarılışı",
+        "Kurt sarılışı",
+        "Kartal sarılışı",
+        "Ayı sarılışı (bear hug)",
+        "Ölü balık"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ruslar güçlü bir el sıkıştan sonra \"ayı sarılışı\" yapar; Türkler ise birbirlerine sarılıp sırtlarına vurur.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-14-28",
+      "soru": "El sıkmanın kökeni ünitede nasıl açıklanır?",
+      "secenekler": [
+        "İnsanlar silahlarını bırakmak için ellerini kullanırdı",
+        "Selamlaşmada elin yıkanmasından gelir",
+        "Dini bir ritüelden gelir",
+        "Ticari anlaşmaların mühürlenmesinden gelir",
+        "Silah tutulan elin uzatılarak silah gizlenmediğinin gösterilmesi, bir barış işaretiydi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Tokalaşırken silah tutan el verildiği için bu bir barış işaretiydi; güçlü kavrayış ise gücü gösterip güven telkin ederdi.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-14-29",
+      "soru": "Profesyonel etikete göre el sıkmayı kimin başlatması gerekir?",
+      "secenekler": [
+        "Ev sahibi; statüsü yüksek olan (astıyla el sıkışırken); kadın",
+        "Misafir; ast; erkek",
+        "Yaşça küçük olan",
+        "Her zaman erkek",
+        "Daha önce gelen kişi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ev sahibi önce elini uzatır; statüsü yüksek kişi astıyla el sıkışırken önce uzatan olmalıdır; etikette önce kadınların uzatması beklenir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-14-30",
+      "soru": "El sıkmanın süresiyle ilgili ünitede verilen değerler hangisinde doğrudur?",
+      "secenekler": [
+        "Normal el sıkışma 30 saniye, 20 kez sallanır",
+        "Sıradan el sıkışma 2–3 (bazen 8–9) saniye, eller 5–7 kez sallanır, göz teması 5–10 saniye; 3–4 saniye havada kalan el olumsuz duygu yaratır",
+        "Havada 10 saniye beklemek normaldir",
+        "Göz teması 1 saniye olmalıdır",
+        "El sıkışma 1 dakika sürer"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sıradan bir el sıkışma 2–3 saniye (bazen 8–9 saniye) sürer ve eller 5–7 kez sallanır; göz temasına 5–10 saniye ayrılır.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-14-31",
+      "soru": "El sıkma tarzlarının eli sıkılan kişiye aktardığı üç temel mesaj hangisidir?",
+      "secenekler": [
+        "Sevgi, nefret, kayıtsızlık",
+        "Yakınlık, uzaklık, saygı",
+        "Üstünlük, eşitlik ve boyun eğme",
+        "Resmî, samimi, seksüel",
+        "Güç, para, statü"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: El sıkma tarzları üstünlük, eşitlik ve boyun eğme mesajı verir (Pease, Fast).",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-14-32",
+      "soru": "Avuç içinin yere baktığı ve elin yukarıdan uzatıldığı, karşıdakinin avucunu dilenci konumunda bıraktığı el sıkma hangi mesajı verir?",
+      "secenekler": [
+        "Eşitlik",
+        "Boyun eğme",
+        "Sevgi",
+        "Üstünlük (hâkimiyet)",
+        "Çekingenlik"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Avuç yere bakıyorsa üstünlük; eller dik duruyorsa eşitlik; avuç yukarı bakıyorsa boyun eğme mesajı verilir.",
+      "onemli": [
+        "3.9"
+      ]
+    },
+    {
+      "id": "imaj-14-33",
+      "soru": "Başarılı elli dört üst düzey yöneticiden kaçının el sıkmayı başlatmakla kalmayıp üstünlük mesajı veren el sıkma biçimine de sahip olduğu belirtilmiştir?",
+      "secenekler": [
+        "12",
+        "24",
+        "54",
+        "50",
+        "42"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: 54 yöneticinin 42'si hem el sıkmayı başlatır hem üstünlük mesajı veren biçimi kullanır.",
+      "onemli": [
+        "3.10"
+      ]
+    },
+    {
+      "id": "imaj-14-34",
+      "soru": "Aşağıdaki el sıkma stilleri ve anlamları eşleştirmelerinden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kol kavrayıcı – saldırganlığı ve rekabeti gösterir",
+        "Ölü balık – tüm elin kemiksizce verilmesi, itici bulunur",
+        "Pis mendil – yalnızca parmak uçlarının dokunması",
+        "Parmak ezici/maço – saldırgan, hâkimiyet isteyen tarz",
+        "Eldiven – güvenilir ve dürüst görünme çabası"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kol kavrayıcılar karşısındakine duydukları güven, içtenlik ve hislerinin derinliğini belirtmeye çalışırlar.",
+      "onemli": [
+        "3.11"
+      ]
+    },
+    {
+      "id": "imaj-14-35",
+      "soru": "Kol kavrayıcı el sıkmada hangisi daha fazla duygu iletir ve hangi kavrayışlar karşı tarafın mahrem bölgesine girer?",
+      "secenekler": [
+        "Bilek tutma daha fazla; dirsek kavrama mahrem bölgeye girmez",
+        "Dirsek kavrama bilek tutmadan daha fazla; omuz tutuş ve üst kol kavrama mahrem bölgeye girer",
+        "Hepsi eşittir",
+        "Omuz tutuş en az duygu iletir",
+        "Hiçbiri mahrem bölgeye girmez"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Dirsek kavrama bilek tutmadan daha fazla duygu iletir; omuz tutuş ve üst kol kavrama mahrem bölgeye girer ve ancak güçlü duygusal bağ varsa kullanılmalıdır.",
+      "onemli": [
+        "3.12"
+      ]
+    },
+    {
+      "id": "imaj-14-36",
+      "soru": "Baskın bir el sıkıcıyı etkisiz hâle getirmek için önerilen teknik hangisidir?",
+      "secenekler": [
+        "Eli hemen çekmek",
+        "Karşıdakinin kolunu çekmek",
+        "Sol ayağı karşıdakinin önüne ve mahrem alanına getirip sağ ayağın çaprazında el sıkmayı tamamlamak",
+        "Gözleri kapatmak",
+        "Elini daha güçlü sıkmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Ayak ileri atılır, sol ayak karşıdakinin mahrem alanına konur ve sağ ayağın çaprazına getirilerek el sıkma tamamlanır; denge ve kontrol değişir.",
+      "onemli": [
+        "3.13"
+      ]
+    },
+    {
+      "id": "imaj-14-37",
+      "soru": "Dokunmanın kültürel olarak kısıtlandığı toplumlarda insanların en çok dokunduğu nesne hangisidir?",
+      "secenekler": [
+        "Kalem",
+        "Gözlük",
+        "Yüzük",
+        "Sigara",
+        "Saat"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: En çok dokunulan nesne sigaradır; kalem çiğnemek, gözlük sapını ağza sokmak, tırnak yemek de güven ihtiyacının belirtisidir.",
+      "onemli": [
+        "3.14"
+      ]
+    },
+    {
+      "id": "imaj-14-38",
+      "soru": "Dr. Augustus F. Kinzel'in ABD'de yaptığı araştırmaya göre mahkûmların mahrem alanları diğer kişilere göre kaç kat daha geniştir?",
+      "secenekler": [
+        "2",
+        "3",
+        "10",
+        "5",
+        "4"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Şiddet nedeniyle hapse girmiş mahkûmların mahrem alanı öbür insanlarınkinin dört katı genişliğindedir; kazara dokunuşa da dört kat duyarlıdırlar.",
+      "onemli": [
+        "3.15"
+      ]
+    },
+    {
+      "id": "imaj-14-39",
+      "soru": "Jourard'ın araştırma grubunun bir saat içindeki el sıkma sayısı bulguları hangisidir?",
+      "secenekler": [
+        "Porto Rico 180, Paris 110, Londra 0",
+        "Porto Rico 0, Paris 110, Londra 180",
+        "Porto Rico 110, Paris 0, Londra 180",
+        "Hepsi 100",
+        "Porto Rico 50, Paris 50, Londra 50"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bir saatte el sıkma sayısı Porto Rico'da 180, Paris'te 110, Londra'da 0 bulunmuştur; bu dokunmanın kültür ve iklimle ilintili olduğunu destekler.",
+      "onemli": [
+        "3.16"
+      ]
+    },
+    {
+      "id": "imaj-14-40",
+      "soru": "Kırsal alanda büyüyen kişiler ile şehirde büyüyenlerin el sıkma biçimleri hakkında hangisi doğrudur?",
+      "secenekler": [
+        "Şehirliler kolunu daha ileri uzatır",
+        "Kırsalda büyüyenler kolunu daha ileri uzatır, şehirliler öne doğru adım atar",
+        "İkisinin arasında fark yoktur",
+        "Kırsalda büyüyenler daha az kişisel alana ihtiyaç duyar",
+        "Şehirliler uzaktan el sallar"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kırsalda büyüyenler daha geniş kişisel alana ihtiyaç duyduğundan kolunu ileri uzatır; şehirli öne adım atar (Pease).",
+      "onemli": [
+        "3.17"
+      ]
+    },
+    {
+      "id": "imaj-14-41",
+      "soru": "Birçok Asya ülkesinde selamlaşmada baş eğmeyle ilgili ünitede ne belirtilir?",
+      "secenekler": [
+        "Statüsü düşük olan daha fazla eğilir",
+        "Herkes aynı derecede eğilir",
+        "Statüsü yüksek (üst) olan başını daha fazla eğer; böylece statü engeli kaldırılmaya çalışılır",
+        "Baş eğilmez, el sallanır",
+        "Yalnızca kadınlar eğilir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Asya'nın büyük bölümünde baş selamı keskindir ve statüsü yüksek olan başını daha fazla eğer.",
+      "onemli": [
+        "3.18"
+      ]
+    },
+    {
+      "id": "imaj-14-42",
+      "soru": "Kroksemi adı hangi kaynaktan gelir?",
+      "secenekler": [
+        "Yunan filozofu Aristo",
+        "Roma tanrısı Jüpiter",
+        "Mısır tanrısı Ra",
+        "Yunan mitolojisindeki zaman tanrısı Kronos",
+        "Latince \"chronic\" kelimesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kroksemi adı zamanın tanrısı Kronos'tan gelir; Kronos Satürn gezegeninin kökenidir ve \"Zaman Baba\" olarak bilinir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-14-43",
+      "soru": "Hall'a göre kültürel zamanın üç alt dalı hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Teknik, biçimsel ve biçimsel olmayan zaman",
+        "Geçmiş, şimdi, gelecek",
+        "Tekli, çoklu, karma zaman",
+        "Bireysel, grup, kitle zamanı",
+        "Kısa, orta, uzun zaman"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kültürel zaman teknik (bilimsel), biçimsel ve biçimsel olmayan zaman olarak üçe ayrılır. B şıkkı psikolojik zamanın üç anlayışına yakındır.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-14-44",
+      "soru": "\"Yakında\", \"az sonra\", \"ara sıra\" gibi kesin olmayan ifadelerle zamanın kullanımı hangi zaman türüdür; kesin, dakik ve laboratuvarda kullanılan türü hangisidir?",
+      "secenekler": [
+        "Biçimsel olmayan – teknik (bilimsel)",
+        "Biçimsel – teknik",
+        "Teknik – biçimsel olmayan",
+        "Psikolojik – kültürel",
+        "Tekli – çoklu"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Biçimsel olmayan zaman kesin olmayan ifadeler kullanır ve yanlış anlaşılma oranı yüksektir; teknik (bilimsel) zaman kesin ve dakiktir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-14-45",
+      "soru": "Psikolojik zamanda kişinin zamana verdiği değeri ifade eden üç anlayış hangisidir?",
+      "secenekler": [
+        "Teknik, biçimsel, biçimsel olmayan",
+        "Geçmişe özlem, şimdiyi yaşayan, geleceğe odaklı",
+        "Tekli, çoklu, karma",
+        "Bireysel, kolektif, evrensel",
+        "Dakik, esnek, kronik"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Psikolojik zaman anlayışları geçmişe özlem (nostalji), şimdiki zamanı yaşayan ve geleceğe odaklı olarak ayrılır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-14-46",
+      "soru": "Gonzales ve Zimbardo'nun 1985 araştırmasına göre psikolojik zaman algısı ile gelir arasındaki ilişki nedir?",
+      "secenekler": [
+        "Günü yaşayan erkeklerin geliri en yüksektir",
+        "Geçmişe özlem duyanların geliri en yüksektir",
+        "Geleceğe odaklanan erkeklerin geliri yüksek, günü yaşayanların en düşüktür",
+        "Aralarında ilişki yoktur",
+        "Kadınların geliri zaman algısına bağlıdır, erkeklerin değil"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Geleceğe odaklanan erkeklerin gelirleri yüksek, günü yaşayan erkeklerin gelir düzeyleri en düşüktür.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-14-47",
+      "soru": "Randevularına sürekli geç kalan, bunu bir kişilik özelliği olarak sürdüren \"kronik geç kalıcıların\" yansıttığı istekler arasında hangisi **yoktur**?",
+      "secenekler": [
+        "Dikkat çekme",
+        "Güç sergileme",
+        "Düşmanlık gösterme",
+        "Zaman tasarrufu",
+        "Cezalandırılma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kronik geç kalıcılar dikkat çekme, güç sergileme, düşmanlık gösterme ve cezalandırılma isteklerini yansıtabilir.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-14-48",
+      "soru": "Latin Amerika'da iş toplantılarında normal karşılanan gecikme süresi ile bir Kuzey Amerikalı için aşağılanma sayılan gecikme süresi sırasıyla hangisidir?",
+      "secenekler": [
+        "5 dk – 1 saat",
+        "2 saat – 30 dk",
+        "10–15 dk – 40–45 dk",
+        "1 saat – 5 dk",
+        "40–45 dk – 10–15 dk"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Latin Amerika'da 40–45 dakikalık rötarlar normal sayılırken 10–15 dakikalık gecikme Kuzey Amerikalı için aşağılanma ve değer verilmeme anlamına gelir.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-14-49",
+      "soru": "Tekli (monochronic) ve çoklu (polychronic) zaman anlayışıyla ilgili hangisi **yanlıştır**?",
+      "secenekler": [
+        "Çoklu zaman anlayışı bireyci kültürlere özgüdür",
+        "Çoklu zaman anlayışında insan ilişkileri işten önemlidir",
+        "Kuzey Amerikalılar tekli zaman anlayışının örneğidir",
+        "Türkler, Araplar ve Latin Amerikalılar çoklu zaman anlayışına sahiptir",
+        "Tekli zaman anlayışında işler sırayla yapılır, iş ve zaman odaklıdır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Tekli zaman genellikle bireyci kültürlerde (Kuzey Avrupa, Kuzey Amerika), çoklu zaman kolektif kültürlerde (Latinler, Araplar, Asyalılar, Fransızlar, Türkler) görülür.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "imaj-14-50",
+      "soru": "Zaman ve statü ilişkisiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Statüsü yüksek kişi toplantıya ilk gelmelidir",
+        "Statüsü yüksek kişinin toplantıya herkes toplandıktan sonra en son katılması normaldir; yüksek statülü misafire yemek daha geç sunulur",
+        "Düşük statülü misafire yemek en geç sunulur",
+        "Zamanlamanın iş hayatında önemi yoktur",
+        "Geç kalmak her kültürde saygı göstergesidir"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yüksek statülü kişi toplantıya en son gelir; ev sahibinden yüksek statülü misafire yemek yaklaşık iki kokteyl süresi sonra, düşük statülüye ise erken sunulur.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "imaj-14-51",
+      "soru": "Hall'a göre bir kültürün kendine özgü ritmi, hareketleri ve zamanlamasını ifade eden kavram nedir?",
+      "secenekler": [
+        "Kronik geç kalma",
+        "Biçimsel zaman",
+        "Kültürel eşleme (senkronizasyon)",
+        "Proksemik yasa",
+        "Sosyal kinezik"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kültürel eşleme kültürün ritmini ve zamanlamasını anlatır; Japonya'da en dakik saatler ve en hızlı yürüyenler, Endonezya'da en yanlış saatler ve en yavaş yürüyenler görülür.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "imaj-14-52",
+      "soru": "Çocuklarda zaman kavramının başlama ve olgunlaşma yaşları ile geçmiş–şimdi ayrımının net yapıldığı yaş sırasıyla hangisidir?",
+      "secenekler": [
+        "2 – 10 – 5",
+        "3 – 12 – 6",
+        "7 – 4 – 13",
+        "4 – 13 – 7",
+        "13 – 4 – 7"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Zamana ilişkin kavram anlayışı 4 yaş civarında başlar, 13 yaşta olgunlaşır; geçmiş ve şimdi ayrımı 7 yaş civarında netleşir.",
+      "onemli": [
+        "4.11"
+      ]
+    },
+    {
+      "id": "imaj-14-53",
+      "soru": "Porter'ın 1972 araştırmasına göre dillerinde \"geç\" ve \"beklemek\" kavramları bulunmayan topluluk hangisidir?",
+      "secenekler": [
+        "Polinezyalılar",
+        "Eskimolar",
+        "Japonlar",
+        "Tayvanlılar",
+        "Sioux Kızılderilileri"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Porter, Sioux Kızılderililerinin dilinde \"geç\" ya da \"beklemek\" kavramlarının olmadığını göstermiştir; Horton ise \"zenci zamanı\" kavramını incelemiştir.",
+      "onemli": [
+        "4.12"
+      ]
+    }
+  ]
+}

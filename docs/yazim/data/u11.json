@@ -1,0 +1,1042 @@
+{
+  "unite": 11,
+  "kartlar": [
+    {
+      "on": "Kitle iletişim araçları nedir?",
+      "arka": "Olayları habere dönüştürme işini de yapan ticari işletmeler; ürünleri sınai üründür."
+    },
+    {
+      "on": "Ticari kuruluşun ögeleri",
+      "arka": "Sermaye, teknoloji, işgücü, üretim, pazarlama, kâr."
+    },
+    {
+      "on": "\"Patron benim\"",
+      "arka": "Robert Maxwell: KİA'nın ticari yönünü en çarpıcı biçimde dile getiren söz."
+    },
+    {
+      "on": "4. güç",
+      "arka": "Yasama, yürütme ve yargının yanında basın; vazgeçilmezliği kamu görevlerinden gelir."
+    },
+    {
+      "on": "Kamu yararı",
+      "arka": "Sosyal devlette özel mülkiyet ve girişime getirilen kısıtlama; varsa haber verme özgürlüğü kişilik haklarından üstündür."
+    },
+    {
+      "on": "Kamuoyu",
+      "arka": "Tartışmalı bir kamu sorunu hakkında görüşlerini duyuran birey ve grupların kanaatleri."
+    },
+    {
+      "on": "Gazeteci = Diyojen",
+      "arka": "Stéphane Lausanne: elinde feneriyle her yerde hakikati arar."
+    },
+    {
+      "on": "\"Özel hayatta asıl olan…\"",
+      "arka": "…kamu yararıdır."
+    },
+    {
+      "on": "\"Koltuğum, iki kraliyet tahtı eder.\"",
+      "arka": "Maurice Bunau-Varilla (Le Matin, 1903–1944)."
+    },
+    {
+      "on": "\"Gazeteyi sahibi değil, okurları ayakta tutar.\"",
+      "arka": "Nezih Demirkent."
+    },
+    {
+      "on": "Evrensellik / insani ilgi",
+      "arka": "Evrensellik: evrensel dayanışma gereksinimini karşılamak.\\nİnsani ilgi: duygulara dayalı haber tehlikesi; kaçınılmalı."
+    },
+    {
+      "on": "Haber değeri",
+      "arka": "Bir eylem ya da söylemin hedef kitleye ulaştırılması için içermesi gereken özellik."
+    },
+    {
+      "on": "Günümüzde sansür",
+      "arka": "Habere haber eklenerek yapılır; panzehiri \"Nereden?\" (6. N) sorusu."
+    },
+    {
+      "on": "Asparagas",
+      "arka": "Gerçek bir olaydan kaynaklanıyormuş gibi düzenlenen yalan (düzmece) haber."
+    },
+    {
+      "on": "Haber atlamak / atlatmak",
+      "arka": "Atlamak: önemli haberi kaçırmak.\\nAtlatmak: haberi başkalarından önce yayımlamak."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-11-01",
+      "soru": "Olayları habere dönüştürme işini de yapan \"ticari işletmeler\" aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Anonim şirketler",
+        "Haberleşme birlikleri",
+        "Kitle iletişim araçları",
+        "Kamu kurumları",
+        "Sivil toplum örgütleri"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitle iletişim araçları (gazete, dergi, radyo, TV) olayları habere dönüştüren ticari işletmelerdir; ürünleri de sınai üründür.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "yazim-11-02",
+      "soru": "Ünitede bir kuruluşun \"ticari\" sayılması için sahip olması gereken ögeler arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Devlet desteği",
+        "Sermaye",
+        "Teknoloji",
+        "Pazarlama",
+        "Kâr"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ticari kuruluşun ögeleri sermaye, teknoloji, işgücü, üretim, pazarlama ve kârdır; devlet desteği sayılmaz.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "yazim-11-03",
+      "soru": "Ünitede kitle iletişim araçlarının ikincil amaçları olarak hangileri sayılır?",
+      "secenekler": [
+        "Kâr, sermaye, üretim",
+        "Haber verme, eğitme, eğlendirme",
+        "Denetim, eleştiri, diyalog",
+        "Tanıtım, propaganda, prestij",
+        "Sansür, yönlendirme, gizleme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: KİA'nın büyük bölümü tanıtım, propaganda, prestij gibi ikincil amaçlar dışında asıl olarak kâr amacıyla kurulur.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "yazim-11-04",
+      "soru": "İşe büyük para yatırdığını, bunu hayır duası için yapmadığını ve patronun kendisi olduğunu söyleyerek kitle iletişim araçlarının ticari yönünü dile getiren kişi kimdir?",
+      "secenekler": [
+        "Maurice Bunau-Varilla",
+        "Robert Maxwell",
+        "Stéphane Lausanne",
+        "Nezih Demirkent",
+        "Roscho"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu söz Robert Maxwell'e aittir ve KİA'nın kâr amaçlı ticari işletmeler olduğu gerçeğini çarpıcı biçimde anlatır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "yazim-11-05",
+      "soru": "Ünitede kitle iletişim araçlarının en temel işlevi olarak hangisi gösterilir?",
+      "secenekler": [
+        "Reklam yapmak",
+        "Eğlendirmek",
+        "Propaganda yapmak",
+        "Sansür uygulamak",
+        "Haber vermek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: KİA'nın en temel işlevi haber vermek; böylece bireyi aydınlatmak ve kanaatlerini değiştirmek ya da güçlendirmektir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "yazim-11-06",
+      "soru": "Basın, yasama, yürütme ve yargının yanında 4. güç kabul edilir. Ünitede basının bu vazgeçilmez konumunun hangi tür görevleri üstlenmesinden kaynaklandığı belirtilir?",
+      "secenekler": [
+        "Çıkar grubu görevleri",
+        "Kamu görevleri",
+        "Ticari görevler",
+        "Özel görevler",
+        "Sosyal yardım görevleri"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Basının vazgeçilmezliği bazı kamu görevlerini üstlenmesinden kaynaklanır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "yazim-11-07",
+      "soru": "Basın faaliyetinin niteliğiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Resmî bir devlet görevidir.",
+        "Yalnızca özel bir ticari faaliyettir, kamusal yönü yoktur.",
+        "Yargı erkinin bir parçasıdır.",
+        "Kamusal nitelikte bir görevdir ama resmî devlet görevi değildir.",
+        "Yürütme erkine bağlı bir görevdir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Modern demokratik düzende kamu görevleri resmî devlet görevlerinden ayrılır; basın faaliyeti kamusal nitelikte olduğu hâlde resmî devlet görevi değildir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "yazim-11-08",
+      "soru": "Ünitede gazeteciliğin temel ilkesi nasıl tanımlanır?",
+      "secenekler": [
+        "Mesleğin kamu yararı ve halkın haber alma özgürlüğünü gözeten bir anlayışla yürütülmesi",
+        "Tirajın her koşulda artırılması",
+        "Yayın kuruluşu sahibinin çıkarlarının korunması",
+        "Haberlerin yalnızca resmî kaynaklardan alınması",
+        "Okurun duygularına hitap edilmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Gazeteciliğin temel ilkesi kamu yararı ve halkın haber alma özgürlüğünü gözetmektir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "yazim-11-09",
+      "soru": "Kitle iletişim araçlarının kamusal iradeyle ilişkisi ünitede nasıl anlatılır?",
+      "secenekler": [
+        "Kamusal iradeyle hiçbir ilişkisi yoktur.",
+        "Yalnızca kamusal iradeyi yasaklayan bir araçtır.",
+        "Kamusal iradenin yerine geçen bir devlet organıdır.",
+        "Yalnızca eğlence aracıdır.",
+        "Hem kamusal iradeye yön veren bir motor hem de onu açıklayan bir araçtır; okurlarını namuslu ve dürüstçe bilgilendirmelidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: KİA kamusal iradeye yön veren motor ve onu açıklayan araçtır; görevlerini her zaman tam anlamıyla yapmalı, okuru namuslu ve dürüstçe bilgilendirmelidir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "yazim-11-10",
+      "soru": "Sosyal devlet, liberal devletin özel mülkiyet ve girişim ilkelerini korurken bunlara hangi kısıtlamayı getirmiştir?",
+      "secenekler": [
+        "Kamu görevi kısıtlaması",
+        "Kamuoyu kısıtlaması",
+        "Kamu yararı kısıtlaması",
+        "Sansür kısıtlaması",
+        "Haber değeri kısıtlaması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sosyal devlette özel mülkiyet ve girişim özgürlüğüne kamu yararı kısıtlaması getirilmiştir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "yazim-11-11",
+      "soru": "Aşağıdakilerden hangisi ünitede haberde \"kamu yararı\"ndan söz edilebilecek durumlar arasında **yer almaz**?",
+      "secenekler": [
+        "Haberin toplumun bir adım daha ileri gitmesini sağlaması",
+        "Haberle toplumda yararlı tartışmalar başlaması",
+        "Haberin tirajı ya da rating'i artırması",
+        "Ülke çıkarları için yönetenlerin sorgulanmasının gerekmesi",
+        "Bunların halk adına denetim sağlamak için yapılması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Tiraj ya da rating için toplumun eğilim ve zaaflarını kullanmak kamu yararı karşıtı bir tutumdur. Diğer şıklar kamu yararı durumlarıdır.",
+      "onemli": [
+        "3.2",
+        "3.4"
+      ]
+    },
+    {
+      "id": "yazim-11-12",
+      "soru": "Haberde kamu yararı bulunduğunda hangisi geçerli olur?",
+      "secenekler": [
+        "Gazetecinin kamuoyunu bilgilendirme özgürlüğü kişilik haklarından üstün tutulur.",
+        "Kişilik hakları her durumda haber verme özgürlüğünden üstündür.",
+        "Haber yayımlanmaz.",
+        "Haber yalnızca resmî onayla yayımlanabilir.",
+        "Haber ambargolu habere dönüşür."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kamu yararı varsa gazetecinin haber yazma ve bilgilendirme özgürlüğü kişilik haklarından daha üstün tutulur.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "yazim-11-13",
+      "soru": "Tartışma konusu bir kamu sorunu üzerine görüş bildiren birey ve grupların kanaatlerine ne ad verilir?",
+      "secenekler": [
+        "Kamu yararı",
+        "Kamu görevi",
+        "Kitle iletişim araçları",
+        "Kamuoyu",
+        "Sansür"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu tanım kamuoyuna aittir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "yazim-11-14",
+      "soru": "Ünitede kamuoyunun bireyler üzerindeki etkisiyle ilgili en önemli nokta olarak hangisi vurgulanır?",
+      "secenekler": [
+        "Bireylerin hiçbir tutum almamasını sağlaması",
+        "Kişilere, benimsedikleri tutumun kendi öz inançlarından kaynaklandığı izlenimini vermesi",
+        "Yalnızca hükümet üyelerini etkilemesi",
+        "Bireyleri tamamen özgür bırakması",
+        "Yalnızca yazılı basın okurlarını etkilemesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kamuoyu bireyler üzerinde baskı yaratır ve en önemlisi kişilere o tutumun kendi öz inançlarından geldiği izlenimini verir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "yazim-11-15",
+      "soru": "Kitle iletişim araçlarının kamuoyu karşısındaki tutumu için ünitede yapılan eleştiri hangisidir?",
+      "secenekler": [
+        "Kamuoyunu hiç yansıtmamaları",
+        "Kamuoyu araştırmalarını yasaklamaları",
+        "Kamuoyunu yalnızca dış haberlerle oluşturmaları",
+        "Kamuoyuyla ilgili hiç haber yapmamaları",
+        "Kamuoyunun oluşumuna yansız katkı vermek yerine onu belirli ölçütlere göre biçimlendirmeye kalkışmaları"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: KİA kamuoyunun oluşumuna katkı verir ve oluşan kamuoyunu açıklar; ama uygulamada onu biçimlendirmeye kalkıştığı için sağlıksız kamuoyu oluşumlarına yol açtığı gerekçesiyle eleştirilir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "yazim-11-16",
+      "soru": "Gazete hangi dönemde ortaya çıkmış ve topluma gazetecilik mesleğini kazandırmıştır?",
+      "secenekler": [
+        "15. yüzyılın ortalarında",
+        "17. yüzyılın başlarında",
+        "18. yüzyılın sonlarında",
+        "19. yüzyılın başlarında",
+        "20. yüzyılın başlarında"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Gazete 17. yüzyılın başlarında ortaya çıkmış ve gazetecilik mesleğini doğurmuştur.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "yazim-11-17",
+      "soru": "1626'da Londra'da sahnelenen ve gazeteciyi utanma duygusundan yoksun, okurların saflığından yararlanan biri olarak anlatan oyun hangisidir?",
+      "secenekler": [
+        "Le Matin",
+        "Veba",
+        "The Independent",
+        "The Staple of News (Haber Dükkânı)",
+        "Havaya Çizilen Dünya"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Gazeteciye yönelik bu sert eleştiri 1626'da sahnelenen \"The Staple of News\" (Haber Dükkânı) adlı oyunda yer alır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "yazim-11-18",
+      "soru": "Ünitedeki tanıma göre günümüzde gazeteci nedir?",
+      "secenekler": [
+        "Haber üreten ya da üretiminde payı bulunan bir olay tanığı",
+        "Bir sanatçı",
+        "Bir edebiyatçı",
+        "Bir tarihçi",
+        "Bir bilim insanı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Gazeteci olay tanığıdır; sanatçı, edebiyatçı, tarihçi ya da bilim insanı değildir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "yazim-11-19",
+      "soru": "Gazeteciyi, elinde feneriyle hayattan geçip her yerde hakikati arayan Diyojen'e benzeten Fransız yazar ve gazeteci kimdir?",
+      "secenekler": [
+        "Robert Maxwell",
+        "Maurice Bunau-Varilla",
+        "Gaillard",
+        "Albert Camus",
+        "Stéphane Lausanne"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu benzetme Fransız yazar ve gazeteci Stéphane Lausanne'a aittir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "yazim-11-20",
+      "soru": "Ünitede efsanevi, maceracı gazeteci tipinin yerini alan ve \"güncel gerçeklerin güvenilir araştırıcısı\" olarak tanımlanan gazeteci türü hangisidir? Bunun bir sonraki adımı nedir?",
+      "secenekler": [
+        "Uzman gazeteci; bir sonraki adım araştırmacı gazetecidir.",
+        "Serbest muhabir; bir sonraki adım kadrolu muhabirdir.",
+        "Araştırmacı gazeteci; bir sonraki adım uzman gazetecidir.",
+        "Köşe yazarı; bir sonraki adım genel yayın yönetmenidir.",
+        "Maceracı gazeteci; bir sonraki adım haber ajansıdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Maceracı gazetecinin yerini araştırmacı gazeteci almış; bir sonraki adım uzman gazeteci olmuştur.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "yazim-11-21",
+      "soru": "Ünitedeki gazetecilik ilkelerine göre gazetecinin halka karşı sorumluluğu için hangisi doğrudur?",
+      "secenekler": [
+        "İşverenine karşı sorumluluğundan sonra gelir.",
+        "Kamu otoritelerine karşı sorumluluğundan sonra gelir.",
+        "İşverenine ve kamu otoritelerine karşı olanlar dâhil öteki tüm sorumluluklardan önce gelir.",
+        "Yalnızca kamuya mal olmuş kişiler için geçerlidir.",
+        "Hiçbir zaman öncelikli değildir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Gazetecinin halka karşı sorumluluğu, başta işverenine ve kamu otoritelerine karşı olanlar olmak üzere tüm sorumluluklardan önce gelir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "yazim-11-22",
+      "soru": "Gazetecinin özel yaşamın gizliliği konusundaki tutumu için hangisi doğrudur?",
+      "secenekler": [
+        "Kişi kamuya mal olmuş olsa bile, haber alma hakkıyla doğrudan ilgili değilse izinsiz özel yaşamın gizliliğini ihlal edemez.",
+        "Kamuya mal olmuş kişilerin özel yaşamı her durumda yayımlanabilir.",
+        "Özel yaşamla ilgili hiçbir haber hiçbir koşulda yapılamaz.",
+        "Söylenti ve dedikodu, kamuya mal olmuş kişiler için haber sayılır.",
+        "Özel yaşamın gizliliğine yalnızca işveren karar verir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kamuya mal olmuş kişiler için bile, halkın haber alma hakkıyla doğrudan bağlantılı olmayan bir amaçla, izin verilmedikçe özel yaşamın gizliliği ihlal edilemez.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "yazim-11-23",
+      "soru": "Yargıyla ilgili doğru davranış kurallarına göre gazeteci için hangisi **yanlıştır**?",
+      "secenekler": [
+        "Yargılama sürecinde haberleri ön yargıdan uzak sunmalıdır.",
+        "Doğruluğundan emin olmadığı haberi vermemelidir.",
+        "Yargı sürecinde taraf olmamalıdır.",
+        "Hazırlık soruşturması sırasında soruşturmayı yönlendiren yorumlar yapmalıdır.",
+        "Soruşturmayı zayıflatıcı haberden kaçınmalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Gazeteci hazırlık soruşturması sırasında soruşturmayı zaafa uğratan ya da yönlendiren haber ve yorumdan kaçınır.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "yazim-11-24",
+      "soru": "\"Özel hayatta; asıl olan ……\" ilkesinde boşluğa ne gelmelidir?",
+      "secenekler": [
+        "hedef kitledir",
+        "kamu yararıdır",
+        "kamu çıkarıdır",
+        "kamuoyudur",
+        "kamusal alandır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Özel hayatla ilgili temel kural \"Özel hayatta asıl olan kamu yararıdır.\" biçimindedir.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "yazim-11-25",
+      "soru": "Aşağıdakilerden hangisi ünitede özel hayatın gizliliğinin geçersiz sayılabileceği durumlar arasında **yer almaz**?",
+      "secenekler": [
+        "Büyük bir suç ya da yolsuzluk üzerine araştırma ve yayın",
+        "Toplumu kötü etkileyen bir tutumla ilgili araştırma",
+        "Toplumun güvenliğinin ya da sağlığının korunması",
+        "Kişinin söz ya da eylemleriyle halkın yanıltılmasının engellenmesi",
+        "Ünlü bir kişinin aşk hayatıyla ilgili okurun merakını gidermek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Okurun merakı kamu yararı değildir. Diğer dört şık, özel hayatın gizliliğinin geçersiz sayılabileceği durumlardır.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "yazim-11-26",
+      "soru": "Le Matin gazetesinin 1903–1944 arasında genel yayın yönetmenliğini yapan ve gazeteciliğin gücünü \"Koltuğum, iki kraliyet tahtı eder.\" sözüyle anlatan kişi kimdir?",
+      "secenekler": [
+        "Robert Maxwell",
+        "Maurice Bunau-Varilla",
+        "Stéphane Lausanne",
+        "Nezih Demirkent",
+        "Gaillard"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu söz Maurice Bunau-Varilla'ya aittir.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "yazim-11-27",
+      "soru": "Ünitede gazeteciliğin önceleri hangi seçkinler için yapıldığı belirtilir?",
+      "secenekler": [
+        "Yalnızca devlet yöneticileri",
+        "Yalnızca din adamları",
+        "Yalnızca tüccarlar",
+        "Okuma bilenler ve satın alacak parası olanlar",
+        "Yalnızca askerler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Gazetecilik önceleri okuma bilen ve satın alacak parası olan seçkinler için yapılmış, sonra eğitim ve teknolojiyle kitlelere yönelmiştir.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "yazim-11-28",
+      "soru": "Ünitede günümüz gazeteciliğinin en önemli özelliği olarak hangisi gösterilir?",
+      "secenekler": [
+        "Uzmanlaşma",
+        "Maceracılık",
+        "Her telden çalma",
+        "Seçkinlere yönelme",
+        "Yorum yapma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Günümüzde uzmanlaşma gazeteciliğin en önemli özelliğidir; gazeteciden tarihçinin işini çok kısa sürede yapması beklenir.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "yazim-11-29",
+      "soru": "Ünitenin gazetecilik bölümündeki sonuca göre gazeteciler hangi görevi yüklenmiş kişilerdir?",
+      "secenekler": [
+        "Hükümetin sözcüleri olma görevi",
+        "Yayın kuruluşu sahibinin temsilcisi olma görevi",
+        "Reklam verenlerin temsilcisi olma görevi",
+        "Yargının temsilcisi olma görevi",
+        "Kamuoyunun bağımsız temsilcileri olma görevi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap gazetecileri kamuoyunun bağımsız temsilcileri olma görevini yüklenmiş insanlar olarak tanımlar.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "yazim-11-30",
+      "soru": "\"Gazeteyi sahibi değil, okurları ayakta tutar.\" sözü kime aittir?",
+      "secenekler": [
+        "Asiye Uysal",
+        "Robert Maxwell",
+        "Nezih Demirkent",
+        "Maurice Bunau-Varilla",
+        "Stéphane Lausanne"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu söz Nezih Demirkent'e aittir ve hedef kitlenin önemini vurgular.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "yazim-11-31",
+      "soru": "Ünitede bir kitle iletişim aracının muhabiri, çalıştığı alan ya da bölgede neye benzetilir?",
+      "secenekler": [
+        "Vericiye",
+        "Fenere",
+        "Alıcı antene",
+        "Aynaya",
+        "Pusulaya"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Muhabir, çalıştığı alanda ya da yaşadığı bölgede bir anlamda alıcı antendir.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "yazim-11-32",
+      "soru": "Ünitede basında neyin, nasıl ve ne kadar anlatılacağına neyin karar verdiği belirtilir?",
+      "secenekler": [
+        "Piyasada tüketici tercihinin",
+        "Yalnızca habercinin kişisel zevkinin",
+        "Yalnızca devletin",
+        "Yalnızca reklam ajanslarının",
+        "Yalnızca haber kaynaklarının"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu kararı piyasada tüketici tercihi belirler; bu yüzden basın hedef kitlenin önceden var olan tercihlerine uymayan haberleri pek sunmaz.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "yazim-11-33",
+      "soru": "Çoğunluk erkek, ilkokul mezunu, Müslüman, TC vatandaşı, orta gelirli ve 19–34 yaş grubundan oluşan topluluk tanımı ünitede neyi anlatır?",
+      "secenekler": [
+        "Kamuoyunu",
+        "Kamu yararını",
+        "Kamusal alanı",
+        "Türkiye'deki hedef kitleyi",
+        "Basın kartı sahiplerini"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bir araştırmaya göre bu, Türkiye için hedef kitlenin en basit genellemeyle tanımıdır.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "yazim-11-34",
+      "soru": "Ünitede okur, dinleyici ve izleyici araştırmalarıyla ilgili hangi gerçeğin unutulmaması gerektiği vurgulanır?",
+      "secenekler": [
+        "Bu araştırmaların her zaman yanlış olduğu",
+        "Bu araştırmaların kitleyi birleştirmediği, yalnızca sınıflandırdığı",
+        "Bu araştırmaların kitleyi tek bir bütün hâline getirdiği",
+        "Bu araştırmaların yalnızca televizyon için yapılabildiği",
+        "Bu araştırmaların gazeteciye hiçbir yarar sağlamadığı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kamuoyu araştırmaları gazeteciye ışık tutabilir; ama kitleyi birleştirmez, yalnızca sınıflandırır.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "yazim-11-35",
+      "soru": "Ünitede günümüz gazeteciliğinin (radyo, TV, yazılı basın) çok önemli iki özelliği olarak hangileri sayılır?",
+      "secenekler": [
+        "Ticarilik ve sansür",
+        "Kamuoyu ve kamu yararı",
+        "Güncellik ve olumsuzluk",
+        "Hız ve tiraj",
+        "Evrensellik ve insani ilgi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap günümüz gazeteciliğinin iki önemli özelliğini evrensellik ve insani ilgi olarak belirtir.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "yazim-11-36",
+      "soru": "Bireylerin, kitlelerin ve kamunun evrensel dayanışma gereksinimini karşılamak neyin tanımıdır?",
+      "secenekler": [
+        "İnsani ilgi",
+        "Evrensellik",
+        "Kamuoyu",
+        "Haber değeri",
+        "Psikolojik uzaklık"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Evrensellik, evrensel dayanışma gereksinimini karşılamaktır; dayanışma aileselden kabilesele, ulusaldan evrensele uzanmıştır.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "yazim-11-37",
+      "soru": "Ünitede evrensellik ögesinin hangi ögeyle doğru biçimde dengelenmesi gerektiği belirtilir?",
+      "secenekler": [
+        "İnsani ilgi",
+        "Kamu yararı",
+        "Umulmazlık",
+        "Psikolojik uzaklık",
+        "Sunuluş biçimi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Evrensellik, coğrafi olduğu kadar tarihî, siyasi, toplumsal ve kültürel ilişki eksikliğinden de doğan psikolojik uzaklık ögesiyle dengelenmelidir.",
+      "onemli": [
+        "9.3"
+      ]
+    },
+    {
+      "id": "yazim-11-38",
+      "soru": "\"Gazetecinin haberini düzenlerken '………' tehlikesinden alabildiğince uzaklaşmaya çalışması gerekir.\" Boşluğa ne gelmelidir?",
+      "secenekler": [
+        "insani ilgi",
+        "hedef kitle",
+        "kamu yararı",
+        "kamu çıkarı",
+        "evrensellik"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Gazeteci, kamuoyunun mantığına değil duygularına dayanan haber anlamına gelen insani ilgi tehlikesinden uzak durmalıdır.",
+      "onemli": [
+        "9.4"
+      ]
+    },
+    {
+      "id": "yazim-11-39",
+      "soru": "Aşağıdakilerden hangisi ünitede hedef kitlenin habere ilgisini etkileyen ögeler arasında **yer almaz**?",
+      "secenekler": [
+        "Umulmazlık",
+        "Güncellik",
+        "Olumsuzluk",
+        "Seçkin kişi ve kuruluşlarla ilgi",
+        "Habercinin kişisel siyasi görüşü"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Habere ilgiyi etkileyen ögeler; yakınlık, ilginçlik, önem, umulmazlık, güncellik, anlaşılırlık, yaşamla örtüşme, seçkin kişilerle ilgi, olumsuzluk ve sunuluş biçimidir.",
+      "onemli": [
+        "10.1"
+      ]
+    },
+    {
+      "id": "yazim-11-40",
+      "soru": "Ünitede haberin öncelikle neye göre değer kazandığı belirtilir?",
+      "secenekler": [
+        "Yazıldığı kelime sayısına",
+        "Muhabirin kıdemine",
+        "İlgilendirdiği kişilerin sayısının çokluğuna",
+        "Yayımlandığı sayfaya",
+        "Kaynağın unvanına"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Haber öncelikle ilgilendirdiği kişi sayısının çokluğuna göre değer kazanır; önemi ve değeri uyandırdığı ilgi ve etkinin derecesiyle de ölçülür.",
+      "onemli": [
+        "10.2"
+      ]
+    },
+    {
+      "id": "yazim-11-41",
+      "soru": "Bir olayın ya da sözün hedef kitleye ulaştırılabilmesi için taşıması gereken özelliğe ne denir?",
+      "secenekler": [
+        "Hedef kitle",
+        "Kamusal alan",
+        "Haber değeri",
+        "Dış baskılar",
+        "İç baskılar"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu özellik haber değeridir; \"haber değeri bulunmadığı\" gerekçesiyle birçok olayın yayımı engellenir ya da ertelenir.",
+      "onemli": [
+        "10.3"
+      ]
+    },
+    {
+      "id": "yazim-11-42",
+      "soru": "Ünitedeki tanıma göre haber değeri ile ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Habercilerin bireysel yakıştırması değil, KİA yetkililerinin kullandığı mesleki ölçütlerdir ve zamana, zemine, topluma göre değişir.",
+        "Her habercinin kendi sezgisiyle yakıştırdığı kişisel bir özelliktir.",
+        "Hiç değişmeyen evrensel bir kuraldır.",
+        "Yalnızca okurların belirlediği bir ölçüttür.",
+        "Yalnızca devletin belirlediği bir ölçüttür."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Haber değeri; üretim, seçim, biçimlendirme ve yayın sırasında kullanılan mesleki ölçütler ve endüstrileşmiş haber kuruluşlarının formatıdır; bu yargılar zamana, zemine ve toplumlara göre değişir.",
+      "onemli": [
+        "10.4"
+      ]
+    },
+    {
+      "id": "yazim-11-43",
+      "soru": "Siyasal erkin sakıncalı bulduğu haber, yazı, kitap, film gibi ürünlerin önceden incelenerek bir bölümünün ya da tümünün yasaklanması neyin tanımıdır?",
+      "secenekler": [
+        "Ambargo",
+        "Haber triyajı",
+        "Haber redaksiyonu",
+        "Sansür",
+        "Haber yönlendirme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu tanım sansüre aittir.",
+      "onemli": [
+        "11.1"
+      ]
+    },
+    {
+      "id": "yazim-11-44",
+      "soru": "\"Sansür\" kelimesinin kökeni ünitede nasıl açıklanır?",
+      "secenekler": [
+        "Yunanca \"gizlemek\" anlamındaki bir kelimeden türemiştir.",
+        "Latince \"cencere\" (hüküm vermek, fikir edinmek) kelimesinden gelir.",
+        "Fransızca \"kesmek\" anlamındaki bir kelimeden türemiştir.",
+        "Arapça \"yasaklamak\" anlamındaki bir kelimeden türemiştir.",
+        "İngilizce \"denetlemek\" anlamındaki bir kelimeden türemiştir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sansür, Latince \"cencere\" (hüküm vermek, fikir edinmek) kelimesinden gelir.",
+      "onemli": [
+        "11.2"
+      ]
+    },
+    {
+      "id": "yazim-11-45",
+      "soru": "Aşağıdakilerden hangisi ünitede kitle iletişim alanında görülen sansür biçimleri arasında **sayılmaz**?",
+      "secenekler": [
+        "Devlet sansürü",
+        "İdeolojik sansür",
+        "Editoryal sansür",
+        "Ticari sansür",
+        "Coğrafi sansür"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitapta sayılan biçimler devlet, ideolojik, dinsel, ticari, editoryal, özel ve kişisel sansürdür.",
+      "onemli": [
+        "11.3"
+      ]
+    },
+    {
+      "id": "yazim-11-46",
+      "soru": "Ünitede gelişmiş ve görünürde demokratik ülkelerde günümüzde sansürün nasıl yapıldığı belirtilir?",
+      "secenekler": [
+        "Gazetecilere açık yasaklar getirilerek",
+        "Habere haber eklenerek; böylece birey hangi haberin eksik olduğunu fark edemez.",
+        "Gazeteler kapatılarak",
+        "Olaylar tümüyle yok edilerek",
+        "Muhabirler tutuklanarak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu ülkelerde ilkel sansüre az rastlanır; sansür ekonomik ve ticari ölçütlerle, habere haber eklenerek yapılır.",
+      "onemli": [
+        "11.4"
+      ]
+    },
+    {
+      "id": "yazim-11-47",
+      "soru": "Habere haber eklenerek yapılan sansürün ve gündem değiştirme uygulamalarının panzehiri olarak ünitede hangisi gösterilir?",
+      "secenekler": [
+        "Haberin daha uzun yazılması",
+        "Haberin ambargolu hâle getirilmesi",
+        "Haberin yalnızca dış ajanslardan alınması",
+        "Gazetecinin bilgi derlerken soracağı \"Nereden?\" (6. N) sorusu",
+        "Haberin insani ilgiyle süslenmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitap bu uygulamaların panzehirini \"Nereden çıktı bu?\" anlamındaki 6. N sorusu olarak gösterir.",
+      "onemli": [
+        "11.5"
+      ]
+    },
+    {
+      "id": "yazim-11-48",
+      "soru": "Haber veren, bir kitle iletişim aracı için haber toplayan, derleyen ve yazan kişi kimdir?",
+      "secenekler": [
+        "Muhabir",
+        "Editör",
+        "Yazar",
+        "Aydın",
+        "Redaktör"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu tanım muhabire aittir.",
+      "onemli": [
+        "12.1"
+      ]
+    },
+    {
+      "id": "yazim-11-49",
+      "soru": "Ünitede \"gelen-giden muhabiri\" olarak da adlandırılan muhabir hangisidir?",
+      "secenekler": [
+        "Polis-adliye muhabiri",
+        "Harp muhabiri",
+        "Serbest muhabir",
+        "Parlamento muhabiri",
+        "Beyoğlu muhabiri (diplomasi muhabiri)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Diplomasi muhabiri, Beyoğlu muhabiri ya da gelen-giden muhabiri olarak da anılır.",
+      "onemli": [
+        "12.2"
+      ]
+    },
+    {
+      "id": "yazim-11-50",
+      "soru": "1987'de 24 genç gazeteciye \"İyi bir muhabiri tanımlayabilir misiniz?\" sorusunu yönelten gazeteci kimdir?",
+      "secenekler": [
+        "Nezih Demirkent",
+        "Feyza Hepçilingirler",
+        "Asiye Uysal",
+        "Oktay Ekşi",
+        "Murat Bardakçı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu araştırmayı gazeteci Asiye Uysal yapmıştır.",
+      "onemli": [
+        "12.3"
+      ]
+    },
+    {
+      "id": "yazim-11-51",
+      "soru": "Önceden hazırlanan ve yayımlanmasına onay verilene kadar bekletilen habere ne ad verilir?",
+      "secenekler": [
+        "Bayat haber",
+        "Rutin haber",
+        "Ambargolu haber",
+        "Maksatlı haber",
+        "Sansasyonel haber"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu tanım ambargolu habere aittir. Bayat haber güncelliğini yitirmiş, rutin haber olacağı önceden bilinen haberdir.",
+      "onemli": [
+        "13.1"
+      ]
+    },
+    {
+      "id": "yazim-11-52",
+      "soru": "212 Sayılı Kanun'a tabi olarak çalışan, belirli niteliklere sahip gazetecilere Başbakanlık Basın-Yayın ve Enformasyon Genel Müdürlüğünce verilen ve ulaşımda kolaylık sağlayan sarı kimlik kartı hangisidir?",
+      "secenekler": [
+        "Basın kartı",
+        "Basın kartı beyannamesi",
+        "Basın bülteni",
+        "Haber bülteni",
+        "Kadrolu muhabir belgesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu kart basın kartıdır; başvuruda doldurulan form ise basın kartı beyannamesidir.",
+      "onemli": [
+        "13.2"
+      ]
+    },
+    {
+      "id": "yazim-11-53",
+      "soru": "Bir ülkede belirli sürelerde yayımlanan gazete, dergi gibi yazılı ürünlerin tümüne ne denir?",
+      "secenekler": [
+        "Basım",
+        "Yayım",
+        "Yayıncılık",
+        "Basın",
+        "Haberleşme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bunların tümüne basın (matbuat) denir. Basım ise yazı ya da resmin makineyle yüzeye aktarılıp çoğaltılmasıdır.",
+      "onemli": [
+        "13.3"
+      ]
+    },
+    {
+      "id": "yazim-11-54",
+      "soru": "Gerçek bir olaydan kaynaklanıyormuş gibi düzenlenen yalan haber hangisidir?",
+      "secenekler": [
+        "Yanlış haber",
+        "Düzmece haber (asparagas)",
+        "Ambargolu haber",
+        "Rutin haber",
+        "Bayat haber"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Asparagas, gerçek bir olaydan kaynaklanıyormuş gibi düzenlenen düzmece, yalan haberdir.",
+      "onemli": [
+        "13.4"
+      ]
+    },
+    {
+      "id": "yazim-11-55",
+      "soru": "Açıkgözlülük ve beceri (bazen de şans) sayesinde bir haberi başkalarından önce yayımlamaya ne denir?",
+      "secenekler": [
+        "Haber atlamak",
+        "Haber uçurmak",
+        "Haber sızdırmak",
+        "Haberin üzerine yatmak",
+        "Haber atlatmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Haber atlatmak, bir haberi başkalarından önce yayımlamaktır. Haber atlamak ise önemli bir haberi alamamak, kaçırmaktır.",
+      "onemli": [
+        "13.5"
+      ]
+    },
+    {
+      "id": "yazim-11-56",
+      "soru": "Haber merkezine çeşitli kaynaklardan gelen haberlerin ayıklanarak seçilmesine ne ad verilir?",
+      "secenekler": [
+        "Haber redaksiyonu",
+        "Haber triyajı",
+        "Haber sürekliliği",
+        "Haberi makaslamak",
+        "Haberi genişletmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ayıklayarak seçme haber triyajıdır; haber redaksiyonu ise haberin redaktörce yeniden yazılmasıdır.",
+      "onemli": [
+        "13.6"
+      ]
+    },
+    {
+      "id": "yazim-11-57",
+      "soru": "Muhabirin yanılarak ya da yanıltılarak verdiği haber hangisidir?",
+      "secenekler": [
+        "Yalan haber",
+        "Maksatlı haber",
+        "Asparagas",
+        "Yanlış haber",
+        "Sansasyonel haber"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yanlış haber yanılma ya da yanıltılma sonucudur; yalan haber ise aslı olmayan haberdir.",
+      "onemli": [
+        "13.7"
+      ]
+    },
+    {
+      "id": "yazim-11-58",
+      "soru": "Basının içeriğinin, toplumsal bir ürün olarak içinden çıktığı toplumun yansıması, kurumsal bir ürün olarak da uzmanlaşmış haber toplama çabalarının sonucu olduğunu söyleyen (haber sosyolojisi) Amerikalı gazeteci kimdir?",
+      "secenekler": [
+        "Roscho",
+        "Gaillard",
+        "Robert Maxwell",
+        "Stéphane Lausanne",
+        "Maurice Bunau-Varilla"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu görüş Amerikalı gazeteci Roscho'ya aittir.",
+      "onemli": [
+        "13.8"
+      ]
+    },
+    {
+      "id": "yazim-11-59",
+      "soru": "Gaillard'a göre haberde başlığın ikili işlevi nedir?",
+      "secenekler": [
+        "Eğlendirme ve satış",
+        "Yorum ve eleştiri",
+        "Uzunluk ve ayrıntı",
+        "Gizleme ve abartma",
+        "Bilgilendirme ve çekicilik"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Gaillard'a göre başlık bilgilendirme ve çekicilik işlevi taşır; ayrıca kısa, açık olmalı ve haberin genel anlamını korumalıdır.",
+      "onemli": [
+        "13.9"
+      ]
+    },
+    {
+      "id": "yazim-11-60",
+      "soru": "Bazı haber kaynaklarının verdikleri haberleri özel çıkarları nedeniyle saptırmasına ne denir?",
+      "secenekler": [
+        "Haberi çarpıtmak (distortion)",
+        "Haber sızdırmak",
+        "Haber yönlendirme (news management)",
+        "Haber uçurmak",
+        "Haber patlatmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kaynakların saptırması haber yönlendirmedir. Haberi çarpıtmak (distortion) ise haberin içeriğinde kasıtlı değişiklik yaparak onu başka bir iletiye dönüştürmektir.",
+      "onemli": [
+        "13.10"
+      ]
+    },
+    {
+      "id": "yazim-11-61",
+      "soru": "Haberi gereğinden fazla kısaltmaya ne ad verilir?",
+      "secenekler": [
+        "Haberi makaslamak",
+        "Haberi genişletmek",
+        "Haberi kuşa çevirmek",
+        "Haberi kotarmak",
+        "Haberi koklamak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Haberi kuşa çevirmek gereğinden fazla kısaltmaktır; haberi makaslamak ise uzun haberi gazeteye sığacak kadar kısaltmaktır.",
+      "onemli": []
+    }
+  ]
+}

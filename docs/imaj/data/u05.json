@@ -1,0 +1,882 @@
+{
+  "unite": 5,
+  "kartlar": [
+    {
+      "on": "Sağlıklı kişisel imajın aşamaları kime ait?",
+      "arka": "Zig Ziglar (Mahmut Harmancı'nın aktarımıyla). Amaç kendimizi kendimize kabul ettirmektir."
+    },
+    {
+      "on": "Bob Burg ve gülümseme",
+      "arka": "Mutlu olduğumuz için gülümsemeyiz; gülümsediğimiz için mutlu oluruz."
+    },
+    {
+      "on": "Zig Ziglar ve gülümseme",
+      "arka": "Dünyada en yoksul insan gülümsemesi olmayan insandır."
+    },
+    {
+      "on": "Dr. Knight",
+      "arka": "İdeal göz önünde tutulursa bir şeyi yanlış yapmak doğru yapmak kadar faydalı olabilir. (Edison: 14.000 başarısızlık)"
+    },
+    {
+      "on": "Sağlıklı imajlı kişi",
+      "arka": "Reddedilmekten korkmaz, fazla söz vermez, ilkelerinde katı yöntemlerinde yumuşaktır; yanlış karar kararsızlıktan iyidir."
+    },
+    {
+      "on": "Kazandıran imajın ilk koşulu",
+      "arka": "Kendini tanımak; çünkü ancak kendini tanıyan kişi kendini sever."
+    },
+    {
+      "on": "İletişim kanalları arasındaki uyumsuzluk",
+      "arka": "Psikologlara göre ruh sağlığı bozukluğunun göstergesidir."
+    },
+    {
+      "on": "Güvenilirlik hırsızları",
+      "arka": "Sözün arasına \"ama\" sıkıştırmak ve sık sık \"üzgünüm\" demek (düşük özsaygı ve statü mesajı)."
+    },
+    {
+      "on": "Denetim hırsızları",
+      "arka": "Geç kalmak, düzensiz, kötü huylu ve kötü tavırlı olmak."
+    },
+    {
+      "on": "Helmstetter'ın bilgisayar benzetmesi",
+      "arka": "Beyin = bilgisayar; beş duyu = klavye; bilinçaltı = manyetik disk. Düşüncelerin %77'si bize karşı çalışır."
+    },
+    {
+      "on": "Özgüven",
+      "arka": "Kendimizle ilgili olumlu duygulardan doğan kendimizi iyi hissetme hâli ve harekete geçme gücü."
+    },
+    {
+      "on": "İç ve dış özgüven",
+      "arka": "İç: kendini sevme, tanıma, açık hedef koyma, pozitif düşünme. Dış: iletişim, kendini ifade, duygu kontrolü."
+    },
+    {
+      "on": "Onarıcı teknikler",
+      "arka": "Güçlü yönlere odaklanmak, risk almak, iç konuşma, kişisel değerlendirme."
+    },
+    {
+      "on": "Dr. George W. Crane",
+      "arka": "Uygulamalı Psikoloji: Davranışlar duyguların göstergesidir; güvenli düşünmek için güvenli hareket et."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-05-01",
+      "soru": "Kitapta sağlıklı bir kişisel imajın aşamalarını sıralayan ve Mahmut Harmancı aracılığıyla aktarılan isim kimdir?",
+      "secenekler": [
+        "Bob Burg",
+        "Shad Helmstetter",
+        "George W. Crane",
+        "Zig Ziglar",
+        "Og Mandino"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Mahmut Harmancı'nın belirttiğine göre bu aşamaları Zig Ziglar sıralar.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-05-02",
+      "soru": "Kitaba göre dış görünüşle ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "Dış görünüşün potansiyele hiçbir etkisi yoktur.",
+        "Dış görünüş potansiyelimizi artırma ya da azaltma etkisine sahiptir.",
+        "İyi giyinen personel daha az verimli çalışır.",
+        "Kişisel bakıma yardım etmek güveni azaltır.",
+        "Dış görünüş yalnızca kadınlar için önemlidir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitaba göre dış görünüş potansiyelimizi artırabilir ya da azaltabilir; kişisel bakıma yardım güveni ve mutluluğu artırır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-05-03",
+      "soru": "Kitaba göre çoğu insanın yeni şeyler denememesinin nedeni nedir ve imaj oluştururken nereden başlanmalıdır?",
+      "secenekler": [
+        "Para eksikliği – en pahalı alandan",
+        "Zaman eksikliği – en zor alandan",
+        "Bilgi eksikliği – en bilinmeyen alandan",
+        "Tembellik – başkalarının seçtiği alandan",
+        "Başarısızlık korkusu – başarılı olabileceğimiz bir alandan"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İnsanlar başarısızlık korkusundan yeni şey denemez; bu yüzden başarılı olabileceğimiz bir alandan başlamalıyız, her adım güven verir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-05-04",
+      "soru": "\"Mutlu olduğunuz için gülümsemezsiniz; gülümsediğiniz için mutlu olursunuz.\" sözü kime aittir?",
+      "secenekler": [
+        "Bob Burg",
+        "Zig Ziglar",
+        "Thomas Edison",
+        "Dr. Knight",
+        "Mahmut Harmancı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu söz Bob Burg'a aittir; Burg bunu psikolojik bir gerçek olarak sunar.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-05-05",
+      "soru": "\"Dünyada en yoksul insan gülümsemesi olmayan insandır.\" sözü kime aittir?",
+      "secenekler": [
+        "Bob Burg",
+        "Shad Helmstetter",
+        "Zig Ziglar",
+        "Mevlana",
+        "George W. Crane"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu söz Zig Ziglar'a aittir.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "imaj-05-06",
+      "soru": "Kitaba göre başkaları için bir şey yaparken hangi noktaya dikkat edilmelidir?",
+      "secenekler": [
+        "Karşılık beklenmemeli ve karşılık veremeyecek birine yardım edilmelidir.",
+        "Yardım mutlaka herkesin önünde yapılmalıdır.",
+        "Yalnızca tanıdıklara yardım edilmelidir.",
+        "Yardımın karşılığı önceden konuşulmalıdır.",
+        "Yardım yalnızca maddi olmalıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Karşılık beklemeden, karşılık veremeyecek birine yardım edildiğinde verdiğimizden fazlasını alırız ve kendi gözümüzde değerimiz artar.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "imaj-05-07",
+      "soru": "Zig Ziglar'a göre günlük yıldız falını okumak neye benzer?",
+      "secenekler": [
+        "Bir başarı öyküsü okumaya",
+        "Bilimsel bir rapor okumaya",
+        "Biyografi okumaya",
+        "Şeytanın günlük bültenini okumaya",
+        "Gazete manşeti okumaya"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ziglar fal okumayı şeytanın günlük bültenini okumaya benzetir; yıldız falları kaderciliğe sürükler.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "imaj-05-08",
+      "soru": "Psikolog Dr. Knight'ın uzun deneyimler sonunda ortaya koyduğu görüş hangisidir?",
+      "secenekler": [
+        "Başarısızlık her zaman özgüveni yok eder.",
+        "Hiç hata yapmamak başarının tek yoludur.",
+        "İdeal göz önünde tutulursa bir şeyi yanlış yapmak, doğru yapmak kadar faydalı olabilir.",
+        "Davranışlar duyguların göstergesidir.",
+        "Beynimiz %77 yanlış programlanmıştır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu Dr. Knight'ın görüşüdür; Edison'un 14.000 başarısızlığı da buna örnektir. \"Davranışlar duyguların göstergesidir\" Dr. Crane'e aittir.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "imaj-05-09",
+      "soru": "Kitaba göre Thomas Edison'un ampulü bulmak için yaptığı çalışmalar kaç kez başarısızlıkla sonuçlanmıştır?",
+      "secenekler": [
+        "1.000",
+        "10.000",
+        "148.000",
+        "77",
+        "14.000"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Edison'un çalışmaları 14.000 kez başarısız olmuştur; başarı ısrar ve yılmamakla gelir.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "imaj-05-10",
+      "soru": "Kitaba göre konuşurken karşısındakinin gözünün içine bakamamak neyin göstergesi kabul edilir?",
+      "secenekler": [
+        "Alçakgönüllülüğün",
+        "Zayıf bir kişisel imajın",
+        "Saygının",
+        "Dikkatli dinlemenin",
+        "Kültürel inceliğin"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İnsanlar gözlerinin içine bakanlardan hoşlanır; bakamamak zayıf kişisel imajın göstergesidir.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "imaj-05-11",
+      "soru": "Kitaba göre Ziglar'ın sağlıklı kişisel imaj aşamalarının ortak amacı nedir?",
+      "secenekler": [
+        "Başkalarını eleştirmek",
+        "Zengin olmak",
+        "Herkes tarafından beğenilmek",
+        "Rakipleri geçmek",
+        "Kendimizi kendimize kabul ettirmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Aşamalar kendimizi kendimize kabul ettirmek için tasarlanmıştır; kendimizi kabul edersek diğerleri de bizi kabul eder ve reddedildiğimizde yıkılmayız.",
+      "onemli": [
+        "1.10"
+      ]
+    },
+    {
+      "id": "imaj-05-12",
+      "soru": "Aşağıdakilerden hangisi kitapta sağlıklı bir kişisel imajın belirtileri arasında **sayılmaz**?",
+      "secenekler": [
+        "Reddedilmekten korkmamak",
+        "Hizmette bulunmak ile hizmetçilik arasındaki ayrımı bilmek",
+        "Kabul görmek için fazla söz vermek",
+        "Kendine güven ile kendini beğenmişlik arasındaki çizgiyi bilmek",
+        "Arkadaşlık ile tanışıklık arasındaki sınırı bilmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sağlıklı imajlı kişiler fazla söz vermez; fazla söz vermek zayıf imajın belirtisidir.",
+      "onemli": [
+        "2.1",
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-05-13",
+      "soru": "Kitaba göre sağlıklı kişisel imaja sahip kişiler ilke ve yöntemler konusunda nasıldır?",
+      "secenekler": [
+        "İlkelerinde yumuşak, yöntemlerinde katı",
+        "İlkelerinde katı, yöntemlerinde yumuşak",
+        "Her ikisinde de katı",
+        "Her ikisinde de esnek",
+        "İlkesiz ama yöntemli"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sağlıklı imajlı kişiler ilkelerinde katı ama yöntemlerinde yumuşak olabilirler.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-05-14",
+      "soru": "Sağlıklı kişisel imaja sahip kişi yanlış bir karar verdiğinde neden hemen sarsılmaz?",
+      "secenekler": [
+        "Çoğu durumda yanlış bir kararın kararsızlıktan daha iyi olduğunu bildiği için",
+        "Hiç yanlış karar vermediğini düşündüğü için",
+        "Kararlarını başkalarına verdirdiği için",
+        "Sonuçları önemsemediği için",
+        "Hatalarını gizleyebildiği için"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu kişiler çoğu durumda yanlış bir kararın kararsızlıktan daha iyi olduğunu bilir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-05-15",
+      "soru": "Kitaba göre imajımızı önümüzdeki kapıları açan sihirli bir anahtara dönüştürmek için aşağıdakilerden hangisi gerekli **değildir**?",
+      "secenekler": [
+        "Merak eden bir insanın tavrı",
+        "Denemeye açık bir tavır",
+        "Keyif ve serüven duygusuyla yaklaşmak",
+        "Dış dünyaya kapalı ve temkinli bir tavır",
+        "Dış dünyadan gelenleri bütün duyularla algılamak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Sihirli anahtar için merak, denemeye açıklık ve keyif-serüven duygusu gerekir; kapalı tavır bunun tersidir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-05-16",
+      "soru": "Kitaba göre kazandıran bir kişisel imaj için neden önce kendini tanımak gerekir?",
+      "secenekler": [
+        "Çünkü kendini tanıyan kişi daha çok kazanır.",
+        "Çünkü kendini tanımak giyim seçimini kolaylaştırır.",
+        "Çünkü ancak kendini tanıyan kişi kendini sever.",
+        "Çünkü kendini tanıyan kişi hiç hata yapmaz.",
+        "Çünkü kendini tanımak bir zorunluluktur."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre ancak kendini tanıyan kişi kendini sever.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-05-17",
+      "soru": "Kitaba göre özgüveni olmayan biri için aşağıdakilerden hangisi geçerlidir?",
+      "secenekler": [
+        "Olumlu imaj sergilemesi mümkün değildir.",
+        "Daha alçakgönüllü görünür ve daha çok sevilir.",
+        "Daha iyi bir dinleyicidir.",
+        "Daha az hata yapar.",
+        "Daha kolay terfi alır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kazandıran imaj için kendine güven şarttır; özgüveni olmayanın olumlu imaj sergilemesi mümkün değildir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-05-18",
+      "soru": "Psikologlara göre iletişim kanalları arasındaki uyumsuzluk neyin göstergesidir?",
+      "secenekler": [
+        "Yüksek zekânın",
+        "Kültürel zenginliğin",
+        "Yaratıcılığın",
+        "Alçakgönüllülüğün",
+        "Ruh sağlığı bozukluğunun"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Psikologlara göre kanallar arasındaki uyumsuzluk ruh sağlığının bozukluğunun göstergesidir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-05-19",
+      "soru": "Kitaba göre tokalaşma ve hitapla ilgili hangisi kazandıran imaj için önerilir?",
+      "secenekler": [
+        "Gevşek ve kısa tokalaşmak",
+        "Canlı ve samimi tokalaşmak, göz teması kurmak ve insanlara ismiyle hitap etmek",
+        "Tokalaşırken başka yöne bakmak",
+        "Unvanla hitap edip ismi hiç kullanmamak",
+        "Yalnızca üst düzey kişilerle tokalaşmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Tokalaşma canlı ve samimi olmalı, göz teması iletişimi güçlendirir; insanlara ismiyle hitap edilmeli, kimse görmezden gelinmemelidir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-05-20",
+      "soru": "Özel niteliklerimizin ya da sağladığımız faydanın öneminin teslim edilmemesi ve tam önem taşıdığı bir anda hatalı olmak hangi tür imaj hırsızıdır?",
+      "secenekler": [
+        "Güvenilirlik hırsızı",
+        "Denetim hırsızı",
+        "Özgüven hırsızı",
+        "Yeterlilik hırsızı",
+        "Tutarlılık hırsızı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bunlar yeterlilik hırsızlarıdır; bizi daha az yeterli gösterir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-05-21",
+      "soru": "Sözün arasına bir \"ama\" sıkıştırmak ve sık sık \"üzgünüm\" demek hangi imaj hırsızına örnektir?",
+      "secenekler": [
+        "Yeterlilik hırsızı",
+        "Denetim hırsızı",
+        "Tutarlılık hırsızı",
+        "Güvenilirlik hırsızı",
+        "İmaj kırıcı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bunlar güvenilirlik hırsızlarıdır; sık \"üzgünüm\" demek düşük özsaygı ve düşük statü mesajı verir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-05-22",
+      "soru": "Kitaba göre gerçekten hatalı olduğumuz bir durumda güvenilirliğimizi korumak için ne demek daha güçlü ve güven vericidir?",
+      "secenekler": [
+        "\"Üzgünüm ama benim suçum değil.\"",
+        "\"Özür dilerim, bunu düzeltmek için ne yapabilirim?\"",
+        "\"Kimse fark etmeyecek.\"",
+        "\"Sadece bir fikirdi.\"",
+        "Hiçbir şey söylememek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap, hatamızsa özür dileyip çözüm önermenin güvenilirliği artırdığını söyler (hastanedeki çarşaf örneği).",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-05-23",
+      "soru": "Kitaba göre en belirgin denetim hırsızları hangileridir?",
+      "secenekler": [
+        "Sık sık özür dilemek",
+        "Kekelemek",
+        "Sloganlı tişört giymek",
+        "Pembe dizi izlemek",
+        "Geç kalmak, düzensiz, kötü huylu ve kötü tavırlı olmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Denetim hırsızlarının başında geç kalmak, düzensizlik, kötü huy ve kötü tavır gelir (belediye başkanı ve daire başkanı örneği).",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-05-24",
+      "soru": "Küçük bir başarısızlıktan yetersiz olduğumuz sonucunu çıkarmak, eleştiri karşısında \"Sadece bir fikirdi\" demek ve konuşurken kekelemek hangi tür imaj hırsızıdır?",
+      "secenekler": [
+        "Özgüven hırsızı",
+        "Denetim hırsızı",
+        "Güvenilirlik hırsızı",
+        "Yeterlilik hırsızı",
+        "Tutarlılık hırsızı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bunlar belli başlı özgüven hırsızlarıdır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-05-25",
+      "soru": "\"Bugün endişelenmeye gerek yok\", \"Kimse fark etmeyecek\", \"Bugün keyifsizim\" gibi tutumlar hangi imaj hırsızlarıdır?",
+      "secenekler": [
+        "Özgüven hırsızları",
+        "Yeterlilik hırsızları",
+        "Tutarlılık hırsızları",
+        "Denetim hırsızları",
+        "Güvenilirlik hırsızları"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bunlar tutarlılık hırsızlarıdır; tekrarlanan hatalar büyük yanlışlara dönüşür.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-05-26",
+      "soru": "Aşağıdakilerden hangisi kitapta sayılan imaj kırıcılardan biri **değildir**?",
+      "secenekler": [
+        "Ütülü ve temiz bir takım elbise",
+        "Takım elbiseyle spor ayakkabı",
+        "Gündüz vakti giyilen gece kıyafetleri",
+        "Göğüs cebinde bir dizi kalem",
+        "Yakadaki kepek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ütülü ve temiz takım elbise imaj kırıcı değildir; diğerleri listede yer alır.",
+      "onemli": [
+        "5.1",
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-05-27",
+      "soru": "I. Parfüm banyosu yapmış gibi kokmak\nII. Abartılı makyaj\nIII. Sloganlı tişört\n\nYukarıdakilerden hangileri kitapta imaj kırıcılar arasında sayılır?",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Üçü de kitaptaki imaj kırıcılar listesinde yer alır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-05-28",
+      "soru": "Shad Helmstetter'ın insan beynini bilgisayara benzettiği yaklaşımda bilgisayardaki klavyenin ve manyetik disklerin görevini insanda neler üstlenir?",
+      "secenekler": [
+        "Bilinçaltı – beş duyu",
+        "Eller – hafıza",
+        "Beş duyu – bilinçaltı",
+        "Gözler – kalp",
+        "Dil – beyin"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Helmstetter'a göre klavyenin görevini beş duyu, manyetik disklerin görevini bilinçaltı yapar.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-05-29",
+      "soru": "Helmstetter'a göre olumlu yuvalarda büyüyen bir insana bile hayatının ilk 18 yılında kaç kezden fazla \"hayır\" denir?",
+      "secenekler": [
+        "14.000",
+        "77.000",
+        "18.000",
+        "1.000",
+        "148.000"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Helmstetter, olumlu yuvalarda bile ilk 18 yılda 148.000'den fazla \"hayır\" denildiğini, olumlu mesajların birkaç yüzü geçmediğini belirtir.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-05-30",
+      "soru": "Davranış bilimi araştırmacılarına göre düşündüğümüz her şeyin yaklaşık yüzde kaçı amaca zararlıdır ve bize karşı çalışır?",
+      "secenekler": [
+        "%55",
+        "%77",
+        "%38",
+        "%90",
+        "%13"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Araştırmacılara göre düşüncelerimizin yaklaşık %77'si bize karşı çalışır; yani %77 yanlış programlanmışızdır.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-05-31",
+      "soru": "Kitapta \"kendimizle ilgili olumlu duygular geliştirmemiz sonucunda ortaya çıkan kendimizi iyi hissetme hâli ve harekete geçme gücü\" olarak tanımlanan kavram hangisidir?",
+      "secenekler": [
+        "Öz imaj",
+        "Kibir",
+        "Empati",
+        "Karizma",
+        "Özgüven"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu özgüvenin tanımıdır; kişinin kendisi olmaktan memnun ve kendisi ve çevresiyle barışık olmasıdır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-05-32",
+      "soru": "Dışarıya kendimizden emin olduğumuz biçiminde verdiğimiz görüntü ve davranışlara ne ad verilir?",
+      "secenekler": [
+        "İç özgüven",
+        "Öz imaj",
+        "Dış özgüven",
+        "İdeal imaj",
+        "Kendini beğenmişlik"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu dış özgüvendir. İç özgüven ise kendimizle barışık olduğumuza dair inanç ve duygularımızdır.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-05-33",
+      "soru": "Kitaba göre iç ve dış özgüven dengelenemezse ne olur?",
+      "secenekler": [
+        "Kişi daha karizmatik olur.",
+        "Sağlıksız iletişim kurulmaya başlanır.",
+        "İç özgüven kendiliğinden artar.",
+        "Kişi daha çok risk alır.",
+        "Hiçbir değişiklik olmaz."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İki özgüven dengelenmezse sağlıksız iletişim başlar ve ilişkiler olumsuz etkilenir; özgüvenin temelinde pozitif olma duygusu yatar.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-05-34",
+      "soru": "Kitaba göre güven duygusu ne zaman ve nerede oluşmaya başlar?",
+      "secenekler": [
+        "Çocukluğun ilk yıllarında, anne ve babayla kurulan ilişkilerde",
+        "Ergenlikte, arkadaş grubunda",
+        "Üniversitede, hocalarla ilişkide",
+        "İş yaşamında, yöneticilerle ilişkide",
+        "Yetişkinlikte, evlilikte"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Güven duygusu çocukluğun ilk yıllarında çocuğun anne ve babasıyla ilişkileri çerçevesinde oluşmaya başlar.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-05-35",
+      "soru": "Kitaba göre ana babanın çocuklardan birini övüp diğerini yermesi hangi olumsuz tutuma örnektir ve sonucu nedir?",
+      "secenekler": [
+        "Aşırı koruyuculuk – iki çocuk da bağımsızlaşır",
+        "Aşırı hırs – iki çocuk da başarılı olur",
+        "Olumsuz beklenti – çocuklar birbirine yakınlaşır",
+        "Kardeşler arası yarışmayı desteklemek – yerilen övüleni engeller, övülen konumunu kaybetme korkusuyla güvensizleşir",
+        "Aşırı baskı – çocuklar dışa dönük olur"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu tutum kardeşler arasında rekabet yaratır ve her iki çocukta da güvensizlik doğurur.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-05-36",
+      "soru": "Çocuğuna iş yaptırmayan, bütün gereksinimlerini karşılayan ve kötü olmasın diye sokağa çıkarmayan ana baba tutumu hangisidir?",
+      "secenekler": [
+        "Aşırı baskıcı tutum",
+        "Gerçek dışı yüksek beklenti",
+        "Aşırı koruyucu tutum",
+        "Aşırı hırs",
+        "Olumsuz beklenti"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu aşırı koruyucu tutumdur ve çocukların özgüveni gelişmez. Aşırı baskıcı tutumda ise çocuk duygularını içine atar.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-05-37",
+      "soru": "Kitaptaki bilge ile siyah ve beyaz yavru köpekler hikâyesinin vermek istediği mesaj nedir?",
+      "secenekler": [
+        "Olumlu ya da olumsuzdan hangisini beslersek o güçlenir.",
+        "Siyah köpek her zaman güçlüdür.",
+        "Güç doğuştan gelir.",
+        "Hayvanlar insanlardan güçlüdür.",
+        "Güçlü olan her zaman kazanır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bilge, hangisini beslerse onun güçlü olacağını söyler; her gün olumluya ya da olumsuza odaklanarak onu besleriz.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-05-38",
+      "soru": "Aşağıdakilerden hangisi kitapta sayılan düşünce yapılarımızı onarıcı teknikler arasında **yoktur**?",
+      "secenekler": [
+        "Güçlü yönleri belirleyip üzerinde durmak",
+        "Risk almak",
+        "İç konuşma yapmak",
+        "Kişisel değerlendirme yapmak",
+        "Kendini başkalarıyla sürekli kıyaslamak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Onarıcı teknikler güçlü yönlere odaklanmak, risk almak, iç konuşma ve kişisel değerlendirmedir. Kıyaslama zayıf imajın nedenlerindendir.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-05-39",
+      "soru": "Kitaba göre hayatımızın en büyük riski nedir?",
+      "secenekler": [
+        "Düşünceleri söylemek",
+        "Hiç risk almamak",
+        "Sevdiğini söylemek",
+        "Umutlanmak",
+        "Gülmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap her davranışın bir risk taşıdığını, ama hayatın en büyük riskinin hiç risk almamak olduğunu söyler.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-05-40",
+      "soru": "Aşağıdakilerden hangisi iç özgüvenin özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Kendini sevme",
+        "Kendini tanıma",
+        "Kendine açık hedefler koyma",
+        "Duygularını kontrol edebilme",
+        "Pozitif düşünme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Duygularını kontrol edebilme dış özgüvenin özelliğidir; iç özgüven kendini sevme, tanıma, açık hedef koyma ve pozitif düşünmeyi kapsar.",
+      "onemli": [
+        "8.1",
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-05-41",
+      "soru": "Kitaba göre dış özgüvene sahip çocukların sahip olduğu üç beceri hangileridir?",
+      "secenekler": [
+        "Kendini sevme, kendini tanıma, hedef koyma",
+        "Risk alma, iç konuşma, kişisel değerlendirme",
+        "Görüş birliği, övgü, yardımcı olma",
+        "İletişim kurma, kendini ifade edebilme, duygularını kontrol edebilme",
+        "Kabul, onay, değer bilme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dış özgüven iletişim, kendini iyi ifade edebilme ve duygularını kontrol edebilme becerilerinden oluşur.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-05-42",
+      "soru": "Kitaba göre kendini tanıyan çocuklar eleştirildiklerinde nasıl davranır?",
+      "secenekler": [
+        "Hemen savunmaya geçerler.",
+        "Hemen savunmaya geçmezler ve yardım almaya açıktırlar.",
+        "Eleştireni cezalandırırlar.",
+        "Kendilerini değersiz hissederler.",
+        "Eleştiriyi tamamen görmezden gelirler."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kendini tanıyan çocuklar eleştirilince hemen savunmaya geçmez, eksiklerini geliştirir ve yardım almaya açıktır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-05-43",
+      "soru": "Kitaba göre özgüveni harekete geçiren en önemli etkenlerden biri hangisidir?",
+      "secenekler": [
+        "Maddi zenginlik",
+        "Fiziksel güç",
+        "Yüksek unvan",
+        "Çok sayıda arkadaş",
+        "Pozitif düşünce"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Pozitif düşünce özgüveni harekete geçiren en önemli etkenlerden biridir; olumsuz düşünce karamsarlığa götürür.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-05-44",
+      "soru": "Kitaba göre duygularını kontrol edebilen çocuklar için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Duygularının esiri olmazlar ve kimseye körü körüne kapılmazlar.",
+        "Hiç risk almazlar.",
+        "Sıkıntılı dönemleri uzun sürer.",
+        "Beklenmedik davranışlar gösterirler.",
+        "Anlaşmazlıklarda kendilerini savunamazlar."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Duygularını kontrol edebilen çocuklar duygularının esiri olmaz, riskleri göze alabilir, sıkıntıları kısa sürede atlatır ve kimseye körü körüne kapılmaz.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "imaj-05-45",
+      "soru": "Kitaba göre çocukların daha ilk yaşlardan kendilerine yönelik iyi duygular geliştirmeleri neye bağlıdır?",
+      "secenekler": [
+        "Okul notlarına",
+        "Ailenin gelir düzeyine",
+        "Hayatlarındaki önemli insanlar tarafından nasıl değerlendirildiklerine",
+        "Kardeş sayısına",
+        "Oyuncaklarının sayısına"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Çocukların iyi duygular geliştirmesi, yaşamlarındaki önemli insanlarca nasıl değerlendirildiklerine bağlıdır.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "imaj-05-46",
+      "soru": "Kitaba göre çocukluk çağı boyunca çocuğun kendisiyle ilgili düşüncesi neyle şekillenir?",
+      "secenekler": [
+        "Ana babanın beklentileriyle",
+        "Televizyon programlarıyla",
+        "Okulun fiziki koşullarıyla",
+        "Arkadaşlarının giyimiyle",
+        "Doğum sırasıyla"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap, çocuğun kendisiyle ilgili düşüncesinin ana babanın beklentileriyle şekilleneceğini vurgular; sevginin başarıya bağlı olmadığı da söylenmelidir.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "imaj-05-47",
+      "soru": "Kitaptaki \"Alican\" örneği ana babalara hangi öneriyi anlatır?",
+      "secenekler": [
+        "Çocuğa sorumluluk verin.",
+        "Çocukla birlikte vakit geçirin.",
+        "Çocuğu başkalarıyla karşılaştırmayın.",
+        "Çocuğa kendi davranışlarınızla örnek olduğunuzu unutmayın.",
+        "Çocuğu tiyatroya yönlendirin."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İçki, sigara ve kumar eşliğinde çocuğa öğüt veren babalara Alican'ın verdiği yanıt, ana babanın davranışlarıyla örnek olduğunu gösterir.",
+      "onemli": [
+        "9.3"
+      ]
+    },
+    {
+      "id": "imaj-05-48",
+      "soru": "Kitaba göre çocukla ilgili sorunlar nasıl konuşulmalıdır?",
+      "secenekler": [
+        "Çocuğun karakterini eleştirerek",
+        "Başka çocuklarla karşılaştırarak",
+        "Çocuğun karakterine değil, yaptığı şeye hitap ederek",
+        "Yalnızca ceza vererek",
+        "Hiç konuşmayarak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sorunlar çocuğun karakterine değil davranışına hitap edilerek konuşulursa çocuk sorunu çözmeye çaba gösterir.",
+      "onemli": [
+        "9.4"
+      ]
+    },
+    {
+      "id": "imaj-05-49",
+      "soru": "Kitaba göre ana babaların çocuklarını destekleme biçimiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca başarılı olduklarında desteklemelidir.",
+        "Kardeşleriyle karşılaştırarak motive etmelidir.",
+        "Sorunlarını onların yerine çözmelidir.",
+        "Yaptıkları her işe müdahale etmelidir.",
+        "Yalnız başarıları için değil çabaları için de desteklemeli ve başkalarıyla karşılaştırmaktan kaçınmalıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap çabanın da desteklenmesini, karşılaştırmadan kaçınılmasını ve sorunların sahiplenilmek yerine çözülmesine yardım edilmesini önerir.",
+      "onemli": [
+        "9.5"
+      ]
+    },
+    {
+      "id": "imaj-05-50",
+      "soru": "Kitaba göre yanlış bir şey yaptığımızda meydana gelen iki olumsuzluk hangileridir?",
+      "secenekler": [
+        "Daha çok çalışırız; daha çok kazanırız.",
+        "Suçluluk duygusu güvenimizi yer; er geç başkaları öğrenir ve bize güvenini yitirir.",
+        "Unutulur; tekrar yapılır.",
+        "Ceza alırız; terfi ederiz.",
+        "Hiçbir olumsuzluk olmaz."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yanlış yapınca hem suçluluk duygusu özgüvenimizi yer hem de başkaları öğrenince bize güvenini kaybeder.",
+      "onemli": [
+        "9.6"
+      ]
+    },
+    {
+      "id": "imaj-05-51",
+      "soru": "\"Güvenli düşünmek için güvenli hareket edin\" diyen ve davranışların duyguların göstergesi olduğunu belirten psikolog kimdir?",
+      "secenekler": [
+        "Dr. Knight",
+        "Shad Helmstetter",
+        "Zig Ziglar",
+        "Bob Burg",
+        "Dr. George W. Crane"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu görüş Dr. George W. Crane'in Uygulamalı Psikoloji adlı kitabında yer alır.",
+      "onemli": [
+        "9.7"
+      ]
+    }
+  ]
+}

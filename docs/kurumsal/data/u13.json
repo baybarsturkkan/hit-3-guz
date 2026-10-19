@@ -1,0 +1,444 @@
+{
+  "unite": 13,
+  "kartlar": [
+    {
+      "on": "KSS",
+      "arka": "İsteğe bağlı uygulamalar, etik tutum ve kaynak tahsisiyle toplumun refahını iyileştirme yükümlülüğü."
+    },
+    {
+      "on": "KSS'nin önem kazanma faktörleri",
+      "arka": "Saydamlık, bilgi ekonomisi, sürdürülebilirlik, küreselleşme, kamu sektörünün yetersizlikleri (Aktan ve Börü)."
+    },
+    {
+      "on": "KSS'nin üç boyutu",
+      "arka": "Kurumsal vatandaşlığa geçiş; çift yönlü etkileşim; hesap verilebilirlik."
+    },
+    {
+      "on": "Saydamlık trendi",
+      "arka": "Faaliyetlerin dijitalde anında duyulması, gizlenememesi."
+    },
+    {
+      "on": "Greenwashing",
+      "arka": "Çevre dostu imaj çizip iddiaları desteklemeyen ya da çelişen uygulama yürütme."
+    },
+    {
+      "on": "Dijital hafıza ve viral yayılım",
+      "arka": "Gerçek dışı KSS iddialarını hızla itibar krizine çevirir."
+    },
+    {
+      "on": "Gündemi kim belirliyor?",
+      "arka": "Sıradan insanlar ve dijital topluluklar (dijital gözlemciler)."
+    },
+    {
+      "on": "Mentioning",
+      "arka": "Markayı etiketleyerek tepki gösterme; dijital boykot borsa değerini etkileyebilir."
+    },
+    {
+      "on": "İtibar deposu/kalkanı",
+      "arka": "Sürekli ve samimi KSS'nin kriz anında zararı azaltan tampon etkisi; krizi tamamen önlemez."
+    },
+    {
+      "on": "Patagonia",
+      "arka": "Don't Buy This Jacket (2011); 2022'de mülkiyet Purpose Trust ve Holdfast Collective'e devredildi."
+    },
+    {
+      "on": "LEGO",
+      "arka": "2032'ye kadar emisyonu %37 azaltma (2019'a göre), 2050'de net sıfır."
+    },
+    {
+      "on": "Volkswagen",
+      "arka": "Clean Diesel skandalı: defeat device yazılımı, yaklaşık 590.000 araç, NOx standardın 40 katına kadar."
+    },
+    {
+      "on": "Shell",
+      "arka": "2020 X anketi: sorumluluğu bireylere yükleyen iletişim geri tepti, greenwash suçlaması."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-13-01",
+      "soru": "İşletmelerin yalnızca kâr elde etmeyi değil; topluma, çevreye ve çalışanlara karşı duyarlı davranmayı da gözetmesini ifade eden kavram hangisidir?",
+      "secenekler": [
+        "Finansal büyüme",
+        "Ticari sözleşme",
+        "Kurumsal sosyal sorumluluk (KSS)",
+        "Ürün satış stratejisi",
+        "Pazar payı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: KSS, isteğe bağlı iş uygulamaları, etik tutumlar ve kaynak tahsisiyle toplumun genel refahını iyileştirme yükümlülüğüdür.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "kurumsal-13-02",
+      "soru": "Aktan ve Börü'ye (2007) göre KSS'nin önem kazanmasını açıklayan temel faktörler hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Saydamlık, bilgi ekonomisi, sürdürülebilirlik, küreselleşme, kamu sektörünün yetersizlikleri",
+        "Maliyet, fiyat, rekabet, reklam, dağıtım",
+        "Hiyerarşi, bürokrasi, merkezileşme, denetim, planlama",
+        "Strateji, program, taktik, ölçüm, bütçe",
+        "Kimlik, imaj, itibar, kültür, iklim"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bölüm özeti de aynı beş dinamiği sıralar: şeffaflık, bilgi ekonomisi, sürdürülebilirlik, küreselleşme ve kamu sektörünün yetersizliği.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "kurumsal-13-03",
+      "soru": "Şirketlerin toplumun bir parçası olarak toplumsal sorunlara duyarlılık gösterip \"iyi bir komşu\" gibi davranması hangi kavramla ifade edilir?",
+      "secenekler": [
+        "İthalat stratejisi",
+        "Ticari rekabet",
+        "Finansal yatırım",
+        "Kurumsal vatandaşlık",
+        "Operasyonel maliyet"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bilinçli tüketici ve yatırımcılar kurumları kâr odaklı olmanın ötesinde kurumsal vatandaşlığa zorlar (Aydede, 2007).",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "kurumsal-13-04",
+      "soru": "KSS'nin doğası ve dijital çağdaki konumu için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Tamamen yasal bir zorunluluktur.",
+        "Gönüllülüğe dayanır ama dijital çağda stratejik bir zorunluluk hâline gelmiştir.",
+        "Yalnızca hissedarlara yöneliktir.",
+        "Dijital çağda önemini yitirmiştir.",
+        "Yalnızca kriz zamanında uygulanır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: KSS stratejileri hissedarların ötesinde çalışanları, tüketicileri, çevreyi ve sosyal paydaşları kapsamak zorundadır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "kurumsal-13-05",
+      "soru": "Sosyal medyanın çift yönlü yapısı, samimi ve sürdürülebilir KSS faaliyetleri ile samimiyetsiz girişimler açısından hangi sonucu doğurur?",
+      "secenekler": [
+        "KSS'nin denetimini ortadan kaldırır.",
+        "Her tür KSS'yi aynı oranda güçlendirir.",
+        "KSS'yi gereksiz kılar.",
+        "Samimiyetsiz KSS'yi korur.",
+        "Samimi KSS'ye güçlü dijital itibar kalkanı sağlar; göz boyama amaçlı girişimler hızla ifşa olup krize dönüşür."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu iki yön, KSS'nin dijital çağdaki kritik risk–fırsat dengesidir.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "kurumsal-13-06",
+      "soru": "Geleneksel KSS uygulamaları ağırlıklı olarak hangi araçlarla yürütülürdü?",
+      "secenekler": [
+        "Anlık çift yönlü diyalog",
+        "Sosyal medya etiketleri",
+        "Kurumsal raporlar, basın bültenleri ve tek yönlü kitle medyası kampanyaları",
+        "Dijital imza kampanyaları",
+        "Mikro hedefli reklamlar"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Web 2.0 ve sosyal medyayla KSS durağan imaj çalışmasından anlık etkileşime dayalı dinamik paydaş iletişimine dönüşmüştür.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "kurumsal-13-07",
+      "soru": "Sosyal medya ortamında KSS'nin yeniden şekillendiği üç boyut hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Kimlik, imaj, itibar",
+        "Üretimden satışa; satıştan dağıtıma; dağıtımdan reklama",
+        "Strateji, program, taktik",
+        "Planlama, örgütleme, denetim",
+        "Sorumluluktan kurumsal vatandaşlığa; tek yönlü bildirimden çift yönlü etkileşime; görünürlükten hesap verilebilirliğe"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Üç boyut kitabın KSS dönüşüm çerçevesidir.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "kurumsal-13-08",
+      "soru": "Sosyal medyanın gelişmesiyle KSS uygulamalarında nasıl bir değişim yaşanmıştır?",
+      "secenekler": [
+        "Çift yönlü etkileşim ve anlık geri bildirim imkânı doğmuştur.",
+        "İletişim tamamen tek yönlü hâle gelmiştir.",
+        "Şirketleri denetleme imkânı ortadan kalkmıştır.",
+        "Şirketlerin hata riski sıfırlanmıştır.",
+        "Sosyal sorumluluk projelerine ihtiyaç kalmamıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Tüketici ve sivil toplum KSS vaatlerini anında sorgulayabilir, doğrulayabilir ve eleştirebilir; KSS katılımcı süreç olur (Peltekoğlu, 2014).",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "kurumsal-13-09",
+      "soru": "Kurumların iyi ya da kötü tüm faaliyetlerinin sosyal medya ve dijital araçlarla anında duyulması ve gizlenememesi hangi trendle açıklanır?",
+      "secenekler": [
+        "Kamu sektörü",
+        "Küreselleşme",
+        "Bilgi eksikliği",
+        "Saydamlık (şeffaflık)",
+        "Maliyet artışı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Saydamlık trendi, geleneksel dönemdeki yıllık rapor ve basın açıklamasına dayalı sınırlı paylaşımın yerini anlık denetime bırakmasıdır. Not: Ünite sonu sorusundaki \"Keefe\" atfı kitabın metninde yer almaz; burada yalnızca trend esas alınmıştır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "kurumsal-13-10",
+      "soru": "Tüketicilerin bir markayı seçerken fiyatın yanında markanın çevre ve etik tutumuna da bakması KSS'nin hangi trendiyle bağlantılıdır?",
+      "secenekler": [
+        "Geleneksel medya gücü",
+        "Bilgi ekonomisi ve bilinçli tüketici",
+        "Kapalı pazar ekonomisi",
+        "Bilgi gizliliği",
+        "Reaktif yaklaşım"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Geleneksel dönemde tüketicinin bilgiye erişimi sınırlıydı; bugün çevresel ve etik veriler dijital mecralarda anında karşılaştırılabilir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "kurumsal-13-11",
+      "soru": "Trend–dönüşüm eşleştirmelerinden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Küreselleşme – yerel projelerden sınır ötesi paydaş ağlarına",
+        "Sürdürülebilirlik – pasif korumadan dijital baskıyla aktif, döngüsel ekonomiye",
+        "Küreselleşme – sınır ötesi paydaş ağlarından yerel hayırseverliğe",
+        "Saydamlık – yıllık raporlardan anlık denetime",
+        "Bilgi – sınırlı erişimden bilgiye dayalı tüketici bilincine"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Küreselleşme trendinde geçiş yerelden küresele doğrudur; tersi yanlıştır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "kurumsal-13-12",
+      "soru": "Kamu sektörünün yetersizliği trendi sosyal medya çağında KSS'yi nasıl değiştirmiştir?",
+      "secenekler": [
+        "Özel sektör sosyal problemlere doğrudan çözüm üretir ve dijital kampanyalarla toplumsal harekete öncülük eder.",
+        "Devlet hizmetlerinin tamamı özel sektöre devredilmiştir.",
+        "KSS yalnızca yerel hayırseverliğe dönüşmüştür.",
+        "Özel sektör sosyal sorunlardan uzak durur.",
+        "Kamu sektörü yetersizliği ortadan kalkmıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Geleneksel dönemde bu boşluklar yerel hayırseverlik faaliyetleriyle kapatılıyordu.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "kurumsal-13-13",
+      "soru": "Çevreye zarar veren bir şirketin sosyal medyada kendini çevreci gibi sunmasına ne denir?",
+      "secenekler": [
+        "Sosyal medya hizmeti",
+        "Dijital inovasyon",
+        "Şeffaf iletişim",
+        "Yeşil aklama (greenwashing)",
+        "Kurumsal vatandaşlık"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Greenwashing, çevresel ya da sosyal duyarlı imaj çizerken bunu destekleyen uygulamalar yapmamak ya da tersini yapmaktır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "kurumsal-13-14",
+      "soru": "Sosyal medyanın \"dijital hafızası\" ve hızlı yayılım gücü, gerçek dışı ya da yanıltıcı KSS iddiaları olan şirketler için nasıl bir risk yaratır?",
+      "secenekler": [
+        "Satışları kendiliğinden artırır.",
+        "Yanıltıcı iddialar hızla ifşa olup itibar krizine dönüşür.",
+        "Rekabeti ortadan kaldırır.",
+        "Vergi yükünü hafifletir.",
+        "Sosyal medyanın kapanmasına yol açar."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu yüzden KSS'de temel esas algı yönetimi değil, eylem ve söylem tutarlılığıdır.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "kurumsal-13-15",
+      "soru": "Küreselleşme ve sosyal ağların birleşmesi uluslararası dev şirketleri nasıl etkilemiştir?",
+      "secenekler": [
+        "Yalnızca kendi ülkelerinde görünür olmuşlardır.",
+        "Ulusal yasaların kapsamı dışına çıkmışlardır.",
+        "Sosyal sorumluluk yapma zorunluluğundan kurtulmuşlardır.",
+        "İletişim kurmayı bırakmışlardır.",
+        "Dünya çapında anlık dijital denetim ve baskı altına girmişlerdir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Eskiden gelişmekte olan ülkelerdeki üretim koşulları ve çevresel maliyetler kamuoyundan uzak tutulabiliyordu; akıllı telefonlar ve sosyal ağlar bunu değiştirdi.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "kurumsal-13-16",
+      "soru": "Sosyal medya çağında iklim krizi ve çevre sorunlarında gündemi belirleme gücü kimlerin eline geçmiştir?",
+      "secenekler": [
+        "Yalnızca büyük şirket yöneticilerinin",
+        "Yalnızca televizyon kanallarının",
+        "Sıradan insanların ve dijital toplulukların",
+        "Reklam ajanslarının",
+        "Yalnızca resmî kurumların"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sosyal medya gücü kurumların ve geleneksel medyanın elinden alıp sıradan insanlara vermiştir; gündemi artık şirketler değil toplum belirler.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "kurumsal-13-17",
+      "soru": "Sıradan tüketici ve aktivistlerin plastik kullanımı ya da sömürücü iş gücü politikalarına tepkilerini markaları doğrudan etiketleyerek göstermesine ne ad verilir ve ne gibi bir etki yaratabilir?",
+      "secenekler": [
+        "Oryantasyon – çalışan bağlılığı sağlar",
+        "Lobicilik – yasa çıkarır",
+        "Sponsorluk – kâr artırır",
+        "Kurumsal reklam – itibar kazandırır",
+        "Mentioning – borsa değerini ve pazar payını etkileyebilir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dijital boykot ve farkındalık dalgaları şirketlerin borsa değerini ve pazar payını doğrudan etkileyebilir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "kurumsal-13-18",
+      "soru": "Dijital kamuoyunun sürekli baskısı kurumları hangi yönde bir davranışa zorlar?",
+      "secenekler": [
+        "Kriz yaşanmadan önce proaktif sorumluluk almaya (iklimle mücadele, sürdürülebilir hammadde, şeffaf KSS)",
+        "Yalnızca kriz sonrası açıklama yapmaya",
+        "Sosyal medyayı bırakmaya",
+        "Gündemi kendi belirlemeye",
+        "KSS'yi kısıtlamaya"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kurumlar artık yalnızca reaktif açıklamayla yetinemez.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "kurumsal-13-19",
+      "soru": "Kriz öncesinde düzenli ve samimi KSS projeleri yürüten bir şirketin kriz anında daha az zarar görmesi KSS'nin hangi işleviyle açıklanır?",
+      "secenekler": [
+        "Çalışan sayısını azaltması",
+        "Ürün fiyatını düşürmesi",
+        "Reklam giderlerini sıfırlaması",
+        "İtibar deposu ve koruyucu kalkan (tampon) oluşturması",
+        "Hisseleri gizlemesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu etki krizleri tamamen önlemez; geçmiş performansa, krizin niteliğine ve paydaş algısına bağlıdır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "kurumsal-13-20",
+      "soru": "Bir KSS projesinin kamuoyunda inandırıcı bulunması ve takdir toplaması için en temel şart nedir?",
+      "secenekler": [
+        "Mümkün olduğunca çok para harcanması",
+        "Şirketin eylemleri ile söylemlerinin tutarlı ve samimi olması",
+        "Yalnızca yabancı dilde tanıtılması",
+        "Projenin gizli tutulması",
+        "Yalnızca yılda bir kez yapılması"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sosyal medyada itibar zedelenmesinin önemli nedeni söylem ile gerçek uygulama arasındaki tutarsızlıktır.",
+      "onemli": [
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "id": "kurumsal-13-21",
+      "soru": "Patagonia için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Emisyon testlerini aldatan yazılım kullandı.",
+        "Yalnızca bağış kampanyalarıyla bilinir.",
+        "2011 Black Friday'de \"Don't Buy This Jacket\" kampanyası yaptı ve 2022'de mülkiyeti Patagonia Purpose Trust ile Holdfast Collective'e devretti.",
+        "Bireysel sorumluluğu öne çıkaran anket nedeniyle geri tepme yaşadı.",
+        "2032'de net sıfır hedefi koydu."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Patagonia örneği KSS'nin yalnızca iletişim kampanyasıyla sınırlı kalmayıp yönetişim ve mülkiyet yapısına da yerleştirilebileceğini gösterir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "kurumsal-13-22",
+      "soru": "LEGO'nun KSS yaklaşımı kitapta hangi hedeflerle açıklanır?",
+      "secenekler": [
+        "2032'ye kadar mutlak sera gazı emisyonunu 2019'a kıyasla %37 azaltmak ve 2050'de net sıfıra ulaşmak",
+        "2025'te üretimi durdurmak",
+        "Yalnızca yerel hayır faaliyetleri",
+        "Mülkiyeti bir vakfa devretmek",
+        "Emisyon testlerini atlatmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: LEGO, sürdürülebilirliği tek kampanyadan çok uzun vadeli kurumsal hedeflerle ilişkilendirir; ambalajda sürdürülebilir malzeme ve tek kullanımlık plastiklerin azaltılması da hedeflenir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "kurumsal-13-23",
+      "soru": "Emisyon testlerini tespit edip kontrol sistemini değiştiren \"defeat device\" yazılımının kullanımı ve \"Clean Diesel\" skandalı hangi şirketle ilişkilidir?",
+      "secenekler": [
+        "Shell",
+        "Patagonia",
+        "LEGO",
+        "Volkswagen",
+        "Nestlé"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: EPA'ya göre yaklaşık 590.000 araçta bu yazılım vardı ve NOx emisyonları standardın 40 katına kadar çıkabiliyordu.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "kurumsal-13-24",
+      "soru": "Shell'in 2 Kasım 2020'de X/Twitter'da kullanıcılara yönelttiği \"emisyonları azaltmak için neyi değiştirmeye hazırsınız?\" anketi neden geri tepmiştir?",
+      "secenekler": [
+        "Anket yasa dışı olduğu için",
+        "İklim krizinin sorumluluğunu bireysel tüketicilere yüklediği ve şirketin kendi etkilerini göz ardı ettiği için",
+        "Anket hiç ilgi görmediği için",
+        "Şirket kampanyayı iptal ettiği için",
+        "Sorular fazla teknik olduğu için"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Alexandria Ocasio-Cortez ve Greta Thunberg gibi isimler de tepki göstermiş, Shell greenwash suçlamalarıyla karşılaşmıştır.",
+      "onemli": [
+        "4.7"
+      ]
+    }
+  ]
+}

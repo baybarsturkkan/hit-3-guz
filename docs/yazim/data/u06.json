@@ -1,0 +1,246 @@
+{
+  "unite": 6,
+  "kartlar": [
+    { "on": "Orkestra Şefi Yöntemi'nin sloganı", "arka": "\"Öncelik okurundur, izleyicinindir, dinleyicinindir.\" Haberci okur yerine düşünmelidir." },
+    { "on": "Orkestra Şefi Yöntemi'nin ilk sorusu", "arka": "Haberin öyküsü en fazla 30 sözcükle özetlenebilir mi?" },
+    { "on": "Yazılı basında okuma sırası", "arka": "Önce fotoğraf ve resimler, sonra başlık, alt başlık ve kalın spotlar, en son haber metni." },
+    { "on": "Flash", "arka": "Haberin giriş cümlesi; en önemli ögeyi, özeti ya da sonucu verir." },
+    { "on": "\"Haber ilk cümlede başlar, ilk cümlede biter.\"", "arka": "Giriş cümlesinin önemini anlatır; ilk cümle kelime ambarı değildir." },
+    { "on": "Lauren (Deak) Lyman", "arka": "Pulitzer ödüllü gazeteci; 1935'te NYT için bir haberin girişini 13 kez değiştirdi." },
+    { "on": "André Laurens", "arka": "Le Monde; zanaatkâr gazetecinin erdemleri: açıklık, kesinlik, hızlılık, iletişim tekniklerine hâkimiyet, uzmanlaşma…" },
+    { "on": "John Kultgen", "arka": "Ethics and Professionalism: uzman olmak ahlaki sorumluluktur; her meslek bir zanaattır." },
+    { "on": "Ters piramit", "arka": "1K+5N'nin yanıtları ilk paragrafta; ayrıntılar önem sırasıyla sonraki paragraflarda." },
+    { "on": "Ters piramidin iki tarihsel nedeni", "arka": "1. Telgrafın pahalı ve arızalı olması.\n2. Sayfa azlığı: haberin sonu kesilebiliyordu." },
+    { "on": "Telgrafın tarihi", "arka": "François Lesage 1774'te buldu, Samuel Morse 1830'da geliştirdi, 1844'ten sonra yaygınlaştı." },
+    { "on": "Haberin temel zaman kipi", "arka": "Belirli (görülen, di'li) geçmiş zaman; -dı eki." },
+    { "on": "Gelecek ve şimdiki zaman haberde", "arka": "Gelecek (-acak): sonra olacaklar.\nŞimdiki (-ıyor): istisnai, süren olaylar." },
+    { "on": "Medyatik süre–siyasal süreç çelişkisi", "arka": "Gazetecinin yetkililerin açıklamasını bekleyecek zamanı olmaması; hataya iten bir etken." },
+    { "on": "Son denetimin son sözü", "arka": "Hazırlayanı tatmin etmeyen haber, hedef kitleyi hiç tatmin etmez." }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-06-01",
+      "soru": "Haberci yazmaya oturmadan önce kendine bazı sorular yöneltir. Aşağıdakilerden hangisi bu sorular arasında **yer almaz**?",
+      "secenekler": ["Konuyla ilgili yeterli bilgiye sahip miyim?", "Elimdeki bilgiler 1K+5N sorularını yanıtlıyor mu?", "Yazacaklarımı haber formatına göre kafamda sıraladım mı?", "Haber patronun çıkarlarına dokunuyor mu, editöre danıştım mı?", "Bu haberi gerçekten iyi bir biçimde yazmak istiyor muyum?"],
+      "cevap": 3,
+      "aciklama": "Beş soru bilgi yeterliliği, 1K+5N, ek ögeler, formata göre sıralama ve iyi yazma isteğiyle ilgilidir. Patronun çıkarı listede yer almaz.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "yazim-06-02",
+      "soru": "Haber metni yazılmadan önce başlık, fotoğraf, mizanpaj taslağı ve son kabul saati gibi konuların ekipçe karara bağlandığı ve katkı verenlerin öyküye odaklanmasını amaçlayan yöntemin adı nedir?",
+      "secenekler": ["Ters piramit yöntemi", "Orkestra Şefi Yöntemi", "Emir tekrarı", "Haber analizi", "2K+2N formülü"],
+      "cevap": 1,
+      "aciklama": "Orkestra Şefi Yöntemi, haberin hazırlanmasına katkı verenlerin öyküye odaklanmasını, okur ilgisinin ölçülmesini ve okurun sorularının yanıtlanmasını sağlar.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "yazim-06-03",
+      "soru": "Orkestra Şefi Yöntemi'nin son aşamasında haber metni için sorulan ilk soruya göre haberin öyküsü en fazla kaç sözcükle özetlenebilmelidir?",
+      "secenekler": ["10", "20", "30", "50", "100"],
+      "cevap": 2,
+      "aciklama": "İlk soru, haberin öyküsünün en fazla 30 sözcükle özetlenip özetlenemeyeceğidir. Diğer sorular meşgul okurun neden okuyacağı ve okurun ilk sorularının yanıtlanmasıyla ilgilidir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "yazim-06-04",
+      "soru": "Orkestra Şefi Yöntemi'nin sloganı aşağıdakilerden hangisidir?",
+      "secenekler": ["\"Haberi önce al, ama doğru al.\"", "\"Kalemini kır, ama satma.\"", "\"Slow news, no news.\"", "\"Öncelik okurundur, izleyicinindir, dinleyicinindir.\"", "\"Haber ilk cümlede başlar, ilk cümlede biter.\""],
+      "cevap": 3,
+      "aciklama": "Yöntemin sloganı önceliğin hedef kitlede olduğudur; haberci okur, izleyici, dinleyici yerine düşünmelidir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "yazim-06-05",
+      "soru": "Gözlem araştırmalarına göre yazılı kitle iletişim araçlarında okurlar ilk olarak neye bakar?",
+      "secenekler": ["Haber metninin son paragrafına", "Fotoğraf ve resimlere", "Yazarın adına", "Sayfa numarasına", "Reklamlara"],
+      "cevap": 1,
+      "aciklama": "Okurlar önce fotoğraf ve resimlere, ardından başlık, alt başlık ve kalın spotlara bakıp habere yönelir. Görüntülü araçlarda ise görüntü metne egemendir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "yazim-06-06",
+      "soru": "Haberin \"flash\"ı nedir?",
+      "secenekler": ["Haberin ikinci paragrafı", "Başlık", "Haberin gövdesi", "Haberin son cümlesi", "Giriş cümlesi"],
+      "cevap": 4,
+      "aciklama": "Flash, haberin giriş cümlesidir; haberin en önemli ögesini, özetini ya da sonucunu verir.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "yazim-06-07",
+      "soru": "\"Haber ilk cümlede başlar, ilk cümlede biter.\" sözü neyi vurgular?",
+      "secenekler": ["Haberin tek cümleden oluşması gerektiğini", "Giriş cümlesinin haberin en önemli, en çarpıcı ögesini içermesi gerektiğini", "Son cümlenin önemsiz olduğunu", "Haberin başlıksız yazılması gerektiğini", "İlk cümlenin uzun olması gerektiğini"],
+      "cevap": 1,
+      "aciklama": "Giriş ne kadar çarpıcı olursa haberin geri kalanı da o etkiyle izlenir; bu yüzden ilk cümle haberin özünü taşır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "yazim-06-08",
+      "soru": "Haberin ilk cümlesi ve ilk paragrafıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": ["İlk cümle genellikle ilk paragrafı oluşturur.", "İlk paragrafa başka cümleler eklemekten kaçınılır.", "İlk cümle kısa ve öz olmalıdır.", "İlk cümle, haberle ilgili tüm sözcüklerin toplandığı bir kelime ambarıdır.", "İlk cümle kolay anlaşılır ve rahat okunur olmalıdır."],
+      "cevap": 3,
+      "aciklama": "İlk cümle haberin özüdür ama kelime ambarı değildir; kolay anlaşılır ve rahat okunur olmalıdır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "yazim-06-09",
+      "soru": "1935'te New York Times için hazırladığı bir haberin girişini 13 kez değiştirdiğini anlatan Pulitzer ödüllü gazeteci kimdir?",
+      "secenekler": ["Lauren (Deak) Lyman", "John Hohenberg", "André Laurens", "John Bogart", "Joseph Pulitzer"],
+      "cevap": 0,
+      "aciklama": "Bu örnek Lauren (Deak) Lyman'a aittir ve giriş cümlesine verilen önemi gösterir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "yazim-06-10",
+      "soru": "André Laurens'e göre aşağıdakilerden hangisi zanaatkâr gazetecinin erdemlerinden biri **değildir**?",
+      "secenekler": ["Haberi masa başında yazmak", "İletişim tekniklerine tam hâkimiyet", "Uzmanlaşma", "Anlatım rahatlığı", "Harekete geçmede hızlılık"],
+      "cevap": 0,
+      "aciklama": "Laurens açıklık, kesinlik, olgulara saygı, anlatım rahatlığı, hızlılık, iletişim tekniklerine hâkimiyet, uzmanlaşma ve mesleğin hizmetinde olmayı sayar.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "yazim-06-11",
+      "soru": "\"Ethics and Professionalism\" adlı eserinde bir profesyonel için uzman olmanın ahlaki bir sorumluluk olduğunu ve her mesleğin bir zanaat olduğunu belirten kimdir?",
+      "secenekler": ["André Laurens", "Lawrence Cronberg", "John Kultgen", "Harold D. Lasswell", "Lauren Lyman"],
+      "cevap": 2,
+      "aciklama": "Mesleki uzmanlığın üç yönünü tanımlayan John Kultgen'dir; ona göre profesyonel kariyeri boyunca eğitimini sürdürmelidir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "yazim-06-12",
+      "soru": "Ünitede haber yapma (newsmaking) sırasında haberin ne olduğu söylenir?",
+      "secenekler": ["Gerçeğin ta kendisi", "Olayın yeniden biçimlendirilmiş hâli", "Habercinin kişisel yorumu", "Kaynağın bildirisinin aynısı", "Reklam metni"],
+      "cevap": 1,
+      "aciklama": "Hiçbir haberin tek yazılış biçimi yoktur; haber yapma sırasında haber artık gerçek değil, olayın yeniden biçimlendirilmiş hâlidir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "yazim-06-13",
+      "soru": "Özetlemenin zorunlu olduğu kurgulama sürecinde gazetecinin sorumluluğu için ünitede ne söylenir?",
+      "secenekler": ["Yalnızca habere kattıklarından sorumludur.", "Hiçbir şeyden sorumlu değildir.", "Kattıkları kadar attıklarından da sorumludur.", "Yalnızca editör sorumludur.", "Yalnızca kaynak sorumludur."],
+      "cevap": 2,
+      "aciklama": "Özetleme birçok bilginin kullanılmamasına yol açar ve bu kişisel bir seçimdir; gazeteci kattıkları kadar attıklarından da sorumludur.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "yazim-06-14",
+      "soru": "Haberin \"ters piramit\" biçiminde kurgulanması ne anlama gelir?",
+      "secenekler": ["En önemli bilgilerin haberin sonunda verilmesi", "1K+5N sorularının yanıtlarının ilk paragrafta verilip sonraki paragraflarda önem sırasıyla geliştirilmesi", "Haberin kronolojik sırayla anlatılması", "Haberin soru–cevap biçiminde yazılması", "Haberin yalnızca başlıktan oluşması"],
+      "cevap": 1,
+      "aciklama": "Ters piramitte 1K+5N'nin yanıtları ilk paragrafta yer alır; sonraki paragraflarda bu yanıtlar önem sırasına göre geliştirilir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "yazim-06-15",
+      "soru": "Ters piramit yönteminin doğmasına yol açan tarihsel nedenlerden biri olan elektrikli telgrafla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["Samuel Morse 1774'te bulmuş, Lesage 1830'da geliştirmiştir.", "Ucuz ve arızasız bir teknolojiydi.", "François Lesage 1774'te bulmuş, Samuel Morse 1830'da geliştirmiş; pahalı ve sık arızalanan bir teknolojiydi.", "Yalnızca radyo haberciliğinde kullanılmıştır.", "Gazeteciler tarafından hiç kullanılmamıştır."],
+      "cevap": 2,
+      "aciklama": "Telgraf pahalı ve arızalı olduğu için gazeteciler bağlantı kopsa da özün ulaşması ve maliyetin düşmesi için tüm bilgiyi ilk paragrafa koymuştur.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "yazim-06-16",
+      "soru": "Ters piramit yönteminin ikinci tarihsel nedeni olan sayfa azlığı, yazı işlerine hangi olanağı sağlıyordu?",
+      "secenekler": ["Haberin başlığını değiştirmek", "Haberin girişini silmek", "Haberin en önemsiz sayılan son bölümlerini kesip atmak", "Haberi bir sonraki güne ertelemek", "Haberi fotoğrafla değiştirmek"],
+      "cevap": 2,
+      "aciklama": "Yer darlığı nedeniyle yazı işleri uzun haberleri özetlemek yerine en önemsiz sayılan son bölümleri kesebiliyordu.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "yazim-06-17",
+      "soru": "Ünitede anlatılan güncel haber yazma uygulamasıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": ["Giriş cümlesinde haberin sonucu ya da özeti verilir.", "Öteki ögeler sonraki paragraflarda önem sırasıyla kullanılır.", "Paragraflar arasında tekrardan kaçınılır.", "Haberin sahibi muhabirdir.", "Okurun dikkatini korumak için aynı bilgi her paragrafta yinelenir."],
+      "cevap": 4,
+      "aciklama": "Güncel uygulamada tekrardan kaçınılır; her paragrafı yeni bilgi izlediği için ilgi sonuna kadar canlı kalır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "yazim-06-18",
+      "soru": "Ünitede Türkçede kaç eylem kipi bulunduğu belirtilir?",
+      "secenekler": ["5", "7", "9", "11", "12"],
+      "cevap": 2,
+      "aciklama": "Türkçede 9 eylem kipi vardır: belirsiz geçmiş, belirli geçmiş, şimdiki, gelecek, geniş zaman, istek, dilek–koşul, gereklik ve emir.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "yazim-06-19",
+      "soru": "Haberler genellikle hangi zaman kipiyle yazılır?",
+      "secenekler": ["Geniş zaman", "Belirli (görülen, di'li) geçmiş zaman", "Belirsiz (miş'li) geçmiş zaman", "İstek kipi", "Emir kipi"],
+      "cevap": 1,
+      "aciklama": "Haberler, eylemin daha önce yapıldığını kesin olarak bildiren belirli geçmiş zaman kipiyle yazılır; çekimi köke \"-dı\" eki getirilerek yapılır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "yazim-06-20",
+      "soru": "Eylem kökü ya da gövdesine \"-dı\" eki getirilerek çekimi yapılan zaman hangisidir?",
+      "secenekler": ["Şimdiki zaman", "Geniş zaman", "Gelecek zaman", "Belirli geçmiş zaman", "Rivayet"],
+      "cevap": 3,
+      "aciklama": "\"-dı\" eki belirli (di'li) geçmiş zamanın ekidir; bu ek zaman kavramını verir ve değişmez.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "yazim-06-21",
+      "soru": "Henüz gerçekleşmemiş, ileride olacak bir etkinliği duyuran haberlerde hangi kip kullanılır?",
+      "secenekler": ["Şimdiki zaman", "Di'li geçmiş zaman", "Miş'li geçmiş zaman", "Geniş zaman", "Gelecek zaman"],
+      "cevap": 4,
+      "aciklama": "İleride gerçekleşecek etkinlikler için \"-acak, -ecek\" ekleriyle kurulan gelecek zaman kullanılır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "yazim-06-22",
+      "soru": "İstisna olarak, bazı haberlerde ya da haber bölümlerinde eylemin içinde bulunulan zamanda başladığını ya da sürdüğünü anlatmak için hangi kip kullanılır?",
+      "secenekler": ["Şimdiki zaman", "Di'li geçmiş zaman", "Miş'li geçmiş zaman", "Gelecek zaman", "Gereklik kipi"],
+      "cevap": 0,
+      "aciklama": "Süren ya da yeni başlayan eylemler için istisnai olarak \"-ıyor\" ekli şimdiki zaman kullanılır.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "yazim-06-23",
+      "soru": "\"Almaktayım, almaktadır\" biçimindeki ikinci şimdiki zaman biçimiyle ilgili ünitede ne söylenir?",
+      "secenekler": ["Yalnızca konuşma dilinde kullanılır.", "Konuşma dili yerine daha çok yazı dilinde kullanılır.", "Türkçede artık kullanılmaz.", "Gelecek zaman bildirir.", "Yalnızca emir bildirir."],
+      "cevap": 1,
+      "aciklama": "\"-makta / -mekte\" biçimi günümüzde kullanılan ikinci şimdiki zaman biçimidir ve daha çok yazı dilinde yer alır.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "yazim-06-24",
+      "soru": "Haber üretiminde her haberin bir teslim zamanının olması ve metnin bu süre içinde hazırlanıp düzeltilmesi zorunluluğu hangi kavramla anlatılır?",
+      "secenekler": ["Zamana bağımlılık", "Ters piramit", "Haber değeri", "Yeniden seçim", "Atlatma"],
+      "cevap": 0,
+      "aciklama": "Zamana bağımlılık haber üretiminin zorluklarındandır; süre kısıtı yüzünden bazı hatalar gözden kaçabilir ve sonraki denetimde düzeltilir.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "yazim-06-25",
+      "soru": "Ünitede medya çalışanlarını zaman zaman hata yapmaya iten etkenlerden biri olarak ne gösterilir?",
+      "secenekler": ["Okur mektupları", "Medyatik süre ile siyasal süreç arasındaki çelişki", "Fotoğrafların azlığı", "Ajansların çokluğu", "Uzun haberler"],
+      "cevap": 1,
+      "aciklama": "Gazetecinin yetkililerin açıklamasını bekleyecek zamanı yoktur; bu yüzden doğruluğundan şüphe etse bile elindeki bilgiyle yetinmek zorunda kalabilir.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "yazim-06-26",
+      "soru": "Ünitede yazdığı haberi \"Şöyle yazsaydım daha iyi olurdu.\" diyerek eleştirmeyen haberci için ne söylenir?",
+      "secenekler": ["Mesleğinde en başarılı kişidir.", "Mesleki gelişmesini kendi kendine engeller.", "Hiç hata yapmaz.", "Editörlüğe hazırdır.", "Okurun güvenini kazanır."],
+      "cevap": 1,
+      "aciklama": "Bu tür eleştiri habercinin özeleştirisidir; yapmayan haberci mesleki gelişimini kendi engeller.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "yazim-06-27",
+      "soru": "Aşağıdakilerden hangisi haberin son denetimi yapılırken sorulacak sorulardan biri **değildir**?",
+      "secenekler": ["Haber konusu tüm yönleriyle değerlendirilmiş midir?", "Eylem ya da söylem her açıdan incelenerek anlatılmış mıdır?", "1K+5N sorularının tümü yanıtlanmış mıdır?", "Haber, haberciyi tatmin ediyor mu?", "Okuru yanıltıcı ifadelere haberde yer verilmiş mi?"],
+      "cevap": 4,
+      "aciklama": "\"Okuru yanıltıcı ifadelere yer verilmiş mi?\" son denetim listesinde yoktur. Listede ayrıca adlar–unvanlar, tarihler–sayılar, arı Türkçe ve atılabilecek sözcükler vardır.",
+      "onemli": ["6.4"]
+    },
+    {
+      "id": "yazim-06-28",
+      "soru": "\"Hazırlayanı tatmin etmeyen haber, ………………\" Ünitedeki bu yargıyı doğru tamamlayan seçenek hangisidir?",
+      "secenekler": ["editörü tatmin eder.", "yine de yayımlanmalıdır.", "hedef kitleyi hiç tatmin etmez.", "kısa tutulmalıdır.", "başka bir muhabire verilmelidir."],
+      "cevap": 2,
+      "aciklama": "Son denetimin son sorusu haberin haberciyi tatmin edip etmediğidir; hazırlayanı tatmin etmeyen haber hedef kitleyi de tatmin etmez.",
+      "onemli": ["6.5"]
+    }
+  ]
+}

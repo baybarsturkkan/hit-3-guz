@@ -1,0 +1,1059 @@
+{
+  "unite": 6,
+  "kartlar": [
+    {
+      "on": "David Wygant'ın etkili giriş önerisi",
+      "arka": "Kapıdan girince dur ve 15'e kadar say; güçlü bir pozisyonla gir."
+    },
+    {
+      "on": "Ken Cooper: selamlaşmanın 5 aşaması",
+      "arka": "Bakma, \"gördüm\" (kaş kaldırma), selam (adla), avuç içini sunma, göz teması."
+    },
+    {
+      "on": "El sıkışmanın kökeni",
+      "arka": "Mağara adamı döneminin kalıntısı; avuçlar açık tutularak silahsız olunduğu gösterilirdi."
+    },
+    {
+      "on": "El sıkışmanın üç tavrı",
+      "arka": "Egemenlik (avuç aşağı), edilgenlik (avuç yukarı), eşitlik (avuçlar dikey)."
+    },
+    {
+      "on": "54 yönetici araştırması",
+      "arka": "Başarılı 54 üst düzey yöneticiden 42'si el sıkışmayı başlatıp egemen el sıkışma kullanmıştır."
+    },
+    {
+      "on": "En saldırgan el sıkışma",
+      "arka": "Avucun aşağıya baktığı el sıkışma; saldırgan, baskın erkeklerde tipiktir."
+    },
+    {
+      "on": "Politikacı el sıkışı",
+      "arka": "Eldiven biçimi; yeni tanışılana ters etki yapar, yalnızca iyi tanınanlara yapılmalı."
+    },
+    {
+      "on": "Ölü balık",
+      "arka": "Yumuşak, cansız el sıkışma; en itici biçimlerden, zayıf karakter göstergesi."
+    },
+    {
+      "on": "Göz teması süresi",
+      "arka": "Yüz yüze sohbette sürenin %40–60'ı. Az göz teması kuranlar yüzeysel ve güvenilmez bulunur."
+    },
+    {
+      "on": "Hess",
+      "arka": "The Tell-Tale Eye: Gözler iletişim işaretleri arasında en açıklayıcı ve doğru bilgiyi verir."
+    },
+    {
+      "on": "Beyne bilgi iletimi",
+      "arka": "%87 gözler, %9 kulaklar, %4 diğer duyular."
+    },
+    {
+      "on": "Falsolu dinleme",
+      "arka": "\"Konuşmak için sıramı bekliyorum\" dinlemesi; sürekli \"hım hım\", hızlı baş sallama."
+    },
+    {
+      "on": "Sosyal cömertlik",
+      "arka": "Karşıdakinin kendini nasıl hissettiğine odaklanmak; genellikle kibarlık diye adlandırılır."
+    },
+    {
+      "on": "Sohbet nasıl başlar?",
+      "arka": "Sahadan başlanır, olaylarla sürer, eğlenceli konulara geçilir. Din, siyaset, özel yaşam mayın tarlasıdır."
+    },
+    {
+      "on": "Dexter Yager ve özür",
+      "arka": "Hatalı olsa da olmasa da özür dilemek büyülüdür; baskıyı üstlenir, kavgayı hemen durdurur."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-06-01",
+      "soru": "Kitaba göre ilk karşılaşmada kişiliği tam ve doğru yansıtmanın kestirme yolu olmadığından imaj yaratmanın önemli bir yolu nedir?",
+      "secenekler": [
+        "Uzun konuşmalar yapmak",
+        "Giyim kuşam ve beden diliyle verilen mesajlar",
+        "Diploma ve sertifikaları göstermek",
+        "Referans mektupları sunmak",
+        "Sosyal medya paylaşımları"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kişilik özelliklerini kısa sürede gösteremeyeceğimiz için giyim kuşam ve beden diliyle verilen mesajlar önem kazanır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-06-02",
+      "soru": "Kitaba göre dış görünüşle yaratılan ilk izlenimin sürdürülebilmesi için ne gerekir?",
+      "secenekler": [
+        "Sürekli yeni kıyafetler alınması",
+        "Sözlerin davranışlardan daha çok kullanılması",
+        "Hiç değişmemesi",
+        "Başkalarına anlatılması",
+        "Kişilik özellikleriyle desteklenmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İmaj dış görünüşle yaratılır, kişilik özellikleriyle sürdürülür; davranışlar sözlerden daha etkilidir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-06-03",
+      "soru": "\"Kişisel imajınızı siz yaratırsınız ve ancak siz değiştirip geliştirebilirsiniz.\" ifadesi kitapta hangi bağlamda yer alır?",
+      "secenekler": [
+        "Kişinin kendi özelliklerini değerlendirip neyi değiştireceğine karar vermesi gerektiğini vurgulamak için",
+        "İmaj danışmanlarının gereksiz olduğunu göstermek için",
+        "Başkalarının görüşlerinin önemsiz olduğunu söylemek için",
+        "Giyimin tek belirleyici olduğunu anlatmak için",
+        "Kurum imajının kişiyi belirlediğini söylemek için"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap kişinin özelliklerini iyi-orta-zayıf diye değerlendirip neyi değiştirip geliştireceğine karar vermesini ister; imajı kişi kendisi yaratır.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-06-04",
+      "soru": "\"Kapıdan içeri adım attığınız anda durun ve 15'e kadar sayın.\" önerisi hangi imaj danışmanına aittir?",
+      "secenekler": [
+        "Eleri Sampson",
+        "Ken Cooper",
+        "David Wygant",
+        "Bob Burg",
+        "Les Giblin"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu öneri David Wygant'a aittir; herkes içeri girene baktığı için güçlü bir pozisyonla girmek iyidir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-06-05",
+      "soru": "\"İzleyiciler bizi ilk gördükleri biçimde hatırlar; bu ilk resim zihinlere kazınır\" diyerek etkili bir giriş için baş yukarıda, omuzlar indirilmiş girmeyi öneren kimdir?",
+      "secenekler": [
+        "Eleri Sampson",
+        "David Wygant",
+        "Hess",
+        "Dexter Yager",
+        "Ken Cooper"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu görüş Eleri Sampson'a aittir.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-06-06",
+      "soru": "Ken Cooper'ın iyi bir selamlaşmanın beş aşaması doğru sırayla hangi seçenekte verilmiştir?",
+      "secenekler": [
+        "Selam – bakma – göz teması – gördüm – avuç içini sunma",
+        "Göz teması – selam – bakma – avuç içini sunma – gördüm",
+        "Gördüm – bakma – avuç içini sunma – selam – göz teması",
+        "Bakma – gördüm – selam – avuç içini sunma – göz teması",
+        "Avuç içini sunma – selam – gördüm – bakma – göz teması"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Cooper'a göre sıra bakma, gördüm (kaş kaldırma), selam (adla), avuç içini sunma ve son olarak göz temasıdır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-06-07",
+      "soru": "Ken Cooper'a göre selamlaşmanın ilk ve son aşamaları hangileridir?",
+      "secenekler": [
+        "Selam – el sıkışma",
+        "Gördüm – selam",
+        "Bakma – göz teması",
+        "Göz teması – bakma",
+        "Avuç sunma – gülümseme"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Selamlaşma bakma ile başlar ve göz temasıyla biter.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-06-08",
+      "soru": "Bob Burg'a göre selamlamanın bedeli ve ödülü konusunda hangisi doğrudur?",
+      "secenekler": [
+        "Bedeli yüksektir, ödülü yoktur.",
+        "Bedeli yoktur, ödülü de yoktur.",
+        "Tek ödülü karşı tarafın da selam vermesidir.",
+        "Yalnızca iş ortamında ödülü vardır.",
+        "Bedeli yoktur ama iki ödülü vardır: güzel bir duygu ve alışkanlık için alıştırma."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Burg'a göre selamlamanın bedeli yoktur; ödülleri birini selamlamanın güzel duygusu ve bunu alışkanlık yapmak için alıştırma yapmış olmaktır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-06-09",
+      "soru": "Araştırmalara göre hangi özelliklerle nitelenen el sıkışma kişinin daha kendine güvenli algılanmasını sağlar?",
+      "secenekler": [
+        "Gevşek tutuş ve kısa süre",
+        "Güç, enerji, süre, göz teması ve tam kavrama",
+        "Yalnızca parmak uçlarıyla tutma",
+        "Göz temasından kaçınma",
+        "Elin soğuk ve nemli olması"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu özelliklerle nitelenen sıkı bir tokalaşma ilk izlenimde olumlu etki yapar ve kişiyi daha kendine güvenli gösterir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-06-10",
+      "soru": "Kitaba göre el sıkışmanın kökeni nedir?",
+      "secenekler": [
+        "Orta Çağ şövalyelerinin yemin töreni",
+        "Antik Roma'da ticari anlaşmaların imzalanması",
+        "Osmanlı saray protokolü",
+        "Sanayi devriminde iş görüşmeleri",
+        "Mağara adamlarının silahsız olduklarını göstermek için avuçlarını açık tutması"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: El sıkışma mağara adamı döneminin kalıntısıdır; avuçlar açık tutularak silah olmadığı gösterilirdi.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-06-11",
+      "soru": "Kitaba göre el sıkışmayla iletilen üç temel tavır hangileridir?",
+      "secenekler": [
+        "Sevgi, nefret, kayıtsızlık",
+        "Güven, korku, öfke",
+        "Egemenlik, edilgenlik, eşitlik",
+        "Resmîlik, samimiyet, mesafe",
+        "Saygı, alay, ilgisizlik"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: El sıkışma egemenlik, edilgenlik ya da eşitlik tavırlarından birini iletir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-06-12",
+      "soru": "El sıkışma sırasında avucun karşıdakinin avucuna göre aşağıya bakması hangi tavrı iletir?",
+      "secenekler": [
+        "Teslimiyeti",
+        "Egemenliği; görüşmede denetimi ele alma isteğini",
+        "Eşitliği",
+        "Utangaçlığı",
+        "İçtenliği"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Avucun aşağıya bakması egemenlik iletir; avucun yukarı bakması ise teslimiyet ve edilgenliktir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-06-13",
+      "soru": "Başarılı 54 üst düzey yönetici üzerinde yapılan incelemeye göre bunların kaçı hem el sıkışmayı başlatmış hem de egemen el sıkışma kullanmıştır?",
+      "secenekler": [
+        "42",
+        "12",
+        "27",
+        "54",
+        "15"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: 54 yöneticiden 42'si el sıkışmayı başlatıp egemen el sıkışma denetimini kullanmıştır.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-06-14",
+      "soru": "Kitaba göre aşağıdakilerden hangisi zayıf ya da edilgen görünen bir el sıkışma için hafifletici bir durum olabilir?",
+      "secenekler": [
+        "Kişinin çok kendine güvenli olması",
+        "Kişinin saldırgan bir tip olması",
+        "Kişinin baskın bir yönetici olması",
+        "Kişinin ellerinde artrit olması ya da ellerini koruması gereken bir cerrah veya müzisyen olması",
+        "Kişinin kırsal bölgede yetişmiş olması"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Artritli kişiler ve ellerini koruyan cerrah, sanatçı, müzisyenler zayıf el sıkışabilir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-06-15",
+      "soru": "İki baskın kişinin el sıkışması sonucunda ortaya çıkan, iki avucun dikey olarak mengene gibi kaldığı el sıkışmaya kitapta ne ad verilir?",
+      "secenekler": [
+        "Politikacı el sıkışı",
+        "Ölü balık",
+        "Adam gibi el sıkışma",
+        "Parmak ezici",
+        "Kol çekme"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Babanın oğluna öğrettiği bu dikey ve eşit el sıkışmaya \"adam gibi el sıkışma\" denir.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-06-16",
+      "soru": "Kitaba göre baskın bir el sıkışmayı etkisiz hâle getirmek için el sıkışırken hangi hareket yapılmalıdır?",
+      "secenekler": [
+        "Sol ayakla ileri adım atıp karşıdakinin kişisel alanına girmek",
+        "Sağ ayakla geri çekilmek",
+        "Eli hemen bırakmak",
+        "Avucu yukarı çevirmek",
+        "Gözleri kapatmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sol ayakla adım atıp sağ ayağı çapraz getirerek karşıdakinin mahrem bölgesine girilir ve el sıkışma dikey hâle getirilir. Çoğu kişi sağ ayakla adım attığı için dezavantajlıdır.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-06-17",
+      "soru": "Kitaba göre karşıdakine eşit bir ilişki kurma şansı vermediği için en saldırgan el sıkışma stili hangisidir?",
+      "secenekler": [
+        "Eldiven el sıkışma",
+        "Ölü balık",
+        "Parmak ucu tutma",
+        "Adam gibi el sıkışma",
+        "Avucun aşağıya baktığı el sıkışma"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Avucun aşağıya baktığı el sıkışma en saldırgan stildir ve saldırgan, baskın erkeklerde tipiktir.",
+      "onemli": [
+        "3.9"
+      ]
+    },
+    {
+      "id": "imaj-06-18",
+      "soru": "\"Politikacı el sıkışı\" olarak da adlandırılan el sıkışma türü ve doğru kullanımı hangisidir?",
+      "secenekler": [
+        "Ölü balık – herkese yapılabilir",
+        "Eldiven – yalnızca iyi tanınan kişilere yapılmalı",
+        "Parmak ezici – yeni tanışılanlara yapılmalı",
+        "Gergin kol – yalnızca seçmenlere yapılmalı",
+        "Kol çekme – yalnızca müşterilere yapılmalı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Eldiven el sıkışma politikacı el sıkışıdır; yeni tanışılan birine ters etki yapar, yalnızca iyi tanınanlara yapılmalıdır.",
+      "onemli": [
+        "3.10"
+      ]
+    },
+    {
+      "id": "imaj-06-19",
+      "soru": "Yumuşak ve uysal dokunuşu nedeniyle evrensel olarak istenmeyen ve çoğu kişinin zayıf karakter göstergesi olarak algıladığı el sıkışma hangisidir?",
+      "secenekler": [
+        "Parmak ezici",
+        "Eldiven",
+        "Adam gibi el sıkışma",
+        "Ölü balık",
+        "Gergin kol uzatma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu ölü balık el sıkışıdır; yapanların çoğu farkında değildir.",
+      "onemli": [
+        "3.11"
+      ]
+    },
+    {
+      "id": "imaj-06-20",
+      "soru": "Kitaba göre \"parmak ezici\" el sıkışma hangi tipin işaretidir?",
+      "secenekler": [
+        "Utangaç tipin",
+        "Politikacı tipin",
+        "Taşralı tipin",
+        "Saldırgan \"kabadayı\" tipinin",
+        "Güvensiz tipin"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Parmak ezici, saldırgan \"kabadayı\" tipinin işaretidir.",
+      "onemli": [
+        "3.12"
+      ]
+    },
+    {
+      "id": "imaj-06-21",
+      "soru": "Gergin kol uzatma ve parmak ucu tutma el sıkışmalarının ortak amacı nedir?",
+      "secenekler": [
+        "Karşıdakini kendi bölgesine çekmek",
+        "Karşıdakini belli bir mesafede, kişisel alanın dışında tutmak",
+        "Karşıdakine sevgi göstermek",
+        "Eşit bir ilişki kurmak",
+        "Karşıdakinin elini ezmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Her ikisinin amacı karşıdakini mesafede tutmaktır; parmak ucu tutan kişi hevesli görünse de kendine güven eksikliği çeker.",
+      "onemli": [
+        "3.13"
+      ]
+    },
+    {
+      "id": "imaj-06-22",
+      "soru": "İki elle el sıkışmada aşağıdaki hareketlerden hangisi en fazla duygu iletir?",
+      "secenekler": [
+        "Bilek tutma",
+        "Dirsek kavrama",
+        "Üst kol kavrama",
+        "Parmak ucu tutma",
+        "Omuz tutma"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sol el ne kadar yukarı giderse o kadar duygu iletir; omuz tutma üst kol kavramadan, dirsek kavrama bilek tutmadan daha fazla duygu iletir.",
+      "onemli": [
+        "3.14"
+      ]
+    },
+    {
+      "id": "imaj-06-23",
+      "soru": "Kitaba göre göz teması hakkında aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İletişimin en önemli ögelerinden biri ve ilginin net bir belirtisidir.",
+        "İletişimde önemsiz bir ayrıntıdır.",
+        "Her zaman tehdit olarak algılanır.",
+        "Yalnızca flörtte kullanılır.",
+        "Kültürden bağımsız olarak her zaman kaçınılması gereken bir davranıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Göz teması iletişimin en önemli ögelerinden biridir; ilgili, dürüst ve rahat olduğumuzu gösterir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-06-24",
+      "soru": "Kitaba göre birinden daha fazla ilgi görmek istiyorsak nasıl bakmalıyız?",
+      "secenekler": [
+        "Kısa bakışlar atmalıyız.",
+        "Gözlerine hiç bakmamalıyız.",
+        "Gözlerine normalden bir saniye daha uzun bakmalıyız.",
+        "Gözümüzü dikip uzun süre bakmalıyız.",
+        "Yan bakış atmalıyız."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Daha fazla ilgi için gözlere normalden bir saniye uzun bakılır; uzak durmak için kısa bakışlar atılır; gözünü dikip uzun bakmak tehdit hissi yaratır.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-06-25",
+      "soru": "Araştırmalara göre yüz yüze iletişimde göz teması sohbet süresinin ne kadarında sürdürülür?",
+      "secenekler": [
+        "%40–60",
+        "%10–20",
+        "%87",
+        "%90–100",
+        "%25–30"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Araştırmacılar yüz yüze iletişimde göz temasının sohbet süresinin %40–60'ında sürdüğünü bulmuştur.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-06-26",
+      "soru": "İş görüşmesinde farklı sürelerde göz teması kuran gruplarla yapılan araştırmanın sonucu hangisidir?",
+      "secenekler": [
+        "Çok az göz teması kuranlar en güvenilir bulunmuştur.",
+        "Uzun göz teması kuranlar tehditkâr bulunup elenmiştir.",
+        "Göz teması süresinin hiçbir etkisi görülmemiştir.",
+        "Çok az göz teması kuranlar yüzeysel, sevimsiz ve daha az güvenilir bulunmuştur.",
+        "Normal göz teması en kötü etkiyi yaratmıştır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: %10 göz teması kuranlar olumsuz karşılanmış; uzun (%90) göz teması ise normalden daha iyi etki yaratmıştır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-06-27",
+      "soru": "Gözlerin bütün iletişim işaretleri içinde en açıklayıcı ve en doğru bilgiyi verdiğini \"The Tell-Tale Eye\" adlı kitabında savunan isim kimdir?",
+      "secenekler": [
+        "Ken Cooper",
+        "Les Giblin",
+        "Hess",
+        "David Wygant",
+        "Webster"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu görüş Hess'e aittir; gözler vücudun odak noktasıdır ve gözbebekleri bağımsız hareket eder.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-06-28",
+      "soru": "Kitaba göre heyecanlanan bir kişinin gözbebekleri normal büyüklüğünün kaç katına çıkabilir?",
+      "secenekler": [
+        "İki",
+        "Üç",
+        "Altı",
+        "On",
+        "Dört"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Heyecanlanan birinin gözbebekleri dört katına çıkabilir; kızgınlık ise \"boncuk göz\", \"yılan gözü\" biçiminde küçültür.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-06-29",
+      "soru": "Sosyal bir karşılaşmada bakanın bakışları karşıdakinin yüzünde hangi bölgeye yönelir?",
+      "secenekler": [
+        "Gözler ile alın arasındaki üçgene",
+        "Gözler ile ağız arasındaki üçgene",
+        "Yalnızca burna",
+        "Gözler ile göğüs arasındaki üçgene",
+        "Yalnızca kulaklara"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sosyal bakışta bakış göz düzeyinin altına iner ve gözler ile ağız arasındaki üçgene bakılır. Gözler ile göğüs arası mahrem bakıştır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-06-30",
+      "soru": "Hafif kalkmış kaşlar ve gülümsemeyle birlikte ilgi, çatık alın ve aşağı dönük ağız köşeleriyle birlikte şüphe ya da saldırganlık ileten bakış hangisidir?",
+      "secenekler": [
+        "Sosyal bakış",
+        "Mahrem bakış",
+        "Gözle dışarıda bırakma",
+        "İş bakışı",
+        "Yan bakış"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yan bakış ilgi ya da saldırganlık iletmekte kullanılır.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "imaj-06-31",
+      "soru": "Sıkılan, ilgisini kaybeden ya da kendini üstün gören birinin konuşma sırasında göz kapaklarını bir saniye ya da daha uzun kapalı tutmasına ne ad verilir?",
+      "secenekler": [
+        "Yan bakış",
+        "Sosyal bakış",
+        "Gözle dışarıda bırakma",
+        "Mahrem bakış",
+        "Göz kırpma refleksi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu gözle dışarıda bırakmadır; üstünlük duygusu varsa \"burnunun üzerinden bakma\" eşlik eder.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "imaj-06-32",
+      "soru": "Araştırmalara göre beyne iletilen bilgilerin yüzde kaçı gözler aracılığıyla iletilir?",
+      "secenekler": [
+        "%75",
+        "%87",
+        "%55",
+        "%9",
+        "%40"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Beyne iletilen bilgilerin %87'si gözler, %9'u kulaklar, %4'ü diğer duyular aracılığıyla gelir.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "imaj-06-33",
+      "soru": "Kitaba göre insanların aradığı en önemli özelliklerden biri hangisidir?",
+      "secenekler": [
+        "Güler yüzlü olmak",
+        "Zengin olmak",
+        "Çok konuşmak",
+        "Ciddi görünmek",
+        "Uzun boylu olmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Güler yüzlü olmak insanların aradığı en önemli özelliklerdendir; sıcak gülümseme duyguları sözcüklerden iyi anlatır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-06-34",
+      "soru": "Adını hatırlamadığınız biri yanınıza geldiğinde kitaba göre etkili bir yöntem hangisidir?",
+      "secenekler": [
+        "Adını bilmiyormuş gibi davranıp susmak",
+        "Konuşmayı hemen bitirmek",
+        "Başkasından adını sormak",
+        "Kendinizi tanıtmak",
+        "Adını tahmin etmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kendinizi tanıtmak etkili bir yöntemdir; hatırladığından emin olsanız bile kendinizi yeniden tanıtmalısınız.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-06-35",
+      "soru": "Kitaba göre olumlu bir izlenim bırakmak için statü ve ruh hâli nasıl ayarlanmalıdır?",
+      "secenekler": [
+        "Statü bir kademe yukarı, ruh hâli bir kademe aşağı",
+        "Her ikisi de yukarı",
+        "Statü bir kademe aşağı, ruh hâli bir kademe yukarı",
+        "Her ikisi de aşağı",
+        "Statü gizlenmeli, ruh hâli nötr tutulmalı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İnsanlar kendilerini biraz üstün hissettiklerinde daha açık davranır; bu yüzden biraz mütevazı olmak ve ruh hâlini yükseltmek işe yarar.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-06-36",
+      "soru": "Kitaba göre ruh hâlimizi aktardığımız yollar arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Kartvizitimizin tasarımı",
+        "Fiziksel enerjimiz",
+        "Yüz ifademiz",
+        "Konuşmamızdaki duygusal ton",
+        "Kullandığımız sözcükler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ruh hâli fiziksel enerji, yüz ifadesi, konuşmadaki duygusal ton ve sözcüklerle aktarılır.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-06-37",
+      "soru": "Kitaba göre birisiyle ilk tanışmada onun adını kullanmak neden etkilidir?",
+      "secenekler": [
+        "Ad kullanmak resmîliği artırır.",
+        "Adı kullanmak karşıdakini şaşırtır.",
+        "Ad kullanmak konuşmayı kısaltır.",
+        "Ad kullanmak statüyü yükseltir.",
+        "Adımız kendimiz için özel olduğundan adımız kullanılınca elimizde olmadan olumlu tepki veririz."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Herkesin adı kendisi için özeldir; adımız kullanılınca olumlu tepki veririz.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-06-38",
+      "soru": "Kitaba göre iyi bir iletişimin en önemli unsuru hangisidir?",
+      "secenekler": [
+        "Konuşmak",
+        "Dinlemek",
+        "Giyinmek",
+        "Yazmak",
+        "Tartışmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İletişim denince konuşmak anlaşılsa da iyi iletişimin en önemli unsuru dinlemektir; dinleme dikkatimizi vermekle başlar.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-06-39",
+      "soru": "Aşağıdakilerden hangisi kitapta önerilen etkili dinleme ilkelerinden biri **değildir**?",
+      "secenekler": [
+        "Karşıdakinin o anki ihtiyacını anlamaya çalışmak",
+        "Tepki vermeden önce kendi duygularını kontrol etmek",
+        "Belli aralıklarla söylenenleri özetlemek",
+        "Karşıdaki konuşmasını bitirmeden yargıya varmak",
+        "Nazikçe düzenli sorular sormak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Etkili dinlemede insanlar konuşmalarını bitirmeden yargıya varılmamalıdır.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-06-40",
+      "soru": "Dinler gibi görünüp aslında konuşmayı kesmek için uygun fırsat arayan kişinin dinleme biçimine ne ad verilir?",
+      "secenekler": [
+        "Etkin dinleme",
+        "Empatik dinleme",
+        "Seçici dinleme",
+        "Falsolu dinleme",
+        "Aktif dinleme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu falsolu dinlemedir; \"konuşmak için sıramı bekliyorum\" dinlemesi olarak da bilinir. Sürekli \"hım hım\" demek ve hızlı baş sallamak belirtisidir.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-06-41",
+      "soru": "Kitaba göre insanlar kimleri daha çok sever?",
+      "secenekler": [
+        "Sözlerini kesenleri",
+        "Söylediklerini dinleyenleri",
+        "Kendilerinden çok konuşanları",
+        "Konuyu hep kendine çekenleri",
+        "Sürekli \"hım hım\" diyenleri"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İnsanlar söylediklerini dinleyenleri, sözlerini kesenlerden daha çok sever; söz sırasını bırakmak saygının ifadesidir.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-06-42",
+      "soru": "Kitaba göre başkalarına ilgi göstermek kişi hakkında hangi mesajı verir?",
+      "secenekler": [
+        "Kendini düşündüğünü",
+        "Çekingen olduğunu",
+        "Merakın kibir olduğunu",
+        "Statüsünün düşük olduğunu",
+        "İletişime açık, güvenilir ve açık fikirli olduğunu"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlgi göstermek iletişime açık olduğumuzu, sadece kendimizi düşünmediğimizi, güvenilir ve açık fikirli olduğumuzu gösterir.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-06-43",
+      "soru": "Kitaba göre soru sormakla ilgili en önemli bilgi hangisidir?",
+      "secenekler": [
+        "Soru sormak, soranın zekâsı hakkında birçok bilgi verir.",
+        "Soru sormak her zaman kabalıktır.",
+        "Soru sormak yalnızca öğretmenlerin işidir.",
+        "Ne kadar çok soru sorulursa o kadar iyi izlenim bırakılır.",
+        "Sorular yalnızca evet-hayır biçiminde olmalıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Soru sormak soranın zekâsı hakkında bilgi verir; zeki insanlar zekice sorular sorar. Ayrıca tanımadığımız birini etkileyemeyiz.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-06-44",
+      "soru": "\"Ne iş yapıyorsun?\" ve \"Ne gibi konularda çalışmalar yapıyorsun?\" soruları sırasıyla hangi soru türlerine örnektir?",
+      "secenekler": [
+        "Açık uçlu – ucu kapalı",
+        "Falsolu – ucu kapalı",
+        "Ucu kapalı – açık uçlu",
+        "Açık uçlu – falsolu",
+        "Ucu kapalı – falsolu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İlki tek bilgi isteyen ucu kapalı, ikincisi düşünce ve duyguların anlatılmasını sağlayan açık uçlu sorudur.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-06-45",
+      "soru": "Konuyu sinsice kendi sıra dışı özelliğimizi, bilgimizi ya da deneyimimizi gösterebileceğimiz bir noktaya çekmek için sorulan sorulara ne ad verilir?",
+      "secenekler": [
+        "Falsolu sorular",
+        "Açık uçlu sorular",
+        "Ucu kapalı sorular",
+        "Retorik sorular",
+        "Yönlendirici olmayan sorular"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bunlar falsolu sorulardır.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-06-46",
+      "soru": "Kitaba göre bir konuşmacıya en fazla kaç soru sorulmalıdır ve neden?",
+      "secenekler": [
+        "Bir; daha fazlası kabalıktır",
+        "Beş; daha azı ilgisizlik gösterir",
+        "On; konuşmacı memnun olur",
+        "Üç; daha fazlası ilgi çekmeye çalışıldığı mesajını verir",
+        "Hiç; soru sormak saygısızlıktır"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: En iyisi bir, en fazla üç soru sormaktır; üçten fazlası ilgi çekmeye çalışıldığı mesajını verir.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-06-47",
+      "soru": "Kitaptaki Gladstone ve Disraeli örneği neyi göstermektedir?",
+      "secenekler": [
+        "Zekânın her şeyden önemli olduğunu",
+        "Siyasetçilerin güvenilmez olduğunu",
+        "Karşımızdakinin bizi nasıl algıladığını en çok ona kendini nasıl hissettirdiğimizin belirlediğini",
+        "İlk izlenimin her zaman yanıltıcı olduğunu",
+        "Yemek davetlerinin önemsiz olduğunu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Disraeli, hanımın kendini İngiltere'nin en akıllı hanımı gibi hissetmesini sağlamıştır; izlenimi karşıdakine hissettirdiklerimiz belirler.",
+      "onemli": [
+        "7.6"
+      ]
+    },
+    {
+      "id": "imaj-06-48",
+      "soru": "Karşımızdakinin kendisi hakkında hissettiklerine odaklanmak kitapta nasıl adlandırılır?",
+      "secenekler": [
+        "Falsolu dinleme",
+        "Kişiye konuşma",
+        "Statü yükseltme",
+        "Gözle dışarıda bırakma",
+        "Sosyal cömertlik; genellikle kibarlık"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu sosyal cömertlik biçimidir ve genellikle kibarlık diye adlandırılır; ilk izlenim başkalarının gereksinimlerini karşılamakla ilgilidir.",
+      "onemli": [
+        "7.7"
+      ]
+    },
+    {
+      "id": "imaj-06-49",
+      "soru": "Söylediğiniz bir fikrin karşı tarafın kendi fikri olduğunu hissettirmenin hem dinlediğinizi kanıtladığını hem de fikrinizi itiraz görmeden sunmanızı sağladığını söyleyen kimdir?",
+      "secenekler": [
+        "Bob Burg",
+        "Les Giblin",
+        "Dexter Yager",
+        "Hess",
+        "Ali Saydam"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu görüş Les Giblin'e aittir; \"Senin de belirttiğin gibi...\" diye başlamak önerilir.",
+      "onemli": [
+        "7.8"
+      ]
+    },
+    {
+      "id": "imaj-06-50",
+      "soru": "Bob Burg'a göre istediğimizi elde etmenin en kısa yolu nedir?",
+      "secenekler": [
+        "Israr etmek",
+        "Kimseye bir şey vermemek",
+        "Pazarlık yapmak",
+        "Rakipleri yermek",
+        "Önce başkalarının istediklerini vermek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Burg'a göre paradoksal olarak istediğimizi elde etmenin en kısa yolu önce başkalarına istediklerini vermektir.",
+      "onemli": [
+        "7.9"
+      ]
+    },
+    {
+      "id": "imaj-06-51",
+      "soru": "Kitaba göre yeni tanışılan biriyle sohbet genellikle hangi sırayla ilerler?",
+      "secenekler": [
+        "Siyaset – din – özel yaşam",
+        "Sorunlar – şikâyetler – çözümler",
+        "Saha – olaylar – eğlenceli konular",
+        "Eğlenceli konular – saha – olaylar",
+        "Özel yaşam – iş – hobiler"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sohbet sahadan başlar, olaylarla sürer ve eğlenceli konulara geçer; olaylardan söz etmek güvenli, düşüncelerden söz etmek eğlencelidir.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-06-52",
+      "soru": "Kitaba göre ilk konuşma için \"mayın tarlası\" gibi olan konular hangileridir?",
+      "secenekler": [
+        "Hava durumu ve trafik",
+        "Özel yaşamın mahremiyeti, din ve siyaset",
+        "Tutkular ve hobiler",
+        "O anki ortam",
+        "Ne iş yapıldığı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Mahremiyet, din ve siyaset ilk sohbette riskli alanlardır (mayın tarlası benzetmesi). Bilinmeyen konuda konuyu değiştirmek kabalık sayılmaz.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-06-53",
+      "soru": "Birinin konuşmacı, diğerlerinin dinleyici olduğu ve dinleyeni ilişki kurmaktan çok tepki göstermeye zorlayan tek taraflı iletişime ne ad verilir?",
+      "secenekler": [
+        "Kişiye konuşma",
+        "Kişiyle konuşma",
+        "Karşılıklı sohbet",
+        "Sosyal cömertlik",
+        "Kendini ortaya koyma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu kişiye konuşmadır; kişiyle konuşma ise karşılıklı sohbettir.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-06-54",
+      "soru": "Kitaba göre konuşurken sürekli ünlülerin isimlerini kullanan bir kişi ne yapmaya çalışıyordur?",
+      "secenekler": [
+        "Bizi eğlendirmeye",
+        "Bize bilgi vermeye",
+        "Bizden yardım istemeye",
+        "Bizi etkilemeye",
+        "Bizi uyarmaya"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Araştırmalara göre başarılı kişilerle ilişkisini anlatanlar bunu kendini büyütmek için kullanır; ünlü isim kullanan kişi bizi etkilemeye çalışıyordur.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-06-55",
+      "soru": "I. Gaflar çekicidir.\nII. Şikâyetler iticidir.\nIII. İlk karşılaşmada sorunları anlatmak kişiyi daha sempatik gösterir.\n\nKitaba göre yukarıdaki ifadelerden hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Zayıflıkları espriyle paylaşmak (gaflar) çekicidir, şikâyetler iticidir; ilk karşılaşmada sorun anlatmak kişiyi sorunlu ve korunmaya muhtaç gösterir.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "imaj-06-56",
+      "soru": "Kitaba göre tatminkâr bir birebir sosyal etkileşimin özelliği nedir ve çok konuşmayı seven birini etkilemek için ne yapılmalıdır?",
+      "secenekler": [
+        "Söz sırası eşit dağılır; daha az konuşup onu dinlemek gerekir.",
+        "Bir taraf hep konuşur; ondan daha çok konuşmak gerekir.",
+        "Kimse konuşmaz; sessiz kalmak gerekir.",
+        "Söz sırası önemsizdir; konuyu değiştirmek gerekir.",
+        "Söz sırası eşittir; onu sık sık kesmek gerekir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Tatminkâr etkileşimde söz sırası eşit dağılır; çok konuşmayı seven birini etkilemek için daha az konuşup dinlemek daha olumlu karşılanır.",
+      "onemli": [
+        "8.6"
+      ]
+    },
+    {
+      "id": "imaj-06-57",
+      "soru": "Kitaba göre dinleyenler zekâmızı, kültürel düzeyimizi ve liderlik yeteneğimizi neyle ölçer?",
+      "secenekler": [
+        "Giydiğimiz markalarla",
+        "Taşıdığımız çantayla",
+        "Kullandığımız telefonla",
+        "Diplomalarımızla",
+        "Seçtiğimiz sözcükler ve onları nasıl söylediğimizle"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dinleyenler seçtiğimiz sözcüklere ve söyleyiş biçimimize bakar; bu yüzden temiz telaffuz ve canlı bir ses tonu önerilir.",
+      "onemli": [
+        "8.7"
+      ]
+    },
+    {
+      "id": "imaj-06-58",
+      "soru": "Kitaba göre ilk buluşmada en güvenli iltifat hangisidir?",
+      "secenekler": [
+        "Doğrudan bedene yönelik iltifat",
+        "Kişisel başarılara ve yeteneklere yönelik iltifat",
+        "Yaşa yönelik iltifat",
+        "Gelire yönelik iltifat",
+        "Eşine yönelik iltifat"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: En güvenli iltifat kişisel başarı ve yeteneklere yöneliktir; giyim tarzına iltifat da bedene iltifattan daha güvenlidir.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "imaj-06-59",
+      "soru": "Övgü cümleleriyle ilgili araştırmanın sonucu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İnsanlar kendilerini öven yabancıları samimiyetsiz bulur.",
+        "Övgü yalnızca tanıdıklardan geldiğinde etkilidir.",
+        "Başkalarına yapılan övgü kişinin ruh hâlini daha çok iyileştirir.",
+        "İnsanlar kendilerini öven kişileri sever ve aksini gösteren güçlü belirtiler olsa da samimi olduklarına inanır.",
+        "Övgü kişinin ruh hâlini etkilemez."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Denekler kendilerine yönelik övgüde yabancıdan daha çok hoşlanmış ve hiçbiri onu samimiyetsiz bulmamıştır.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "imaj-06-60",
+      "soru": "Webster's sözlüğüne göre \"yüceltmek\" ne demektir?",
+      "secenekler": [
+        "Eleştirmek, düzeltmek",
+        "Övmek, abartmak",
+        "Yönetmek, denetlemek",
+        "İnşa etmek, yükseltmek",
+        "Kıyaslamak, sınamak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Webster's'a göre yüceltmek inşa etmek ve yükseltmektir; birini başkasına karşı yüceltmek bizi başkaları hakkında iyi konuşan biri yapar.",
+      "onemli": [
+        "9.3"
+      ]
+    },
+    {
+      "id": "imaj-06-61",
+      "soru": "\"Dinamik İnsan Becerileri\" adlı kitabın yazarı olan ve hatası olsa da olmasa da özür dilemenin büyülü olduğunu, kavgayı hemen durdurduğunu söyleyen kimdir?",
+      "secenekler": [
+        "Les Giblin",
+        "Dexter Yager",
+        "Bob Burg",
+        "David Wygant",
+        "Ken Cooper"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu görüş Dexter Yager'a aittir.",
+      "onemli": [
+        "9.4"
+      ]
+    },
+    {
+      "id": "imaj-06-62",
+      "soru": "Ali Saydam'ın aktardığına göre sunum teknikleri hocası, espri yaparken alay edilebilecek tek kişinin kim olduğunu söyler?",
+      "secenekler": [
+        "Salondaki erkekler",
+        "Rakip takım taraftarları",
+        "Çocuklar",
+        "Yabancılar",
+        "Kendimiz"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Hocaya göre alay edilebilecek tek kişi kendimizdir ve bu da abartılmamalıdır; ölçü esprinin herkesçe eğlenceli bulunmasıdır.",
+      "onemli": [
+        "9.5"
+      ]
+    }
+  ]
+}

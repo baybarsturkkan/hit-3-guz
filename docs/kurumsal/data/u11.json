@@ -1,0 +1,228 @@
+{
+  "unite": 11,
+  "kartlar": [
+    { "on": "Kurumsal reklam ile ürün reklamı farkı", "arka": "Ürün reklamı: satış, tüketici, kısa vade.\nKurumsal reklam: kurumun kendisi, itibar, tüm paydaşlar, uzun vade." },
+    { "on": "Kurumsal reklamın beş itibar sütunu", "arka": "Görünürlük, ayrışabilirlik, otantiklik, şeffaflık, tutarlılık." },
+    { "on": "Otantiklik sütunu", "arka": "Reklamda vaat edilen değerlerin kurumun gerçek kültürü ve eylemleriyle örtüşmesi." },
+    { "on": "Monolitik kimlik (Olins)", "arka": "Tüm ürün, hizmet ve birimler tek ana şirket adıyla markalanır (BMW, Disney)." },
+    { "on": "Onaylanmış (endorsed) kimlik", "arka": "Alt markalar adını korur, ana şirket adıyla desteklenir (Nestlé, Kellogg's)." },
+    { "on": "Bağımsız (branded) kimlik", "arka": "Ürünler ana şirketten bağımsız pazarlanır (Unilever)." },
+    { "on": "Kurumsal reklamın en zor alanı", "arka": "Değişim ve dönüşüm yönetimi: birleşme, isim ve logo değişikliği." },
+    { "on": "İşveren markalaması", "arka": "Kurumu nitelikli adaylar için çekici işveren olarak konumlandırmak, çalışan motivasyonunu artırmak." },
+    { "on": "Savunucu reklam (advocacy)", "arka": "Tartışmalı konuda ya da krizde kurumun pozisyonunu savunması." },
+    { "on": "Şemsiye reklam", "arka": "Şirket adını çatı marka (süper marka) yapıp alt ürünlere güven transfer etmek." },
+    { "on": "Finansal reklam", "arka": "Hedef: yatırımcı ve finans uzmanları; amaç: mali güç ve istikrarı vurgulamak." },
+    { "on": "Uyumlulaştırma reklamı (cause alignment)", "arka": "Reklamı bir sosyal amaca odaklayıp markayı o amaçla özdeşleştirmek." },
+    { "on": "Mikro hedefleme", "arka": "Veri analitiğiyle her paydaş grubuna farklı mecrada ona uygun mesaj sunmak." }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-11-01",
+      "soru": "Kurumsal reklamcılığı ürün/marka reklamcılığından ayıran temel özellik aşağıdakilerden hangisidir?",
+      "secenekler": ["Yalnızca tüketicilere yönelik olması", "Doğrudan ve kısa vadeli satış hedeflemesi", "Yalnızca dijital mecralarda kullanılması", "Kurumun kendisini, değerlerini, kimliğini ve toplumsal duruşunu öne çıkarması", "Yalnızca kriz dönemlerinde uygulanması"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kurumsal reklamcılık kurumun kendisine, felsefesine, finansal gücüne ve toplumsal duruşuna odaklanır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "kurumsal-11-02",
+      "soru": "Aşağıdakilerden hangisi kurumsal reklamcılığın temel hedefidir?",
+      "secenekler": ["Kurumsal itibar ve güven oluşturmak", "Yalnızca ürün satışını artırmak", "Çalışanların günlük performansını ölçmek", "Üretim maliyetlerini azaltmak", "Rakiplerin reklamlarını engellemek"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kurumsal reklam uzun vadeli itibar, güven ve paydaş bağlılığı hedefler.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "kurumsal-11-03",
+      "soru": "Kitaptaki karşılaştırmaya göre kurumsal reklamcılığın başarısı hangi ölçütlerle değerlendirilir?",
+      "secenekler": ["Satış hacmi ve dönüşüm oranı", "Yalnızca pazar payı", "Kurumsal farkındalık, marka değeri, itibar endeksi ve yatırımcı güveni", "Yalnızca reklam izlenme sayısı", "Üretim kapasitesi"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Satış hacmi, pazar payı ve dönüşüm oranı ürün reklamcılığının ölçütleridir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "kurumsal-11-04",
+      "soru": "Aşağıdakilerden hangisi kurumsal reklamcılığın hedef kitlesi için söylenebilir?",
+      "secenekler": ["Yalnızca potansiyel müşterilerdir.", "Yalnızca çalışanlardır.", "Yalnızca medyadır.", "Tüketici, yatırımcı, çalışan, tedarikçi, kamuoyu, medya ve düzenleyici kurumlar gibi tüm piyasa bileşenleridir.", "Yalnızca rakip firmalardır."],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ürün reklamı tüketiciye, kurumsal reklam tüm paydaşlara yönelir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "kurumsal-11-05",
+      "soru": "Aşağıdakilerden hangisi kurumsal reklamın beş temel itibar sütunundan biri **değildir**?",
+      "secenekler": ["Görünürlük", "Ayrışabilirlik", "Otantiklik", "Şeffaflık", "Hiyerarşik denetim"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Beş sütun görünürlük, ayrışabilirlik, otantiklik, şeffaflık ve tutarlılıktır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "kurumsal-11-06",
+      "soru": "Kurumsal reklamda otantiklik ilkesi neyi ifade eder?",
+      "secenekler": ["Reklamdaki vaatlerin kurumun içeride gerçekten yaşadığı kültür ve yaptıklarıyla uyuşmasını", "Reklamın sadece göze hoş görünmesini", "Reklam bütçesinin yüksek tutulmasını", "Yalnızca olumlu yönlerin gösterilmesini", "Reklamın yalnızca üst yönetime hazırlanmasını"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Otantiklik, vaat edilen değerlerin gerçek iç kültür ve eylemlerle örtüşmesidir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "kurumsal-11-07",
+      "soru": "Kurumsal reklam mesajlarının halkla ilişkiler ve iç iletişim gibi diğer tüm iletişim kanallarıyla tam uyumlu olması hangi itibar sütunudur; kurum kimliğini rakiplerden net biçimde farklılaştırmak hangisidir?",
+      "secenekler": ["Görünürlük – şeffaflık", "Tutarlılık – ayrışabilirlik", "Otantiklik – görünürlük", "Şeffaflık – tutarlılık", "Ayrışabilirlik – otantiklik"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kanallar arası uyum tutarlılık, rakiplerden farklılaşma ayrışabilirlik (özgünlük) sütunudur.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "kurumsal-11-08",
+      "soru": "Kurumsal reklamın hizmet ettiği kimlik yapılarını tekil (monolitik), onaylanmış (endorsed) ve bağımsız (branded) olarak sınıflandıran isim kimdir?",
+      "secenekler": ["Charles Fombrun", "Wally Olins", "Joep Cornelissen", "Marshall McLuhan", "Edgar Schein"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kimlik yapıları sınıflandırması Wally Olins'e aittir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "kurumsal-11-09",
+      "soru": "Wally Olins'in tekil/monolitik kimlik modelinin temel özelliği nedir?",
+      "secenekler": ["Alt markaların ana şirketten tamamen bağımsız olması", "Alt markaların ana şirket adıyla kısmen desteklenmesi", "Her ürünün farklı bir kurumsal kimlik taşıması", "Bütün ürün, hizmet ve birimlerin tek bir ana şirket adını taşıması", "Kurumun hiçbir marka adı kullanmaması"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Monolitik yapıda reklam doğrudan kurum markasına yapılır; BMW ve Disney örnektir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "kurumsal-11-10",
+      "soru": "Aşağıdakilerden hangisi onaylanmış/desteklenmiş kimlik (endorsed identity) modelini doğru açıklar?",
+      "secenekler": ["Tüm ürünlerin yalnızca ana şirket adıyla sunulması", "Alt markaların ana şirketle hiçbir ilişkisinin olmaması", "Alt markaların kendi adlarını korurken ana şirket tarafından desteklenmesi", "Kurumsal reklamın yalnızca yatırımcılara yönelmesi", "Kurumun tek bir ürünle tanıtılması"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Onaylanmış kimlikte ana şirketin güvencesi alt markaların arkasına konur (Nestlé, Kellogg's).",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "kurumsal-11-11",
+      "soru": "Ürünlerin ana şirket adından tamamen bağımsız pazarlandığı, ancak son yıllarda Unilever gibi şirketlerin ürün reklamlarına kurumsal imza ekleyerek kurumsal reklama kaydığı kimlik yapısı hangisidir?",
+      "secenekler": ["Monolitik kimlik", "Onaylanmış kimlik", "Şemsiye kimlik", "Bağımsız (markalanmış) kimlik", "Ayna kimlik"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bağımsız (branded) kimlikte iletişim ürün odaklıdır.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "kurumsal-11-12",
+      "soru": "Kitaba göre kimlik modeliyle uyumsuz, yalnızca sonuca ve algıya odaklanan kurumsal reklam nasıl algılanır?",
+      "secenekler": ["Bir tür propaganda olarak; kurumsal iletişim açısından büyük bir başarısızlık", "En başarılı reklam türü olarak", "Otantik bir iletişim olarak", "Şeffaflığın kanıtı olarak", "Ayrışabilirliğin gereği olarak"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Algı ve imaj kadar kimlik modeliyle uyum da önemlidir; aksi hâlde reklam propaganda gibi anlaşılır.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "kurumsal-11-13",
+      "soru": "Kurumsal reklamcılığın amaçlarıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": ["Doğrudan satış yaratma kaygısı taşımaz.", "Uzun vadeli etkisi ürün reklamından daha önemli ve temeldir.", "Kurumsal farkındalık ve tanınırlık sağlamayı amaçlar.", "Yatırımcılara mali güç ve istikrarı göstermeyi amaçlar.", "Temel amacı kısa vadede ürün satış hacmini artırmaktır."],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kısa vadeli satış ürün reklamcılığının amacıdır.",
+      "onemli": ["3.1", "3.2"]
+    },
+    {
+      "id": "kurumsal-11-14",
+      "soru": "Şirket birleşmeleri, isim değişiklikleri ve logo güncellemelerini kamuoyuna benimsetmek kurumsal reklam yönetiminin hangi alanıdır ve kitaba göre nasıl nitelendirilir?",
+      "secenekler": ["İşveren markalaması – en kolay alan", "Değişim ve dönüşüm yönetimi – en önemli ve en zor alan", "Kriz iletişimi – en önemsiz alan", "Finansal güven – yalnızca yatırımcıya dönük alan", "Farkındalık – yalnızca yeni kurumlara özgü alan"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Değişim ve dönüşüm yönetimi kurumsal reklamın en önemli ve en zor alanıdır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "kurumsal-11-15",
+      "soru": "İyi yöneticilerin ve yeni mezunların çalışmak isteyeceği bir kurum imajı yaratmak ve mevcut çalışanları motive etmek hangi amaca karşılık gelir?",
+      "secenekler": ["Yatırımcı ilişkileri", "Kriz iletişimi", "İşveren markalaması (employer branding)", "Uyumlulaştırma", "Şemsiye reklam"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İşveren markalaması özellikle küresel markalar için önemlidir; kitap 2025'te Amazon ve Uber çalışanlarının hoşnutsuzluğunu örnek verir.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "kurumsal-11-16",
+      "soru": "Kurumun kişiliğini tanıtıp kitlenin tutumunu olumluya çevirmeyi ve tek, bütünlüklü bir kimlik kurmayı amaçlayan reklam türü hangisidir?",
+      "secenekler": ["Kurum imaj reklamı", "Finansal reklam", "Kriz dönemi reklamı", "Savunucu reklam", "Değişim dönemi reklamı"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İmaj reklamının odağı kimlik ve algı yönetimidir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "kurumsal-11-17",
+      "soru": "Kurumun tartışmalı bir konuda ya da kriz durumunda kendi pozisyonunu savunmak, yasal düzenlemeleri ve kamuoyunu etkilemek için kullandığı reklam türü hangisidir?",
+      "secenekler": ["Şemsiye reklam", "Sosyal sorumluluk reklamı", "Finansal reklam", "İmaj reklamı", "Savunucu reklam (advocacy advertising)"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Savunucu reklam kamusal sorunlarda duruş açıklamaya odaklanır.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "kurumsal-11-18",
+      "soru": "Şirket adını bir çatı marka (\"süper marka\") hâline getirerek altındaki tüm ürün ve hizmetlere güven transfer etmeyi amaçlayan reklam türü hangisidir?",
+      "secenekler": ["Değişim dönemi reklamı", "Şemsiye reklam", "Savunucu reklam", "Kriz dönemi reklamı", "Uyumlulaştırma reklamı"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Şemsiye reklam kurum adını süper markaya dönüştürür.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "kurumsal-11-19",
+      "soru": "Bir şirketin birleşme sonrasında yeni adını ve logosunu kamuoyuna tanıtmak için yürüttüğü reklam kampanyası hangi türe örnektir?",
+      "secenekler": ["Finansal reklam", "Sosyal sorumluluk reklamı", "Şemsiye reklam", "Değişim dönemi reklamı", "İmaj reklamı"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Değişim dönemi reklamları yapısal değişiklikleri ve yenilenmeyi benimsetir.",
+      "onemli": ["3.8"]
+    },
+    {
+      "id": "kurumsal-11-20",
+      "soru": "Ani gelişen bir krizde, ürün sorununda ya da acil durumda kurumun sorumluluk alan duruşunu aktararak güveni tazelemeyi amaçlayan reklam türü hangisidir?",
+      "secenekler": ["Kriz dönemi reklamı", "Şemsiye reklam", "Finansal reklam", "Uyumlulaştırma reklamı", "İmaj reklamı"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kriz dönemi reklamı krizde stratejik yollarla güveni tazeler.",
+      "onemli": ["3.9"]
+    },
+    {
+      "id": "kurumsal-11-21",
+      "soru": "Kurumsal reklamcılıkta finansal reklamların temel hedef kitlesi ve amacı nedir?",
+      "secenekler": ["Çocuklar ve gençler; marka farkındalığı", "Çalışanlar; kurum kültürünü değiştirmek", "Yatırımcılar ve finans uzmanları; kurumun mali gücünü ve istikrarını vurgulamak", "Tedarikçiler; üretimi hızlandırmak", "Gazeteciler; ürün fiyatlarını açıklamak"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Finansal reklamlar borsadaki yatırımcı ve analistleri etkilemeye yöneliktir.",
+      "onemli": ["3.10"]
+    },
+    {
+      "id": "kurumsal-11-22",
+      "soru": "Reklamı doğrudan bir sosyal amaca odaklayıp markayı bu toplumsal faydayla özdeşleştiren, marka belirtilen amaçtan uzaklaştığında kritik hâle gelen reklam türü hangisidir?",
+      "secenekler": ["Savunucu reklam", "Finansal reklam", "Değişim dönemi reklamı", "Şemsiye reklam", "Uyumlulaştırma reklamı (cause alignment)"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Uyumlulaştırma reklamı marka ile toplumsal amacı eşleştirir. Sosyal sorumluluk reklamı ise sosyal konularda bilinç uyandırır.",
+      "onemli": ["3.11"]
+    },
+    {
+      "id": "kurumsal-11-23",
+      "soru": "Çevre, sağlık, emniyet ve insani krizler gibi sosyal konularda bilinç uyandırarak sorumlu kurum imajını pekiştiren reklam türü hangisidir?",
+      "secenekler": ["Finansal reklam", "Sosyal sorumluluk reklamı", "Şemsiye reklam", "Değişim dönemi reklamı", "Kriz dönemi reklamı"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sosyal sorumluluk reklamı toplumsal fayda ve kamu hizmetini düşünen kurum anlayışı yaratır.",
+      "onemli": ["3.11"]
+    },
+    {
+      "id": "kurumsal-11-24",
+      "soru": "Dijital mecralarda kurumsal reklamcılığı geleneksel reklamcılıktan ayıran önemli özelliklerden biri hangisidir?",
+      "secenekler": ["Yalnızca tek yönlü iletişime dayanması", "Hedef kitle analizinin ortadan kalkması", "Yalnızca televizyonda yayınlanması", "Paydaşların reklama anında tepki verebilmesi ve etkileşime katılabilmesi", "Paydaş iletişimini azaltması"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dijital reklam tek yönlü iletimden çift yönlü etkileşime geçişi sağlar.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "kurumsal-11-25",
+      "soru": "Dijital kurumsal reklamcılıkta mikro hedefleme neyi ifade eder?",
+      "secenekler": ["Herkese tek ve aynı mesajı göndermeyi", "Sadece TV ve gazeteye reklam vermeyi", "Veri analitiğinden yararlanarak farklı paydaş gruplarına özelliklerine uygun mesajlar sunulmasını", "Reklamların yalnızca krizde kullanılmasını", "Bütçenin tüm mecralara eşit dağıtılmasını"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Örneğin LinkedIn'de finansal, sosyal medyada işveren markası odaklı mesajlar verilir.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "kurumsal-11-26",
+      "soru": "Sosyal medyada krizlerin hızla yayılması kurumsal reklamcılıkta neyi gerekli kılmıştır?",
+      "secenekler": ["Reklamın tamamen bırakılmasını", "Savunucu ve kriz dönemi reklamlarıyla dijital platformlarda anlık aksiyon alınmasını", "Yalnızca basılı reklam yapılmasını", "Krizlerin görmezden gelinmesini", "Reklamların yıllık takvime bağlanmasını"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Dijitalde anlık aksiyon almak bir imkân, bazen de zorunluluk olmuştur.",
+      "onemli": ["4.3"]
+    }
+  ]
+}

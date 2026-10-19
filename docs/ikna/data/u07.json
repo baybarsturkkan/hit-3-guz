@@ -1,0 +1,544 @@
+{
+  "unite": 7,
+  "kartlar": [
+    {
+      "on": "Motivasyon (Gürüz ve Yaylacı)",
+      "arka": "Bireyin bir şeyle ilgili harekete geçmesini sağlayan güç; davranışın enerjisini, şiddetini ve yönünü belirler."
+    },
+    {
+      "on": "Dürtü ile gereksinme (Cüceloğlu)",
+      "arka": "Dürtü: açlık, susuzluk gibi fizyolojik motiv. Gereksinme: başarma gibi insana özgü yüksek motiv."
+    },
+    {
+      "on": "Güdüleme",
+      "arka": "İhtiyaç güdümünde amaca yönelik davranma ve amaca ulaşınca rahatlama; güdü geçici olarak giderilir."
+    },
+    {
+      "on": "Güdülenmenin üç yönü",
+      "arka": "Güdüleyici durum → hedefe yönelik davranış → hedefe ulaşma."
+    },
+    {
+      "on": "Dört güdü çeşidi",
+      "arka": "İçgüdüler, fizyolojik güdüler, sosyal güdüler, psikolojik güdüler."
+    },
+    {
+      "on": "İçgüdülerin özellikleri",
+      "arka": "Doğuştan, otomatik, türe özgü, evrimleşmemiş; hayvanlarda görülür."
+    },
+    {
+      "on": "Fizyolojik güdülerin özellikleri",
+      "arka": "Evrensel, birincil, kalıtsal, insan ve hayvanda ortak, yaşamak için zorunlu; sosyal güdülerin kaynağı."
+    },
+    {
+      "on": "Sosyal güdüler",
+      "arka": "Toplumun etkisiyle oluşur (sevmek, beğenilmek, başarı); yaşla etkinliği artar, daha karmaşıktır."
+    },
+    {
+      "on": "Psikolojik güdüler",
+      "arka": "Zihinsel-ruhsal kaynaklı, öğrenilmemiş, fizyolojik kökenli olmayan güdüler (merak); doğuştan ve sosyalizasyonla kazanılır."
+    },
+    {
+      "on": "İşte güdüleme süreci",
+      "arka": "Gereksinimlerin belirlenmesi → davranışın sergilenmesi → gereksinimlerin doyurulması."
+    },
+    {
+      "on": "Sosyoekonomik araçlar",
+      "arka": "Ücret, istihdam güvencesi, maddi ve manevi ödüller, kâra katılma."
+    },
+    {
+      "on": "Örgütsel ve yönetsel araçlar",
+      "arka": "Eğitim ve yükselme, kararlara katılma, iletişim, işi çekici kılma, sendikalaşma, fiziksel çalışma şartları."
+    },
+    {
+      "on": "Psikososyal araçlar",
+      "arka": "Statü, yetki devri, danışmanlık hizmeti, rekabet, sosyal katılım."
+    },
+    {
+      "on": "Hawthorne Etüdleri",
+      "arka": "Yüksek statünün verimli olduğunu göstermiştir."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-07-01",
+      "soru": "Aşağıdakilerden hangisi fizyolojik güdülerin özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Zamanla yok olur.",
+        "Tüm canlılarda bulunduğu için evrenseldir.",
+        "Kalıtım yoluyla kazanılır.",
+        "Yaşamak için zorunludur.",
+        "Diğer güdülerin temeli olduğu için birincildir."
+      ],
+      "cevap": 0,
+      "aciklama": "Fizyolojik güdüler evrensel, birincil, kalıtsal ve yaşamak için zorunludur. Zamanla yok olmaları söz konusu değildir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "ikna-07-02",
+      "soru": "Oluşma biçimi, yönü ve şiddetine göre yapılan güdü sınıflandırmasında aşağıdakilerden hangisi yer **almaz**?",
+      "secenekler": [
+        "İçgüdüler",
+        "Fizyolojik güdüler",
+        "Sosyal güdüler",
+        "Örgütsel güdüler",
+        "Psikolojik güdüler"
+      ],
+      "cevap": 3,
+      "aciklama": "Dört güdü çeşidi içgüdüler, fizyolojik, sosyal ve psikolojik güdülerdir. Örgütsel güdü diye bir tür yoktur.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "ikna-07-03",
+      "soru": "Organizmanın toplum içinde yaşaması sonucu oluşan; sevmek, beğenilmek ve başarı gibi örnekleri olan güdüler hangileridir?",
+      "secenekler": [
+        "Psikolojik güdüler",
+        "İçgüdüler",
+        "Fizyolojik güdüler",
+        "Yönetsel güdüler",
+        "Sosyal güdüler"
+      ],
+      "cevap": 4,
+      "aciklama": "Sosyal güdüler, kişinin yaşadığı topluluğun etkisiyle oluşur; sevmek, beğenilmek ve başarı bunlara örnektir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "ikna-07-04",
+      "soru": "İş alanındaki güdüleme sürecinin başlangıç noktası ve temel ögesi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Araçlar",
+        "Önseziler",
+        "Ön yargılar",
+        "İhtiyaçlar ve beklentiler",
+        "Nezaket"
+      ],
+      "cevap": 3,
+      "aciklama": "Güdüleme süreci çalışanların gereksinimlerinin (ihtiyaçlarının) belirlenmesiyle başlar ve bunların doyurulmasıyla biter.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-07-05",
+      "soru": "Aşağıdakilerden hangisi örgütsel ve yönetsel motivasyon araçları arasında yer **almaz**?",
+      "secenekler": [
+        "Eğitim ve yükselme",
+        "Empati",
+        "Yönetime ve kararlara katılma",
+        "İletişim",
+        "Sendikalaşma"
+      ],
+      "cevap": 1,
+      "aciklama": "Örgütsel ve yönetsel araçlar eğitim-yükselme, kararlara katılma, iletişim, işi çekici kılma, sendikalaşma ve fiziksel çalışma şartlarıdır. Empati bunlardan değildir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "ikna-07-06",
+      "soru": "Bireyin bir şeyle ilgili harekete geçmesini sağlayan güce ne ad verilir?",
+      "secenekler": [
+        "Gereksinim",
+        "İçgüdü",
+        "Motivasyon",
+        "Davranış",
+        "Uyaran"
+      ],
+      "cevap": 2,
+      "aciklama": "Gürüz ve Yaylacı'ya göre motivasyon, bireyin bir şeyle ilgili harekete geçmesini sağlayan güçtür.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "ikna-07-07",
+      "soru": "Güdülenmeyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Organizmaya enerji verir.",
+        "Davranışı yönlendirme eğilimi taşır.",
+        "Hedefe ulaşılınca güdü geçici olarak giderilir.",
+        "Güdülenmiş organizma faaliyeti daha istekli ve etkili sürdürür.",
+        "Davranış güdülenmeye öncülük eder."
+      ],
+      "cevap": 4,
+      "aciklama": "Güdüleyici durum davranışa öncülük eder; davranış güdülenmeye öncülük etmez.",
+      "onemli": [
+        "2.1",
+        "2.2"
+      ]
+    },
+    {
+      "id": "ikna-07-08",
+      "soru": "Aşağıdakilerden hangisi içgüdülerin özelliklerinden biri **değildir**?",
+      "secenekler": [
+        "Doğuştandır.",
+        "Otomatiktir.",
+        "Evrimleşmiştir.",
+        "Türe özgüdür.",
+        "Öğrenilmemiştir."
+      ],
+      "cevap": 2,
+      "aciklama": "İçgüdüler evrimleşmemiştir; bin yıl önceki örümcekler de ağ yapıyordu.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "ikna-07-09",
+      "soru": "Sonradan öğrenilmemiş ve fizyolojik kökenli olmayan güdülere ne ad verilir?",
+      "secenekler": [
+        "Sosyal güdüler",
+        "Psikolojik güdüler",
+        "Örgütsel güdüler",
+        "İçgüdüler",
+        "Yönetsel güdüler"
+      ],
+      "cevap": 1,
+      "aciklama": "Psikolojik güdüler zihinsel ve ruhsal kaynaklıdır; sonradan öğrenilmemiş ve fizyolojik kökenli olmayan güdülerdir (merak gibi).",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "ikna-07-10",
+      "soru": "Aşağıdakilerden hangisi sosyoekonomik motivasyon araçları arasında yer alır?",
+      "secenekler": [
+        "Eğitim",
+        "Yönetime ve kararlara katılma",
+        "Statü",
+        "Rekabet",
+        "İstihdam güvencesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Sosyoekonomik araçlar ücret, istihdam güvencesi (güvenlik), maddi-manevi ödüller ve kâra katılmadır. Statü ve rekabet psikososyal, eğitim ve kararlara katılma örgütsel-yönetsel araçlardır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "ikna-07-11",
+      "soru": "Cüceloğlu'na göre açlık ve susuzluk gibi fizyolojik kökenli motivlere ne ad verilir?",
+      "secenekler": [
+        "Gereksinme",
+        "Dürtü",
+        "Sosyal güdü",
+        "Tutum",
+        "İstek"
+      ],
+      "cevap": 1,
+      "aciklama": "Fizyolojik kökenli motivlere dürtü, başarma gibi insana özgü yüksek motivlere ise gereksinme denir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-07-12",
+      "soru": "Organizmanın dürtü ya da ihtiyaç güdümüyle bir amaca yönelik davranması ve amaca ulaşınca rahatlaması hangi kavramla ifade edilir?",
+      "secenekler": [
+        "Güdüleme",
+        "İçgüdü",
+        "Gereksinme",
+        "Tutum",
+        "Doyumsuzluk"
+      ],
+      "cevap": 0,
+      "aciklama": "Bu süreç güdülemedir; doyuma ulaşınca güdü geçici olarak giderilir ve denge yeniden kurulur.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "ikna-07-13",
+      "soru": "\"Giderildiğinde insanın yaşamını sürdürmesini sağlayan, giderilmediğinde onu yok olma tehlikesine iten olgu\" hangisidir?",
+      "secenekler": [
+        "Tutum",
+        "Statü",
+        "Gereksinme",
+        "Rekabet",
+        "Alışkanlık"
+      ],
+      "cevap": 2,
+      "aciklama": "Bu tanım gereksinmeye aittir; gereksinmeler insan doğasının yapısal ögeleridir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-07-14",
+      "soru": "Güdülenmenin üç yönü aşağıdakilerin hangisinde doğru sıralanmıştır?",
+      "secenekler": [
+        "Hedefe ulaşma – davranış – güdüleyici durum",
+        "Güdüleyici durum – hedefe yönelik davranış – hedefe ulaşma",
+        "Davranış – güdüleyici durum – hedefe ulaşma",
+        "Doyum – dürtü – davranış",
+        "Tutum – davranış – alışkanlık"
+      ],
+      "cevap": 1,
+      "aciklama": "Güdüleyici durum davranışa öncülük eder, davranış hedefe götürür; hedefe ulaşınca güdü geçici olarak giderilir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "ikna-07-15",
+      "soru": "Psikologların güdülenme kavramını sınırladığı alan hangisidir?",
+      "secenekler": [
+        "Davranışa enerji veren ve yönünü çizen etkenler",
+        "Yalnızca öğrenme süreçleri",
+        "Yalnızca kalıtsal özellikler",
+        "Yalnızca toplumsal normlar",
+        "Psikolojinin bütünü"
+      ],
+      "cevap": 0,
+      "aciklama": "Gündelik kullanımda güdülenme psikolojinin bütününü kapsayabilir; psikologlar ise onu davranışa enerji veren ve yönünü çizen etkenlerle sınırlar. Kavram hâlâ tartışmalıdır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ikna-07-16",
+      "soru": "Doğuştan gelen, öğrenilemeyen, bilinç içermeyen bedensel ve biyolojik itkiye ne ad verilir?",
+      "secenekler": [
+        "Sosyal güdü",
+        "Psikolojik güdü",
+        "İçgüdü",
+        "Tutum",
+        "Gereksinme"
+      ],
+      "cevap": 2,
+      "aciklama": "İçgüdü doğuştan gelen, öğrenilemeyen bedensel ve biyolojik itkidir; annelik gibi ortak içgüdüler de vardır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-07-17",
+      "soru": "\"İç dürtü\" anlamındaki içgüdü kavramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Bilimsel geçerliği çok yüksektir.",
+        "Freud, McDougall, Lorenz gibi isimlerin kullandığı modası geçmiş enerji modellerine dayanır; bilimsel geçerliği düşüktür.",
+        "Yalnızca bitkiler için kullanılır.",
+        "Hedef uyaranların rolünü en çok önemseyen yaklaşımdır.",
+        "Bugün en yaygın bilimsel kavramlardandır."
+      ],
+      "cevap": 1,
+      "aciklama": "Bu kavram klinikte yararlı olabilir ama modası geçmiş enerji modellerine dayandığı için bilimsel geçerliği düşüktür.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "ikna-07-18",
+      "soru": "Hem bilinç hem bilinçsizlik atfedilebildiği için yarı bilinçli güdüler olarak da tanımlanan güdüler hangileridir?",
+      "secenekler": [
+        "Sosyal güdüler",
+        "Psikolojik güdüler",
+        "İçgüdüler",
+        "Fizyolojik güdüler",
+        "Örgütsel güdüler"
+      ],
+      "cevap": 3,
+      "aciklama": "Fizyolojik güdüler yaşamsal gereksinimlere yöneliktir ve yarı bilinçli sayılır (açlık, susuzluk, nefes alma, uyku).",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "ikna-07-19",
+      "soru": "Sosyal güdülerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Toplum kaynaklık eder.",
+        "Toplumdan topluma değişir.",
+        "Yaş ilerledikçe etkinliği azalır.",
+        "Fizyolojik güdülere göre daha karmaşıktır.",
+        "Bireyden bireye de değişir."
+      ],
+      "cevap": 2,
+      "aciklama": "Sosyal güdülerin etkinliği yaş ilerledikçe artar, azalmaz.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "ikna-07-20",
+      "soru": "Psikolojik güdülerin kazanılma biçimi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca kalıtımla kazanılır.",
+        "Yalnızca toplumdan öğrenilir.",
+        "Yalnızca hayvanlarda görülür.",
+        "Hiçbir zaman kazanılmaz.",
+        "Hem doğuştan hem sosyalizasyon süreciyle kazanılır."
+      ],
+      "cevap": 4,
+      "aciklama": "Psikolojik güdüler hem doğuştan hem sosyalizasyon süreciyle kazanılır; analizleri fizyolojik ve sosyal güdülere göre daha zordur.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "ikna-07-21",
+      "soru": "Yönetici açısından çalışanın motivasyonu nasıl tanımlanır?",
+      "secenekler": [
+        "Çalışanın işini zorla yapması",
+        "Çalışanın sendikaya üye olmaması",
+        "Çalışanın yalnızca ücret alması",
+        "Çalışanın işten ayrılması",
+        "Çalışanın işini isteyerek ve arzulayarak yapması"
+      ],
+      "cevap": 4,
+      "aciklama": "Yönetici açısından motivasyon, çalışanın işini isteyerek ve arzulayarak yapmasıdır; yönetici önce çalışanların ihtiyaçlarını belirlemelidir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "ikna-07-22",
+      "soru": "Gürüz ve Yaylacı'ya göre iş alanında güdüleme süreci hangi aşamayla sona erer?",
+      "secenekler": [
+        "Gereksinimlerin belirlenmesi",
+        "Davranışın sergilenmesi",
+        "Gereksinimlerin doyurulması",
+        "Rakiplerin izlenmesi",
+        "Ücretin düşürülmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Süreç gereksinimlerin belirlenmesiyle başlar, davranışın sergilenmesiyle sürer ve gereksinimlerin doyurulmasıyla sona erer.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-07-23",
+      "soru": "Şirketlerin nitelikli işgücünü çekmek ve elde tutmak için başvurduğu temel strateji nedir?",
+      "secenekler": [
+        "Mevcut ve potansiyel çalışanlarını motive etmek",
+        "Çalışan sayısını azaltmak",
+        "Eğitimi kaldırmak",
+        "İletişimi kısıtlamak",
+        "Sendikalaşmayı yasaklamak"
+      ],
+      "cevap": 0,
+      "aciklama": "Nitelikli işgücüne sahip işletmeler rakiplerinden öndedir; şirketler bunun için mevcut ve potansiyel çalışanlarını motive eder.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "ikna-07-24",
+      "soru": "Çalışma ortamındaki motivasyon araçları hangi üç grupta toplanır?",
+      "secenekler": [
+        "Fizyolojik, sosyal, psikolojik",
+        "Maddi, manevi, kalıtsal",
+        "Bireysel, grupsal, toplumsal",
+        "Sosyoekonomik, örgütsel ve yönetsel, psikososyal",
+        "Ethos, pathos, logos"
+      ],
+      "cevap": 3,
+      "aciklama": "Motivasyon araçları sosyoekonomik, örgütsel ve yönetsel, psikososyal araçlar olarak üçe ayrılır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "ikna-07-25",
+      "soru": "Güdüleme aşamasında en çok kullanılan özendirme aracı hangisidir?",
+      "secenekler": [
+        "Statü",
+        "Rekabet",
+        "Ücret artışı",
+        "Yetki devri",
+        "Danışmanlık"
+      ],
+      "cevap": 2,
+      "aciklama": "En çok kullanılan özendirme aracı ücret artışıdır; prim sistemi buna örnektir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "ikna-07-26",
+      "soru": "Aşağıdakilerden hangisi psikososyal motivasyon araçlarından biri **değildir**?",
+      "secenekler": [
+        "Statü",
+        "Yetki devri",
+        "Danışmanlık hizmeti",
+        "Kâra katılma",
+        "Sosyal katılım"
+      ],
+      "cevap": 3,
+      "aciklama": "Kâra katılma sosyoekonomik bir araçtır. Psikososyal araçlar statü, yetki devri, danışmanlık hizmeti, rekabet ve sosyal katılımdır.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "ikna-07-27",
+      "soru": "Yüksek statünün verimli olduğunu ortaya koyan araştırma hangisidir?",
+      "secenekler": [
+        "Hawthorne Etüdleri",
+        "Kansas Üniversitesi sergisi",
+        "Bobo Bebek deneyi",
+        "Stanford Hapishane deneyi",
+        "Milgram deneyi"
+      ],
+      "cevap": 0,
+      "aciklama": "Hawthorne Etüdleri yüksek statünün verimli olduğunu göstermiştir; çalışma odası, park yeri, özel sekreter statü simgeleridir.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "ikna-07-28",
+      "soru": "Ünitede çalışanların rekabet içinde bulunmasının nedenleri arasında aşağıdakilerden hangisi sayılmaz?",
+      "secenekler": [
+        "Saygı görme",
+        "Kendini kanıtlama",
+        "Daha iyi bir konum elde etme",
+        "İşten çıkarılmak",
+        "Verimi artırma isteği"
+      ],
+      "cevap": 3,
+      "aciklama": "Rekabetin nedenleri saygı görme, kendini kanıtlama ve daha iyi konum elde etmektir; rekabet verimi de artırır. İşten çıkarılmak bir neden değildir.",
+      "onemli": [
+        "5.7"
+      ]
+    },
+    {
+      "id": "ikna-07-29",
+      "soru": "Kişinin kurumda yüz yüze ilişkilerin sürdüğü informal gruplardan kendine yakın olanı seçmesi hangi psikososyal araçla ilgilidir?",
+      "secenekler": [
+        "Yetki devri",
+        "Statü",
+        "Danışmanlık hizmeti",
+        "Rekabet",
+        "Sosyal katılım"
+      ],
+      "cevap": 4,
+      "aciklama": "Sosyal katılımda kişi informal gruplardan kendine yakın olanı seçer; gruplar ilişki kurma ihtiyacını karşılar ve destek sağlar.",
+      "onemli": [
+        "5.8"
+      ]
+    },
+    {
+      "id": "ikna-07-30",
+      "soru": "Davranışa enerjisini veren, şiddetini ve yönünü belirleyen en önemli unsur hangisidir?",
+      "secenekler": [
+        "Motivasyon",
+        "Tutum",
+        "Alışkanlık",
+        "Statü",
+        "İletişim"
+      ],
+      "cevap": 0,
+      "aciklama": "Davranışa enerjisini veren, şiddetini ve yönünü belirleyen en önemli unsur motivasyondur.",
+      "onemli": [
+        "1.1"
+      ]
+    }
+  ]
+}

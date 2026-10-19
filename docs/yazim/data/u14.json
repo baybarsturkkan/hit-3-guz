@@ -1,0 +1,706 @@
+{
+  "unite": 14,
+  "kartlar": [
+    {
+      "on": "Konuşma nedir?",
+      "arka": "Düşünce, istek ve duyguları belirli bir amaçla karşısındakine iletme yöntemi."
+    },
+    {
+      "on": "Dil / konuşma",
+      "arka": "Dil: en mükemmel anlatma ve anlaşma aracı.\\nKonuşma: bu araçla yapılan en etkin iletişim."
+    },
+    {
+      "on": "Konuşma yeteneğini geliştirmenin şartı",
+      "arka": "Önce iyi bir dinleyici olmak, sonra kendini eğitmek."
+    },
+    {
+      "on": "Eleştirel dinleme",
+      "arka": "Konuşmaları kendine sorular sorarak değerlendirme; başarılı konuşmanın ilkelerini belirler."
+    },
+    {
+      "on": "En güzel konuşma",
+      "arka": "Kısa konuşma. Öteki iki ögesi: dinlemek ve düşünmek."
+    },
+    {
+      "on": "Güzel konuşmanın engelleri",
+      "arka": "Çekinme, sıkılma ve korku."
+    },
+    {
+      "on": "20 dakika / 150 kelime",
+      "arka": "20 dakika sonra dikkat dağılmaya başlar.\\nİyi konuşmacı dakikada 150 kelimeyi hatasız söyler."
+    },
+    {
+      "on": "Asalak kelimeler",
+      "arka": "Eee, yani, şey, falan: yetersiz dağarcık, heyecansızlık, yorgunluk, zaman kazanma ya da yalan belirtisi."
+    },
+    {
+      "on": "Konuşma süresi",
+      "arka": "Yirmi, en fazla otuz dakika; konunun en fazla 2–3 yönü."
+    },
+    {
+      "on": "Nahoum / Rogers",
+      "arka": "Charles Nahoum (1958): ruhbilimsel görüşme farkı.\\nCarl Rogers: yüz yüze görüşme – yardım görüşmesi."
+    },
+    {
+      "on": "Yüz yüze görüşmenin tek koşulu",
+      "arka": "Karşısındakini adam yerine koymak (kişiliğini önemsemek)."
+    },
+    {
+      "on": "Haber görüşmesi",
+      "arka": "Randevu al, gecikme, önceden hazırlan; teybe kaydetsen de not al."
+    },
+    {
+      "on": "Basın toplantısında teyp",
+      "arka": "Teybe güvenme, not al; teybi çözerek haber yazma."
+    },
+    {
+      "on": "En iyi haber",
+      "arka": "Zamanında verilen haber."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-14-01",
+      "soru": "\"İnsan var oluşundan bu yana düşünce ve duygularını anlatmak istemiş, bu dileğini de ……… yoluyla gerçekleştirmiştir.\" Boşluğa ne gelmelidir?",
+      "secenekler": [
+        "yazma",
+        "okuma",
+        "konuşma",
+        "dinleme",
+        "haykırma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre insan düşünce ve duygularını anlatma dileğini konuşma yoluyla gerçekleştirmiştir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "yazim-14-02",
+      "soru": "Ünitedeki tanıma göre konuşma nedir?",
+      "secenekler": [
+        "İnsanın düşünce, istek ve duygularını belirli bir amaçla karşısındakine iletme yöntemi",
+        "Kelimeleri kural gözetmeden art arda sıralamak",
+        "Yalnızca resmî toplantılarda yapılan bir etkinlik",
+        "Yazılı metni yüksek sesle okumak",
+        "Jest ve mimiklerle yapılan sessiz anlatım"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Konuşma, düşünce, istek ve duyguları belirli bir amaçla iletme yöntemidir; rastgele laf üretmek değildir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "yazim-14-03",
+      "soru": "Ünitede konuşma yeteneğini geliştirmenin şartı olarak hangisi gösterilir?",
+      "secenekler": [
+        "Önce çok konuşmak, sonra dinlemek",
+        "Yalnızca yabancı dil öğrenmek",
+        "Yalnızca yüksek sesle konuşmak",
+        "Önce iyi bir dinleyici olmak, sonra kendini eğitmek",
+        "Önce yazmak, sonra okumak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Şart önce iyi bir dinleyici olmak, sonra kendini eğitmektir; buna güzel konuşan çevre, konuşmanın önemini anlamak ve yöntemini öğrenmek eklenir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "yazim-14-04",
+      "soru": "Ünitede konuşmanın bir yönüyle neyin işi olduğu ve iyi konuşmak için neye sahip olmak gerektiği belirtilir?",
+      "secenekler": [
+        "Sermaye işidir; büyük bir bütçe gerekir.",
+        "Kültür işidir; küçümsenmeyecek bir kültür birikimi gerekir.",
+        "Teknoloji işidir; iyi bir mikrofon gerekir.",
+        "Şans işidir; doğuştan yetenek yeterlidir.",
+        "Hukuk işidir; yasal izin gerekir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitaba göre konuşma bir kültür işidir ve iyi konuşmak için kültür birikimi gerekir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "yazim-14-05",
+      "soru": "Ünitede en mükemmel anlatma ve anlaşma aracı olarak hangisi gösterilir?",
+      "secenekler": [
+        "Yazı",
+        "Mektup",
+        "Telefon",
+        "Okuma",
+        "Dil"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dil en mükemmel anlatma ve anlaşma aracıdır; konuşma ise bu araçla yapılan en etkin iletişimdir.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "yazim-14-06",
+      "soru": "Haberci hangi tür toplantılara konuşmacı olarak çağrıldığı için iyi, içerikli, akıcı ve etkili konuşabilmelidir?",
+      "secenekler": [
+        "Yalnızca düğün ve nişanlar",
+        "Panel, açık oturum, sempozyum, forum",
+        "Yalnızca mahkeme duruşmaları",
+        "Yalnızca spor karşılaşmaları",
+        "Yalnızca aile toplantıları"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Haberci basın toplantılarında soru sormanın yanında panel, açık oturum, sempozyum ve forum gibi toplantılara konuşmacı olarak da çağrılır.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "yazim-14-07",
+      "soru": "Aşağıdakilerden hangisi ünitede sayılan, konuşurken yaşanan sorunlardan biri **değildir**?",
+      "secenekler": [
+        "Nasıl bir sırayla konuşmaya devam edeceğini bilememek",
+        "Dilin sürçmesi, kelimeleri yuvarlamak, akıcı konuşamamak",
+        "Farklı düşünen insanların yanında konuşamamak",
+        "Yanınıza geveze bir meslektaşınızın oturmaması",
+        "Sürekli dikkati sağlayamamak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Geveze meslektaşın yanınıza oturmaması basın toplantısını izleme önerilerinden biridir; diğerleri konuşma sorunlarıdır.",
+      "onemli": [
+        "2.1",
+        "2.2"
+      ]
+    },
+    {
+      "id": "yazim-14-08",
+      "soru": "Bir haberci, karşısındaki konuşmacıyı, konuşma hakkında kendine çeşitli sorular sorarak dinliyorsa nasıl bir dinleme yapmış olur?",
+      "secenekler": [
+        "Eleştirel dinleme",
+        "Karşısındakini anlamadan dinleme",
+        "Önemsemeden dinleme",
+        "Boş dinleme",
+        "Onaylayarak dinleme"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Konuşmaları sorular sorarak değerlendirme yöntemine eleştirel dinleme denir; haberci böylece başarılı konuşmanın ilkelerini belirler.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "yazim-14-09",
+      "soru": "Aşağıdakilerden hangisi eleştirel dinlemede konuşmacıyla ilgili sorulan sorulardan biri **değildir**?",
+      "secenekler": [
+        "Anlattıklarına inanıyor muydu?",
+        "\"Eee, aaa\" gibi asalak kelimelerle laf uzattı mı?",
+        "Dinleyicileri gözleriyle izledi mi?",
+        "Sözcükleri düzgün telaffuz edebildi mi?",
+        "Konuşmacının aylık geliri ne kadardı?"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Eleştirel dinleme konuşmacının inancı, özgüveni, dili, telaffuzu, asalak kelimeleri, göz teması ve jestleri gibi konuşmayla ilgili noktaları değerlendirir; geliri ilgilendirmez.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "yazim-14-10",
+      "soru": "Ünitedeki temel ilkelere göre güzel bir konuşma nasıl olmalıdır?",
+      "secenekler": [
+        "Uzun",
+        "Monoton",
+        "Kısa",
+        "Çok uzun",
+        "Anlaşılmaz"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Temel ilkelerin ilki \"En güzel konuşma kısa konuşmadır.\" ilkesidir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "yazim-14-11",
+      "soru": "Ünitede güzel konuşmanın kısalık dışındaki öteki iki ögesi olarak hangileri gösterilir?",
+      "secenekler": [
+        "Bağırmak ve susmak",
+        "Okumak ve yazmak",
+        "Dinlemek ve düşünmek",
+        "Gülmek ve güldürmek",
+        "Eleştirmek ve övmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Güzel konuşmanın öteki iki ögesi dinlemek ve düşünmektir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "yazim-14-12",
+      "soru": "Ünitede güzel konuşmayı engelleyen en önemli etkenler olarak hangileri sayılır?",
+      "secenekler": [
+        "Çekinme, sıkılma ve korku",
+        "Kültür, bilgi ve deneyim",
+        "Hazırlık, plan ve not",
+        "Göz teması, jest ve mimik",
+        "Kısa cümle, net anlatım ve özet"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Güzel konuşmayı engelleyen en önemli etkenler çekinme, sıkılma ve korkudur; insanlar çoğu kez eleştirilmekten korktukları için güzel konuşamaz.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "yazim-14-13",
+      "soru": "\"Konuşmacı sözlerinin içeriğinden önce dinleyicilere güven vermelidir.\" yargısı için hangisi doğrudur?",
+      "secenekler": [
+        "Yanlıştır; yalnızca içerik önemlidir.",
+        "Yanlıştır; güven konuşmanın sonunda kazanılır.",
+        "Doğrudur; ama yalnızca siyasi konuşmalar için geçerlidir.",
+        "Doğrudur; çoğu dinleyici önce inanmak ister.",
+        "Yanlıştır; dinleyiciler konuşmacıya hiç güvenmez."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitaba göre konuşmacı içerikten önce güven vermelidir; çoğu dinleyici önce inanmak ister.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "yazim-14-14",
+      "soru": "Ünitede, konuşma başladıktan kaç dakika sonra en dikkatli dinleyicinin bile dikkatinin dağılmaya başladığı belirtilir?",
+      "secenekler": [
+        "5 dakika",
+        "20 dakika",
+        "10 dakika",
+        "45 dakika",
+        "60 dakika"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Konuşma başladıktan 20 dakika sonra en dikkatli dinleyicinin bile dikkati dağılmaya başlar.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "yazim-14-15",
+      "soru": "İyi bir konuşmacının dakikada kaç kelimeyi hatasız söyleyebilmesi gerektiği belirtilir?",
+      "secenekler": [
+        "50",
+        "80",
+        "250",
+        "300",
+        "150"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İyi bir konuşmacı dakikada 150 kelimeyi hatasız söyleyebilmelidir; yavaş konuşmak da dinleyiciyi sıkar.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "yazim-14-16",
+      "soru": "Ünitede \"-dır\" ekleriyle ilgili ne söylenir?",
+      "secenekler": [
+        "Konuşmada hiç kullanılmamalıdır.",
+        "Konuşmaya güç verir ama çok kullanıldığında anlamını kaybeder ve dikkati dağıtır.",
+        "Her cümlede mutlaka kullanılmalıdır.",
+        "Yalnızca soru cümlelerinde kullanılır.",
+        "Konuşmayı her zaman zayıflatır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"-dır\" ekleri konuşmaya güç verir; ancak aşırı kullanılırsa etkisini yitirir ve dikkati dağıtır.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "yazim-14-17",
+      "soru": "Ünitede \"eee, yani, şey, falan\" gibi asalak kelimeleri kullanan konuşmacı için sayılan olası nedenler arasında hangisi **yoktur**?",
+      "secenekler": [
+        "Kelime dağarcığının yetersiz olması",
+        "Heyecan duymaması",
+        "Zihnen yorgun olması",
+        "Konuyu çok iyi bildiği için rahatlaması",
+        "Zaman kazanmaya ya da yalan söylemeye çalışması"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Asalak kelimeler yetersiz dağarcık, heyecan duymama, zihinsel yorgunluk, zaman kazanma ya da yalan söyleme belirtisidir.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "yazim-14-18",
+      "soru": "Aşağıdakilerden hangisi ünitedeki konuşma önerilerine **aykırıdır**?",
+      "secenekler": [
+        "Konuşmaya hazırlıksız çıkıp doğaçlama yapmak",
+        "Önceden amacı belirleyip plan yapmak",
+        "Sıkışınca bakılacak notlar bulundurmak",
+        "Dik durup kendinden emin görünmek",
+        "Konuşmayı kısa bir özetle bağlamak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İlk öneri \"Konuşmaya hazırlıksız çıkmayın.\"dır; plan yapmak ve not bulundurmak önerilir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "yazim-14-19",
+      "soru": "Ünitedeki önerilere göre konuşmaya nasıl başlanabilir?",
+      "secenekler": [
+        "Her zaman bir fıkrayla",
+        "Dinleyicileri eleştirerek",
+        "Uzun bir özgeçmiş okuyarak",
+        "Özür dileyerek",
+        "Bir slogan, atasözü, dikkat çeken bir soru ya da ilginç bir başlıkla; ciddi konularda fıkradan kaçınılarak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Konuşmaya slogan, atasözü, soru ya da ilginç başlıkla başlanabilir; ciddi konulu konuşmalarda fıkra anlatmaktan kaçınılmalıdır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "yazim-14-20",
+      "soru": "Ünitedeki önerilere göre bir konuşmada konunun en fazla kaç yönü irdelenmeli ve konuşma süresi ne olmalıdır?",
+      "secenekler": [
+        "En fazla 5–6 yönü; bir saat",
+        "Tek yönü; beş dakika",
+        "En fazla 2–3 yönü; yirmi, en fazla otuz dakika",
+        "Tüm yönleri; süre sınırı yok",
+        "En fazla 10 yönü; iki saat"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Konunun en fazla 2–3 yönü irdelenmeli; yirmi, bilemediniz otuz dakikalık süre aşılmamalıdır.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "yazim-14-21",
+      "soru": "Aşağıdakilerden hangisi ünitedeki konuşma önerileri arasında yer alır?",
+      "secenekler": [
+        "Sesi monoton tutmak",
+        "Fısıldayarak konuşmak",
+        "Bilinen ve anlaşılır kelimelerle kısa ve düzgün cümleler kurmak, devrik cümlelerden kaçınmak",
+        "Aynı kelime ve deyimleri sık sık tekrarlamak",
+        "Kaypak ifadeler kullanmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Öneriler kısa ve düzgün cümle kurmayı, devrik cümleden ve tekrardan kaçınmayı, sesi herkesin duyacağı düzeyde ama monoton olmadan kullanmayı ister.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "yazim-14-22",
+      "soru": "Psikoloji terimi olarak \"ruhbilimsel görüşme\" ile \"ruhbilimsel olarak gerçekleştirilen görüşme\" arasındaki farkı 1958'de ortaya koyan kişi kimdir?",
+      "secenekler": [
+        "Charles Nahoum",
+        "Carl Rogers",
+        "Nurullah Ataç",
+        "Gaillard",
+        "Roscho"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu ayrımı Charles Nahoum yapmıştır; Carl Rogers ise daha sonra \"yüz yüze görüşme – yardım görüşmesi\" terimlerini kullanmıştır.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "yazim-14-23",
+      "soru": "Psikoterapinin etkisiyle \"yüz yüze görüşme – yardım görüşmesi\" terimlerini kullanan kişi kimdir?",
+      "secenekler": [
+        "Charles Nahoum",
+        "Stéphane Lausanne",
+        "Robert Maxwell",
+        "Carl Rogers",
+        "Asiye Uysal"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Yüz yüze görüşme – yardım görüşmesi\" terimleri Carl Rogers'a aittir.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "yazim-14-24",
+      "soru": "Ünitedeki tanıma göre yüz yüze görüşme için hangisi **yanlıştır**?",
+      "secenekler": [
+        "İki kişi arasında yapılır.",
+        "Amacı olmayan, rastgele yapılan bir sohbettir.",
+        "Bilgi alma ya da vermeye dayanır.",
+        "Bir sorunu çözmeye ya da taraflardan birine yardıma yönelik olabilir.",
+        "Taraflardan birini daha iyi tanımayı ve anlamayı amaçlayabilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yüz yüze görüşme belirli bir amacı olan görüşmedir; rastgele sohbet değildir.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "yazim-14-25",
+      "soru": "Ünitede yüz yüze görüşmenin \"tek koşulu\" olarak hangi halk deyişi kullanılır?",
+      "secenekler": [
+        "Sözünü esirgememek",
+        "Bildiğini okumak",
+        "Lafı dolandırmak",
+        "Ağzının tadını bilmek",
+        "Karşısındakini adam yerine koymak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Görüşmeyi başlatan kişinin karşı tarafın kişiliğini önemsemesi, yani karşısındakini adam yerine koyması tek koşuldur; bundan da önemlisi kişinin önce kendini tanımasıdır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "yazim-14-26",
+      "soru": "Ünitede iletişimin genel niteliği için hangisi söylenir?",
+      "secenekler": [
+        "Her zaman formüldeki gibi kusursuz işler.",
+        "Formüllerdeki gibi kolay yürümez; çoğu kez sonucu belirsiz ve çok yönlü bir olaydır.",
+        "Yalnızca yazılı biçimde gerçekleşir.",
+        "Sonucu her zaman önceden bilinir.",
+        "Yalnızca kaynağa bağlıdır, alıcının rolü yoktur."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"Beni dinlemedi bile\", \"Sanki sağırlar diyaloğuydu\" gibi yakınmalar gerçek iletişimin zorluğunu gösterir.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "yazim-14-27",
+      "soru": "\"Habere giderken görüşeceğiniz konuyla ilgili bilgilerinizi önceden gözden geçirin.\" önerisi için hangisi doğrudur?",
+      "secenekler": [
+        "Yanlıştır; görüşmeye hazırlıksız gitmek daha doğaldır.",
+        "Yanlıştır; yalnızca basın toplantıları için geçerlidir.",
+        "Doğrudur; ama yalnızca dış haberlerde uygulanır.",
+        "Doğrudur; haber görüşmesi kurallarındandır.",
+        "Yanlıştır; bilgi görüşme sonrası toplanır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Haber görüşmesi kurallarından biri görüşülecek konuyla ilgili bilgileri önceden gözden geçirmektir.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "yazim-14-28",
+      "soru": "Haber görüşmesiyle ilgili aşağıdakilerden hangisi ünitedeki kurallara uygundur?",
+      "secenekler": [
+        "Randevu alıp randevu saatinden birkaç dakika önce görüşme yerinde bulunmak",
+        "Randevusuz gidip beklemek",
+        "Randevuya biraz gecikerek önemli görünmek",
+        "Karşı taraftan önce elini uzatmak",
+        "\"Oturun\" denmeden oturmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Randevu alınır, birkaç dakika önce orada olunur ve asla gecikilmez; karşı taraf el uzatmadan el uzatılmaz, \"Oturun\" demeden oturulmaz.",
+      "onemli": [
+        "7.1",
+        "7.5"
+      ]
+    },
+    {
+      "id": "yazim-14-29",
+      "soru": "Haber görüşmesinde sorulacak sorular için hangisi doğrudur?",
+      "secenekler": [
+        "Uzun ve ayrıntılı olmalıdır.",
+        "Soruşturma niteliğinde olmalıdır.",
+        "Görüşme sırasında rastgele düşünülmelidir.",
+        "Mümkün olduğunca çok sayıda ana konuyu kapsamalıdır.",
+        "Kısa, net ve açık olmalı; bilgi alma amacı taşımalı, soruşturma olmamalıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sorular önceden hazırlanır, kısa ve net olur, bilgi almaya yöneliktir; görüşmenin bir ana, bir-iki yan konusu olur.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "yazim-14-30",
+      "soru": "\"Habere giderken ne giyindiğinizin önemi yoktur.\" yargısı için hangisi doğrudur?",
+      "secenekler": [
+        "Doğrudur; önemli olan yalnızca sorulardır.",
+        "Doğrudur; gazeteciler için kıyafet kuralı yoktur.",
+        "Yanlıştır; kıyafet güncel ve düzgün, ayakkabılar boyalı olmalıdır.",
+        "Yanlıştır; her zaman resmî üniforma giyilmelidir.",
+        "Doğrudur; ama yalnızca basın toplantılarında."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Haber görüşmesinde kıyafet güncel ve düzgün olmalıdır; genç gazeteciler de meslektaşlarının kravatsız, ceketsiz, kotla gitmesini eleştirmiştir.",
+      "onemli": [
+        "7.4",
+        "8.8"
+      ]
+    },
+    {
+      "id": "yazim-14-31",
+      "soru": "Haber görüşmesinde ikram ve not almayla ilgili kurallar hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "İlk ikram mutlaka kabul edilir; teyp varsa not alınmaz.",
+        "İkram hiçbir zaman reddedilmez; not hiç alınmaz.",
+        "İlk ikram kibarca reddedilir; görüşme teybe kaydedilse bile not alınır.",
+        "İkram ikinci kez de reddedilir; yalnızca teyp kullanılır.",
+        "İkram konusu önemsizdir; not yalnızca görüşmeden sonra alınır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İkram ilk seferinde \"Fazla vaktinizi almak istemiyorum.\" denerek reddedilir; teybe kaydediliyor olsa bile not almak ihmal edilmez.",
+      "onemli": [
+        "7.6"
+      ]
+    },
+    {
+      "id": "yazim-14-32",
+      "soru": "Ünitede en ideal haber görüşmesi nasıl tanımlanır?",
+      "secenekler": [
+        "Gereksiz yere uzatılmadan zamanında bitirilen görüşme",
+        "En uzun süren görüşme",
+        "En çok ikramın yapıldığı görüşme",
+        "Hiç not alınmayan görüşme",
+        "Soruşturma havasında geçen görüşme"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: En ideal görüşme, gereksiz yere uzatılmadan zamanında bitirilen görüşmedir.",
+      "onemli": [
+        "7.7"
+      ]
+    },
+    {
+      "id": "yazim-14-33",
+      "soru": "Basın toplantısına ne zaman gidilmesi önerilir?",
+      "secenekler": [
+        "Tam başlama saatinde",
+        "Toplantı başladıktan 10 dakika sonra",
+        "Toplantının ortasında",
+        "Başlama saatinden en az 10 dakika önce",
+        "Toplantı bittikten sonra açıklamayı almak için"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Basın toplantısının başlama saatinden en az 10 dakika önce belirtilen yerde bulunulmalıdır.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "yazim-14-34",
+      "soru": "Basın toplantısında not alma ve teyp kullanımıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca teyp kaydı yeterlidir, not almaya gerek yoktur.",
+        "Teybe güvenilmez; teyp yokmuş gibi not alınır, çünkü iyi alınmış notlar uzun bir teyp kaydından daha yararlıdır.",
+        "Not alınmaz, her şey akılda tutulur.",
+        "Teyp kaydı bütünüyle çözülerek haber yazılmalıdır.",
+        "Notlar okunaksız da olsa sorun değildir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap teybe güvenmemeyi ve teyp yokmuş gibi not almayı önerir.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "yazim-14-35",
+      "soru": "Teybin yalnızca çok önemli bölümlerde yardımcı olarak kullanılması, kaydın baştan sona çözülerek haber yazılmaması önerisi için hangisi doğrudur?",
+      "secenekler": [
+        "Yanlıştır; haber teyp kaydı çözülerek yazılmalıdır.",
+        "Yanlıştır; teyp hiç kullanılmamalıdır.",
+        "Doğrudur; ama yalnızca fotoğrafçılar için geçerlidir.",
+        "Yanlıştır; teyp yalnızca önemsiz bölümlerde kullanılır.",
+        "Doğrudur; basın toplantısını izleme önerilerindendir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Teyp yalnızca çok önemli bölümlerde yardımcı olmalı; teybi çözerek haber yazılmamalıdır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "yazim-14-36",
+      "soru": "Basın toplantısında yazılı bir metin dağıtılmışsa ne yapılması önerilir?",
+      "secenekler": [
+        "Metin okunur, konuşma dinlenmez.",
+        "Dinlerken metin okunur; konuşmacının metin dışına çıktığı sözler not edilir.",
+        "Metin hiç okunmaz.",
+        "Metin olduğu gibi haber yapılır.",
+        "Metin dağıtıldıysa toplantıdan çıkılır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Konuşmacı metin dışına çıkabileceği için metin dinlerken okunur ve metin dışı sözler not edilir.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "yazim-14-37",
+      "soru": "Basın toplantısında soru sorarken aşağıdakilerden hangisi önerilere **aykırıdır**?",
+      "secenekler": [
+        "Salondaysa ayağa kalkmak",
+        "Ad, soyad, kurum ve görevi belirtmek",
+        "Yumuşak bir girişle başlamak",
+        "Birkaç soruyu arka arkaya sormak",
+        "Soruyu \"evet\" ya da \"hayır\" ile yanıtlanamayacak biçimde sormak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Birkaç soruyu arka arkaya sormak kavram kargaşasına yol açar ve asıl sorunun etkisini azaltır; bu yüzden önerilmez.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "yazim-14-38",
+      "soru": "\"Basın toplantısında konuşmacıyla tartışmaya girmek uygundur.\" yargısı için hangisi doğrudur?",
+      "secenekler": [
+        "Yanlıştır; konuşmacıyla asla tartışmaya girilmemelidir.",
+        "Doğrudur; tartışma haberi canlandırır.",
+        "Doğrudur; yanıt tatmin etmezse tartışılmalıdır.",
+        "Yanlıştır; konuşmacıya hiç soru sorulmamalıdır.",
+        "Doğrudur; ama yalnızca dış haberlerde."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yanıt tatmin etmezse kibarca ek açıklama istenebilir; ama konuşmacıyla asla tartışmaya girilmez.",
+      "onemli": [
+        "8.6"
+      ]
+    },
+    {
+      "id": "yazim-14-39",
+      "soru": "Ünitede en iyi, en güzel haber nasıl tanımlanır?",
+      "secenekler": [
+        "En uzun haber",
+        "En çok fotoğraf içeren haber",
+        "En çok yorum içeren haber",
+        "Teyp kaydından aynen çözülen haber",
+        "Zamanında verilen haber"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap basın toplantısı bölümünü \"En iyi, en güzel haber zamanında verilen haberdir.\" diyerek bağlar.",
+      "onemli": [
+        "8.7"
+      ]
+    },
+    {
+      "id": "yazim-14-40",
+      "soru": "Bir araştırmaya göre ortak habere giden genç gazeteciler meslektaşlarını hangi konuda eleştirmiştir?",
+      "secenekler": [
+        "Fazla not almak",
+        "Toplantıya erken gelmek",
+        "Kravatsız, ceketsiz, kotla gitmek ve işi ticari amaçla yapmak",
+        "Ayağa kalkarak soru sormak",
+        "Adlarını ve kurumlarını belirtmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Genç gazeteciler kravatsız, ceketsiz, kotla gitmeyi, birbirini engellemeyi, konuşmacıyı dinlerken lafa dalmayı ve işi ticari amaçla yapmayı eleştirmiştir.",
+      "onemli": [
+        "8.8"
+      ]
+    }
+  ]
+}

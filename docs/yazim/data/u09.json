@@ -1,0 +1,460 @@
+{
+  "unite": 9,
+  "kartlar": [
+    { "on": "Habercinin göz önünde tuttuğu 4 öge", "arka": "Hedef kitlenin özelliği, KİA'nın yayın politikası, önerilen amaç, habercinin kendi dileği." },
+    { "on": "Tek / çift / üç işlevli fiiller", "arka": "Tek: yalnızca eylem/söylem.\nÇift: tek düzeliği de kırar (eşanlamlılar).\nÜç: habere değer de katar." },
+    { "on": "Haberde saptırma", "arka": "Fiil seçimlerinin dürüst yapılmaması; etik kurallarla bağdaşmaz." },
+    { "on": "\"Dedi\" nerede ve kaç kez?", "arka": "Genellikle giriş (flash) cümlesinde, bir kez. Zorunlu kalınırsa sonra bir-iki kezi geçmeden." },
+    { "on": "\"Dedi\"den önceki tırnaklı cümle", "arka": "En çok iki satır (~15 kelime), metnin en çarpıcı cümlesi, kesinlikle anlaşılır; haberdeki orijinal alıntının içinde de geçmeli." },
+    { "on": "\"…\" dedi. yapısındaki iki nokta", "arka": "Tırnaktan önceki nokta kaynağın, \"dedi\"den sonraki nokta habercinin cümlesine aittir." },
+    { "on": "Alıntı uzunlukları", "arka": "Şöyle dedi: sonra 3–4 cümle\nDiye konuştu: önce 1–2 normal / 3–4 kısa\nŞeklinde konuştu: önce 4–5\nŞöyle konuştu: sonra 7–8" },
+    { "on": "Söyledi / ifade etti", "arka": "Habercinin yansızlık mesajı: ne onaylıyorum ne karşı çıkıyorum." },
+    { "on": "Bildirdi", "arka": "Kaynağın sözlerine daha sıcak bakış; sözler artık bir bildirim." },
+    { "on": "Kaydetti", "arka": "Sözler \"kayıt edilmesi gereken şeyler\"; bildirimden daha çok önemseme." },
+    { "on": "Belirtti", "arka": "Kayıttan daha önemli; haberci kaynağa biraz yaklaşır, bir ölçüde destek verir." },
+    { "on": "Vurguladı", "arka": "Haberci kaynağın sözlerine destek verdiğini saklamaz." },
+    { "on": "İddia etti / ileri sürdü", "arka": "Habercinin açık mesajı: bu sözlere inanmıyorum; kanıtlanmadıkça yalnızca kaynağı bağlar." },
+    { "on": "Açıkladı / tekrarladı / hatırlattı", "arka": "Açıkladı: ilk kez yapılan bildirim.\nTekrarladı, hatırlattı: söylem yeni değil, daha önce de yapılmış." },
+    { "on": "Tepki", "arka": "Bir etkiye yanıt olarak doğan söz ya da davranış; olumsuzluk bildirir. \"Tepkisi olumluydu\" yanlıştır." }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-09-01",
+      "soru": "Ünitede habercinin haber yazarken göz önünde bulundurduğu dört öge arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Hedef kitlenin özelliği",
+        "Kitle iletişim aracının yayın politikası",
+        "Önerilen amaç",
+        "Rakip yayın organlarının tirajı",
+        "Habercinin kendi dileği"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dört öge hedef kitlenin özelliği, KİA'nın yayın politikası, önerilen amaç ve habercinin kendi dileğidir; rakiplerin tirajı bunlar arasında sayılmaz.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "yazim-09-02",
+      "soru": "\"Gelmek, gitmek, açılmak, kapanmak, yakalanmak, demek\" gibi yoruma tamamen kapalı, yalnızca eylem ya da söylem anlatan fiiller hangi bölümde yer alır?",
+      "secenekler": ["Tek işlevli fiiller", "Çift işlevli fiiller", "Üç işlevli fiiller", "Yardımcı fiiller", "Bileşik fiiller"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Tek işlevli fiiller yalnızca eylem ya da söylem anlatır ve yoruma kapalıdır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "yazim-09-03",
+      "soru": "Eylem ya da söylem anlatırken haberin tek düzelikten kurtulmasına katkı sağlayan, çoğunlukla eşanlamlı ya da yakın anlamlı olan fiiller (ör. bitirmek–tamamlamak–sonuçlandırmak) hangisidir?",
+      "secenekler": ["Tek işlevli fiiller", "Üç işlevli fiiller", "Çift işlevli fiiller", "Söylem dışı fiiller", "Yorum fiilleri"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Çift işlevli fiiller eylem/söylem anlatırken haberi tek düzelikten de kurtarır ve çoğunlukla eşanlamlıdır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "yazim-09-04",
+      "soru": "Hem eylem ya da söylem anlatan, hem haberi tek düzelikten kurtaran hem de habere değer katan fiillere hangisi örnektir?",
+      "secenekler": ["Gelmek, gitmek", "Ölmek, vefat etmek", "Başlamak, bitmek", "Sürdürmek, devam etmek", "Kaydetmek, vurgulamak, iddia etmek"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Söylemek, bildirmek, kaydetmek, belirtmek, vurgulamak, iddia etmek üç işlevli fiillerdir. B ve D çift işlevli, A ve C tek işlevli fiil örnekleridir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "yazim-09-05",
+      "soru": "Habercinin fiil seçimlerini dürüstçe yapmaması, etik kurallarla hiçbir biçimde bağdaşmayan hangi sonuca yol açar?",
+      "secenekler": ["Haberde tek düzelik", "Haberde saptırma", "Haberde yansızlık", "Haberde güncellik", "Haberde yoğunlaştırma"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Dürüst olmayan seçimler \"haberde saptırma\" denen etik dışı sonucu doğurur.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "yazim-09-06",
+      "soru": "Ünitedeki uyarıya göre üçüncü bölüm (üç işlevli) fiillerle kurulan ifadeler hedef kitleyi sırasıyla ne yapmamalıdır?",
+      "secenekler": [
+        "Önce rahatsız etmemeli, sonra kızdırmamalı ve tepkisine yol açmamalıdır.",
+        "Önce bilgilendirmemeli, sonra eğlendirmemelidir.",
+        "Yalnızca sıkmamalıdır.",
+        "Önce şaşırtmamalı, sonra yönlendirmemelidir.",
+        "Hiçbir zaman düşündürmemelidir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap, bu ifadelerin hedef kitleyi önce rahatsız etmemesi, sonra kızdırmaması ve tepkisine yol açmaması gerektiğini vurgular.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "yazim-09-07",
+      "soru": "Toplantı izleyen ya da kaynaktan demeç alan haberci, haberini daha çarpıcı ve ilginç sunmak için giriş cümlesinde (flash) hangi fiili kullanabilir?",
+      "secenekler": ["Belirtmek", "Söylemek", "Açıklamak", "Demek", "İfade etmek"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Haberci flash cümlesinde \"demek\" fiilini (\"dedi\") kullanabilir.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "yazim-09-08",
+      "soru": "Aşağıdakilerden hangisi haberde \"dedi\" kullanmanın ünitede sayılan gerekçelerinden biri **değildir**?",
+      "secenekler": [
+        "Kaynaktan alıntıyla haberi canlandırmak",
+        "Söylem haberlerinin girişini çarpıcı kılmak",
+        "Okura güven duygusu vermek",
+        "Haberciyi taraflılık ve yorum yapma tehlikesinden uzaklaştırmak",
+        "Habercinin kaynağa açık destek verdiğini göstermek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Açık desteği \"vurguladı\" gösterir. \"Dedi\" tam tersine haberciyi taraflılıktan uzak tutar.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "yazim-09-09",
+      "soru": "\"Dedi\" fiilinin haber içindeki kullanımıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Her paragrafın sonunda kullanılmalıdır.",
+        "Yalnızca haberin son cümlesinde kullanılır.",
+        "Genellikle ilk cümlede ve bir kez kullanılır; zorunlu kalınırsa sonra bir-iki kezi geçmeyecek biçimde tekrarlanabilir.",
+        "Haberde hiç kullanılmamalıdır.",
+        "Her alıntıdan sonra mutlaka kullanılmalıdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Dedi\" genellikle flash cümlesinde bir kez kullanılır; başka fiil bulunamazsa sonra bir-iki kezi geçmeyecek biçimde yer alabilir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "yazim-09-10",
+      "soru": "Giriş cümlesinde \"dedi\"den önceki tırnak içindeki cümle için hangisi ünitedeki kurallara **aykırıdır**?",
+      "secenekler": [
+        "İki satırı (yaklaşık 15 kelime) geçmemelidir.",
+        "Metnin en çarpıcı ya da en ilginç cümlesi olmalıdır.",
+        "Habercinin kendi yorumunu içermelidir.",
+        "Kesinlikle anlaşılır olmalıdır.",
+        "Bir tam cümle ya da anlamca bağlı iki kısa cümle olmalıdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Tırnak içindeki cümle kaynağın orijinal sözüdür; habercinin yorumu olamaz. Diğerleri kitabın saydığı kurallardır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "yazim-09-11",
+      "soru": "Girişteki tırnaklı cümlenin, haberin başka bir bölümündeki orijinal alıntılardan birinin içinde de yer alması neden istenir?",
+      "secenekler": [
+        "Haberin uzunluğunu artırmak için",
+        "Okurun \"bu flash cümlesi nereden çıktı?\" merakından kurtulması için",
+        "Habercinin yorumunu gizlemek için",
+        "Yazım kurallarına uymak için",
+        "Haberi tek düzelikten kurtarmak için"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Böylece hedef kitle girişteki cümlenin kaynağını haber içinde görür ve merakta kalmaz.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "yazim-09-12",
+      "soru": "Haberde kullanılan orijinal alıntılarla ilgili kural hangisidir?",
+      "secenekler": [
+        "Haberci noktalamayı düzeltebilir ama kelimeleri değiştiremez.",
+        "Uzun alıntılar habercinin diliyle kısaltılabilir.",
+        "Yazım yanlışları sessizce düzeltilmelidir.",
+        "Noktalama dâhil hiçbir düzeltme yapılamaz.",
+        "Alıntılar her zaman küçük harfle başlatılır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Orijinal metinlerde (alıntılarda) noktalama dâhil hiçbir düzeltme yapılamaz.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "yazim-09-13",
+      "soru": "Vali, \"Baraj yaz bitmeden açılacak.\" dedi.\nBu cümledeki iki nokta işaretiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Tırnaktan önceki nokta kaynağın, \"dedi\"den sonraki nokta habercinin cümlesine aittir.",
+        "İki nokta da habercinin cümlesine aittir.",
+        "Tırnaktan önceki nokta gereksizdir, silinmelidir.",
+        "\"Dedi\"den sonraki nokta gereksizdir, silinmelidir.",
+        "Tırnaktan önceki nokta yerine virgül konmalıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Tırnak içindeki cümle kaynağın cümlesidir ve kendi noktasını taşır; \"dedi\"den sonraki nokta habercinin cümlesini bitirir.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "yazim-09-14",
+      "soru": "Haberci tırnaklı cümleyi yeterince etkili bulmadığında \"…belirterek, '…' dedi\" gibi yardımcı cümle kullanabilir. Bu uygulamanın en büyük sakıncası nedir?",
+      "secenekler": [
+        "Haberin yansızlığını tümüyle ortadan kaldırması",
+        "Kaynağın adının unutulması",
+        "Cümlenin uzayarak dikkatin dağılması",
+        "Alıntının değiştirilmiş olması",
+        "Haberin başlığının uzaması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yardımcı cümlenin en büyük sakıncası cümleyi uzatıp dikkati dağıtma olasılığıdır. Alıntı yeterince etkiliyse yardımcı cümle kullanılmaz.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "yazim-09-15",
+      "soru": "\"Dedi\"nin seyrek kullanılan bir biçimi olan \"şöyle dedi\"den sonraki tırnak içine en çok kaç cümle konmalıdır?",
+      "secenekler": ["1 cümle", "3–4 cümle", "7–8 cümle", "10–12 cümle", "Sınır yoktur"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"Şöyle dedi\"den sonra tırnak içinde ancak 3–4 cümleye yer verilmelidir.",
+      "onemli": ["2.9"]
+    },
+    {
+      "id": "yazim-09-16",
+      "soru": "Haberin sonraki bölümlerinde kaynaktan kısa bir alıntı daha yapılacaksa, \"dedi\"yi tekrarlamamak için ilk tercih edilen kalıp hangisidir?",
+      "secenekler": ["Şöyle konuştu", "Şunları kaydetti", "Şeklinde konuştu", "İddia etti", "Diye konuştu"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Tekrara düşmemek için \"diye konuştu\" tercih edilir; böylece \"dedi\" yalnızca flash ya da ikinci paragrafta bir kez kalır. Öncesine 1–2 normal ya da 3–4 kısa cümle konabilir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "yazim-09-17",
+      "soru": "Haberde önce \"dedi\", ardından \"diye konuştu\" kullanıldıysa ve kaynaktan yeni bir alıntı daha yapılacaksa hangi kalıba başvurulur?",
+      "secenekler": ["Dikkat çekti", "İfade etti", "Belirtti", "Şeklinde konuştu", "Vurgu yaptı"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu durumda \"şeklinde konuştu\" kullanılır; öncesindeki tırnak içine 4–5 cümle yerleştirilebilir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "yazim-09-18",
+      "soru": "Kaynağın önemli 1–3 cümlesini öne çıkarıp ardından yine kaynaktan bir bölüm aktarmak için kullanılan formül hangisidir?",
+      "secenekler": [
+        "\"…\" diyerek şöyle konuştu: \"…\"",
+        "\"…\" dedi.",
+        "…iddia etti.",
+        "…tepkiyle karşıladı.",
+        "…ifadesini kullandı."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"Diyerek\" kalıbı önce kısa bir alıntıyı öne çıkarır, ardından iki nokta ve tırnakla ikinci bir alıntı bölümü aktarır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "yazim-09-19",
+      "soru": "Kaynaktan alıntı için oluşturulmuş ve ardından rahatlıkla 7–8 cümlelik alıntı yapılabilen kalıp hangisidir?",
+      "secenekler": ["Şöyle dedi", "Diye konuştu", "Şöyle konuştu", "İfadesini kullandı", "Dedi"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Şöyle konuştu\"dan sonra rahatlıkla 7–8 cümle alıntılanabilir. \"Şöyle dedi\"den sonra ise en çok 3–4 cümle gelir.",
+      "onemli": ["3.4", "4.4"]
+    },
+    {
+      "id": "yazim-09-20",
+      "soru": "Haberci okura \"Bunlar kaynağın sözleri; ben ne onaylıyorum ne de reddediyorum.\" mesajını vermek istiyorsa hangi fiili kullanır?",
+      "secenekler": ["Vurgulamak", "Söylemek", "Açıklamak", "Belirtmek", "İddia etmek"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"Söyledi\" habercinin yansızlığını korumaya çalıştığı mesajını verir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "yazim-09-21",
+      "soru": "Aşağıdakilerden hangisi, \"söyledi\" gibi habercinin yansız kalma çabasını anlatan ve söylenenleri bir \"sözler grubu\" olarak veren fiildir?",
+      "secenekler": ["Vurgulamak", "Açıklamak", "Üzerinde durmak", "Değinmek", "İfade etmek"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: \"İfade etti\" de habercinin yansız kalma çabasının ürünüdür.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "yazim-09-22",
+      "soru": "\"İfadesini kullandı\" kalıbından önceki tırnak içinde aşağıdakilerden hangisi **yer alamaz**?",
+      "secenekler": [
+        "Bir kelime kümesi",
+        "Bir tam cümle",
+        "Anlamca birbirine bağlı iki kısa cümle",
+        "Yedi-sekiz paragraflık uzun bir konuşma",
+        "Kaynağın kısa ve çarpıcı bir sözü"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"İfadesini kullandı\"dan önce bir kelime kümesi, bir tam cümle ya da anlamca bağlı iki kısa cümle olabilir; uzun konuşmalar için iki noktalı kalıplar kullanılır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "yazim-09-23",
+      "soru": "\"Şunları ifade etti:\" ve \"şu bilgileri verdi:\" kalıplarından sonra ünitede ne uzunlukta alıntı yapılabileceği belirtilir?",
+      "secenekler": ["1–2 satır", "3–4 satır", "7–8 satır", "4–5 cümle", "Yalnızca bir kelime"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Her iki kalıptan sonra da 7–8 satırlık alıntı yapılabilir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "yazim-09-24",
+      "soru": "Haberci kaynağın sözlerine daha sıcak baktığını, bu sözlerin sıradan değil \"bildirilmesi gereken şeyler\" olduğunu anlatmak istiyorsa hangi fiili kullanır?",
+      "secenekler": ["Bilgi verdi", "İfade etti", "Dedi", "Bildirdi", "Açıkladı"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Bildirdi\" kaynağın sözlerine daha sıcak bakıldığını ve sözlerin bir bildirim olduğunu anlatır.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "yazim-09-25",
+      "soru": "Haberci kaynağın sözlerini bir bildirimden çok \"kayıt edilmesi gereken şeyler\" olarak görüp daha da önemsiyorsa hangi fiili kullanır?",
+      "secenekler": ["Kaydetmek", "Söylemek", "Demek", "İleri sürmek", "Duyurmak"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"Kaydetti\" sözlerin kayıt edilmesi gereken şeyler olduğunu ve bildirimden daha çok önemsendiğini anlatır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "yazim-09-26",
+      "soru": "Haberci, söz konusu ifadenin bir \"kayıttan daha önemli\" olduğunu anlatmak ve kaynağın yanına biraz yaklaşarak ona bir ölçüde destek vermek istiyorsa hangi fiili kullanır?",
+      "secenekler": ["Demek", "İfade etmek", "Açıklamak", "Söylemek", "Belirtmek"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: \"Belirtti\" kayıttan daha önemli bir ifadeyi ve kaynağa kısmi desteği anlatır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "yazim-09-27",
+      "soru": "Haberci kaynağının sözlerine destek verdiğini artık saklamıyorsa, yani açıkça destekliyorsa hangi fiili kullanır?",
+      "secenekler": ["İfade etmek", "Vurgulamak", "Açıklamak", "Değinmek", "Üzerinde durmak"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Cümlesini \"vurguladı\" ile bitiren haberci desteğini saklamaz.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "yazim-09-28",
+      "soru": "Haberci kaynağın sözlerinin doğruluğuna inanmıyor ve bu mesajı açıkça vermek istiyorsa hangi fiili kullanır?",
+      "secenekler": ["Bildirmek", "İfade etmek", "İddia etmek", "Açıklamak", "Söylemek"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"İddia etti, ileri sürdü, öne sürdü\" gibi fiiller habercinin inanmadığını açıkça gösterir; söz kanıtlanmadıkça yalnızca kaynağı bağlar.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "yazim-09-29",
+      "soru": "İlk kez yapılan bildirimler için hangi fiil kullanılır?",
+      "secenekler": ["İfade etmek", "Vurgulamak", "Tekrarlamak", "Açıklamak", "Hatırlatmak"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Açıkladı\" ilk kez yapılan bildirimler için kullanılır. \"Tekrarladı\" ve \"hatırlattı\" ise daha önce de yapılmış söylemler içindir.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "yazim-09-30",
+      "soru": "Haberci, kaynağın açıklamalarında belirli bir bölümü ya da bilgiyi daha çok önemsediğini anlatmak istiyorsa hangi ifadeyi kullanır?",
+      "secenekler": ["Üzerinde durdu", "İfade etti", "Değindi", "Söyledi", "Duyurdu"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"Üzerinde durdu\" kaynağın o bölümü daha çok önemsediğini anlatır. \"Değindi\" ise bir konudan biraz söz etmek demektir.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "yazim-09-31",
+      "soru": "\"Tekrarladı\" ve \"hatırlattı\" fiillerini kullanan haberci hedef kitlesine ne mesaj verir?",
+      "secenekler": [
+        "Söylemin ilk kez yapıldığını",
+        "Kaynağın sözlerine inanmadığını",
+        "Söylemin ya da eylemin yeni olmadığını, daha önce de gerçekleştiğini",
+        "Kaynağa açık destek verdiğini",
+        "Söylenenlerin olumsuz bir tepki doğurduğunu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Her iki fiil de söz konusu eylem ya da söylemin daha önce de gerçekleştiğini, yeni olmadığını bildirir.",
+      "onemli": ["5.8"]
+    },
+    {
+      "id": "yazim-09-32",
+      "soru": "Ünitede \"tepki\" kavramının haber dilindeki kullanımıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Tepki olumlu da olumsuz da olabildiği için \"tepkisi olumluydu\" denebilir.",
+        "Tepki yalnızca davranışlar için kullanılır, sözler için kullanılmaz.",
+        "Tepki yansız bir kavramdır.",
+        "Tepki olumsuzluk bildirir; \"tepkisi olumluydu\" gibi kullanımlar yanlıştır.",
+        "Tepki yalnızca devlet açıklamalarında kullanılabilir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Tepki, bir etkiye yanıt olarak doğan söz ya da davranıştır ve olumsuzluk bildirir; \"olumlu tepki\" yanlış bir kullanımdır.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "yazim-09-33",
+      "soru": "\"Bir konuyu ele alarak ondan biraz söz etmek\" anlamına gelen fiil hangisidir?",
+      "secenekler": ["Vurgulamak", "Değinmek", "Üzerinde durmak", "Kınamak", "Nitelemek"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Değinmek, bir konudan biraz söz etmektir. \"Dile getirmek\" ise bir şeyi söz konusu etmek anlamındadır.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "yazim-09-34",
+      "soru": "\"Birini, kötü ya da yasaya aykırı bir durumu düzeltsin diye bilgilendirmek\" anlamındaki fiil hangisidir?",
+      "secenekler": ["Çağırmak", "Önermek", "Duyurmak", "Hatırlatmak", "Uyarmak"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu tanım \"uyarmak / uyarıda bulunmak\" fiiline aittir. \"Çağırmak\" ise bir şeyin yapılmasını istemektir.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "yazim-09-35",
+      "soru": "Bir olay ya da düşünce üzerinde varılan yargıyı dile getirmek için kullanılan ve ardından 7–8 cümlelik alıntı alabilen kalıp hangisidir?",
+      "secenekler": [
+        "Şu görüşlere (ve önerilere) yer verdi",
+        "İfadesini kullandı",
+        "Diye konuştu",
+        "Tepkiyle karşıladı",
+        "Sözlerine ekledi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"Şu görüşlere yer verdi\" varılan yargıyı aktarır ve 7–8 cümlelik alıntı alabilir. Önermek ise kabul edilmek üzere bir düşünce öne sürmektir.",
+      "onemli": ["6.4", "4.4"]
+    },
+    {
+      "id": "yazim-09-36",
+      "soru": "Bir düşünce ya da yargının doğruluğunu ortaya çıkarmak ve gerçek değerini belirlemek için incelemeyi anlatan fiil hangisidir?",
+      "secenekler": ["Kınamak", "Yakınmak", "Eleştirmek", "Suçlamak", "Savunmak"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Eleştirmek, gerçek değeri belirlemek için incelemektir. Kınamak ise bir işin kötü görüldüğünü bildirip ayıplamaktır.",
+      "onemli": ["7.1"]
+    },
+    {
+      "id": "yazim-09-37",
+      "soru": "Aşağıdaki fiil–anlam eşleştirmelerinden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Yakınmak – şikâyet etmek",
+        "Suçlamak – suç yüklemek, itham etmek",
+        "Savunmak – söz ya da yazıyla desteklemek",
+        "Kınamak – kötü görüldüğünü bildirmek, ayıplamak",
+        "Yakınmak – söz ya da yazıyla desteklemek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yakınmak sızlanmak, şikâyet etmektir; söz ya da yazıyla desteklemek savunmaktır.",
+      "onemli": ["7.2", "7.1"]
+    },
+    {
+      "id": "yazim-09-38",
+      "soru": "\"Bakan, projeyi 'yüzyılın eseri' olarak ………\" cümlesinde boşluğa gelen ve \"bir şeyin niteliğini belirtmek, vasıflandırmak\" anlamı taşıyan fiil hangisidir?",
+      "secenekler": ["sordu", "nitelendirdi", "duyurdu", "yakındı", "hatırlattı"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Nitelemek/nitelendirmek bir şeyin niteliğini belirtmektir. Değerlendirmek değer biçmek, yorumlamak ise belli bir görüşe dayanarak açıklamaktır.",
+      "onemli": ["7.3"]
+    },
+    {
+      "id": "yazim-09-39",
+      "soru": "\"Bir metni ya da konuşmayı belli bir görüşe dayanarak açıklamak\" anlamına gelen fiil hangisidir?",
+      "secenekler": ["Değerlendirmek", "Sıralamak", "Cevaplandırmak", "Yorumlamak", "Anlatmak"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yorumlamak / yorumunu yapmak bu anlamdadır. Değerlendirmek ise değer biçmektir.",
+      "onemli": ["7.3"]
+    },
+    {
+      "id": "yazim-09-40",
+      "soru": "Bir sorunun yanıtını aktarmak için kullanılan kalıp hangisidir?",
+      "secenekler": [
+        "\"…\" sorusunu \"…\" şeklinde cevaplandırdı.",
+        "…şöyle sıraladı:",
+        "…sözlerine ekledi.",
+        "…tepkiyle karşıladı.",
+        "…üzerinde durdu."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Cevaplandırmak bir sorunun yanıtını vermektir; soru \"diye sordu\" ya da \"sorusunu yöneltti\" ile aktarılır.",
+      "onemli": ["8.1"]
+    },
+    {
+      "id": "yazim-09-41",
+      "soru": "Uzun bir konuşmanın sonraki bölümlerini aktarmak için aşağıdaki kalıplardan hangisi kullanılmaz?",
+      "secenekler": [
+        "Sözlerini şöyle sürdürdü:",
+        "Şöyle devam etti:",
+        "Konuşmasını şöyle tamamladı:",
+        "Tepkiyle karşıladı.",
+        "Sözlerine ekledi."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Tepkiyle karşılamak\" olumsuz bir karşılığı anlatır. Diğerleri konuşmanın sürdürülmesini, tamamlanmasını ve eklemeleri aktaran kalıplardır.",
+      "onemli": ["8.2"]
+    },
+    {
+      "id": "yazim-09-42",
+      "soru": "\"Kazada yaralananların adları ………:\" ve \"Barajı aşamayan partiler ………:\" gibi liste haberlerinde boşluklara sırasıyla hangi kelimeler gelir?",
+      "secenekler": ["dedi – söyledi", "şöyle – şunlar", "belirtti – kaydetti", "iddia etti – vurguladı", "şunları yazdı – sordu"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ad listeleri ve sayılan şeyler \"şöyle\" ve \"şunlar\" ile verilir. Gazete ve yazarların yazdıkları ise \"şunları yazdı\" ile aktarılır.",
+      "onemli": ["8.3"]
+    }
+  ]
+}

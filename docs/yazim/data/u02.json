@@ -1,0 +1,253 @@
+{
+  "unite": 2,
+  "kartlar": [
+    { "on": "Sorumsuzca aktarma", "arka": "Araştırma ve soruşturma yapmadan, hazır gelen bilgi ve bildirileri olduğu gibi aktarmak." },
+    { "on": "Araştırmanın temel ilkesi", "arka": "Hiçbir şeye peşinen inanmamak, ama her şeye \"olabilir\" gözüyle bakmak." },
+    { "on": "Bir yazı işlerine günde gelen basın bülteni", "arka": "En küçük kitle iletişim aracına bile yaklaşık 100 basın bülteni." },
+    { "on": "Haber kaynaklarının iki grubu", "arka": "İç kaynaklar ve dış kaynaklar." },
+    { "on": "İç kaynaklara örnek", "arka": "İstihbarat kadrosu, bölge muhabirleri, kaşeli muhabirler, ajans bültenleri, basın toplantıları, özel haber kaynakları." },
+    { "on": "Dış kaynaklara örnek", "arka": "Ulusal ve yabancı ajans bültenleri, yabancı yayınlar, yabancı ülke temsilciliklerinin bültenleri, UNESCO/FAO/OPEC bültenleri, Dışişleri sözcüsü." },
+    { "on": "Kaşeli muhabir", "arka": "Haber başına ücretle çalışan muhabir (iç kaynak)." },
+    { "on": "Sansasyon haberleri", "arka": "Kazalar, felaketler, doğal afetler, ünlülerle ilgili sansasyonel haberler, suç ve polis–adliye haberleri." },
+    { "on": "5953 ve 212 sayılı yasalar", "arka": "1952 ve 1961. Gazeteci: süreli yayın ve ajanslarda fikir ve sanat işlerinde ücret karşılığı çalışan kişi." },
+    { "on": "Basın Birliği Kanunu", "arka": "14 Temmuz 1938'de kabul edildi." },
+    { "on": "Maceracı gazetecinin yerini kim aldı?", "arka": "Araştırmacı gazeteci (güncel gerçeklerin güvenilir araştırıcısı). Sonraki adım: uzman gazetecilik." },
+    { "on": "Gazetecinin temel haber kaynağı", "arka": "İnsan. Kaynaklar çoğu zaman ketum (ağzı sıkı) davranır." },
+    { "on": "Olay yerinden ayrılmadan önce", "arka": "1K+5N yanıtlandı mı, taraf ve görgü tanığı görüşleri alındı mı, kimlik bilgileri tam mı?" },
+    { "on": "Arşivin en önemli görevi", "arka": "Güncel olayların farklı yönlerine ışık tutacak malzemeyi sağlamak. Habercinin en önemli yardımcısıdır." },
+    { "on": "Arşivle ilgili uyarı", "arka": "Fazla ön bilgi gazeteciyi koşullandırıp nesnellikten uzaklaştırabilir; arşiv ihtiyatla kullanılmalı." }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-02-01",
+      "soru": "Gerekli araştırma yapılmadan hazır gelen bilgi ve bildirilerin olduğu gibi yayımlanmasına ne ad verilir?",
+      "secenekler": ["Araştırmacı gazetecilik", "Emir tekrarı", "Redaksiyon", "Sorumsuzca aktarma", "Uzman gazetecilik"],
+      "cevap": 3,
+      "aciklama": "Araştırma ve soruşturma yapmadan hazır bilgileri aktarmaya \"sorumsuzca aktarma\" denir; bu tür gazetecilik bugün de önemini korur.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "yazim-02-02",
+      "soru": "Ünitede en küçük ölçekli bir kitle iletişim aracının yazı işlerine bile her gün ulaşan basın bülteni sayısı yaklaşık kaç olarak verilir?",
+      "secenekler": ["10", "100", "25", "500", "1000"],
+      "cevap": 1,
+      "aciklama": "En küçük kitle iletişim aracına bile günde yaklaşık 100 basın bülteni gelir; gelen malzeme kullanılabilecek miktarın çok üstündedir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "yazim-02-03",
+      "soru": "Gazetecilikte \"temel işlev\" olarak nitelendirilen, aynı zamanda en yorucu ve şansa en bağlı etkinlik hangisidir?",
+      "secenekler": ["Araştırma", "Sayfa düzeni", "Başlık atma", "Fotoğraf seçimi", "Redaksiyon"],
+      "cevap": 0,
+      "aciklama": "Araştırma gazetecilikte temel işlevdir; hiçbir gazetecilik etkinliği bu kadar yorucu ve şansa/rastlantıya bağlı değildir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "yazim-02-04",
+      "soru": "Araştırmanın temel ilkesi aşağıdakilerden hangisidir?",
+      "secenekler": ["Resmî kaynağa mutlaka inanmak", "Haberi herkesten önce yayımlamak", "Yalnızca arşivle yetinmek", "Kaynağın söylediğini değiştirmeden aktarmak", "Hiçbir şeye peşinen inanmamak, her şeye \"olabilir\" gözüyle bakmak"],
+      "cevap": 4,
+      "aciklama": "Araştırmak konunun temeline inip gerçeği aramaktır; temel ilkesi hiçbir şeye peşinen inanmamak, her şeyi olasılık olarak görmektir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "yazim-02-05",
+      "soru": "Kitle iletişim araçlarının haber kaynakları hangi iki gruba ayrılır?",
+      "secenekler": ["Resmî ve gayriresmî kaynaklar", "Yazılı ve sözlü kaynaklar", "İç kaynaklar ve dış kaynaklar", "Yerli ve yabancı kuruluşlar", "Ulusal ve uluslararası ajanslar"],
+      "cevap": 2,
+      "aciklama": "Haber kaynakları iç kaynaklar ve dış kaynaklar olarak ikiye ayrılır. Ajans bültenleri bu grupların içindeki tek tek kaynaklardır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "yazim-02-06",
+      "soru": "Aşağıdakilerden hangisi kitle iletişim araçlarının **dış** haber kaynaklarından biridir?",
+      "secenekler": ["İstihbarat kadrosu", "Bölge muhabirleri", "Basın toplantıları", "Yabancı ülke temsilciliklerinin bültenleri", "Kaşeli muhabirler"],
+      "cevap": 3,
+      "aciklama": "Yabancı ülke temsilciliklerinin bültenleri dış kaynaktır. İstihbarat kadrosu, bölge muhabirleri, basın toplantıları ve kaşeli muhabirler iç kaynaktır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "yazim-02-07",
+      "soru": "Aşağıdakilerden hangisi kitle iletişim araçlarının dış haber kaynaklarından biri **değildir**?",
+      "secenekler": ["Özel haber kaynakları", "Yabancı ajansların bültenleri", "Ülkede çıkan yabancı dildeki yayınlar", "Yabancı özel kuruluşların bültenleri", "Mesleki dergi ve gazeteler"],
+      "cevap": 0,
+      "aciklama": "Özel haber kaynakları iç kaynaklar arasında sayılır. Diğer seçenekler dış kaynaktır.",
+      "onemli": ["2.2", "2.3"]
+    },
+    {
+      "id": "yazim-02-08",
+      "soru": "I. Dışişleri Bakanlığı sözcüsünün basın toplantıları\nII. Kendi istihbarat kadrosu\nIII. UNESCO, FAO, OPEC gibi uluslararası kuruluşların bültenleri\nIV. Öteki kitle iletişim araçlarının yayınları\nYukarıdakilerden hangileri dış kaynaklardandır?",
+      "secenekler": ["I ve II", "II ve IV", "I ve III", "III ve IV", "I, II ve III"],
+      "cevap": 2,
+      "aciklama": "Dışişleri sözcüsünün basın toplantıları ve uluslararası kuruluşların bültenleri dış kaynaktır. İstihbarat kadrosu ve diğer medya yayınları iç kaynaktır.",
+      "onemli": ["2.2", "2.3"]
+    },
+    {
+      "id": "yazim-02-09",
+      "soru": "Haber başına ücretle çalışan muhabirlere ne ad verilir?",
+      "secenekler": ["Bölge muhabiri", "Kaşeli muhabir", "Kadrolu muhabir", "Yurt dışı muhabiri", "İstihbarat şefi"],
+      "cevap": 1,
+      "aciklama": "Haber başına ücret alan muhabirler kaşeli muhabirdir ve iç kaynaklar arasında yer alır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "yazim-02-10",
+      "soru": "Siyasetçi, basın sözcüsü ve halkla ilişkiler temsilcilerinin görüşlerini duyurmak amacıyla, talep edilmediği hâlde yazı işlerine ulaştırdığı metinlere ne denir?",
+      "secenekler": ["Basın bülteni", "Röportaj", "Köşe yazısı", "Haber ajansı", "Kupür"],
+      "cevap": 0,
+      "aciklama": "Bu metinler basın bültenidir; yayımlanmak amacıyla gönderilir ve sıkça kullanılır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "yazim-02-11",
+      "soru": "Aşağıdakilerden hangisi gazetelerdeki haberlerin konu sınıflandırması içinde yer **almaz**?",
+      "secenekler": ["Siyaset", "Ekonomi", "Eğitim ve bilim", "Turizm", "Ajans"],
+      "cevap": 4,
+      "aciklama": "Sınıflandırma toplum, siyaset, ekonomi, hukuk, kültür/sanat, toplumsal olaylar, din, eğitim ve bilim, turizm, sansasyon ve redaksiyondan oluşur. Ajans bir haber kaynağıdır, konu alanı değildir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "yazim-02-12",
+      "soru": "\"Yerel, ulusal ve uluslararası konularda haberler, güncel olaylar, yenilikler\" hangi haber alanının kapsamına girer?",
+      "secenekler": ["Hukuk", "Toplum", "Toplumsal olaylar", "Kültür/Sanat", "Redaksiyon"],
+      "cevap": 1,
+      "aciklama": "Bu tanım toplum haberlerine aittir. Toplumsal olaylar ise yardım, burs, kermes, çevre sağlığı gibi konuları kapsar.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "yazim-02-13",
+      "soru": "Aşağıdakilerden hangisi sansasyon haberleri arasında **sayılmaz**?",
+      "secenekler": ["Kazalar", "Tabii afetler", "Yerel siyasi gelişmeler", "Polis–adliye haberleri", "Suça yönelik olaylar"],
+      "cevap": 2,
+      "aciklama": "Siyasi gelişmeler siyaset haberlerinin konusudur. Kaza, afet, suç ve polis–adliye haberleri sansasyon grubuna girer.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "yazim-02-14",
+      "soru": "Gazetelerdeki haber sınıflandırmasında \"gazete yönetiminin okurlarına verdiği bilgi ve duyurular\" hangi başlık altında yer alır?",
+      "secenekler": ["Toplum", "Hukuk", "Sansasyon", "Redaksiyon", "Kültür/Sanat"],
+      "cevap": 3,
+      "aciklama": "Gazetenin okurlarına yaptığı bilgilendirme ve duyurular redaksiyon başlığındadır. Hukuk ise yasa yorumları ve mahkeme kararlarını kapsar.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "yazim-02-15",
+      "soru": "Basın Birliği Kanunu'nun kabul edildiği ve gazetecinin \"doğruyu, ciddiyi kovalayan, heyecan verici haberden ve laubalilikten kaçınan kişi\" olarak tanımlandığı dönemle ilgili tarih hangisidir?",
+      "secenekler": ["13 Haziran 1952", "10 Ocak 1961", "29 Ekim 1923", "14 Temmuz 1938", "1 Mayıs 1945"],
+      "cevap": 3,
+      "aciklama": "Basın Birliği Kanunu 14 Temmuz 1938'de kabul edilmiştir. 1952 ve 1961 tarihleri 5953 ve 212 sayılı yasalara aittir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "yazim-02-16",
+      "soru": "Gazeteciyi \"fikir ve sanat işlerinde ücret karşılığı çalışan kişi\" olarak tanımlayan yasal düzenleme aşağıdakilerden hangisidir?",
+      "secenekler": ["Basın Birliği Kanunu", "5953 Sayılı Kanun ve onu değiştiren 212 Sayılı Yasa", "Türkiye Gazetecileri Hak ve Sorumluluk Bildirgesi", "Uluslararası Gazetecilik Federasyonu tüzüğü", "İş Kanunu"],
+      "cevap": 1,
+      "aciklama": "5953 Sayılı Kanun (1952) ve onu değiştiren 212 Sayılı Yasa (1961), 1. maddede gazeteciyi bu şekilde tanımlar; bu kişiler İş Kanunu'ndaki \"işçi\" tanımının dışında kalır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "yazim-02-17",
+      "soru": "Profesyonel gazeteciyi, bir ya da birkaç basın organına asli, sürekli ve ücretli olarak katkı veren ve gelirinin büyük bölümünü bu işten kazanan kişi olarak tanımlayan kuruluş hangisidir?",
+      "secenekler": ["Uluslararası Gazetecilik Federasyonu", "Türk Basın Birliği", "Matbuat Umum Müdürlüğü", "Basın İlan Kurumu", "UNESCO"],
+      "cevap": 0,
+      "aciklama": "Bu tanım Uluslararası Gazetecilik Federasyonu'na aittir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "yazim-02-18",
+      "soru": "Ünitede efsanevi, maceracı gazeteci tipinin yerini alan ve \"güncel gerçeklerin güvenilir araştırıcısı\" olarak tanımlanan gazeteci tipinin bir sonraki adımı nedir?",
+      "secenekler": ["Magazin gazeteciliği", "Yurttaş gazeteciliği", "Uzman gazetecilik", "Ajans gazeteciliği", "Sorumsuzca aktarma"],
+      "cevap": 2,
+      "aciklama": "Maceracı tipin yerini araştırmacı gazeteci almıştır; araştırmacı gazeteciliğin bir sonraki adımı uzman gazeteciliktir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "yazim-02-19",
+      "soru": "Ünitede gazete ve gazeteciye \"hava kadar gerekli\" olduğu söylenen şey ve gazetecilerin üstlendiği görev sırasıyla hangisinde doğru verilmiştir?",
+      "secenekler": ["Para – devletin sözcüsü olmak", "Özgürlük – kamuoyunun bağımsız temsilcisi olmak", "Reklam – okuru eğlendirmek", "Ün – yöneticilere danışmanlık", "Arşiv – sansürü uygulamak"],
+      "cevap": 1,
+      "aciklama": "Okurun güvenini her gün tazelemek için gazete ve gazeteciye hava kadar gerekli olan şey özgürlüktür; gazeteciler kamuoyunun bağımsız temsilcileridir.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "yazim-02-20",
+      "soru": "Ünitede gazetecinin temel haber kaynağı olarak gösterilen ve çoğu zaman \"ketum\" davrandığı belirtilen kaynak hangisidir?",
+      "secenekler": ["Arşiv", "Haber ajansı", "İnternet", "Basın bülteni", "İnsan"],
+      "cevap": 4,
+      "aciklama": "Gazetecinin temel haber kaynağı insandır. Kaynak kişiler gazeteciden çekinir, ağzı sıkı davranır; bu yüzden onlarla dürüst ve sağlam ilişki kurmak gerekir.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "yazim-02-21",
+      "soru": "Aşağıdakilerden hangisi ünitede iyi bir gazetecide bulunması gereken özellikler arasında **sayılmaz**?",
+      "secenekler": ["İyi bir eğitim ve kültür düzeyi", "İtici olmama", "Meraklı olma", "Yabancı dil bilmek", "Özgüvene sahip olma"],
+      "cevap": 3,
+      "aciklama": "Kitabın listesinde yabancı dil bilmek yer almaz. Eğitim ve kültür düzeyi, itici olmama, merak ve özgüven listededir.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "yazim-02-22",
+      "soru": "I. Kuşkucu olma\nII. Mücadelecilik (çabuk pes etmeme)\nIII. Hislerini denetim altında tutabilme\nIV. Hızlı analiz ve sentez yapabilme\nYukarıdakilerden hangileri gazetecide bulunması gereken özelliklerdendir?",
+      "secenekler": ["Yalnız I", "I ve II", "II ve III", "I, II ve IV", "I, II, III ve IV"],
+      "cevap": 4,
+      "aciklama": "Dört özellik de gazetecide bulunması gereken nitelikler listesinde yer alır.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "yazim-02-23",
+      "soru": "Haberci olay yerinden ayrılırken aşağıdakilerden hangisini denetlemek zorunda **değildir**?",
+      "secenekler": ["1K+5N sorularının hepsine yanıt alıp almadığını", "Olayın taraflarının görüşlerini alıp almadığını", "Görgü tanıklarının görüşlerini alıp almadığını", "Haberin hangi sayfada yayımlanacağını", "Kişilerin kimlik bilgilerinin eksiksiz olup olmadığını"],
+      "cevap": 3,
+      "aciklama": "Haberci olay yerinde 1K+5N'yi, taraf ve görgü tanığı görüşlerini, kimlik bilgilerini denetler. Sayfa yerleşimi yazı işlerinin kararıdır.",
+      "onemli": ["4.8"]
+    },
+    {
+      "id": "yazim-02-24",
+      "soru": "Ünitede gazetecilikte \"biçem\" ile ilgili hangi yargı yer alır?",
+      "secenekler": ["Biçem, bütün gazetecilerin kullanmak zorunda olduğu ortak bir dildir.", "Biçem yalnızca köşe yazarları için geçerlidir.", "Her gazeteci haber yazarken kendi kimliğini yansıtan biçemi uygular.", "Biçem, Türkçe kurallarının dışına çıkmayı zorunlu kılar.", "Biçem, yalnızca ajans haberlerinde kullanılır."],
+      "cevap": 2,
+      "aciklama": "Gazetecilikte biçem ortak bir dil değildir; her gazeteci kendi kimliğini yansıtan biçemi kullanır. Öneriler anlaşılırlık, şeffaflık ve canlılığı amaçlar.",
+      "onemli": ["4.9"]
+    },
+    {
+      "id": "yazim-02-25",
+      "soru": "Habere gitmeden önce yapılması gereken ön hazırlıkların başında aşağıdakilerden hangisi gelir?",
+      "secenekler": ["Ajans bültenini okumak", "Arşiv araştırması yapmak", "Diğer gazetelerin haberlerine bakmak", "Olay yerinde beklemek", "Kaynakla özel ilişki kurmak"],
+      "cevap": 1,
+      "aciklama": "Ön hazırlıkların başında, konu olan olay ya da kişiyle ilgili o güne kadar yazılmış her şeyi gözden geçiren arşiv araştırması gelir.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "yazim-02-26",
+      "soru": "\"…………… başlıca görevi, güncel olayların farklı yönlerini aydınlatacak malzemeyi sağlamaktır.\" Boşluğa aşağıdakilerden hangisi gelmelidir?",
+      "secenekler": ["Televizyonun", "Haber ajansının", "Radyonun", "İnternetin", "Arşivin"],
+      "cevap": 4,
+      "aciklama": "Bu görev arşivindir. Kitaba göre habercinin en önemli yardımcısı da arşivdir.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "yazim-02-27",
+      "soru": "Haberci olayın geçmiş aşamalarını sık sık güncellediği arşivinden yararlanarak aktarırsa hangi sonuç elde edilir?",
+      "secenekler": ["Olayın anlaşılırlığı pekişir.", "Haber daha uzun sürede yayımlanır.", "Haberin önemliliği azalır.", "Haber yorum yazısına dönüşür.", "Kaynağa gerek kalmaz."],
+      "cevap": 0,
+      "aciklama": "Olayın geçmişinin arşivden aktarılması, hedef kitlenin olayı daha iyi anlamasını sağlar.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "yazim-02-28",
+      "soru": "Bazı görüşlere göre gazetecilerin haber öncesinde arşivden yararlanırken neden \"ihtiyatlı\" davranması gerekir?",
+      "secenekler": ["Arşivlerin çoğu yanlış bilgi içerdiği için", "Arşiv kullanmak yasal olarak yasak olduğu için", "Fazla ön bilgi gazeteciyi koşullandırıp nesnellikten uzaklaştırabileceği için", "Arşiv araştırması çok pahalı olduğu için", "Arşivler yalnızca yöneticilere açık olduğu için"],
+      "cevap": 2,
+      "aciklama": "Fazla ön bilgiyle donatılan gazetecinin koşullanıp nesnellikten uzaklaşabileceği ve konuyu saptırabileceği ileri sürülür; bu yüzden ihtiyat önerilir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "yazim-02-29",
+      "soru": "1. ünitede sayılan, bir haberi anlaşılır biçimde yazamayan gazetecinin üç temel sorunundan biri aşağıdakilerden hangisidir?",
+      "secenekler": ["Dile hâkim olması", "Geniş bir kelime hazinesine sahip olması", "Hızlı analiz ve sentez yapabilmesi", "Bir iletisi olduğu hâlde onu anlaşılır biçimde ifade etme yetisine sahip olmaması", "Düşüncelerini düzgün ifade edebilmesi"],
+      "cevap": 3,
+      "aciklama": "Üç sorundan biri, aktaracak bir iletisi olsa da onu anlaşılır ifade etme yetisinin bulunmamasıdır. Diğer şıklar gazetecide bulunması gereken olumlu özelliklerdir."
+    }
+  ]
+}

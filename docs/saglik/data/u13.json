@@ -1,0 +1,560 @@
+{
+  "unite": 13,
+  "kartlar": [
+    {
+      "on": "Sağlık okuryazarlığı terimi",
+      "arka": "İlk kez 1974'te Simonds'ın \"Sosyal Politika Olarak Sağlık Eğitimi\" kitabında kullanıldı."
+    },
+    {
+      "on": "Amerikan Tıp Kurumu tanımı",
+      "arka": "Reçeteleri, randevu kâğıtlarını ve diğer sağlık materyallerini okuyabilme ve anlama becerisi."
+    },
+    {
+      "on": "DSÖ tanımı",
+      "arka": "Bireyin bilgiye ulaşma, anlama ve kullanma gücünü ve motivasyonunu belirleyen bilişsel ve sosyal beceriler."
+    },
+    {
+      "on": "Sezgin'in tanımı",
+      "arka": "Temel sağlık bilgisi birikimi; bu bilgiye erişme, anlama, kullanma ve diğer kişilere/kuşaklara aktarabilme."
+    },
+    {
+      "on": "İyi sağlık okuryazarlığı",
+      "arka": "Tıbbi terimlere aşina olmak ve bu terimleri anlaşılır şekilde ifade edebilmek."
+    },
+    {
+      "on": "Okuryazarlığın amaçlarını belirleyenler",
+      "arka": "Bağlam, kültürel alt yapı, sağlık hizmetlerine ulaşım, sunum biçimleri. Kültür sosyal öğrenme kuramıyla ilişkili."
+    },
+    {
+      "on": "Nutbeam'ın üç türü",
+      "arka": "İşlevsel, interaktif, eleştirel sağlık okuryazarlığı."
+    },
+    {
+      "on": "İşlevsel sağlık okuryazarlığı",
+      "arka": "Sağlık riskleri hakkında gerçek bilgi verme ve sağlık sisteminin nasıl kullanılacağını vurgulama; bireye yönelik."
+    },
+    {
+      "on": "İnteraktif sağlık okuryazarlığı",
+      "arka": "Bilgi biriktirme kapasitesi, motivasyon ve kendine güven; bireysel kazanıma yönelik."
+    },
+    {
+      "on": "Eleştirel sağlık okuryazarlığı",
+      "arka": "Sağlık hizmeti sunanlardan ve medyadan edinilen bilgileri doğru yorumlama; sosyal ve politik hareketin desteklenmesi."
+    },
+    {
+      "on": "İnternet ve sağlık okuryazarlığı",
+      "arka": "Çok yararlı ve çok sayıda yanlış–zararlı bilgi; sorunlu mecra. Sağlık en çok araştırılan konulardan."
+    },
+    {
+      "on": "Düşük okuryazarlıkta hasta tutumu",
+      "arka": "Korku, güvensizlik, özsaygı eksikliği; durumunu gizler, soru soramaz; asimetrik iletişim."
+    },
+    {
+      "on": "Asimetrik iletişimin en büyük riski",
+      "arka": "Hastanın hastane hizmetlerinden kaçması ve kendi hastalığına duyarsızlaşması."
+    },
+    {
+      "on": "Düşük sağlık okuryazarlığının üç sonucu",
+      "arka": "Mali yük; birey ve toplum sağlığını riske sokma; yanlış sağlık bilinci ve kültürü oluşumuna aracılık."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-13-01",
+      "soru": "Sağlık iletişimi amaçlarının gerçekleştirilmesinde en önemli belirleyicilerden biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sağlık okuryazarlığı",
+        "Hekim sayısı",
+        "Hastane büyüklüğü",
+        "Sigorta kapsamı",
+        "Reklam bütçesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlık okuryazarlığı, sağlık iletişimi amaçlarının gerçekleştirilmesinde en önemli belirleyicilerden biridir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "saglik-13-02",
+      "soru": "Sağlık okuryazarlığı günümüzde okuryazarlığın yanı sıra hangi okuryazarlığı da gerektirir?",
+      "secenekler": [
+        "Yalnızca hukuk okuryazarlığını",
+        "Bilgisayar, internet gibi teknolojik araçlara özgü okuryazarlığı",
+        "Yalnızca matematik okuryazarlığını",
+        "Yalnızca müzik okuryazarlığını",
+        "Yalnızca coğrafya okuryazarlığını"
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık okuryazarlığı, okuryazarlığın yanında bilgisayar ve internet gibi teknolojik araçlara özgü okuryazarlığı da gerektirir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "saglik-13-03",
+      "soru": "\"Sağlık okuryazarlığı\" terimi ilk kez kim tarafından, hangi yıl ve hangi kitapta kullanılmıştır?",
+      "secenekler": [
+        "Nutbeam, 1990, Sağlık İletişimi",
+        "Ratzan, 1980, Sağlık ve Eğitim",
+        "Illich, 1976, Sağlığın Gaspı",
+        "Sezgin, 2011, Tıbbileştirilen Yaşam",
+        "Simonds, 1974, \"Sosyal Politika Olarak Sağlık Eğitimi\""
+      ],
+      "cevap": 4,
+      "aciklama": "Terim ilk kez 1974'te Simonds'ın \"Sosyal Politika Olarak Sağlık Eğitimi\" (Health Education as Social Policy) kitabında kullanılmıştır.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "saglik-13-04",
+      "soru": "Ratzan'dan aktaran Sezgin'e göre sağlık okuryazarlığı kimleri ilgilendirir ve hangi sistemlerle bağlantılıdır?",
+      "secenekler": [
+        "Yalnızca hekimleri; sağlık sistemiyle",
+        "Yalnızca hastaları; ilaç sistemiyle",
+        "Herkesi; sağlık sistemi, eğitim sistemi ve kitle iletişimiyle",
+        "Yalnızca öğrencileri; eğitim sistemiyle",
+        "Yalnızca devleti; hukuk sistemiyle"
+      ],
+      "cevap": 2,
+      "aciklama": "Ratzan, sağlık sistemi, eğitim sistemi, kitle iletişimi ve sağlık okuryazarlığı arasında bağ olduğunu; sağlık tüm toplumsal kesimleri ilgilendirdiği için sağlık okuryazarlığının herkesi ilgilendirdiğini belirtir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "saglik-13-05",
+      "soru": "Amerikan Tıp Kurumu'na göre sağlık okuryazarlığı nedir?",
+      "secenekler": [
+        "Reçete, randevu belgesi ve benzeri sağlık materyallerini okuyup kavrayabilme becerisi",
+        "Tıp fakültesinden mezun olma",
+        "İnternette arama yapabilme",
+        "İlaç üretme becerisi",
+        "Hastane yönetebilme"
+      ],
+      "cevap": 0,
+      "aciklama": "1990'larda Amerikan Tıp Kurumu sağlık okuryazarlığını reçeteleri, randevu kâğıtlarını ve diğer sağlık materyallerini okuyabilme ve anlama becerisi olarak tanımlamıştır.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "saglik-13-06",
+      "soru": "Dünya Sağlık Örgütü sağlık okuryazarlığını nasıl tanımlamıştır?",
+      "secenekler": [
+        "Reçete okuma becerisi",
+        "Tıbbi terimleri ezberleme",
+        "Bilgisayar kullanma becerisi",
+        "Hekimle konuşma becerisi",
+        "Sağlığı sürdürmeye katkı veren biçimde bireyin bilgiye ulaşma, anlama ve kullanma gücünü ve motivasyonunu belirleyen bilişsel ve sosyal beceriler"
+      ],
+      "cevap": 4,
+      "aciklama": "DSÖ'ye göre sağlık okuryazarlığı, sağlığı sürdürmeye katkı veren biçimde bireyin bilgiye ulaşma, anlama ve kullanma gücünü ve motivasyonunu belirleyen bilişsel ve sosyal becerilerdir.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "saglik-13-07",
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Bireylerin kendi sağlıklarına ilişkin karar alma süreçleri ve davranışlarıyla ilgili değildir.",
+        "Sağlıklı olmayı sürdürmeyi sağlayan yollarla ilgilidir.",
+        "Bireylerin kendi sağlıklarına ilişkin karar alma süreçleriyle ilgilidir.",
+        "Bireylerin toplum sağlığına ilişkin karar alma süreçleriyle ilgilidir.",
+        "Bilgiyi kullanabilmeyi ve diğer kişilere aktarabilmeyi de kapsar."
+      ],
+      "cevap": 0,
+      "aciklama": "Sezgin'e göre sağlık okuryazarlığı bireylerin kendi sağlıklarına ve toplum sağlığına yönelik karar alma süreçleri ve davranışlarıyla ilgilidir; ilgisiz olduğu söylenemez.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "saglik-13-08",
+      "soru": "Sağlık metinleri profesyonel sağlık bilgisine sahip olmayan bireyler ile sağlık profesyonelleri arasında nasıl bir iletişime dayanır?",
+      "secenekler": [
+        "Simetrik",
+        "Asimetrik",
+        "Hiç iletişime dayanmaz",
+        "Yalnızca sözsüz",
+        "Yalnızca yazılı"
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık metinleri, profesyonel bilgisi olmayanlar ile sağlık profesyonelleri tarafından farklı okunan asimetrik bir iletişime dayanır; bu asimetri sağlık hizmeti sunanların kendi aralarındaki okuryazarlık farklarından da kaynaklanır.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "saglik-13-09",
+      "soru": "İyi bir sağlık okuryazarlığı için aşağıdakilerden hangisi gereklidir?",
+      "secenekler": [
+        "Yalnızca tıbbi terimleri ezberlemek",
+        "Tıbbi terimlere aşina olmanın yanında bu terimleri anlaşılır biçimde ifade edebilmek",
+        "Yalnızca internet kullanmak",
+        "Yalnızca hekime güvenmek",
+        "Yalnızca ilaç kullanmak"
+      ],
+      "cevap": 1,
+      "aciklama": "İyi sağlık okuryazarlığı yalnızca tıbbi terimlere aşina olmakla kazanılmaz; bu terimleri anlaşılır şekilde ifade edebilmek ve belirli bir sağlık konusu bağlamında nasıl anlamlandırılacağını bilmek de gerekir.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "saglik-13-10",
+      "soru": "Aşağıdakilerden hangisi sağlık okuryazarlığının amaçlarının ne kadar gerçekleşeceğini belirleyen etkenlerden biri **değildir**?",
+      "secenekler": [
+        "Eylemin gerçekleştiği ortam (bağlam)",
+        "Bireyin kültürel alt yapısı",
+        "Sağlık hizmetlerine ulaşım",
+        "Hekimin kıdem yılı",
+        "Sağlık hizmetlerinin sunum biçimleri"
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık okuryazarlığının amaçları bağlam, bireyin kültürel alt yapısı, sağlık hizmetlerine ulaşım ve sunum biçimleriyle belirlenir. Kültürel alt yapı, sağlık iletişiminde sosyal öğrenme kuramına temas eder.",
+      "onemli": [
+        "1.10"
+      ]
+    },
+    {
+      "id": "saglik-13-11",
+      "soru": "Nutbeam'a göre sağlık okuryazarlığıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca kişisel faydaları vardır.",
+        "Yalnızca sosyal faydaları vardır.",
+        "Hem kişisel hem sosyal faydaları vardır; sosyal, ekonomik ve çevresel etkilerine dair farkındalık da artırılmalıdır.",
+        "Hiçbir faydası yoktur.",
+        "Yalnızca ekonomik faydası vardır."
+      ],
+      "cevap": 2,
+      "aciklama": "Nutbeam'a göre sağlık okuryazarlığının hem kişisel hem sosyal faydaları vardır ve bir kaynak olarak yalnızca kişisel çıkara değil sosyal, ekonomik ve çevresel etkilerine dair farkındalığı da artırmalıdır.",
+      "onemli": [
+        "1.11"
+      ]
+    },
+    {
+      "id": "saglik-13-12",
+      "soru": "Nutbeam'ın sağlık okuryazarlığı sınıflaması aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Tıbbi, sosyal, çevresel",
+        "Birincil, ikincil, üçüncül",
+        "Bireysel, grup, kitle",
+        "Temel, orta, ileri",
+        "İşlevsel, interaktif, eleştirel"
+      ],
+      "cevap": 4,
+      "aciklama": "Nutbeam sağlık okuryazarlığını işlevsel, interaktif ve eleştirel olmak üzere üç türe ayırır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "saglik-13-13",
+      "soru": "Sağlık riskleri hakkında bireylere gerçek bilgi verilmesi ve sağlık sisteminin nasıl kullanılacağının vurgulanması hangi sağlık okuryazarlığı türüdür?",
+      "secenekler": [
+        "İnteraktif sağlık okuryazarlığı",
+        "Eleştirel sağlık okuryazarlığı",
+        "İşlevsel sağlık okuryazarlığı",
+        "Bilgisayar okuryazarlığı",
+        "Medya okuryazarlığı"
+      ],
+      "cevap": 2,
+      "aciklama": "İşlevsel sağlık okuryazarlığı, toplumsal yararı da olmakla birlikte daha bireye yönelik olarak sağlık riskleri hakkında gerçek bilgi verilmesi ve sağlık sisteminin nasıl kullanılacağının vurgulanmasıdır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "saglik-13-14",
+      "soru": "Bireyin bilgi biriktirme kapasitesini artırma, motive etme ve kendine güven geliştirmesi üzerine odaklanan, daha çok bireysel kazanıma yönelik sağlık okuryazarlığı türü hangisidir?",
+      "secenekler": [
+        "İnteraktif",
+        "İşlevsel",
+        "Eleştirel",
+        "Toplumsal",
+        "Teknolojik"
+      ],
+      "cevap": 0,
+      "aciklama": "İnteraktif sağlık okuryazarlığı, bireyin bilgi biriktirme kapasitesini artırma, motive etme ve kendine güven geliştirmesi üzerine odaklıdır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "saglik-13-15",
+      "soru": "Bireyin sağlık hizmeti sunanlardan ve medyadan edindiği sağlık bilgilerini doğru yorumlayıp değerlendirmesini ve böylece sosyal ve politik hareketi desteklemesini bekleyen sağlık okuryazarlığı türü hangisidir?",
+      "secenekler": [
+        "İşlevsel",
+        "İnteraktif",
+        "Bireysel",
+        "Eleştirel",
+        "Teknik"
+      ],
+      "cevap": 3,
+      "aciklama": "Eleştirel sağlık okuryazarlığında bireyin sağlık bilgilerini ve medyadaki sağlık haberlerini doğru yorumlaması ve değerlendirmesi, bu sorgulamayla sağlığa ilişkin sosyal ve politik hareketin desteklenmesi ve toplumsal kazanım öngörülür.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "saglik-13-16",
+      "soru": "Sağlık okuryazarlığıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Sağlık okuryazarlığı, bireylerin sağlık hizmetlerinden yararlanma ve sonuç alma biçimlerini etkiler.",
+        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş oluşturulamamıştır.",
+        "Bilgisayar okuryazarlığı da bir sağlık okuryazarlığı biçimi sayılır.",
+        "İnternette sağlık bilgisine erişim sağlık okuryazarlığı açısından önemlidir.",
+        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş vardır."
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş oluşturulamamış olması önemli bir sorundur.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "saglik-13-17",
+      "soru": "Bilgisayar okuryazarlığının sağlık okuryazarlığı ile ilgili en önemli sorunu nedir?",
+      "secenekler": [
+        "Bilgisayarların pahalı olması",
+        "Bilgisayarların sağlık bilgisi içermemesi",
+        "Sağlık okuryazarlığı yetersiz bazı kişilerin aynı zamanda bilgisayara erişim konusunda da deneyim eksikliği yaşaması",
+        "Hekimlerin bilgisayar kullanmaması",
+        "Bilgisayarların yasak olması"
+      ],
+      "cevap": 2,
+      "aciklama": "Bilgisayar okuryazarlığı sağlık bilgisine erişim yolu olduğu için bir sağlık okuryazarlığı biçimi sayılır; ancak okuryazarlığı yetersiz bazı kişiler bilgisayara erişimde de deneyim eksikliği yaşar.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "saglik-13-18",
+      "soru": "İnternetin sağlık okuryazarlığı bakımından sorunlu bir mecra olmasının nedeni nedir ve sağlık internette nasıl bir konumdadır?",
+      "secenekler": [
+        "Hiç sağlık bilgisi içermemesi; en az araştırılan konudur.",
+        "Birçok yararlı bilginin yanında çok sayıda yanlış ve zararlı sağlık bilgisi sunması; en çok araştırılan konulardan biridir.",
+        "Yalnızca hekimlerin kullanması; arka sıralardadır.",
+        "Çok pahalı olması; hiç araştırılmaz.",
+        "Yalnızca reklam içermesi; ortalama araştırılır."
+      ],
+      "cevap": 1,
+      "aciklama": "İnternet birçok faydalı sağlık bilgisinin yanında çok sayıda yanlış ve zararlı bilgi sunduğu için sorunlu bir mecradır; fazla bilgi içermesi ve hızlı erişim nedeniyle sağlık internette en çok araştırılan konulardandır.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "saglik-13-19",
+      "soru": "Sağlık okuryazarlığında kelimeleri anlama ve önemli kısımları fark etmenin dışında hangi beceri de önemlidir?",
+      "secenekler": [
+        "Sayıları yorumlayabilme",
+        "Şarkı söyleme",
+        "Resim çizme",
+        "Yabancı dil konuşma",
+        "Hızlı yazı yazma"
+      ],
+      "cevap": 0,
+      "aciklama": "Belirli bir okuryazarlık seviyesinin zorunlu olduğu sağlık okuryazarlığında kelimeleri anlama ve önemli kısımları fark etmenin yanında sayıları yorumlayabilme de önemlidir.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "saglik-13-20",
+      "soru": "Sağlık okuryazarlığı hangi koşulda amaçlanan hedeflerine ulaşabilir?",
+      "secenekler": [
+        "Yalnızca sağlık hizmetleri geliştirildiğinde",
+        "Yalnızca eğitim artırıldığında",
+        "Yalnızca iletişim araçları yaygınlaştırıldığında",
+        "Sağlık, eğitim ve iletişim programlarının bir arada planlandığı bir yapıda; ayrıca temel okuryazarlık düzeyi ve iletişim araçlarına erişim olanağı sağlandığında",
+        "Yalnızca internet yaygınlaştırıldığında"
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık okuryazarlığı ancak sağlığın, eğitimin ve iletişim programlarının bir arada planlandığı yapıda hedeflerine ulaşır; temel okuryazarlık düzeyi ve iletişim araçlarına erişim–paylaşım olanağı olmadan belirli bir düzey yakalanamaz.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "saglik-13-21",
+      "soru": "Sağlık okuryazarlığı yetersiz kişilerin sağlık konusunda yaşadığı duygular ve bu duygulara verdikleri tepki nedir?",
+      "secenekler": [
+        "Güven ve özgüven; durumlarını açıkça anlatırlar.",
+        "Öfke; hekimlere saldırırlar.",
+        "Neşe; hekimlerle şakalaşırlar.",
+        "Korku, güvensizlik, özsaygı eksikliği; durumlarını gizlemeye çalışırlar.",
+        "Hiçbir duygu; tepkisiz kalırlar."
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık okuryazarlığı yetersiz kişiler korku, güvensizlik ve özsaygı eksikliği yaşar, durumlarını gizlemeye çalışır; bu yüzden durumlarını anlatmaları güçleşir ve sınırlı iletişimle yetinirler.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "saglik-13-22",
+      "soru": "Düşük sağlık okuryazarlığına bağlı güvensizlik ve sınırlı iletişim hastaların neyi yapamamasına yol açar ve hangi iletişim türünü doğurur?",
+      "secenekler": [
+        "Soru sorma, açıklama isteme, yanlış/eksik anladığını bildirme; simetrik iletişim",
+        "Tedaviyi kabul etme; asimetrik iletişim",
+        "Para ödeme; simetrik iletişim",
+        "Hekim değiştirme; karşılıklı iletişim",
+        "Soru sorma, açıklama isteme, yanlış/eksik anladığını bildirme; asimetrik iletişim"
+      ],
+      "cevap": 4,
+      "aciklama": "Hastalar soru soramaz, açıklama isteyemez, yanlış ya da eksik anladıklarını bildiremez; böylece simetrik (karşılıklı) değil asimetrik iletişim gerçekleşir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "saglik-13-23",
+      "soru": "Asimetrik iletişimin sürmesi durumunda sağlık konusunda olası en büyük risk nedir?",
+      "secenekler": [
+        "Hastanın hastane hizmetlerine aşırı yönelmesi",
+        "Hastanın hekimi değiştirmesi",
+        "Hastanın hastane hizmetlerinden kaçışa yönelmesi ve kendi hastalığı konusunda duyarsızlaşması",
+        "Hastanın ilaç kullanmaması",
+        "Hastanın internete başvurması"
+      ],
+      "cevap": 2,
+      "aciklama": "Asimetrik iletişim sürerse hasta hastane hizmetlerinden kaçabilir ve kendi hastalığı konusunda duyarsızlaşabilir; sağlıkta olası en büyük risk budur.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "saglik-13-24",
+      "soru": "Sağlık alanındaki iletişim sorunlarından biri aşağıdakilerden hangisidir ve nerede daha kolay ve çabuk ortaya çıkar?",
+      "secenekler": [
+        "Terimlerin hastanın anlayacağı biçimde sunulamaması; çocuk, yaşlı ve hasta sayısının çok, zamanın dar olduğu Türkiye gibi yerlerde",
+        "Hekimlerin çok fazla zaman ayırması; hasta sayısının az olduğu yerlerde",
+        "Hastaların terimleri çok iyi bilmesi; gelişmiş ülkelerde",
+        "Hekimlerin hastaları dinlememesi; yalnızca özel hastanelerde",
+        "Terimlerin çok basit olması; kırsalda"
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlık terimleri hizmeti alanların anlayacağı şekilde sunulamaz, hekim bazen hastanın anlamadığını fark etmez; bu özellikle çocuk ve yaşlı nüfusun ve hasta sayısının çok, sirkülasyonun yoğun ve zamanın dar olduğu Türkiye gibi yerlerde kolay oluşur.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "saglik-13-25",
+      "soru": "Hekimlerin iş yükünün azaltılması ve hasta ile hizmet sunan arasındaki mesafenin kısaltılması için ne gerekir?",
+      "secenekler": [
+        "Hekim sayısının azaltılması",
+        "Hastalara daha az bilgi verilmesi",
+        "Yalnızca hekimin yapabileceği işlerin artırılması",
+        "Yardımcı sağlık hizmeti sağlayıcılarına ihtiyaç duyulması ve zamanın daha iyi kullanılması",
+        "Muayene sürelerinin kısaltılması"
+      ],
+      "cevap": 3,
+      "aciklama": "Hekimin iş yükü yalnızca uzmanlık ve hasta sayısından değil, yalnızca kendisinin yapması gereken ek işlerden de fazladır; yardımcı sağlık hizmeti sağlayıcıları zamanı iyi kullandırır, mesafeyi azaltır ve hastanın soru sorma ve doğru anlam çıkarma olasılığını artırır.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "saglik-13-26",
+      "soru": "Hastalar hastalıklarını iyi ifade edemediğinde hangi sorunlar doğar?",
+      "secenekler": [
+        "Yalnızca zaman kaybı",
+        "Teşhis ve tedavide sorunlar, ilaç piyasasının yanlış yönlendirilmesine kadar giden sorunlar ve bireysel ile kamusal mali yükler",
+        "Yalnızca hekimin işinin kolaylaşması",
+        "Sağlık harcamalarının azalması",
+        "Hasta memnuniyetinin artması"
+      ],
+      "cevap": 1,
+      "aciklama": "Hastalar hastalıklarını iyi ifade edemediğinde teşhis ve tedavide sorunlar kaçınılmazdır; ilaç piyasasının yanlış yönlendirilmesine kadar gidebilecek sorunlarla bireysel ve kamusal finansal yükler oluşur.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "saglik-13-27",
+      "soru": "Hasta tedaviyi anlamadığında ne olur?",
+      "secenekler": [
+        "Tedaviye tam uyar.",
+        "Hemen iyileşir.",
+        "Başka bir ülkeye gider.",
+        "Tedaviyi bırakır ya da süreci baştan başlatır.",
+        "Hekimini tercih etmez ama tedavi başarılı olur."
+      ],
+      "cevap": 3,
+      "aciklama": "Tedaviyi anlamayan hasta ya tedaviden uzaklaşır ya da süreci baştan başlatır; bu hem birey hem toplum ve ekonomi için istenmeyen bir durumdur.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "saglik-13-28",
+      "soru": "Sağlık okuryazarlığı düzeyi düşük kişilerin hizmet kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Hastanede tedavi olma oranları yüksek olanlardan azdır.",
+        "Sağlık hizmetini hiç kullanmazlar.",
+        "Sağlık hizmetini yüksek okuryazarlıklılarla aynı kullanırlar.",
+        "Tedavide her zaman başarı sağlarlar.",
+        "Hastanede tedavi olma oranları yüksek olanlardan fazladır, ama sağlık hizmetini eksik kullanırlar; hastalık süreğenleşir ve maliyet artar."
+      ],
+      "cevap": 4,
+      "aciklama": "Düşük okuryazarlıklı kişilerin hastanede tedavi olma oranı yüksek olanlardan fazladır; ancak hizmeti eksik kullandıkları için tedavi başarısız olur, hastalık süreğenleşir ve maliyet artar.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "saglik-13-29",
+      "soru": "Sağlık okuryazarlığı yeterli olmayan kişiler hizmet sunanlardan yeterli bilgiyi alamadıklarında nereye yönelir?",
+      "secenekler": [
+        "Yalnızca bilimsel dergilere",
+        "Aile, arkadaş, medya gibi kanallara; eksik ya da yanlış bilgi alma riskiyle",
+        "Yalnızca üniversitelere",
+        "Hiçbir kanala",
+        "Yalnızca hukuk bürolarına"
+      ],
+      "cevap": 1,
+      "aciklama": "Bu kişiler çevrelerine, yani aile, arkadaş ve medya gibi kanallara başvurur ve eksik veya yanlış bilgi alıp kullanmaya yönelir; bu yüzden güvenilir sağlık bilgisini nasıl toplayacaklarını öğrenmeleri gerekir.",
+      "onemli": [
+        "3.9"
+      ]
+    },
+    {
+      "id": "saglik-13-30",
+      "soru": "Aşağıdakilerden hangisi sağlık okuryazarlığındaki düşük düzeyin sonuçlarından biri **değildir**?",
+      "secenekler": [
+        "Mali yüklere neden olması",
+        "Birey sağlığını riske sokması",
+        "Toplum sağlığı üzerinde önemli bir etki yaratmaksızın yalnızca bireyin sağlığını riske sokması",
+        "Toplum sağlığını riske sokması",
+        "Toplumda sağlığa ilişkin yanlış bilinç ve kültür oluşumuna aracılık etmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Düşük sağlık okuryazarlığı mali yük doğurur, hem birey hem toplum sağlığını riske sokar ve yanlış sağlık bilinci ve kültürüne aracılık eder; toplum sağlığını etkilemediği söylenemez.",
+      "onemli": [
+        "3.10"
+      ]
+    },
+    {
+      "id": "saglik-13-31",
+      "soru": "Sağlık okuryazarlığının önemiyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Hekim ile hasta arasındaki güç farkını büyüterek asimetrik iletişimi güçlendirir.",
+        "Hastanın güvensizliğini gidermeye yardımcı olur.",
+        "Simetrik iletişimi güçlendirir.",
+        "Teşhis ve tedavide sorunları azaltır.",
+        "Toplum sağlığına ilişkin riskleri azaltır."
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlık okuryazarlığı güç farkını dengelemeye ve simetrik iletişimi güçlendirmeye yardımcıdır; asimetriyi güçlendiren düşük okuryazarlıktır.",
+      "onemli": [
+        "3.2",
+        "3.10"
+      ]
+    }
+  ]
+}

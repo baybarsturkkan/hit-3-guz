@@ -1,0 +1,774 @@
+{
+  "unite": 12,
+  "kartlar": [
+    {
+      "on": "Schober'in üçlü ayrımı",
+      "arka": "Sessiz (beden dili), sesli (vurgu, gülme, iç çekme, susma) ve nesnel (kıyafet, renk, aksesuar, koku, zaman) iletişim."
+    },
+    {
+      "on": "Sözsüz iletişim kanalları",
+      "arka": "Kinezik (beden), paralinguistik (ses), proksemi (mekân), haptik (dokunma), kronemi (zaman), estetik, fiziksel ve genel görünüş."
+    },
+    {
+      "on": "Kineziğin üç kategorisi",
+      "arka": "Ön-kinezik (fizyolojik; sinergoloji), mikro-kinezik (gruplandırma), sosyal kinezik (kültürlerarası)."
+    },
+    {
+      "on": "Sinergolojide mikro hareketler",
+      "arka": "Mikro-sabitleme (konsantrasyon), mikro-okşama (rahatlık), mikro-kaşıntı (bastırılmış tepki)."
+    },
+    {
+      "on": "Jest ve mimiklerin beşli sınıflandırması",
+      "arka": "Semboller, açıklayıcılar, tepki gösterimleri, düzenleyiciler, adaptörler."
+    },
+    {
+      "on": "Semboller (amblemler)",
+      "arka": "Sözsüz de kesin ve kültürel olarak ortak anlamı olan jestler (OK, V, buraya gel)."
+    },
+    {
+      "on": "V işaretinin kökeni",
+      "arka": "1415 Agincourt Savaşı: İngiliz okçuların kesilemeyen parmakları; Churchill yaygınlaştırdı."
+    },
+    {
+      "on": "Açıklayıcılar ve türleri",
+      "arka": "Konuşmaya eşlik edip tamamlayan jestler: batonlar, işaret ediciler, yönlendiriciler, göstericiler, çiziciler, ritmik, uzamsal."
+    },
+    {
+      "on": "Adaptör türleri",
+      "arka": "Öz (saçla oynamak), değiştirmeye yönelik (çantaya sarılmak), nesne odaklı (kalemle masaya vurmak)."
+    },
+    {
+      "on": "Esas jest ve mimiklerin üç türü",
+      "arka": "Anlatım (biyolojik, temel duygular), toplumsal (rol gereği), mimik jestler (öykünme, şematik, kod jestleri)."
+    },
+    {
+      "on": "Öğrenilen beden dilinin üç yolu",
+      "arka": "Kişisel keşif (kol kavuşturma), bilinçsiz taklit, çalışarak öğrenme."
+    },
+    {
+      "on": "FACS",
+      "arka": "Ekman ve Friesen; 43 hareket birimi, 10.000'den fazla yüz ifadesi; \"yüz bilimi\"nin en önemli aracı."
+    },
+    {
+      "on": "Sergileme kuralları",
+      "arka": "Evrensel duyguların ifadesini sınırlayan kültürel/durumsal kurallar (ör. Japonların üzüntüyü gülümsemeyle maskelemesi)."
+    },
+    {
+      "on": "Mikro ifade",
+      "arka": "Olumsuz uyarana tepki bastırılırken ortaya çıkan anlık sözsüz davranış; refleksif ve kısa oldukça doğruluğu artar."
+    },
+    {
+      "on": "Türkiye'de mimik çalışmaları",
+      "arka": "İlk: Mümtaz Turhan. 1968: Doğan Cüceloğlu (kültürlerarası). 1980'ler: Ayhan Lecompte (klinik tanı)."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-12-01",
+      "soru": "Otto Schober'e göre sözsüz iletişimin üç alt dalı hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Kinezik, proksemi, haptik",
+        "Ön-kinezik, mikro-kinezik, sosyal kinezik",
+        "Sözlü, yazılı ve görsel iletişim",
+        "Semboller, açıklayıcılar, adaptörler",
+        "Sessiz, sesli ve nesnel iletişim"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Schober sözsüz iletişimi sessiz (beden dili), sesli ve nesnel olarak üçe ayırır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-12-02",
+      "soru": "Schober'in sınıflandırmasında kıyafet, renk, aksesuar, çekicilik düzeyi, koku ve zamanı kullanma biçimi hangi dalda incelenir?",
+      "secenekler": [
+        "Nesnel iletişim",
+        "Sesli iletişim",
+        "Sessiz iletişim",
+        "Paralinguistik",
+        "Haptik"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İzlenimi tamamlayan bu unsurlar nesnel iletişim kapsamındadır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-12-03",
+      "soru": "Schober'e göre sesli gülmek, iç çekmek ve susma davranışı hangi iletişim dalına girer?",
+      "secenekler": [
+        "Nesnel iletişim",
+        "Sesli iletişim",
+        "Sessiz iletişim",
+        "Kinezik",
+        "Proksemi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sesli iletişim, vurgular ile sesli gülme, iç çekme ve susma gibi bağımsız ifadeleri kapsar.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-12-04",
+      "soru": "Sözsüz iletişim kanallarıyla ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Beden dili – kinezik",
+        "Vokal unsurlar – paralinguistik",
+        "Müzik, renk, koku – kinezik",
+        "Dokunma – haptik",
+        "Mekân ve mesafe – proksemi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Müzik, renk, koku ve tat kullanımı \"estetik\" kanalına girer; kinezik beden dilidir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-12-05",
+      "soru": "\"Kinezik\" kelimesi köken olarak nereden gelir?",
+      "secenekler": [
+        "Latince \"cinema\" (sinema)",
+        "Yunanca \"gnomon\" (yorum)",
+        "Almanca \"Kino\" (film)",
+        "Yunanca \"kinema\" (hareket)",
+        "Latince \"kinesis\" (duygu)"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kinezik Yunanca hareket anlamındaki \"kinema\"dan gelir; kinetik, kinematograf ve Almanca \"Kino\" da aynı köktendir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-12-06",
+      "soru": "Beden dilini kültürel yapıdan ayrı tutarak kişisel ve fizyolojik açıdan inceleyen kinezik kategorisi hangisidir?",
+      "secenekler": [
+        "Sosyal kinezik",
+        "Mikro-kinezik",
+        "Sinestezi",
+        "Paralinguistik",
+        "Ön-kinezik"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ön-kinezik fizyolojik açıdan inceler; sinergoloji de bu çerçevede ele alınır. Mikro-kinezik hareketleri gruplar, sosyal kinezik kültürlerarası farkları ortaya koyar.",
+      "onemli": [
+        "2.2",
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-12-07",
+      "soru": "Sinergolojiye göre bir tepkinin bastırılmasından doğan ve kılcal damarların genişlemesiyle oluşan mikro hareket hangisidir?",
+      "secenekler": [
+        "Mikro-kaşıntı",
+        "Mikro-okşama",
+        "Mikro-sabitleme",
+        "Mikro-kinezik",
+        "Mikro-ifade"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Mikro-kaşıntı bastırılmış tepkiden doğar. Mikro-sabitleme konsantrasyonu, mikro-okşama rahatlığı gösterir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-12-08",
+      "soru": "İletişim uzmanlarına göre iletişim sürecinin yaklaşık yüzde kaçı beden dili dışavurumlarıyla gerçekleşir?",
+      "secenekler": [
+        "%7",
+        "%60",
+        "%38",
+        "%20",
+        "%93"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Uzmanlar iletişim sürecinin yaklaşık %60'ının beden diliyle gerçekleştiği konusunda hemfikirdir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-12-09",
+      "soru": "Kaş çatma hareketinin hoşnutsuzluk, şaşkınlık, can sıkıntısı ya da kızgınlık anlamına gelebilmesi beden dilinin hangi özelliğini gösterir?",
+      "secenekler": [
+        "Jest ve mimiklerin her zaman tek ve kesin anlam taşıdığını",
+        "Beden dilinin kültürden bağımsız olduğunu",
+        "Jest ve mimiklerin anlamca yüklü ya da belirsiz olabileceğini; doğru anlamın ortamdan çıkarıldığını",
+        "Beden dilinin yalnızca bilinçli yapıldığını",
+        "Kaş çatmanın evrensel bir selamlaşma olduğunu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Jest ve mimikler anlamca çok yüklü ya da belirsiz olabilir; doğru anlam ortam ve iletişim durumuyla belirlenir.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "imaj-12-10",
+      "soru": "Ünitede beden dili ifadelerinin yönüyle ilgili yapılan genelleme hangisidir?",
+      "secenekler": [
+        "Olumlu ifadeler aşağıya, olumsuz ifadeler yukarıya yöneliktir",
+        "Yön ile duygu arasında ilişki yoktur",
+        "Tüm ifadeler yatay yöndedir",
+        "Olumlu ifadeler yukarıya, olumsuz ifadeler aşağıya yöneliktir",
+        "Olumsuz ifadeler her zaman sağa yöneliktir"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Olumlu beden dili ifadeleri yukarıya, olumsuzlar aşağıya yöneliktir (\"başı dik\", \"gözlerinin içi parlıyor\" gibi).",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "imaj-12-11",
+      "soru": "Knapp, Hart, Friedrich ve Shulman'ın 1971 çalışmasına göre konuyu değiştirmek ya da söz almak isteyen kişinin kullandığı ipuçları arasında hangisi **yoktur**?",
+      "secenekler": [
+        "40 derecelik açıyla öne doğru eğilmek",
+        "Göz temasını sık aralıklarla kesmek",
+        "Gergin bir biçimde gülümsemek",
+        "Yere sıkıca basmak",
+        "Gözlerini kapatıp arkasına yaslanmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sayılan ipuçları öne eğilme, göz temasını kesme, gergin gülümseme, büyük baş hareketleri, duruş değiştirme ve yere sıkıca basmadır.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "imaj-12-12",
+      "soru": "Sözsüz iletişim uzmanlarının jest ve mimikleri kullanım yeri ve amaçlarına göre ayırdığı beş kategori arasında hangisi **yoktur**?",
+      "secenekler": [
+        "Batonlar",
+        "Açıklayıcılar",
+        "Tepki gösterimleri",
+        "Semboller",
+        "Adaptörler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Beş kategori semboller, açıklayıcılar, tepki gösterimleri, düzenleyiciler ve adaptörlerdir. Batonlar açıklayıcıların bir alt türüdür.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-12-13",
+      "soru": "Sözlü anlatım olmadan da kültürel açıdan kesin ve ortak anlam taşıyan, kinezik uzmanlarınca \"amblem\" olarak da adlandırılan jestler hangileridir?",
+      "secenekler": [
+        "Adaptörler",
+        "Semboller",
+        "Düzenleyiciler",
+        "Açıklayıcılar",
+        "Tepki gösterimleri"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Semboller (emblems) \"OK\", \"barış\", \"buraya gel\" gibi kesin anlamlı hareketlerdir; anlamları ülkeden ülkeye ve zamanla değişebilir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-12-14",
+      "soru": "\"V\" işaretinin kökeni ünitede hangi olaya dayandırılır?",
+      "secenekler": [
+        "1976 Olimpiyat Oyunları",
+        "İkinci Dünya Savaşı'nda Nixon'ın zafer konuşması",
+        "1415 Agincourt Savaşı'nda İngiliz okçuların parmaklarının kesilmesi",
+        "1960'ların çiçek çocukları hareketi",
+        "Belçika'daki bir çocuk oyunu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Fransızlar yakaladıkları İngiliz okçuların işaret ve orta parmaklarını kesti; savaşı kazanan İngilizler hareketi \"kesemediniz\" anlamında kullandı. Churchill hareketi yaygınlaştırdı.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-12-15",
+      "soru": "Başparmak ve işaret parmağının birleştirilmesiyle yapılan daire işareti Japonya'da ve dalgıçlıkta sırasıyla ne anlama gelir?",
+      "secenekler": [
+        "Sıfır – tehlike",
+        "Lezzetli – oksijen bitti",
+        "Sarhoş – yukarı çık",
+        "Para – ben iyiyim, sen de iyi misin?",
+        "Hakaret – dur"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Japonya'da metal paraya benzetilerek \"para\", dalgıçlıkta \"ben iyiyim, sen de iyi misin?\" anlamına gelir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-12-16",
+      "soru": "Sözel mesaja eşlik eden, konuşmanın içeriğini tamamlayan ve sözel–sözsüz iletişim arasındaki destekleme ilişkisine benzer işlev gören jestler hangileridir?",
+      "secenekler": [
+        "Tepki gösterimleri",
+        "Semboller",
+        "Adaptörler",
+        "Düzenleyiciler",
+        "Açıklayıcılar"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Açıklayıcılar (illustrators) konuşmaya eşlik eder; örneğin daireden söz ederken havada daire çizmek.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-12-17",
+      "soru": "Kilit bir kelimeyi söylerken işaret parmağıyla masaya dokunmak hangi tür açıklayıcıdır?",
+      "secenekler": [
+        "Baton",
+        "Ritmik",
+        "Uzamsal",
+        "Çizici",
+        "Gösterici"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Batonlar bir kelimeyi ya da ifadeyi vurgulamak için kullanılır. Uzamsal açıklayıcılar mekânsal yerleşimi gösterir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-12-18",
+      "soru": "Surat asmak, kaş kaldırmak, alnın kırışması gibi, duyguları aktaran ve ansızın ortaya çıkan istem dışı mimiklere ne ad verilir; bunları en iyi kimler kontrol edebilir?",
+      "secenekler": [
+        "Semboller – dalgıçlar",
+        "Tepki gösterimleri – aktör ve aktrisler",
+        "Düzenleyiciler – yöneticiler",
+        "Adaptörler – çocuklar",
+        "Açıklayıcılar – öğretmenler"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Tepki gösterimleri (affect displays) istem dışıdır; rol yapma yeteneğinin kökeninde bunları kontrol edebilme vardır.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-12-19",
+      "soru": "Terfi talebi reddedilen çalışan konuşmaya devam ederken yöneticinin saatine bakması, telefonla oynaması ve çekmeceyi açıp kapaması hangi jest kategorisine örnektir?",
+      "secenekler": [
+        "Semboller",
+        "Açıklayıcılar",
+        "Düzenleyiciler",
+        "Tepki gösterimleri",
+        "Anlatım jestleri"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Düzenleyiciler iletişimin akışını ve kontrolünü sağlar; burada konuşmanın bittiği anlatılmaktadır.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-12-20",
+      "soru": "Gergin bir toplantıda kucağındaki çantaya sıkıca sarılan kişi hangi tür adaptör kullanmaktadır?",
+      "secenekler": [
+        "Öz-adaptör",
+        "Baton",
+        "Nesne odaklı adaptör",
+        "Değiştirmeye yönelik adaptör",
+        "Düzenleyici"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kişinin kendisini etraftakilerden korumasına yönelik adaptörler değiştirmeye yönelik adaptörlerdir (ayakları kenetleyip geri çekmek, çantaya sarılmak).",
+      "onemli": [
+        "3.9",
+        "3.10"
+      ]
+    },
+    {
+      "id": "imaj-12-21",
+      "soru": "Konuşma sırasında farkında olmadan kalemi masaya vurmak ya da yüzükle oynamak hangi adaptör türüdür?",
+      "secenekler": [
+        "Öz-adaptör",
+        "Değiştirmeye yönelik adaptör",
+        "Tepki gösterimi",
+        "Sembol",
+        "Nesne odaklı adaptör"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bir nesneyle yapılan bilinçsiz hareketler nesne odaklı adaptördür. Saçla oynamak ya da gözleri ovmak ise öz-adaptördür.",
+      "onemli": [
+        "3.10"
+      ]
+    },
+    {
+      "id": "imaj-12-22",
+      "soru": "Esas jest ve mimiklerin üç alt grubu hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Anlatım, toplumsal ve mimik jestler",
+        "Öz, değiştirme ve nesne odaklı",
+        "Kalıtımsal, öğrenilen ve taklit",
+        "Batonlar, çiziciler ve ritmik",
+        "Sessiz, sesli ve nesnel"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Esas jest ve mimikler anlatım (biyolojik), toplumsal (rol gereği) ve mimik jestler (öykünme, taklit) olarak üçe ayrılır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-12-23",
+      "soru": "Yorgun olmasına rağmen misafire güler yüz göstermek ya da üst odaya girince ayağa kalkmak hangi tür jest ve mimiklerdir?",
+      "secenekler": [
+        "Anlatım jestleri",
+        "Toplumsal jest ve mimikler",
+        "İkincil jestler",
+        "Mimik jestler",
+        "Kalıtımsal jestler"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bireyin toplumsal konumu ve rolü gereği yaptığı hareketler toplumsal jest ve mimiklerdir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-12-24",
+      "soru": "Pencereyi açan birinin yanında öksürüğünü duyurarak tekrarlamak, ikincil jestlerle ilgili hangi durumu örnekler?",
+      "secenekler": [
+        "İkincil jestlerin hiçbir bilgi vermediğini",
+        "İkincil jestlerin kalıtımsal olduğunu",
+        "İkincil jestlerin amaçlı kullanıldığında esas jestlere dönüştüğünü",
+        "İkincil jestlerin yalnızca yalnızken görüldüğünü",
+        "İkincil jestlerin sembol olduğunu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Esneme, öksürme gibi bedensel ikincil jestler amaçlı kullanılınca iletişim amaçlı esas jestlere dönüşür.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-12-25",
+      "soru": "Mutluluk ve üzüntü ifadelerinin, başkalarını görerek kopyalama imkânı olmayan doğuştan görme engelli çocuklarda da görülmesi neyi destekler?",
+      "secenekler": [
+        "Tüm mimiklerin öğrenildiğini",
+        "Görme engellilerin hiç mimik kullanmadığını",
+        "Mimiklerin yalnızca taklitle oluştuğunu",
+        "Bazı mimiklerin kalıtımsal olarak genlerle geçtiğini",
+        "Mimiklerin kültüre göre tamamen değiştiğini"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu durum özellikle üzüntü ve gülümseme gibi bazı mimiklerin kalıtımsal olduğu düşüncesini destekler.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-12-26",
+      "soru": "\"Hayır\" anlamında başı iki yana sallamak ya da geri atmak hangi bebeklik davranışına dayandırılır?",
+      "secenekler": [
+        "Annesini görünce gülümsemesine",
+        "Ağlarken başını sallamasına",
+        "Emme refleksine",
+        "Uyurken başını çevirmesine",
+        "Mamayı istemediğinde başını geri atmasına"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kalıtımsal bir dışavurum olan baş sallama, bebeğin mamayı istemediğinde başını geri atmasına dayanır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-12-27",
+      "soru": "Araştırmacıların öğrenilen beden dili dışavurumları için saydığı üç öğrenme türü hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Kişisel keşif, bilinçsiz taklit, çalışarak öğrenme",
+        "Kalıtım, içgüdü, refleks",
+        "Okul, aile, medya",
+        "Gözlem, deney, ödül",
+        "Semboller, açıklayıcılar, adaptörler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Öğrenilen beden dili kişisel keşif, bilinçsiz taklit ve üzerinde çalışarak öğrenme yoluyla oluşur.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-12-28",
+      "soru": "Kol kavuşturma hareketi için ünitede hangi değerlendirme yapılır?",
+      "secenekler": [
+        "Doğuştan gelen kalıtımsal bir harekettir",
+        "Evrenseldir ama doğuştan değildir; kişisel keşifle öğrenilir",
+        "Yalnızca Türk kültürüne özgüdür",
+        "Her zaman savunma anlamı taşır",
+        "Bir semboldür ve tek anlamı vardır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kol kavuşturma evrensel bir harekettir ama doğuştan gelmez; birey kollarını kıvırabildiğini keşfettikçe kullanır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-12-29",
+      "soru": "Sözsüz iletişim uzmanlarına göre iletişimde paylaşılan mesajların yüzde kaçı yalnızca yüz ifadeleriyle aktarılabilir?",
+      "secenekler": [
+        "%7",
+        "%38",
+        "%55",
+        "%60",
+        "%79"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Mesajların %55'lik bölümü yalnızca yüz ifadeleriyle aktarılabilir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-12-30",
+      "soru": "Niyet edilmeden yapılan, ani korku ya da hayret gibi yüz ifadelerine ne ad verilir?",
+      "secenekler": [
+        "Sembol",
+        "Toplumsal mimik",
+        "Baton",
+        "Duygusal ifade",
+        "Düzenleyici"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Niyet edilmemiş yüz ifadelerine \"duygusal ifade\" denir; niyet edilen ifadeler ise kültürden kültüre değişir.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-12-31",
+      "soru": "İletişim kurarken 250.000 kadar farklı mimiğin kullanıldığını ortaya koyan araştırmacı kimdir?",
+      "secenekler": [
+        "Paul Ekman",
+        "Izard",
+        "Otto Schober",
+        "Doğan Cüceloğlu",
+        "Ray Birdwhistell"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu sayı Ray Birdwhistell'e aittir; mimiklerin çokluğu onları beden dilinden daha çok yanlış yoruma açık kılar.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-12-32",
+      "soru": "Yüz ifadeleri ile beden arasında çelişkili sinyaller verildiğinde, gerçek ruh hâlini daha iyi yansıttığı kabul edilen uzuv hangisidir?",
+      "secenekler": [
+        "Ayaklar",
+        "Dudaklar",
+        "Kaşlar",
+        "Gözler",
+        "Eller"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yüzden en uzakta olan ayaklar, konuşma derinleştiğinde kontrol edilmeyi unutulduğu için en gerçekçi mesajı verebilir (Schober).",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-12-33",
+      "soru": "Türkiye'de mimiklere ilişkin ilk çalışmaları yapan kişi ve 1968'de yüz ifadelerini kültürlerarası olarak inceleyen psikolog sırasıyla kimlerdir?",
+      "secenekler": [
+        "Doğan Cüceloğlu – Mümtaz Turhan",
+        "Mümtaz Turhan – Doğan Cüceloğlu",
+        "Ayhan Lecompte – Üstün Dökmen",
+        "Mümtaz Turhan – Ayhan Lecompte",
+        "Acar Baltaş – Doğan Cüceloğlu"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İlk çalışmalar Mümtaz Turhan'a, 1968'deki kültürlerarası çalışma Doğan Cüceloğlu'na aittir. Ayhan Lecompte klinik tanı üzerine çalışmıştır.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-12-34",
+      "soru": "Ekman ve Friesen'in FACS sistemiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "6 hareket birimi ve 100 yüz ifadesi içerir",
+        "Yalnızca hayvanların yüz ifadelerini kodlar",
+        "43 hareket birimi ve 10.000'den fazla yüz ifadesi içerir",
+        "Ses tonunu ölçen bir sistemdir",
+        "250.000 hareket birimi içerir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: FACS atlasında yüz kaslarının 43 hareket birimi ve bunların birleşimiyle 10.000'den fazla ifade vardır; \"yüz bilimi\"nin en önemli aracıdır.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "imaj-12-35",
+      "soru": "FACS bulgularına göre diğer duyguların aksine yüzün her bölgesinde (ağız, yanak, alın, kaş) tanımlanan tek duygu hangisidir?",
+      "secenekler": [
+        "Mutluluk",
+        "Üzüntü",
+        "Tiksinme",
+        "Kızgınlık",
+        "Korku"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yalnızca kızgınlık yüzün her bölgesinde görülür. Üzüntü ve korku göz bölgesinde, tiksinme yüzün alt bölümünde belirir.",
+      "onemli": [
+        "5.7",
+        "5.8"
+      ]
+    },
+    {
+      "id": "imaj-12-36",
+      "soru": "FACS bulgularına göre sıklıkla şaşkınlık duygusuyla karıştırılan ve genellikle burun ile ağzın birlikte hareketiyle gösterilen duygu hangisidir?",
+      "secenekler": [
+        "Korku",
+        "Öfke",
+        "Üzüntü",
+        "Mutluluk",
+        "Tiksinme"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Tiksinme sıklıkla şaşkınlıkla karıştırılır ve yüzün alt bölümünde ifade edilir.",
+      "onemli": [
+        "5.7"
+      ]
+    },
+    {
+      "id": "imaj-12-37",
+      "soru": "Şaşkınlık duygusunun en belirgin ve ayırt edici göstergesi hangisidir?",
+      "secenekler": [
+        "Kaşların anlık bile olsa yukarı kalkması",
+        "Dudak kenarlarının aşağı düşmesi",
+        "Burnun kırışması",
+        "Gözlerin kısılması",
+        "Kaşların aşağı ve bir araya çekilmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Şaşkınlığın yoğunluğu çenenin açılmasından anlaşılsa da en belirgin gösterge kaşların yukarı kalkmasıdır. Kaşların aşağı ve bir araya çekilmesi öfkeye aittir.",
+      "onemli": [
+        "5.9"
+      ]
+    },
+    {
+      "id": "imaj-12-38",
+      "soru": "Korku, kızgınlık ve üzüntüden farklı olarak kalp ritminde yavaşlamaya yol açan duygu hangisidir?",
+      "secenekler": [
+        "Öfke",
+        "Tiksinme",
+        "Şaşkınlık",
+        "Mutluluk",
+        "Endişe"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Tiksinme kalp ritmini yavaşlatır; öncelikle tat duyusuyla ilişkilidir.",
+      "onemli": [
+        "5.10"
+      ]
+    },
+    {
+      "id": "imaj-12-39",
+      "soru": "Evrensel olan temel duyguların ifadesini sınırlayan kültürel ve durumsal kurallara ne ad verilir?",
+      "secenekler": [
+        "Etkileşim adaptasyonu",
+        "Beklenti ihlali",
+        "Sergileme kuralları",
+        "Sosyal kinezik",
+        "Psikonomi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sergileme kuralları örneğin Japonların üzüntüyü gülümsemeyle maskelemesini ya da İngilizlerin galibiyeti gülerek kutlamayı kabalık saymasını açıklar.",
+      "onemli": [
+        "5.11"
+      ]
+    },
+    {
+      "id": "imaj-12-40",
+      "soru": "ABD'de yapılan araştırmalara göre polis memurları ve istihbarat uzmanlarının yüze bakarak yalanı ayırt etme başarısı için ne söylenebilir?",
+      "secenekler": [
+        "%90 başarılıdırlar",
+        "Yalnızca kadınlarda başarılıdırlar",
+        "Sıradan insanların iki katı başarılıdırlar",
+        "Rastgele tahminlerden daha iyi değildir",
+        "FACS eğitimi almadan da kusursuzdurlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İnsanların %90'ı yüz okumada başarılı olduğunu düşünse de polis ve istihbarat uzmanları bile rastgele tahminden iyi değildir.",
+      "onemli": [
+        "5.12"
+      ]
+    },
+    {
+      "id": "imaj-12-41",
+      "soru": "Ekman'ın, yüz okuma konusunda eğitim almadan doğuştan yetenekli olan kişilerle yürüttüğü çalışmaya verdiği ad nedir?",
+      "secenekler": [
+        "Sokrates Projesi",
+        "Orwell Projesi",
+        "FAST Projesi",
+        "Kabuki Projesi",
+        "Diyojen Projesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Feneriyle dürüst insan arayan Diyojen'e ithafen \"Diyojen Projesi\" adı verilmiştir.",
+      "onemli": [
+        "5.13"
+      ]
+    },
+    {
+      "id": "imaj-12-42",
+      "soru": "Mikro ifadeyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Olumsuz bir uyarana tepki bastırılmak istendiğinde ortaya çıkan anlık davranıştır; refleksif ve kısa oldukça doğruluğu artar",
+        "Uzun süre devam eden bilinçli bir yüz ifadesidir",
+        "Yalnızca aktörlerde görülür",
+        "Gözle kolayca izlenebilen bir ifadedir",
+        "Sadece mutluluk duygusunu gösterir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Mikro ifadeler bastırılmak istenen gerçek duyguyu ele verir; ne kadar refleksif ve kısa ise o kadar doğrudur.",
+      "onemli": [
+        "5.14"
+      ]
+    },
+    {
+      "id": "imaj-12-43",
+      "soru": "Fizyonomik yoruma göre çalışmayı seven, tedbirli ama sert ve baskın kişilikle özdeşleştirilen yüz şekli hangisidir?",
+      "secenekler": [
+        "Oval",
+        "Kemikli ve kare",
+        "Yuvarlak",
+        "Elmas",
+        "Kalp"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kare yüz sert ve baskın; yuvarlak yüz eğlenceyi seven ama maddiyatçı; oval ve elmas yüz iyi kalpli ve alçakgönüllü kişilikle eşleştirilir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-12-44",
+      "soru": "Yüz şeklinin belirlenmesinde, yüz uzunluğunun genişliğinin yaklaşık 1,5 katı olduğu yüz şekli hangisidir?",
+      "secenekler": [
+        "Yuvarlak",
+        "Kare",
+        "Oval",
+        "Üçgen",
+        "Elmas"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Oval yüzde uzunluk genişliğin yaklaşık 1,5 katıdır; yuvarlak ve kare yüzde uzunluk ile genişlik neredeyse eşittir.",
+      "onemli": [
+        "6.2"
+      ]
+    }
+  ]
+}

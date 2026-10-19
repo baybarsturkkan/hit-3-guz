@@ -1,0 +1,587 @@
+{
+  "unite": 3,
+  "kartlar": [
+    { "on": "Ünitenin dayandığı kaynak", "arka": "Osman Erol Hayran, \"Küreselleşme, Yoksulluk ve Sağlık\" bildirisi (2008, Sağlık Bakanlığı sempozyumu)." },
+    { "on": "Neoliberal mantık", "arka": "Ekonomik sorunların nedeni devletin aşırı müdahalesidir; çözüm piyasanın \"görünmez eli\". Sonuç: özelleştirme, devletin küçülmesi, yabancı sermaye." },
+    { "on": "Devlet sağlıktan çekilince", "arka": "Koruyucu hizmetler sahipsiz kalır, tedavi edici hizmetler pahalanır; en çok yoksullar zarar görür." },
+    { "on": "Hastalıkların yayılma yönü", "arka": "Bulaşıcı: güneyden kuzeye, doğudan batıya.\nBulaşıcı olmayan: kuzeyden güneye, batıdan doğuya." },
+    { "on": "Tütün endüstrisi rakamları", "arka": "Yıllık ciro 400 milyar $; en az 1 milyar içici; yılda 3,5 milyon ölüm, 2030'da 10 milyon; terör ölümlerinin 5700 katı." },
+    { "on": "Bulaşıcı olmayan hastalıkların ölüm payı", "arka": "Gelişmiş ülkelerde %60, gelişmekte olan ülkelerde %30." },
+    { "on": "Son 30 yılda doğal hayat kaybı", "arka": "Doğal hayatın %33'ü tahrip edildi; tür kaybı tatlı sularda %50, tuzlu sularda %35, ormanlarda %12." },
+    { "on": "Sanal su ticareti", "arka": "Bir besinin tüketime hazır olana kadar yol açtığı su tüketimi; yılda 1400 milyar m³'ün üzerinde (Hoekstra)." },
+    { "on": "Gleick'e göre su güvenliği", "arka": "Serbest piyasaya terk edilemeyecek kadar hayati önemdedir." },
+    { "on": "İlaç patent süresi", "arka": "Yeni ilacın üretim hakkı 20 yıl patent sahibinindir; yoksul ülkeler zenginlere daha bağımlı olur." },
+    { "on": "Fidler'e göre halk sağlığı düzenlemeleri", "arka": "Dünya Bankası, IMF ve DTÖ, Dünya Sağlık Örgütü'nden daha belirleyici hâle gelmiştir." },
+    { "on": "Arabesk kültür ve tinerci gençler", "arka": "Kırdan kente göç ve mega-kentlerdeki kültürel kirlenmenin Türkiye'deki tipik örnekleri." },
+    { "on": "Loeb ve Thatcher", "arka": "Loeb (karşıt): küreselleşme \"dünyanın koka kolanizasyonu\".\nThatcher (savunucu): \"başka alternatif yok\"." },
+    { "on": "STK'ların umut verici katkıları", "arka": "Çevresel risklerin kontrolü ve AIDS eylemcilerinin baskısıyla ilaç fiyatlarında indirim." }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-03-01",
+      "soru": "Ünitede küreselleşmenin sağlık üzerindeki etkilerine ilişkin bilgiler hangi çalışmadan aktarılmıştır?",
+      "secenekler": [
+        "Osman Erol Hayran'ın \"Küreselleşme, Yoksulluk ve Sağlık\" bildirisi",
+        "Lalonde Raporu",
+        "Ottawa Sözleşmesi",
+        "İlker Belek'in \"Sağlık, Sosyalizm, Kamuculuk\" makalesi",
+        "Dünya Bankası'nın yıllık raporu"
+      ],
+      "cevap": 0,
+      "aciklama": "Bilgiler, Hayran'ın 13–14 Kasım 2008'de Sağlık Bakanlığı sempozyumunda sunduğu \"Küreselleşme, Yoksulluk ve Sağlık\" bildirisinden alınmıştır. Kitap ayrıca sağlık iletişimiyle sorunların ancak bazılarına etki edilebileceğini vurgular.",
+      "onemli": ["1.1", "1.2"]
+    },
+    {
+      "id": "saglik-03-02",
+      "soru": "Gelişmekte olan ülkelerde son yıllarda izlenen liberalleşme politikaları hangi kuruluşların önerilerine uygun olarak uygulanmıştır?",
+      "secenekler": [
+        "Dünya Sağlık Örgütü ve UNICEF",
+        "Uluslararası Para Fonu (IMF) ve Dünya Bankası",
+        "Birleşmiş Milletler ve Kızılhaç",
+        "Avrupa Konseyi ve NATO",
+        "Uluslararası Çalışma Örgütü ve UNESCO"
+      ],
+      "cevap": 1,
+      "aciklama": "Hayran'a göre liberalleşme politikaları IMF ve Dünya Bankası önerileriyle izlenmiş; ticaret engelleri azalmış, sermayenin sınır ötesi hareketi hızlanmıştır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "saglik-03-03",
+      "soru": "Neoliberal ekonomi politikalarının temelindeki mantığa göre ekonomideki sorunların, enflasyonun ve verimsizliğin başlıca nedeni nedir?",
+      "secenekler": [
+        "Yabancı sermayenin fazlalığı",
+        "Piyasanın denetimsiz çalışması",
+        "Devletin aşırı müdahaleciliği",
+        "Sendikaların gücü",
+        "Uluslararası ticaretin serbestleşmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Neoliberal mantığa göre sorunların başlıca nedeni devletin aşırı müdahaleciliğidir; verimlilik için piyasanın \"görünmez eli\" egemen kılınmalıdır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "saglik-03-04",
+      "soru": "Aşağıdakilerden hangisi neoliberal mantığın ekonomide doğurduğu sonuçlardan biri **değildir**?",
+      "secenekler": [
+        "Özelleştirme",
+        "Devletin küçülmesi",
+        "Yabancı sermayenin öneminin artması",
+        "Kamu işletmelerinin sayısının artması",
+        "Yabancı sermayeyi davet çabaları"
+      ],
+      "cevap": 3,
+      "aciklama": "Neoliberal mantık özelleştirme, devletin küçülmesi ve yabancı sermayenin öneminin artmasını getirir. Kamu işletmelerinin artması bunun tersidir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "saglik-03-05",
+      "soru": "Aşağıdakilerden hangisi neoliberal politikalara bağlı olarak sağlık hizmetlerinde görülen değişimlerden biri **değildir**?",
+      "secenekler": [
+        "Devletin sağlık hizmetlerindeki rolü azalmıştır.",
+        "Özel sektöre bırakılan tedavi edici hizmetlerin bedeli artmıştır.",
+        "Çok uluslu ilaç şirketleri ve her ülkede egemen bazı tıbbi uygulamalar yaygınlaşmıştır.",
+        "Sağlığın popüler ve folklorik sektörü ortadan kalkmıştır.",
+        "Koruyucu sağlık hizmetleri ön plana çıkarılmıştır."
+      ],
+      "cevap": 4,
+      "aciklama": "Hayran'a göre devletin rolü azalınca koruyucu hizmetler ön plana çıkmaz, tam tersine sahipsiz kalır. Diğer şıklar kitapta sayılan değişimlerdir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "saglik-03-06",
+      "soru": "Hayran'a göre çok uluslu ilaç şirketleri ve tüm ülkelerde egemen olan bazı tıbbi uygulamalar sağlığın hangi sektörünü ortadan kaldırmaktadır?",
+      "secenekler": [
+        "Popüler ve folklorik sektörünü",
+        "Özel hastane sektörünü",
+        "Sigortacılık sektörünü",
+        "İlaç üretim sektörünü",
+        "Tıp eğitimi sektörünü"
+      ],
+      "cevap": 0,
+      "aciklama": "Bu şirketler ve uygulamalar sağlığın popüler ve folklorik sektörünü ortadan kaldırmakta, ama yerine yeni bir seçenek sunmamaktadır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "saglik-03-07",
+      "soru": "Hayran'a göre küreselleşmeyle açılan zengin–yoksul dengesizliği için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca zengin ve yoksul ülkeler arasında görülür.",
+        "Hem zengin ve yoksul ülkeler arasında hem de aynı ülkenin zengin ve yoksul kesimleri arasında görülür.",
+        "Yalnızca aynı ülke içinde görülür.",
+        "Küreselleşmeyle birlikte kapanmaktadır.",
+        "Yalnızca kırsal kesimde görülür."
+      ],
+      "cevap": 1,
+      "aciklama": "Küreselleşmeyle zengin–yoksul farkı uçuruma dönüşmektedir; bu dengesizlik ülkeler arasında olduğu kadar aynı ülkenin kesimleri arasında da vardır.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "saglik-03-08",
+      "soru": "Gelir dağılımındaki dengesizliğin sağlığa olumsuz etkisi görüşünü bilimsel açıdan yeterli bulmayan ve sağlık üzerinde gelir düzeyinden çok eğitim düzeyinin etkili olduğunu savunan isim kimdir?",
+      "secenekler": ["Berzchuska", "Gleick", "Mackenbach", "Fidler", "Hoekstra"],
+      "cevap": 2,
+      "aciklama": "Gelirden çok eğitim düzeyinin etkili olduğunu savunan Mackenbach'tır (2002). Gelir dengesizliğinin olumsuz etkisi görüşü ise Berzchuska ile anılır.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "saglik-03-09",
+      "soru": "Aşağıdakilerden hangileri Hayran'ın saydığı, sağlık alanında sorunlara yol açan küresel dinamikler arasındadır?\nI. Ekonomide küreselleşme ve eşitsizlikler\nII. Güneyden kuzeye, doğudan batıya yayılan bulaşıcı hastalıklar\nIII. Kuzeyden güneye, batıdan doğuya yayılan bulaşıcı olmayan hastalıklar",
+      "secenekler": ["Yalnız I", "I ve II", "II ve III", "I, II ve III", "I ve III"],
+      "cevap": 3,
+      "aciklama": "Üçü de Hayran'ın saydığı on küresel dinamik arasındadır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "saglik-03-10",
+      "soru": "Hayran'a göre bulaşıcı olmayan hastalıkların küresel yayılma yönü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Güneyden kuzeye, doğudan batıya",
+        "Yalnızca güneyden güneye",
+        "Doğudan batıya, kuzeyden güneye",
+        "Yalnızca gelişmiş ülkeler içinde",
+        "Kuzeyden güneye, batıdan doğuya"
+      ],
+      "cevap": 4,
+      "aciklama": "Bulaşıcı olmayan (kronik) hastalıklar kuzeyden güneye, batıdan doğuya yayılır. Bulaşıcı hastalıklar ise güneyden kuzeye, doğudan batıya yayılan tehlikedir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "saglik-03-11",
+      "soru": "Hayran'a göre küreselleşmeyle yaygınlaşan Batılı yaşam şekli, beslenme biçimi ve alkol–sigara–uyuşturucu kullanımı aşağıdakilerden hangisinde artışa yol açmaz?",
+      "secenekler": [
+        "Kalıtsal kan grubu farklılıkları",
+        "Beslenme ve endokrin sistemi bozuklukları",
+        "Depresyon başta olmak üzere nöropsikiyatrik hastalıklar",
+        "Diyabet",
+        "Şiddete bağlı yaralanma ve ölümler"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitapta endokrin bozukluklar, depresyon gibi nöropsikiyatrik hastalıklar, diyabet ve şiddete bağlı yaralanma–ölümler sayılır. Kalıtsal kan grubu farklılıkları yaşam tarzıyla ilgili değildir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "saglik-03-12",
+      "soru": "Küresel endüstriye tipik örnek olarak verilen tütün endüstrisinin yıllık cirosu ne kadardır?",
+      "secenekler": ["40 milyar ABD doları", "400 milyar ABD doları", "1 trilyon ABD doları", "100 milyar ABD doları", "4 milyar ABD doları"],
+      "cevap": 1,
+      "aciklama": "Tütün endüstrisinin yıllık cirosu 400 milyar dolardır ve denetimi birkaç çok uluslu şirketin elindedir. WHO'ya göre en az 1 milyar kişi sigara içer, en az yarısı bu yüzden ölecektir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "saglik-03-13",
+      "soru": "Hâlen yılda 3,5 milyon ölümden sorumlu tutulan sigaranın 2030 yılında yılda kaç ölüme yol açacağı tahmin edilmektedir?",
+      "secenekler": ["5 milyon", "7 milyon", "10 milyon", "15 milyon", "20 milyon"],
+      "cevap": 2,
+      "aciklama": "WHO (1998) verilerine göre sigaranın 2030'da 10 milyon ölüme neden olacağı tahmin edilmektedir.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "saglik-03-14",
+      "soru": "Otuz yedi ülkeyi kapsayan bir araştırmaya göre sigaranın bu ülkelerde yol açtığı ölümler, uluslararası terörizmin yol açtığı ölümlerin kaç katıdır?",
+      "secenekler": ["57", "570", "1400", "5700", "14000"],
+      "cevap": 3,
+      "aciklama": "Araştırmaya göre sigaraya bağlı ölümler uluslararası terörizmden kaynaklanan ölümlerin 5700 katıdır.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "saglik-03-15",
+      "soru": "Aşağıdakilerden hangisi küreselleşmeyle yaygınlaşan ve sağlığı olumsuz etkileyen alışkanlıklardan biri **değildir**?",
+      "secenekler": [
+        "Atıştırma (fast-food) biçiminde yemek",
+        "Yağdan ve şekerden zengin, bol katkılı besin tüketimi",
+        "Televizyon karşısında hareketsiz yaşam",
+        "Alkol ve sigara kullanımı",
+        "Sebze ve meyve ağırlıklı beslenme"
+      ],
+      "cevap": 4,
+      "aciklama": "Fast-food, yağlı–şekerli–katkılı besinler, hareketsizlik ve alkol–sigara olumsuz alışkanlıklardır; obeziteyi artırır. Sebze ve meyve ağırlıklı beslenme bunlardan biri değildir.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "saglik-03-16",
+      "soru": "Lee'ye (2001) göre bulaşıcı olmayan hastalıklar gelişmiş ve gelişmekte olan ülkelerde ölümlerin yüzde kaçından sorumludur?",
+      "secenekler": [
+        "Gelişmiş ülkelerde %60, gelişmekte olan ülkelerde %30",
+        "Gelişmiş ülkelerde %30, gelişmekte olan ülkelerde %60",
+        "Her iki grupta da %50",
+        "Gelişmiş ülkelerde %90, gelişmekte olan ülkelerde %10",
+        "Gelişmiş ülkelerde %33, gelişmekte olan ülkelerde %12"
+      ],
+      "cevap": 0,
+      "aciklama": "Bulaşıcı olmayan hastalıklar gelişmiş ülkelerde ölümlerin %60'ından, gelişmekte olan ülkelerde %30'undan sorumludur ve özellikle gelişmekte olan ülkelerde hızla artmaktadır.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "saglik-03-17",
+      "soru": "Hayran'a göre ekonomik küreselleşmenin en önemli sonuçlarından biri olan ve doğal kaynakların hızla azalmasına yol açan durum aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Nüfusun azalması",
+        "Tüketimin artması ve teşvik edilmesi",
+        "Ulus devletlerin güçlenmesi",
+        "Tarımsal üretimin durması",
+        "Kentlerden köylere göç"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre tüketimin artması ve teşvik edilmesiyle doğal kaynaklar hızla azalmakta, atıkların saklanması ve yok edilmesi de sorun olmaktadır. (Kitabın ünite sonu anahtarı bu konuda daha geniş bir cevap verse de metin, doğal kaynak kaybını çevre kirliliği başlığında tüketime bağlar.)",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "saglik-03-18",
+      "soru": "World Wildlife Fund (2000) verilerine göre son 30 yılda tatlı sulardaki canlı türlerinde yaşanan kayıp oranı nedir?",
+      "secenekler": ["%12", "%33", "%50", "%35", "%60"],
+      "cevap": 2,
+      "aciklama": "Son 30 yılda doğal hayatın %33'ü tahrip edilmiş; canlı türü kaybı tatlı sularda %50, tuzlu sularda %35, ormanlık alanlarda %12 olmuştur.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "saglik-03-19",
+      "soru": "Klorlu floro karbonların denetimsiz kullanımıyla ozon tabakasının incelmesi sonucunda özellikle kentlerde hangi sağlık sorunlarının arttığı belirtilmiştir?",
+      "secenekler": [
+        "Kemik erimesi, diş çürüğü, anemi",
+        "Obezite, diyabet, hipertansiyon",
+        "Sıtma, kolera, tifo",
+        "Akciğer enfeksiyonları, cilt kanserleri ve katarakt",
+        "Depresyon, anksiyete, uykusuzluk"
+      ],
+      "cevap": 3,
+      "aciklama": "Ozon tabakasının incelmesine bağlı olarak özellikle kentsel kesimlerde akciğer enfeksiyonları, cilt kanserleri ve kataraktın arttığı belirtilmiştir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "saglik-03-20",
+      "soru": "Küresel sıcaklığın önümüzdeki yüzyılda 1–3 derece artması ve iklimin değişmesi sonucunda hangi hastalığın başta olmak üzere tropikal hastalıkların daha geniş alanlara yayılması beklenmektedir?",
+      "secenekler": ["Diyabet", "Kanser", "Obezite", "Grip", "Sıtma"],
+      "cevap": 4,
+      "aciklama": "McMichael'a (1995) dayanılarak iklim değişimiyle sıtma başta olmak üzere bazı tropikal hastalıkların daha geniş coğrafyalara yayılacağı belirtilir.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "saglik-03-21",
+      "soru": "Hayran'a göre serbest ticaret ve besin endüstrisinin küreselleşmesi besin çeşitliliğini artırırken ülkeler açısından hangi olumsuz sonucu doğurur?",
+      "secenekler": [
+        "Ülkelerin birbirine bağımlılığını pekiştirir ve kendi kendine yetebilme yeteneğini geri plana iter.",
+        "Besin fiyatlarını sıfıra indirir.",
+        "Süpermarketlerin kapanmasına yol açar.",
+        "Mevsimlik sebze ve meyveye ulaşımı engeller.",
+        "Uluslararası ticareti tamamen durdurur."
+      ],
+      "cevap": 0,
+      "aciklama": "Besin endüstrisinin küreselleşmesi ülkelerin birbirine bağımlılığını artırır, kendi kendine yetebilme yeteneğini geri plana iter.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "saglik-03-22",
+      "soru": "Aşağıdakilerden hangisi besin endüstrisinin küreselleşmesiyle yeni besin güvenliği sorunlarına yol açan maddeler arasında **sayılmaz**?",
+      "secenekler": [
+        "Pestisitler",
+        "Doğal gübreler",
+        "Sentetik gübreler",
+        "Koku ve renk verici kimyasal maddeler",
+        "Genetik yapısıyla oynanmış besinler"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitapta pestisitler, sentetik gübreler, bozulmayı önleyici ve kıvam, koku, renk verici kimyasallar ile genetiği değiştirilmiş besinler sayılır. Doğal gübreler bu listede yer almaz.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "saglik-03-23",
+      "soru": "Hayran'a göre küreselleşmenin en önemli çelişkilerinden biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Gelişmiş ülkelerin tarım üretimini tamamen bırakması",
+        "Su fiyatlarının her yerde eşitlenmesi",
+        "Gelişmiş bölgeler besin güvenliğini tartışırken Sahra Altı Afrika gibi bölgelerde insanların açlıktan ölmesi",
+        "Süpermarketlerde yerli ürün bulunmaması",
+        "Besin çeşitliliğinin azalması"
+      ],
+      "cevap": 2,
+      "aciklama": "Gelişmiş bölgelerdeki insanlar besin güvenliği sorunlarını tartışırken Sahra Altı Afrika gibi unutulmuş bölgelerde açlıktan ölünmesi küreselleşmenin en önemli çelişkilerinden biridir.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "saglik-03-24",
+      "soru": "Su güvenliği konusunun serbest piyasa koşullarına terk edilemeyecek kadar hayati önem taşıdığını vurgulayan isim kimdir?",
+      "secenekler": ["Hoekstra", "McMichael", "Lee", "Gleick", "Smith"],
+      "cevap": 3,
+      "aciklama": "Gleick (2002), neoliberal politikaların suyun özelleşmesini öngörmesine karşın su güvenliğinin piyasaya bırakılamayacak kadar hayati olduğunu vurgular.",
+      "onemli": ["4.8"]
+    },
+    {
+      "id": "saglik-03-25",
+      "soru": "\"Sanal su ticareti\" kavramı aşağıdakilerden hangisini ifade eder?",
+      "secenekler": [
+        "Suyun internet üzerinden satılması",
+        "Şişelenmiş suyun ihracatı",
+        "Barajlar arasında su aktarımı",
+        "Suların özelleştirilmesi",
+        "Bir besin maddesinin tüketime hazır hâle gelene kadar farklı aşamalarda yol açtığı su tüketimi"
+      ],
+      "cevap": 4,
+      "aciklama": "Sanal su ticareti, bir besinin üretiminden tüketime hazır olmasına kadar harcanan suyu anlatır; tarım ve hayvancılık ticaretinde yılda 1400 milyar m³'ün üzerindedir (Hoekstra, 2004).",
+      "onemli": ["4.9"]
+    },
+    {
+      "id": "saglik-03-26",
+      "soru": "Uluslararası patent yasalarına göre yeni geliştirilen bir ilacın üretim hakkı kaç yıl süreyle patent sahibine aittir?",
+      "secenekler": ["20 yıl", "5 yıl", "10 yıl", "30 yıl", "50 yıl"],
+      "cevap": 0,
+      "aciklama": "Yeni bir ilacın üretim hakkı 20 yıl boyunca patent sahibine aittir ve bu süre boyunca ona tekel konumu sağlar.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "saglik-03-27",
+      "soru": "Aşağıdakilerden hangisi ilaç endüstrisinin küreselleşmesiyle ilgili olumsuz bir durum **değildir**?",
+      "secenekler": [
+        "Yoksul ülkelerin ekonomik güçsüzlük nedeniyle Ar-Ge yapamaması",
+        "Uluslararası gönüllü kuruluşların yoksul ülkelere temel ilaç konusunda düzenli yardım yapması",
+        "Yoksul ülkelerin ilaç konusunda zenginlere daha bağımlı hâle gelmesi",
+        "Yoksul ülke insanlarının temel ilaçlardan mahrum kalması",
+        "Yardımların sonsuza kadar süreceğinin gerçekçi olmaması"
+      ],
+      "cevap": 1,
+      "aciklama": "Gönüllü kuruluşların ve bazı ilaç firmalarının düzenli yardımları kendi başına olumlu bir durumdur; kitap yalnızca bunun sonsuza dek sürmesinin gerçekçi olmadığını belirtir.",
+      "onemli": ["5.2", "5.3"]
+    },
+    {
+      "id": "saglik-03-28",
+      "soru": "Hayran'a göre küreselleşmenin en belirgin sonuçlarından biri olan ve yerel etnik gruplarda milliyetçiliğin artışıyla paralel giden gelişme hangisidir?",
+      "secenekler": [
+        "Uluslararası ticaretin azalması",
+        "Dünya Sağlık Örgütü'nün güçlenmesi",
+        "\"Ulus devlet\" kavramının ortadan kalkması",
+        "Terör örgütlerinin yok olması",
+        "Sınırların kalınlaşması"
+      ],
+      "cevap": 2,
+      "aciklama": "Ulus devlet kavramının ortadan kalkması, yerel etnik grupların kimlik arayışı ve bağımsızlık talepleriyle paralel gider; sonuçta Balkanlar, Kafkaslar ve Ortadoğu'da çatışmalar yaşanır.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "saglik-03-29",
+      "soru": "Savaş ve silahlı çatışmalar nedeniyle göçmen konumuna düşen insanların sağlık sorunları için Hayran ne söyler?",
+      "secenekler": [
+        "Yerleşik insanlarınkinden daha azdır.",
+        "Yerleşik insanlarınkiyle aynıdır.",
+        "Yalnızca beslenmeyle ilgilidir.",
+        "Yerleşik insanlara kıyasla çok daha büyüktür ve artmaya devam edecektir.",
+        "Kısa sürede kendiliğinden çözülür."
+      ],
+      "cevap": 3,
+      "aciklama": "Milyonlarca göçmenin sağlık sorunları yerleşik insanlara göre çok daha büyük boyuttadır ve bu gidişle artmaya devam edecektir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "saglik-03-30",
+      "soru": "Bilgi teknolojileri ve internetin tıpta kullanımıyla ilgili aşağıdakilerden hangisi kitapta **olumsuz** bir sonuç olarak verilmiştir?",
+      "secenekler": [
+        "Teletıp uygulamalarının yaygınlaşması",
+        "Robotik tıp ile gelişmemiş bölgelere ileri uygulamaların ulaşması",
+        "Uzaktan eğitim ve konsültasyonun artması",
+        "Kendi kendine bakım ve evde bakımın artması",
+        "Şarlatanlık sayılan tıp dışı uygulamaların ve denetimsiz ilaç satışının yaygınlaşması"
+      ],
+      "cevap": 4,
+      "aciklama": "İnternet; teletıp, robotik tıp, uzaktan konsültasyon ve evde bakım gibi olumlu sonuçların yanında şarlatanlık sayılan uygulamaları ve yasa dışı ilaç satışını da yaygınlaştırır.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "saglik-03-31",
+      "soru": "Hayran'a göre Batı tıbbı uygulamalarının yaygınlaşması zaman içinde neye yol açar?",
+      "secenekler": [
+        "Geleneksel uygulamaları ortadan kaldırarak toplumların sağlık kültürünü önemli ölçüde değiştirir.",
+        "Geleneksel uygulamaları güçlendirir.",
+        "Yoksulların sağlık hizmetine erişimini kendiliğinden kolaylaştırır.",
+        "Sağlık harcamalarını azaltır.",
+        "Hastalıkların tamamen ortadan kalkmasını sağlar."
+      ],
+      "cevap": 0,
+      "aciklama": "Batı tıbbı geleneksel uygulamaları ortadan kaldırarak sağlık kültürünü değiştirir; yerine ulaşılabilir ve etkin bir hizmet konmazsa yoksulların çaresizliği artar.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "saglik-03-32",
+      "soru": "Genetik teknolojilerdeki gelişmelerden gelişmiş ülkelerin ve zengin kesimlerin daha çok yararlandığının ve eşitsizliğin arttığının tipik göstergesi nedir?",
+      "secenekler": [
+        "Genetik testlerin ücretsiz olması",
+        "Bazı hastalıklara ait genetik bilgilerin patentinin alınıp çok uluslu şirketlerin denetimine geçmesi",
+        "Genetik araştırmaların yasaklanması",
+        "Yoksul ülkelerde genetik merkezlerin açılması",
+        "Genetik bilginin herkese açık yayımlanması"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre bazı hastalıklara ilişkin genetik bilgilerin patentinin alınması ve çok uluslu şirketlerin denetimine geçmesi bu eşitsizliğin tipik göstergesidir.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "saglik-03-33",
+      "soru": "Hayran'a göre tıp teknolojisi ve tıp bilgisindeki küresel gelişmeler birlikte ele alındığında hangi sonuç ortaya çıkar?",
+      "secenekler": [
+        "Bilgiye ulaşmak zorlaşmış, teknoloji herkesin malı olmuştur.",
+        "Tıp bilgisi yalnızca devletlerin denetimine geçmiştir.",
+        "Bilgiye ve teknolojiye ulaşmak kolaylaşırken bilgi ve sağlık teknolojisi hiçbir dönemde olmadığı kadar tekelleşmektedir.",
+        "Teknolojik gelişmeler durmuştur.",
+        "Yeni düzenlemelere gerek kalmamıştır."
+      ],
+      "cevap": 2,
+      "aciklama": "Bir yandan bilgiye ve teknolojiye ulaşmak kolaylaşırken bir yandan bilgi ve sağlık teknolojisi eşi görülmemiş biçimde tekelleşir; bu da yeni düzenlemeleri zorunlu kılar. İlaç patentleri ve ekonomik eşitsizlikler de bu tekelleşmeyle bağlantılıdır.",
+      "onemli": ["6.4"]
+    },
+    {
+      "id": "saglik-03-34",
+      "soru": "Sağlık politikalarının ve hizmetlerinin küreselleşmesiyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Devletin sağlık hizmeti sunumundaki rolü giderek azalmaktadır.",
+        "Devletin sunum ve finansmandan çok düzenleyici rolü öne çıkmaktadır.",
+        "Pek çok sağlık hizmeti tamamen özel sektöre ve piyasaya bırakılmaktadır.",
+        "Devletin hizmet sunumu öne, düzenleyici rolü arka plana alınmaktadır.",
+        "Kamu–özel sektör işbirliği hızla gelişmektedir."
+      ],
+      "cevap": 3,
+      "aciklama": "Neoliberal politikalarla tam tersi olur: Devletin sunum rolü azalır, düzenleyici rolü öne çıkar.",
+      "onemli": ["6.5"]
+    },
+    {
+      "id": "saglik-03-35",
+      "soru": "Fidler'e (2002) göre halk sağlığı alanındaki uluslararası düzenlemelerde artık Dünya Sağlık Örgütü'nden daha belirleyici olan kuruluşlar hangileridir?",
+      "secenekler": [
+        "UNICEF, UNESCO ve Kızılhaç",
+        "Avrupa Birliği ve NATO",
+        "Ulusal sağlık bakanlıkları",
+        "Tabip birlikleri ve hasta dernekleri",
+        "Dünya Bankası, IMF ve Dünya Ticaret Örgütü"
+      ],
+      "cevap": 4,
+      "aciklama": "Fidler'e göre halk sağlığında uluslararası düzenlemelerde Dünya Bankası, IMF ve Dünya Ticaret Örgütü artık Dünya Sağlık Örgütü'nden daha belirleyicidir.",
+      "onemli": ["6.6"]
+    },
+    {
+      "id": "saglik-03-36",
+      "soru": "Hayran'a göre aşağıdakilerden hangisi gelişmiş ülkelerde sağlık sektörünün büyümesine ve sağlık harcamalarının artmasına yol açan nedenlerden biri **değildir**?",
+      "secenekler": [
+        "Genç nüfusun hızla artması",
+        "Yaşlı nüfusun artması",
+        "Hasta beklentilerinin değişmesi",
+        "Yeni tıp teknolojilerinin kullanıma girmesi",
+        "Demografik yapının değişmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Gelişmiş ülkelerde harcamaları artıranlar yaşlı nüfusun artması (demografik değişim), değişen hasta beklentileri ve yeni tıp teknolojileridir. Genç nüfus artışı sayılmaz.",
+      "onemli": ["6.7"]
+    },
+    {
+      "id": "saglik-03-37",
+      "soru": "Hayran'a göre sağlık piyasasında devletin yerini alan özel kuruluşlar ve sigorta şirketleri neden sağlıkta eşitsizliği artırır?",
+      "secenekler": [
+        "Çünkü yalnızca kırsal bölgelere hizmet verirler.",
+        "Çünkü insanlara ihtiyaçlarına göre değil, ödedikleri prim ve paraya göre hizmet verirler.",
+        "Çünkü hizmetlerini ücretsiz sunarlar.",
+        "Çünkü yalnızca koruyucu hizmet verirler.",
+        "Çünkü devletle tam işbirliği içindedirler."
+      ],
+      "cevap": 1,
+      "aciklama": "Özel kuruluşlar ve sigortalar ihtiyaca göre değil ödenen prim ve paraya göre hizmet verdiği için eşitsizlikler hızla artar.",
+      "onemli": ["6.8"]
+    },
+    {
+      "id": "saglik-03-38",
+      "soru": "Uluslararası sermayenin ucuz işgücü arayışıyla az gelişmiş ülkelere yönelmesinin doğrudan sonucu olarak kitapta ne belirtilmiştir?",
+      "secenekler": [
+        "Kentten köye göç",
+        "Kırsal nüfusun artması",
+        "Kırdan kente göçün hızlanması ve mega-kentlerin ortaya çıkması",
+        "Alt yapı hizmetlerinin her yerde iyileşmesi",
+        "Geleneksel aile yapısının güçlenmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Az gelişmiş ülkelere yapılan yatırımlar kırdan kente göçü hızlandırır ve alt yapısı genellikle yetersiz olan mega-kentleri doğurur.",
+      "onemli": ["7.1"]
+    },
+    {
+      "id": "saglik-03-39",
+      "soru": "Hayran'ın, mega-kentlerdeki kültürel kirlenme ve yozlaşmanın Türkiye'deki tipik örnekleri olarak gösterdiği durumlar hangileridir?",
+      "secenekler": [
+        "Kentsel dönüşüm ve site yaşamı",
+        "Turizm ve göçmen işçiler",
+        "Sanayi bölgeleri ve organize tarım",
+        "Varoşlarda arabesk kültür ve tinerci gençler sorunu",
+        "Üniversite kampüsleri ve öğrenci yurtları"
+      ],
+      "cevap": 3,
+      "aciklama": "Köyden kente gelen kişi geleneksel değerlerini bırakıp yenisini koyamadığı için yozlaşma ve yalnızlığa düşer; büyük kentlerin varoşlarındaki arabesk kültür ve tinerci gençler bunun tipik örnekleridir.",
+      "onemli": ["7.2", "7.3"]
+    },
+    {
+      "id": "saglik-03-40",
+      "soru": "Toplumsal ve kültürel değişimlerle ilişkili olarak sağlık alanında artış gösteren durumlar hangileridir?\nI. Uyuşturucu ve madde bağımlılığı\nII. Alkol bağımlılığı\nIII. Ruhsal sorunlar\nIV. Olumsuz konut koşullarından kaynaklanan bulaşıcı hastalıklar",
+      "secenekler": ["I ve II", "Yalnız III", "Yalnız IV", "I, II ve IV", "I, II, III ve IV"],
+      "cevap": 4,
+      "aciklama": "Kitapta olumsuz konut ve beslenme koşullarına bağlı bulaşıcı hastalıklar, alkol–madde bağımlılığı, ruhsal sorunlar ve cinsel yolla bulaşan hastalıklarda artış olduğu belirtilir.",
+      "onemli": ["7.4"]
+    },
+    {
+      "id": "saglik-03-41",
+      "soru": "Turizm, eğitim, ticaret ve kültürel amaçlı uluslararası insan hareketliliğinin sağlık açısından iki yönlü etkisi nedir?",
+      "secenekler": [
+        "Bulaşıcı hastalıkların yayılmasını kolaylaştırır; kültürel alışverişi ve toplumsal değişimi hızlandırır.",
+        "Bulaşıcı hastalıkları ortadan kaldırır; kültürel değişimi durdurur.",
+        "Yalnızca ekonomik etkileri vardır.",
+        "Yalnızca göçmenleri etkiler.",
+        "Sağlıkla hiçbir ilgisi yoktur."
+      ],
+      "cevap": 0,
+      "aciklama": "Bu hareketlilik bir yandan bulaşıcı hastalıkların yayılımını kolaylaştırırken bir yandan kültürel alışverişi, sosyal etkileşimi ve toplumsal değişimi hızlandırır.",
+      "onemli": ["7.5"]
+    },
+    {
+      "id": "saglik-03-42",
+      "soru": "Küreselleşme karşıtlarına göre küreselleşmenin en kısa tanımı olan \"dünyanın koka kolanizasyonu\" ifadesi kime aittir?",
+      "secenekler": ["Margaret Thatcher", "Loeb", "Fidler", "Mackenbach", "Adam Smith"],
+      "cevap": 1,
+      "aciklama": "Karşıtlar küreselleşmeyi sömürgecilik ve emperyalizmin yerini alan kavram olarak görür; \"dünyanın koka kolanizasyonu\" tanımı Loeb'e (1997) aittir.",
+      "onemli": ["8.1"]
+    },
+    {
+      "id": "saglik-03-43",
+      "soru": "Küreselleşmeyi kaçınılmaz gören savunucuların görüşü kitapta hangi deyişle özetlenmiştir?",
+      "secenekler": [
+        "\"Global düşün, yerel davran\"",
+        "\"Dünyanın koka kolanizasyonu\"",
+        "\"Başka alternatif yok\" (Margaret Thatcher)",
+        "\"Herkes için sağlık\"",
+        "\"Görünmez el\""
+      ],
+      "cevap": 2,
+      "aciklama": "Savunuculara göre küreselleşme kaçınılmazdır; Margaret Thatcher'ın deyişiyle \"başka alternatif yok\"tur.",
+      "onemli": ["8.2"]
+    },
+    {
+      "id": "saglik-03-44",
+      "soru": "Dünya Ticaret Örgütü verilerine göre 1950–1997 yılları arasında uluslararası ticaret kaç kat artmıştır?",
+      "secenekler": ["3 kat", "5 kat", "10 kat", "14 kat", "20 kat"],
+      "cevap": 3,
+      "aciklama": "DTÖ'ye (2003) göre bu dönemde uluslararası ticaret 14 kat artmış; mal ve ürünlerin yanında hizmet ticareti de yaygınlaşmıştır.",
+      "onemli": ["8.3"]
+    },
+    {
+      "id": "saglik-03-45",
+      "soru": "Hayran'a göre sahneden çekilen devletin yerini alan gönüllü kuruluşların ve sivil toplum örgütlerinin umut verici katkıları hangileridir?\nI. Çevreye duyarlı STK'lar sayesinde çevresel risklerin daha kontrol edilebilir hâle gelmesi\nII. AIDS eylemcisi grupların baskısıyla ilaç fiyatlarında indirim sağlanması\nIII. İlaç patent sürelerinin kaldırılması",
+      "secenekler": ["Yalnız I", "Yalnız II", "Yalnız III", "II ve III", "I ve II"],
+      "cevap": 4,
+      "aciklama": "Kitapta çevresel risklerin kontrolü ve AIDS eylemcilerinin baskısıyla ilaç fiyatlarındaki indirim umut verici gelişmeler olarak verilir. Patent sürelerinin kaldırılmasından söz edilmez.",
+      "onemli": ["8.4"]
+    },
+    {
+      "id": "saglik-03-46",
+      "soru": "Hayran'ın küreselleşmenin geleceğine dair vardığı sonuç aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Her olgu kendi karşıtını doğurduğu için küreselleşme de zamanla kendi karşıtını doğuracaktır.",
+        "Küreselleşme sonsuza kadar değişmeden sürecektir.",
+        "Küreselleşme yalnızca ekonomik bir süreçtir ve sağlığı etkilemez.",
+        "Küreselleşme eşitsizlikleri kendiliğinden ortadan kaldıracaktır.",
+        "Küreselleşme ulus devletleri güçlendirecektir."
+      ],
+      "cevap": 0,
+      "aciklama": "Hayran'a göre eşitsizlikler hep çatışmayla sonuçlanır ve her olgu kendi karşıtını doğurur; küreselleşme ne kadar kaçınılmazsa diğer değişimler de o kadar kaçınılmazdır.",
+      "onemli": ["8.5"]
+    }
+  ]
+}

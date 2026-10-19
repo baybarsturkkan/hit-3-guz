@@ -1,0 +1,461 @@
+{
+  "unite": 14,
+  "kartlar": [
+    {
+      "on": "Halkla ilişkiler evde başlar",
+      "arka": "Başarılı dış imajın ilk şartı kurum içi iletişim ve çalışan memnuniyetidir (Peltekoğlu, 1993)."
+    },
+    {
+      "on": "Kurum içi iletişimin rolü",
+      "arka": "Memnuniyetsizliği azaltır, görüş ayrılıklarını giderir; çift yönlü akış ve aşağıdan yukarıya geri bildirim gerekir."
+    },
+    {
+      "on": "Çalışan beklentileri",
+      "arka": "Güven ve gelecek kaygısının olmaması, aidiyet ve kabul edilme, bilgilendirilme."
+    },
+    {
+      "on": "En etkili iç iletişim yöntemi",
+      "arka": "Kişisel (yüz yüze) iletişim: karşılıklı güvenin inşasında hâlâ en etkili."
+    },
+    {
+      "on": "Geri bildirim araçları",
+      "arka": "Dilek kutuları, anketler: çalışan görüşünü yönetime ileten ekonomik yöntemler."
+    },
+    {
+      "on": "Fikir liderliği",
+      "arka": "Kriz öncesi kritik ve yükselen meselelerde proaktif öncü tutum (Cornelissen, 2017)."
+    },
+    {
+      "on": "Fikir liderliğinin çıktıları",
+      "arka": "Maliyet düşürme, müşteri sadakati, sektöre yayılan sürdürülebilirlik etkisi; aynı zamanda kurum içi iletişim taktiği."
+    },
+    {
+      "on": "Etik lider iletişimi",
+      "arka": "Çift yönlü, güven ve saygı odaklı iletişim; çalışanlarda örgütsel vatandaşlık davranışı doğurur."
+    },
+    {
+      "on": "Sosyal değişim teorisi",
+      "arka": "Liderinden değer gören çalışan, benzer yüksek değerlerle kuruma katkı verir."
+    },
+    {
+      "on": "Sürdürülebilirlik",
+      "arka": "Akılcı kaynak kullanımı, uzun vadeli devamlılık, gelecek nesillerin korunması."
+    },
+    {
+      "on": "Üçlü Alt Çizgi (3P)",
+      "arka": "Elkington: insanlar (People), dünya (Planet), kazanç (Profit)."
+    },
+    {
+      "on": "Sürdürülebilirlik iletişiminin 5 işlevi",
+      "arka": "Tüketiciyi bilinçlendirme, dönüştürücü/şeffaf iletişim, hesap verilebilirlik, karşılıklı anlayış/ikna, yanıltıcı iletişim riski."
+    },
+    {
+      "on": "Yanıltıcı iletişim riski",
+      "arka": "Sürdürülebilirliğin eylemsiz pazarlama etiketine dönüşmesi (greenwashing)."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-14-01",
+      "soru": "Dış imajın temelinin kurum içinde atıldığını söyleyen \"halkla ilişkiler evde başlar\" anlayışına göre başarılı dış imajın ilk koşulu nedir?",
+      "secenekler": [
+        "Ürün fiyatlarını düşürmek",
+        "Yüksek bütçeli reklam yapmak",
+        "Yabancı pazarlara açılmak",
+        "Kurum içi iletişimi ve çalışan memnuniyetini sağlamak",
+        "Yalnızca sosyal medyada var olmak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İlke Peltekoğlu'na (1993) dayanır: kurumu bütünleyen, onu oluşturan tüm bileşenlerin toplamıdır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "kurumsal-14-02",
+      "soru": "Kurum içi iletişimin stratejik rolü için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Memnuniyetsizlikleri azaltıp yönetim–çalışan görüş ayrılıklarını gideren; çift yönlü akış ve aşağıdan yukarıya geri bildirim gerektiren yönetim fonksiyonudur.",
+        "Yalnızca komut aktarma aracıdır.",
+        "Yalnızca yazılı duyurulardan ibarettir.",
+        "Dış kamuoyuyla ilgisi yoktur.",
+        "Yalnızca üst yönetime hizmet eder."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İletişimde çalışanların sosyal ve psikolojik gereksinimleri de gözetilmelidir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "kurumsal-14-03",
+      "soru": "Çalışanların kurum içi iletişim politikasını belirleyen temel beklentileri aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Esnek mesai, uzaktan çalışma, ek izin",
+        "Yüksek maaş, ödül, terfi",
+        "Güven ve gelecek kaygısının olmaması, aidiyet ve kabul edilme, bilgilendirilme",
+        "Reklam, tanıtım, sponsorluk",
+        "Kimlik, imaj, itibar"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Peltekoğlu'na göre üç beklenti: iş güvenliğinde huzur ve güven, kendini kurumun parçası hissetme, şeffaf bilgi akışı.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "kurumsal-14-04",
+      "soru": "Teknolojideki tüm gelişmelere rağmen karşılıklı güvenin inşasında hâlâ en etkili kurum içi iletişim yöntemi hangisidir?",
+      "secenekler": [
+        "Telefon mesajları",
+        "E-posta bültenleri",
+        "Pano duyuruları",
+        "Dilek kutuları",
+        "Kişisel (yüz yüze) iletişim"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yüz yüze iletişim en etkili ve vazgeçilmez yöntemdir; toplantılar da yüz yüze bir araçtır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "kurumsal-14-05",
+      "soru": "Aşağıdakilerden hangisi kitapta sayılan kurum içi iletişim yöntemlerinden biri **değildir**?",
+      "secenekler": [
+        "Toplantılar",
+        "Kişisel (yüz yüze) iletişim",
+        "Görsel-işitsel teknikler ve eğitimler",
+        "Dilek kutuları ve anketler gibi geri bildirim araçları",
+        "Yalnızca tek yönlü komut zinciri"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Doğru iletişim çift yönlüdür; tek yönlü komut zinciri bir yöntem olarak önerilmez.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "kurumsal-14-06",
+      "soru": "Çalışanların görüş, öneri ve beklentilerini yönetime iletmesini sağlayan ekonomik yöntemler hangileridir?",
+      "secenekler": [
+        "Geri bildirim araçları (dilek kutuları, anketler)",
+        "Faaliyet raporları",
+        "Basın toplantıları",
+        "Kurumsal reklamlar",
+        "Yıllık genel kurullar"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Çalışan güvenini artırmak ve çift yönlü akışı sağlamak için en çok gereken yön aşağıdan yukarıya iletişimdir.",
+      "onemli": [
+        "1.2",
+        "1.6"
+      ]
+    },
+    {
+      "id": "kurumsal-14-07",
+      "soru": "Peltekoğlu'na göre çalışanlar üzerinde olumlu izlenim yaratılamazsa ne olur?",
+      "secenekler": [
+        "Hiçbir etkisi olmaz.",
+        "Yalnızca reklamla imaj düzeltilebilir.",
+        "İmaj kendiliğinden gelişir.",
+        "Dış kitleler nezdinde başarılı ve inandırıcı bir kurumsal imaj oluşturmak imkânsızdır.",
+        "Dış imaj iç imajdan bağımsızdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kurumsal imajın başarısı iç paydaşların beklentilerine cevap verilmesine ve karşılıklı iletişimin sürdürülebilir kılınmasına bağlıdır.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "kurumsal-14-08",
+      "soru": "Kamuoyuna sunulan kurumsal kişiliğin hedef kitlelerce zihinsel ve duygusal olarak nasıl algılandığını ifade eden kavram hangisidir?",
+      "secenekler": [
+        "Kurumsal kimlik",
+        "Kurumsal imaj",
+        "Kurumsal tasarım",
+        "Operasyonel yapı",
+        "Ticari sözleşme"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kimlik kurumun kendini sunuşu; imaj ise bunun hedef kitledeki algısıdır.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "kurumsal-14-09",
+      "soru": "Bir kurumun henüz kriz boyutuna ulaşmamış toplumsal ya da çevresel meseleleri önceden fark edip proaktif biçimde öncü tutum almasına ne ad verilir?",
+      "secenekler": [
+        "Reklam kampanyası",
+        "Reaktif iletişim",
+        "Yeşil aklama",
+        "Kriz yönetimi",
+        "Fikir liderliği (thought leadership)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Fikir liderliği stratejisi Cornelissen'e (2017) dayanır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "kurumsal-14-10",
+      "soru": "Fikir liderliği stratejisinin temel amacı nedir?",
+      "secenekler": [
+        "Krizden sonra özür dilemek",
+        "Rakipleri taklit etmek",
+        "Kurumu sektördeki köklü değişimlerin öncüsü olarak konumlandırmak ve bunu kurum içi iletişimle çalışanlara aktarmak",
+        "Maliyeti artırmak",
+        "Gündemi gizlemek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Böylece kurum \"eski/geleneksel\" etiketinden sıyrılıp sektöre yön veren lider imajı kurar.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "kurumsal-14-11",
+      "soru": "Aşağıdakilerden hangisi fikir liderliği hamlelerinin stratejik çıktılarından biri **değildir**?",
+      "secenekler": [
+        "Çalışanlardan bilgi gizlemek",
+        "Müşteri sadakatini artırmak",
+        "Tedarik zincirine ve sektöre yayılan pozitif sürdürülebilirlik etkisi yaratmak",
+        "Maliyetleri düşürmek",
+        "Halı karolarının geri dönüştürülmesi gibi sürdürülebilir inovasyonlar geliştirmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Fikir liderliği şeffaf bir kurum içi iletişim stratejisiyle aktarılır; bilgi gizlemek çıktıları arasında değildir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "kurumsal-14-12",
+      "soru": "Fikir liderliği hamleleri hemen her zaman neyin de birer aracıdır?",
+      "secenekler": [
+        "Kurum içi iletişim taktiğinin",
+        "Reklam bütçesi artırma yönteminin",
+        "Rakip analizinin",
+        "Bürokratik denetimin",
+        "Sosyal medya engellemenin"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kurumsal iletişimcinin farkı bunu da düşünüp etkili bir iç iletişim stratejisiyle aktarmasıdır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "kurumsal-14-13",
+      "soru": "Etik bir liderin astlarıyla güven ve saygıya dayalı karşılıklı iletişimi çalışanlarda hangi davranışı geliştirir?",
+      "secenekler": [
+        "Rekabetçi düşmanlık",
+        "İşe karşı isteksizlik",
+        "Örgütsel vatandaşlık",
+        "Bilgi gizleme",
+        "Yalnızca görevini yapıp ayrılma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu iletişim çalışanların kuruma gönülden bağlanmasına yardımcı olur (Erdem ve Altan, 2025).",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "kurumsal-14-14",
+      "soru": "Liderlerin etik değerleri açıkça ilettiği ve çalışanlarına değer verdiği bir ortamda çalışanların temel tutumu nedir?",
+      "secenekler": [
+        "Yalnızca bireysel kazançlarına odaklanmaları",
+        "Yönetimle iletişimi kesmeleri",
+        "İş sözleşmelerini feshetmeleri",
+        "Kurum sırlarını dışarı aktarmaları",
+        "Bağlılıklarının artması ve etik dışı davranışlardan kaçınmaları"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Takipçiler liderin ve ekibin güvenilir ve etik davrandığını hissettiğinde yalnızca görevini yapmakla kalmaz.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "kurumsal-14-15",
+      "soru": "Liderin etik iletişim davranışı kitapta nasıl tanımlanır?",
+      "secenekler": [
+        "Yalnızca etik kuralları duyurmak",
+        "Yöneticinin örgütün mevcut etik kurallarının ötesine geçerek çift yönlü iletişim kanallarıyla etik davranışı teşvik etme çabası",
+        "Etik dışı davranışları cezalandırmak",
+        "Tek yönlü komut vermek",
+        "Yalnızca kâr hedeflerini aktarmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kavram Erdem ve Altan'a (2025) dayanır.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "kurumsal-14-16",
+      "soru": "Liderinden değer gören çalışanların benzer yüksek değerlerle kuruma katkı sağlamaya motive olduğunu savunan kuram hangisidir?",
+      "secenekler": [
+        "Sosyal değişim teorisi",
+        "Taylorizm",
+        "Üçlü alt çizgi teorisi",
+        "Paydaş kuramı",
+        "Gündem belirleme kuramı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Liderler kurumsal değerlerin temsilcisi sayıldığı için astlar da örgütsel vatandaşlık davranışıyla karşılık verir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "kurumsal-14-17",
+      "soru": "Lider ile astlar arasındaki kolektif iletişimin çalışanların bakış açılarını rahatça ifade etmesini ve kurumsal değerleri benimsemesini sağlayan ortamı nasıl tanımlar?",
+      "secenekler": [
+        "Pasif dinleme düzeni",
+        "Baskıcı iklim",
+        "Rekabetçi satış ortamı",
+        "Sürekli gelişen öğrenme ortamı",
+        "Tek yönlü denetim alanı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu ortam kurumsal değerleri açıkça aktarır, çalışma normlarını iyileştirir ve yüksek ahlaki standartları sürdürülebilir kılar.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "kurumsal-14-18",
+      "soru": "Sürdürülebilirlik kavramı kitapta nasıl tanımlanır?",
+      "secenekler": [
+        "Yalnızca kısa vadeli kâr artışı",
+        "Kaynakların akılcı kullanımı, uzun vadeli devamlılık ve doğal yapının gelecek nesiller için korunması bilinci",
+        "Reklam bütçesinin sabit tutulması",
+        "Yalnızca geri dönüşüm",
+        "Rekabeti engelleme"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sözcük İngilizce sustainability kelimesinden türemiştir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "kurumsal-14-19",
+      "soru": "Triple Bottom Line (Üçlü Alt Çizgi) kuramı, kurum başarısını kâr boyutunun yanında hangi iki boyutla değerlendirir?",
+      "secenekler": [
+        "Üretim ve lojistik",
+        "Pazarlama ve ithalat",
+        "Reklam ve hukuk",
+        "Teknoloji ve rekabet",
+        "İnsanlar (People) ve Dünya/Çevre (Planet)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Teori kurum başarısının yalnızca finansal performansla değil sosyal ve çevresel performansla da ölçülmesini savunur.",
+      "onemli": [
+        "4.2",
+        "4.3"
+      ]
+    },
+    {
+      "id": "kurumsal-14-20",
+      "soru": "Üçlü alt çizgideki \"Kazanç (Profit)\" boyutu neyi kapsar?",
+      "secenekler": [
+        "Ekolojik sorumlulukları",
+        "Toplumsal adaleti ve etik çalışma koşullarını",
+        "Ekonomik verimlilik, adil kârlılık ve uzun vadeli finansal devamlılığı",
+        "Yalnızca hissedar temettüsünü",
+        "Reklam gelirlerini"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İnsanlar boyutu toplumsal adalet ve etik çalışma koşullarını, Dünya boyutu ekolojik sorumluluğu kapsar.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "kurumsal-14-21",
+      "soru": "Sürdürülebilirlik iletişimi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca kriz sonrasında uygulanır.",
+        "Yalnızca bir reklam sloganıdır.",
+        "Tek bir disiplinin alanıdır.",
+        "Doğal, ekonomik ve toplumsal hayatı iyileştirmek için yürütülen planlı, stratejik, küresel bir diyalogdur.",
+        "Yalnızca iç paydaşlara yöneliktir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Disiplinler arası bir yapıda gelişir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "kurumsal-14-22",
+      "soru": "Sürdürülebilirlik iletişiminin beş işlevi aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Tüketicinin bilinçlendirilmesi, dönüştürücü ve şeffaf iletişim, bilginin açıklanması, karşılıklı anlayış ve ikna, yanıltıcı iletişim riski",
+        "Planlama, örgütleme, yöneltme, denetim, koordinasyon",
+        "Görünürlük, ayrışabilirlik, otantiklik, şeffaflık, tutarlılık",
+        "Kimlik, imaj, itibar, kültür, iklim",
+        "Saydamlık, bilgi ekonomisi, sürdürülebilirlik, küreselleşme, kamu sektörü"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap bu beş işlevi Başçalışkan ve Akıncı Vural'a (2025) dayandırır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "kurumsal-14-23",
+      "soru": "Paydaşlara kurumun çevresel, toplumsal ve ekonomik hedefleri hakkında bilgi verip farkındalık kazandırmak sürdürülebilirlik iletişiminin hangi işlevine karşılık gelir?",
+      "secenekler": [
+        "Bilgi gizleme",
+        "Yanıltıcı iletişim",
+        "Tüketicinin bilinçlendirilmesi",
+        "Kriz tetikleme",
+        "Rekabeti engelleme"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu işlev farkındalık yaratma çabalarını kapsar.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "kurumsal-14-24",
+      "soru": "Sürdürülebilirliğin gerçek eylemlere dayanmadan yalnızca pazarlama etiketi ya da reklam sloganı olarak kullanılmasına ne denir?",
+      "secenekler": [
+        "Sosyal uyumluluk",
+        "Fikir liderliği",
+        "Şeffaf iletişim",
+        "Kurumsal vatandaşlık",
+        "Yeşil aklama (greenwashing)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu, sürdürülebilirlik iletişiminin beşinci işlevi olarak sayılan yanıltıcı iletişim riskidir.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "kurumsal-14-25",
+      "soru": "Markaların dijital mecralarda çevreci içeriklerle tüketiciye ulaşıp sadakat kazanmasını sağlayan yaklaşım hangisidir?",
+      "secenekler": [
+        "Geleneksel gazete ilanları",
+        "Yeşil dijital kampanyalar",
+        "Kapalı devre iletişim",
+        "Reaktif pazarlama",
+        "Doğrudan satış"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu kampanyalar tüketicilerle uzun vadeli, derin marka sadakati inşa etmede hayati rol oynar.",
+      "onemli": [
+        "4.8"
+      ]
+    }
+  ]
+}

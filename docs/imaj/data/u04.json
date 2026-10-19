@@ -1,0 +1,1076 @@
+{
+  "unite": 4,
+  "kartlar": [
+    {
+      "on": "İzlenim (psikolojik tanım)",
+      "arka": "Bireyin etkileşimde bulunduğu diğer bireylere ilişkin zihninde oluşan imgeler."
+    },
+    {
+      "on": "İzlenim yönetimi neden iki yönlü?",
+      "arka": "Birey öz değerlendirmeyle karşı tarafın algısına uygun kimlik geliştirir; geribildirimle de çevresini etkileyip kimliğini kabul ettirir."
+    },
+    {
+      "on": "İlk izlenimin filtre işlevi",
+      "arka": "Sonraki tüm bilgiler ilk izlenimin süzgecinden geçer; uymayanlar görmezden gelinir."
+    },
+    {
+      "on": "Kendini sevdirme davranışları",
+      "arka": "Görüş birliği, övgü, yardımcı olma."
+    },
+    {
+      "on": "\"Marifet iltifata tabidir\"",
+      "arka": "Övgünün gücünü özetler; övgü, kişinin olmasını istediği ama emin olmadığı özellikleri belirtince daha başarılıdır."
+    },
+    {
+      "on": "Kusurları gizlemek",
+      "arka": "Kusuru kapatmaya çalışmak altını çizer; bedenle barışık olmak daha çekici kılar."
+    },
+    {
+      "on": "Kendin olmak",
+      "arka": "Mevlana: \"Ya olduğun gibi görün, ya göründüğün gibi ol.\" Örnek: Özdemir Erdoğan."
+    },
+    {
+      "on": "Nezaket",
+      "arka": "Karşıyı saldırıya uğramış hissettirmeden bir şey söyleyebilme ya da yapabilme yeteneği (diplomasi). Bob Burg: \"Güç Dili\"."
+    },
+    {
+      "on": "İlk izlenim kehaneti",
+      "arka": "Ann Demarais: İnançlarımız gerçeğe dönüşebilir; sevildiğini düşünen daha çok sevilir."
+    },
+    {
+      "on": "Sosyal alışveriş kuramı",
+      "arka": "İnsanlar arzuladıkları yararları sunanları arar: güldüren, iyi davranan, saygı gösteren, anlayan, en az yük olan."
+    },
+    {
+      "on": "Özlem Çakır'a göre imaj sorunu",
+      "arka": "İşini iyi yaptığı hâlde yükselemeyen ve hak ettiği ücreti alamayan kişinin imaj sorunu vardır."
+    },
+    {
+      "on": "Giyim kimlikleri",
+      "arka": "Klasik, sportif, dramatik, yaratıcı, romantik, göz kamaştırıcı."
+    },
+    {
+      "on": "İşe alma kararları",
+      "arka": "%45 kendini sunma, %35 görünüm, %10 yetenek."
+    },
+    {
+      "on": "Terfiyi belirleyenler",
+      "arka": "%10 performans, %30 imaj ve kişisel tarz, %60 işleri ortaya koyma ve görünürlük."
+    },
+    {
+      "on": "Zig Ziglar: en önemli neden",
+      "arka": "Olumsuz bir çevrede yaşamak (sağır kurbağa hikâyesi)."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-04-01",
+      "soru": "Psikolojik açıdan \"izlenim\" nasıl tanımlanır?",
+      "secenekler": [
+        "Bir kurumun logosu ve renkleri",
+        "Kişinin kendi bedenine ilişkin memnuniyeti",
+        "Bir ürünün piyasa değeri",
+        "Bireyin etkileşimde bulunduğu diğer bireylere ilişkin zihninde oluşan imgeler",
+        "Kişinin geçmiş başarılarının listesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Genel olarak izlenim bir nesne, kurum ya da kişi hakkındaki düşüncelerdir; psikolojik açıdan ise etkileşimde bulunulan kişilere ilişkin zihindeki imgelerdir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-04-02",
+      "soru": "Kitaba göre izlenim yönetimi hangi düşünceden yola çıkılarak ortaya konan yeni bir konudur?",
+      "secenekler": [
+        "Görünüşün hiçbir önemi olmadığı",
+        "İlk izlenimin kolayca değiştirilebileceği",
+        "Yalnızca sözlü mesajların anlam taşıdığı",
+        "Her davranış ve mesajın bir anlam taşıdığı ve bu anlamların bilinçli olarak yönetilmesi gerektiği",
+        "İmajın tamamen doğuştan geldiği"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İzlenim yönetimi, her şeyin ve her mesajın anlam taşıdığı ve bunların bilinçli yönetilmesi gerektiği düşüncesinden doğmuştur.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-04-03",
+      "soru": "Kitaba göre izlenim yönetimi süreciyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Tek yönlü bir süreçtir; yalnızca karşı taraf bireyi etkiler.",
+        "İki yönlü bir süreçtir; birey hem karşı tarafın algısına uygun kimlik geliştirir hem de geribildirimle kimliğini kabul ettirmeye çalışır.",
+        "Yalnızca kurumlar için geçerli bir süreçtir.",
+        "Bireyin öz değerlendirme yapmasını gerektirmez.",
+        "Geribildirimden bağımsız işler."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İzlenim yönetimi iki yönlüdür: öz değerlendirmeyle uygun kimlik geliştirme ve geribildirimle çevreyi etkileyip kimliği kabul ettirme.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-04-04",
+      "soru": "Psikolojik araştırmalara göre insanlar bir kişi hakkında edindikleri bilgilerle ilgili hangi eğilime sahiptir?",
+      "secenekler": [
+        "Son öğrendikleri şeye daha çok inanma",
+        "Tüm bilgileri eşit ağırlıkla değerlendirme",
+        "Yalnızca olumsuz bilgilere inanma",
+        "Hiçbir bilgiye inanmama",
+        "İlk öğrendikleri şeyin gerçek olduğuna inanma"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Araştırmalar ilk bilgilerin sonrakileri etkilediğini, insanların ilk öğrendiklerini gerçek sanma eğiliminde olduğunu gösterir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-04-05",
+      "soru": "Kitaba göre ilk izlenim, sonradan edinilen bilgiler açısından nasıl bir işlev görür?",
+      "secenekler": [
+        "Filtre (süzgeç) işlevi",
+        "Ayna işlevi",
+        "Silgi işlevi",
+        "Hafıza işlevi",
+        "Pusula işlevi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İlk izlenim bir filtre gibi çalışır; kişiye ilişkin sonraki tüm bilgiler bu izlenimin süzgecinden geçirilir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-04-06",
+      "soru": "Enerjik olduğunu bildiğimiz birinin aynı zamanda zeki ve başarılı olduğunu düşünmemiz, kitapta nasıl bir hata olarak anlatılır?",
+      "secenekler": [
+        "Kusurları gizlemeye çalışmak",
+        "Kişiyi geçmiş imajıyla değerlendirmek",
+        "Olumlu bir özelliği bilinen kişinin başka pek çok olumlu özelliğe de sahip olduğunu sanmak",
+        "Görüş birliği sağlamak",
+        "Sen merkezci davranmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitap bunu sık yapılan bir hata olarak verir: bilinen tek bir olumlu özellikten başka olumlu özellikler çıkarmak.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-04-07",
+      "soru": "Kitaba göre insanlar ilk izlenimlerine uymayan davranışlarla karşılaştıklarında genellikle ne yapar?",
+      "secenekler": [
+        "Bu davranışları görmezden gelirler.",
+        "İlk izlenimlerini hemen değiştirirler.",
+        "Kişiye doğrudan sorarlar.",
+        "Bu davranışlara daha çok önem verirler.",
+        "Kişiyle iletişimi keserler."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Herkes insan sarrafı olduğunu düşünmeyi sever; ilk izlenimle tutarlı bilgileri arar, uymayanları görmezden gelir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-04-08",
+      "soru": "Kitaba göre \"tarz\" nedir ve neyi gösterir?",
+      "secenekler": [
+        "Moda olanı takip etmektir; zenginliği gösterir.",
+        "Kurumun belirlediği üniformayı giymektir; sadakati gösterir.",
+        "En pahalı markaları seçmektir; statüyü gösterir.",
+        "Kişiliği yansıtacak biçimde giyinmektir; kişinin kendine güvendiğini gösterir ve hakkında kısa bir hikâye anlatır.",
+        "Her gün farklı giyinmektir; yaratıcılığı gösterir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Tarz, kişiliği yansıtacak biçimde giyinmektir; kendine güven mesajı verir ve sıkıcı mı, eğlenceli mi, tutucu mu olduğumuzu anlatır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-04-09",
+      "soru": "Kitaba göre sıradan bir öğle yemeği buluşmasında bile olabildiğince iyi giyinmek karşı tarafa hangi mesajı verir?",
+      "secenekler": [
+        "Zengin olduğumuzu",
+        "Acelemiz olduğunu",
+        "Onunla buluşmanın bizim için önemli olduğunu",
+        "Resmî bir ilişki istediğimizi",
+        "Modayı takip ettiğimizi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitap az giyinmektense çok giyinmeyi önerir; bu, \"Seninle buluşmak, en güzel kıyafetlerimi giymeyi gerektirecek kadar önemli\" demektir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-04-10",
+      "soru": "Kitaba göre görünüşümüzden dolayı kendimizi rahat hissettiğimizde ne olur?",
+      "secenekler": [
+        "İnsanlar yalnızca giyimimize odaklanır.",
+        "İlk izlenim önemini yitirir.",
+        "Konuştuklarımız hatırlanmaz.",
+        "İnsanlar bizi kıskanır.",
+        "İnsanlar görünüşümüzden çok kişiliğimize ve konuştuklarımıza dikkat eder."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Görünüş nedeniyle rahat olduğumuzda karşıdakiler görünüşten çok kişiliğe ve söylenenlere dikkat eder.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-04-11",
+      "soru": "Kitapta bireylerin çevrelerindeki insanların beğeneceği bir kimlik oluşturmak için kullandığı kazanma amaçlı davranışlar bütünü olarak tanımlanan kavram hangisidir?",
+      "secenekler": [
+        "Filtreleme",
+        "Kendini sevdirme",
+        "Kusur bulma",
+        "Kıyaslama",
+        "Kontrollü olma"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu tanım kendini sevdirmeye aittir; davranışları görüş birliği, övgü ve yardımcı olmadır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-04-12",
+      "soru": "Aşağıdakilerden hangisi kitapta sayılan kendini sevdirme davranışlarından biri **değildir**?",
+      "secenekler": [
+        "Görüş birliği",
+        "Övgü",
+        "Yardımcı olma",
+        "Hiçbiri; hepsi kendini sevdirme davranışıdır",
+        "Kıyaslama"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kendini sevdirme davranışları görüş birliği, övgü ve yardımcı olmadır. Kıyaslama ise zayıf kişisel imajın nedenlerinden biridir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-04-13",
+      "soru": "Bireylerin diğer insanların sempatisini kazanmak için onların inanç ve değerleriyle tutarlı düşünce ve davranışlar sergilemesine ne ad verilir?",
+      "secenekler": [
+        "Övgü",
+        "Yardımcı olma",
+        "Görüş birliği",
+        "Sen merkezcilik",
+        "Kontrollü olma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Görüş birliğinin etkili olmasının nedeni, bizimle aynı fikirde olanları beğenmemizdir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-04-14",
+      "soru": "\"Marifet iltifata tabidir\" özdeyişi kitapta hangi kendini sevdirme davranışıyla ilişkilendirilir?",
+      "secenekler": [
+        "Görüş birliği",
+        "Övgü",
+        "Yardımcı olma",
+        "Alçakgönüllülük",
+        "Kibarlık"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu özdeyiş, kendimiz hakkındaki düşüncelerimizin başkalarının düşüncelerinin yansıması olduğunu ve övgünün gücünü özetler; övgü en etkili davranışlardandır.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-04-15",
+      "soru": "Kitaba göre övgü hangi durumda daha başarılı olur?",
+      "secenekler": [
+        "Muhatabın kendisinde olmasını istediği ama sahip olduğundan emin olmadığı özellikler belirtildiğinde",
+        "Herkesin bildiği özellikler övüldüğünde",
+        "Övgü topluluk önünde abartılarak yapıldığında",
+        "Övgü yalnızca yazılı yapıldığında",
+        "Övgüden sonra bir istekte bulunulduğunda"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Övgü, kişinin olmasını arzuladığı ama sahip olduğundan emin olmadığı özellikleri dile getirdiğinde daha etkilidir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-04-16",
+      "soru": "Kitaba göre görünür bir kusuru maskelemeye çalışmak yerine ne yapmak bizi daha çekici kılar?",
+      "secenekler": [
+        "Kusuru sürekli konuşmak",
+        "Kusuru başkalarının kusurlarıyla kıyaslamak",
+        "O ortamlara hiç girmemek",
+        "Bedenimizle barışık olmak",
+        "Kusuru ağır makyajla kapatmak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kusuru kapatmaya çalışmak onun altını çizer; bedenle barışık olmak daha çekici kılar.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-04-17",
+      "soru": "Kitaba göre kendine özen göstermeyen bir kişi nasıl kabul edilir?",
+      "secenekler": [
+        "Doğal ve samimi biri olarak",
+        "Alçakgönüllü biri olarak",
+        "Sosyal anlamda da dikkatsiz biri olarak",
+        "Yaratıcı biri olarak",
+        "Çalışkan biri olarak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Profesyonellik bakım gerektirir; kendine özen göstermeyenin sosyal anlamda da dikkatsiz olduğu kabul edilir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-04-18",
+      "soru": "Kitaba göre günümüzde pırıl pırıl parlayan dişler neyin göstergesi olarak kabul edilir?",
+      "secenekler": [
+        "Sağlık ve kendine özenin",
+        "Zenginliğin",
+        "Gençliğin",
+        "Kibrin",
+        "Mesleki başarının"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Parlak dişler sağlık ve kendine özenin ışıltısı olarak kabul edilir.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-04-19",
+      "soru": "Önemli bir toplantıya giderken parfüm sürülecekse kitaba göre hangi tür kokular tercih edilmelidir?",
+      "secenekler": [
+        "Ağır ve baharatlı kokular",
+        "Yoğun oryantal kokular",
+        "Birden çok parfümün karışımı",
+        "En kalıcı ve keskin kokular",
+        "Hafif, spor ya da çiçeksi kokular"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Birlikte çalışılanları rahatsız etmemek için hafif, spor ya da çiçeksi kokular önerilir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-04-20",
+      "soru": "Kitaba göre izlenim oluşturmada tutarlılık neden önemlidir?",
+      "secenekler": [
+        "Tutarlı insanlar daha az konuştuğu için",
+        "İnsanlardan farklı durumlarda benzer davranışlar sergilemeleri beklendiği için",
+        "Tutarlılık giyim bütçesini düşürdüğü için",
+        "Tutarlılık yalnızca iş yaşamında önemli olduğu için",
+        "Tutarsız insanlar daha eğlenceli olduğu için"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Tutarlılık önemlidir; çünkü insanlardan farklı durumlarda olabildiğince benzer davranışlar beklenir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-04-21",
+      "soru": "\"Ya olduğun gibi görün, ya da göründüğün gibi ol.\" sözü kitapta hangi karakter özelliğini açıklamak için kullanılır ve kime aittir?",
+      "secenekler": [
+        "Kibar olmak – Lord Chesterfield",
+        "Nazik olmak – Bob Burg",
+        "Olumlu olmak – Ercan Kaşıkçı",
+        "Kendin olmak – Mevlana",
+        "Kişilikli olmak – Zig Ziglar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Söz Mevlana'ya aittir ve \"kendin olmak\" özelliğini anlatır; başkalarını taklit etmek sahte izlenim yaratır.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-04-22",
+      "soru": "Avrupalı yapımcıların \"Kimse orijinali varken taklidine rağbet etmez\" demesi üzerine taklitten vazgeçip kendisi olmaya karar veren sanatçı kimdir?",
+      "secenekler": [
+        "Barış Manço",
+        "Cem Karaca",
+        "Zülfü Livaneli",
+        "Özdemir Erdoğan",
+        "Erkin Koray"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitaptaki örnekte bu sanatçı Özdemir Erdoğan'dır.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-04-23",
+      "soru": "Tahtaya \"1\" yazıp yanına sıfırlar ekleyen, sonra \"1\"i silen hocanın vermek istediği ders nedir?",
+      "secenekler": [
+        "Başarı kişilikten daha önemlidir.",
+        "Kişilik yoksa başarı, tecrübe, yetenek gibi diğer nitelikler hiçtir.",
+        "Tecrübe her şeyi telafi eder.",
+        "Matematik bilgisi kişiliği geliştirir.",
+        "Disiplin olmadan sevgi olmaz."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: 1 kişiliği, sıfırlar başarı, tecrübe, yetenek, disiplin, sevgiyi temsil eder; 1 silinince geriye sıfırlar kalır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-04-24",
+      "soru": "Kitaba göre dürüstlüğün göstergeleri hangileridir?",
+      "secenekler": [
+        "Kollarını kavuşturmak ve kaş çatmak",
+        "Göz temasından kaçınmak",
+        "Hızlı ve yüksek sesle konuşmak",
+        "Sürekli gülmek",
+        "İçten, sıcak bir gülüş ve incelikle bakan gözler"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dürüst insanlar sakin ve serinkanlıdır, bakışlara karşılık verir; içten gülüş ve incelikle bakan gözler dürüstlüğü gösterir.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-04-25",
+      "soru": "\"Hataya, soruna odaklı kimseler eleştirici; çözüme odaklı kimseler geliştirici olurlar.\" görüşü kime aittir?",
+      "secenekler": [
+        "Ercan Kaşıkçı",
+        "Bob Burg",
+        "Ann Demarais",
+        "Özlem Çakır",
+        "Og Mandino"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu görüş, olumlu olmak başlığında Ercan Kaşıkçı'dan aktarılır.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-04-26",
+      "soru": "Kitaptaki araştırmada görüşmeden önce başka öğrencilerin olumlu deneyimlerini okuyan denekler nasıl davranmıştır?",
+      "secenekler": [
+        "Kendi deneyimlerini daha olumsuz anlatmışlardır.",
+        "Hiç etkilenmemişlerdir.",
+        "Kendi deneyimlerini çok daha olumlu anlatmışlardır.",
+        "Görüşmeye katılmayı reddetmişlerdir.",
+        "Okudukları metni eleştirmişlerdir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Olumlu metin okuyanlar deneyimlerini olumsuz metin okuyanlara göre çok daha olumlu anlatmıştır; insanları farkında olmadan olumlu ya da olumsuz kılabiliriz.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-04-27",
+      "soru": "Kitaba göre alçakgönüllü davranmanın yararları arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Kişiyi erişilmez ve gizemli kılması",
+        "Karşıdakinin kendini daha rahat hissetmesi",
+        "İçinde çekicilik barındırması",
+        "Kişinin kendini fazla düşünmediğini göstermesi",
+        "Kişiyi kolay iletişim kurulabilir biri yapması"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Alçakgönüllülük kişiyi erişilmez değil, tam tersine erişilebilir ve kolay iletişim kurulabilir yapar.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-04-28",
+      "soru": "Araştırmalara göre hangi beden hareketleri sıcakkanlılığın göstergesi olarak algılanır?",
+      "secenekler": [
+        "Kol kavuşturma, geriye yaslanma ve susma",
+        "Hızlı konuşma ve el kol sallama",
+        "Göz temasından kaçınma ve baş eğme",
+        "Fiziksel ilgi, gülümseme ve onaylama",
+        "Sürekli saate bakma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Araştırmalara göre fiziksel ilgi, gülümseme ve onaylama sıcaklığı gösteren hareketler olarak algılanır.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-04-29",
+      "soru": "Karşı tarafı saldırıya uğramış hissettirmeden bir şey söyleyebilme ya da yapabilme yeteneğine ne ad verilir?",
+      "secenekler": [
+        "Kibarlık",
+        "Alçakgönüllülük",
+        "Nezaket",
+        "Görüş birliği",
+        "Sıcakkanlılık"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu, nezaketin tanımıdır; diplomasi olarak da bilinir.",
+      "onemli": [
+        "7.6"
+      ]
+    },
+    {
+      "id": "imaj-04-30",
+      "soru": "Nezaketi \"Güç Dili\" olarak tanımlayan kimdir?",
+      "secenekler": [
+        "Lord Chesterfield",
+        "Lady Mary Montagu",
+        "Ann Demarais",
+        "Zig Ziglar",
+        "Bob Burg"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Nezaketi \"Güç Dili\" olarak tanımlayan Bob Burg'dur. \"Nezaket parayla satın alınmaz ama her şeyi satın alır\" sözü ise Lady Mary Montagu'ya aittir.",
+      "onemli": [
+        "7.7"
+      ]
+    },
+    {
+      "id": "imaj-04-31",
+      "soru": "Kitaba göre \"centilmenliğin nişanesi\" olan özellik hangisidir?",
+      "secenekler": [
+        "Dürüstlük",
+        "Kibarlık",
+        "Doğallık",
+        "Kontrollü olmak",
+        "Sıcakkanlılık"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kibarlık centilmenliğin nişanesidir; iş ve sosyal yaşamda en yararlı olumlu özelliktir.",
+      "onemli": [
+        "7.8"
+      ]
+    },
+    {
+      "id": "imaj-04-32",
+      "soru": "Biriyle tanışıldığında karşı tarafa odaklanmak, onun fikrini almak ve olumlu yönlerini övmek kitapta hangi davranış özelliğiyle anlatılır?",
+      "secenekler": [
+        "Kontrollü olmak",
+        "Anlayışlı olmak",
+        "Doğal olmak",
+        "Çekici olmak",
+        "Sen merkezci olmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sen merkezci olmak karşı tarafa odaklanmaktır; spot ışığı yalnızca bizdeymiş gibi davranırsak fırsatları yitiririz.",
+      "onemli": [
+        "7.9"
+      ]
+    },
+    {
+      "id": "imaj-04-33",
+      "soru": "Kitaba göre kontrol sahibi olduğunu hissettirmek kişinin nasıl biri olduğunu gösterir?",
+      "secenekler": [
+        "Başkalarına bağımlı ve çekingen",
+        "Baskıcı ve otoriter",
+        "Kendine bakabilen, yaşamın sorumluluğunu üstlenebilen ve bağımsızlık duygusu taşıyan",
+        "Kararsız ve ürkek",
+        "Herkese hoş görünmeye çalışan"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kontrollü olmak, kendine bakabilen ve yaşamın sorumluluğunu üstlenebilen biri olunduğunu gösterir; bağımsızlık duygusu içerir.",
+      "onemli": [
+        "7.10"
+      ]
+    },
+    {
+      "id": "imaj-04-34",
+      "soru": "Kitaptaki öğretmen örneğinde, öğretmenin rastgele seçtiği çocuklar hakkında söylediklerinin gerçekleşmesi neyi gösterir?",
+      "secenekler": [
+        "Öğretmenin çocukları çok iyi tanıdığını",
+        "İnsanların onlardan beklediğimiz gibi davrandığını",
+        "Çocukların değişmez özellikleri olduğunu",
+        "Yeni öğretmenin deneyimsiz olduğunu",
+        "İlk izlenimin her zaman yanlış olduğunu"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yeni öğretmen beklentilerini çocuklara geçirmiş ve onlara beklediği davranışa göre yaklaşmıştır; insanlar onlardan beklediğimiz gibi davranır.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-04-35",
+      "soru": "Kitaba göre Bob Burg, birine ihtiyacımız olan bir şey için nasıl yaklaşmamızı önerir?",
+      "secenekler": [
+        "İstediğimizi bize vereceğine inanarak",
+        "Reddedileceğimizi varsayarak",
+        "Karşılığında bir şey vaat ederek",
+        "Bir aracı kullanarak",
+        "Israr ederek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Burg'a göre istediğimizi vereceklerine inanarak yaklaşırsak, tutumumuzla kişinin öyle davranmasını sağlarız.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-04-36",
+      "soru": "Kitaba göre birini sevip sevmeyeceğimizi belirleyen önemli bir etken nedir?",
+      "secenekler": [
+        "Onun mesleği",
+        "Onun giyim tarzı",
+        "Onun yaşı",
+        "Onun bizi ne kadar sevdiğini düşünmemiz",
+        "Onun bize yaptığı hediyeler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Nezaket ve eğlencenin yanı sıra, karşıdakinin bizi ne kadar sevdiğini düşünmemiz de belirleyicidir.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-04-37",
+      "soru": "İlk izlenim kehanetiyle ilgili deneyde, karşılarındaki kişinin kendilerinden hoşlandığı söylenen denekler için aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Daha fazla kişisel bilgi paylaşmışlardır.",
+        "Daha sıcak bir tavırla konuşmuşlardır.",
+        "Karşılarındaki kişinin düşüncelerine daha çok karşı çıkmışlardır.",
+        "Daha sıcak bir ses tonu kullanmışlardır.",
+        "Karşılarındaki kişi tarafından daha çok sevilmişlerdir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sevildiğini düşünen denekler karşıdakinin düşüncelerine daha az karşı çıkmıştır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-04-38",
+      "soru": "\"İnançlarınız gerçeğe dönüşebilir; insanların sizi sevdiklerini düşünürseniz onlar da sizi daha çok sever.\" görüşü kime aittir?",
+      "secenekler": [
+        "Ann Demarais",
+        "Bob Burg",
+        "Özlem Çakır",
+        "Ercan Kaşıkçı",
+        "Og Mandino"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu görüş Ann Demarais'e aittir.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-04-39",
+      "soru": "Sosyal ilişkileri bir alışveriş olarak gören ve insanların arzuladıkları yararları sunan kişileri aradığını söyleyen kuram hangisidir?",
+      "secenekler": [
+        "Evrim kuramı",
+        "Bilişsel uyumsuzluk kuramı",
+        "Kullanımlar ve doyumlar kuramı",
+        "Gündem belirleme kuramı",
+        "Sosyal alışveriş kuramı"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sosyal alışveriş kuramına göre insanlar arzuladıkları yararları kendilerine sunan kişileri arar.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "imaj-04-40",
+      "soru": "Kitaba göre herkesin birlikte olmak istediği insanların özellikleri arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Kendisini güldürüp eğlendiren",
+        "Kendisine meydan okuyan",
+        "Kendisine iyi davranan",
+        "Saygı gösteren",
+        "En az yük olan"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İnsanlar kendilerini güldüren, iyi davranan, saygı gösteren, anlayan ve en az yük olan kişilerle olmak ister.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "imaj-04-41",
+      "soru": "Özlem Çakır'a göre aşağıdaki durumlardan hangisi kişinin imaj sorunu olduğunu gösterir?",
+      "secenekler": [
+        "Sık sık terfi almak",
+        "Çevresi tarafından doğru anlaşılmak",
+        "Kendini yeniden ifade etmeye gerek duymamak",
+        "İşini iyi yaptığı hâlde yükselememek ve hak ettiği ücreti alamamak",
+        "Algılanan ve ideal imajının örtüşmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Çakır'a göre yanlış anlaşılmak, kendini sürekli yeniden ifade etmek zorunda kalmak, işini iyi yapıp yükselememek imaj sorununun göstergesidir.",
+      "onemli": [
+        "10.1"
+      ]
+    },
+    {
+      "id": "imaj-04-42",
+      "soru": "Kitaba göre aşağıdakilerden hangisi imaj danışmanlarının işlevleri arasında **sayılmaz**?",
+      "secenekler": [
+        "Kişinin fark etmediği özellikleri ortaya çıkarmak",
+        "Kişiliğe ayna tutmak",
+        "Giysi seçimini öğretmek",
+        "Kişinin karakterini tamamen değiştirmek",
+        "Beden dilini eğitmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İmaj danışmanları kişinin özelliklerini ortaya çıkarır, ayna tutar, giysi seçimini öğretir ve beden dilini eğitir; karakteri tamamen değiştirmek işlevleri arasında yoktur.",
+      "onemli": [
+        "10.2"
+      ]
+    },
+    {
+      "id": "imaj-04-43",
+      "soru": "İmaj danışmanlığı sürecinde kişinin iletişim yetenekleri ve görüntüyle ilgili sorunları hangi araçla belirlenir?",
+      "secenekler": [
+        "Kişilik analiz testleri",
+        "İmaj profil testleri",
+        "Renk analizi",
+        "Gardırop planlaması",
+        "Zekâ testleri"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İletişim yetenekleri ve görüntü sorunları imaj profil testleriyle, kişilik özellikleri ise kişilik analiz testleriyle belirlenir.",
+      "onemli": [
+        "10.3"
+      ]
+    },
+    {
+      "id": "imaj-04-44",
+      "soru": "Aşağıdakilerden hangisi kitapta sayılan giyim kimliklerinden biri **değildir**?",
+      "secenekler": [
+        "Klasik",
+        "Sportif",
+        "Dramatik",
+        "Romantik",
+        "Minimalist"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Giyim kimlikleri klasik, sportif, dramatik, yaratıcı, romantik ve göz kamaştırıcıdır.",
+      "onemli": [
+        "10.4"
+      ]
+    },
+    {
+      "id": "imaj-04-45",
+      "soru": "İmaj danışmanlığında kişiyi tamamlayan doğru giyim renklerinin bulunması ve kişiye özel renk skalasının hazırlanması hangi aşamadır?",
+      "secenekler": [
+        "Renk analizi",
+        "Gardırop planlaması",
+        "İmaj profil testi",
+        "Beden ve yüz şekli incelemesi",
+        "Protokol eğitimi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu adımlar renk analizi aşamasına aittir.",
+      "onemli": [
+        "10.5"
+      ]
+    },
+    {
+      "id": "imaj-04-46",
+      "soru": "Gardırobun düzenlenmesi, kullanılabilir kıyafetlerin listelenmesi, eksiklerin belirlenmesi ve alışveriş stratejileri danışmanlığın hangi aşamasını oluşturur?",
+      "secenekler": [
+        "Renk analizi",
+        "Kişilik analizi",
+        "Gardırop planlaması",
+        "Beden dili eğitimi",
+        "İmaj profil testi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bunlar gardırop planlamasının içeriğidir.",
+      "onemli": [
+        "10.6"
+      ]
+    },
+    {
+      "id": "imaj-04-47",
+      "soru": "Çalışmalarımızı yöneticimiz aracılığıyla göstermenin kitapta sayılan tehlikeleri arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Yöneticinin astı hemen terfi ettirmesi",
+        "Yöneticinin süper-asttan hoşlanmaması",
+        "Yöneticinin astın başarısının ödülünü kendisinin toplaması",
+        "Yöneticinin kilit astın verimini gizlemesi",
+        "Yöneticinin yeteneği tehdit olarak görmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Üç tehlike: süper-asttan hoşlanmama (yeteneği tehdit görme), ödülü kendisi toplama ve kilit astın verimini gizleme.",
+      "onemli": [
+        "11.1"
+      ]
+    },
+    {
+      "id": "imaj-04-48",
+      "soru": "Kitaba göre yaptıklarımızı takdir ettirmenin en iyi yolu nedir ve en önemli uyarı hangisidir?",
+      "secenekler": [
+        "Sürekli kendini övmek – yöneticiyi atlamak",
+        "Fazla mesai yapmak – izin kullanmamak",
+        "Dedikodu yapmak – rakipleri yermek",
+        "Her işi mükemmel yapmak – aşırı taahhüde girmemek",
+        "Yüksek mevkideki dostlara güvenmek – işi ihmal etmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Başarı kendini göstermelidir; en iyi yol her işi mükemmel yapmak, en önemli uyarı aşırı taahhüde girmemektir.",
+      "onemli": [
+        "11.2"
+      ]
+    },
+    {
+      "id": "imaj-04-49",
+      "soru": "Aynı işe başvuran 15 yetenekli uzman ve 15 aktörün yer aldığı araştırmanın sonucu nedir?",
+      "secenekler": [
+        "Uzmanlar tüm iş tekliflerini almıştır.",
+        "İki grup eşit sayıda teklif almıştır.",
+        "Aktörler, iyi izlenim bırakma becerileri sayesinde daha fazla iş teklifi almıştır.",
+        "Hiçbir gruba teklif yapılmamıştır.",
+        "Aktörler mülakatlarda başarısız olmuştur."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Aktörler işi pek bilmeseler de duruş, beden dili, giyim, dil vurgusu ve yüz ifadesiyle jüriyi etkileyip daha çok teklif almıştır.",
+      "onemli": [
+        "11.3"
+      ]
+    },
+    {
+      "id": "imaj-04-50",
+      "soru": "Kitapta aktarılan bir araştırmaya göre işe alma kararlarının yüzde kaçı görüşme yapılan kişilerin kendilerini ne kadar iyi sunduklarına dayanır?",
+      "secenekler": [
+        "%35",
+        "%10",
+        "%60",
+        "%30",
+        "%45"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İşe alma kararlarının %45'i kendini sunmaya, %35'i görünüme, %10'u yeteneğe dayanır.",
+      "onemli": [
+        "11.4"
+      ]
+    },
+    {
+      "id": "imaj-04-51",
+      "soru": "Çok sayıda kurumda yapılan araştırmaya göre bir kişinin terfisini en çok belirleyen etken hangisidir?",
+      "secenekler": [
+        "Performans (%60)",
+        "Yapılan işleri ortaya koyma ve görünürlük (%60)",
+        "İmaj ve kişisel tarz (%60)",
+        "Kıdem (%60)",
+        "Eğitim düzeyi (%60)"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Terfiyi %10 performans, %30 imaj ve kişisel tarz, %60 yapılan işleri ortaya koyma ve görünürlük belirler.",
+      "onemli": [
+        "11.5"
+      ]
+    },
+    {
+      "id": "imaj-04-52",
+      "soru": "Kitaba göre aşağıdakilerden hangisi işyerinde \"nazik\" imajı oluşturmanın yolları arasında **yer almaz**?",
+      "secenekler": [
+        "Meslektaşların zaman ve mahremiyetine saygı göstermek",
+        "Eşit fırsat tanıma politikası gütmek",
+        "Saldırgan değil onaylayıcı olmak",
+        "Meslektaşların önceliklerine saygı göstermek",
+        "Dedikoduya katılarak gruba uyum sağlamak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Nazik imajı için dedikodudan kaçmak gerekir.",
+      "onemli": [
+        "11.6"
+      ]
+    },
+    {
+      "id": "imaj-04-53",
+      "soru": "Zig Ziglar'a göre zayıf bir kişisel imajın en önemli nedenlerinden biri hangisidir?",
+      "secenekler": [
+        "Çok spor yapmak",
+        "Çok kitap okumak",
+        "Olumsuz bir çevrede (toplumda) yaşamak",
+        "Yurt dışında yaşamak",
+        "Erken yaşta çalışmaya başlamak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Ziglar olumsuzlukları abartan bir toplumda yaşamayı en önemli nedenlerden biri olarak gösterir.",
+      "onemli": [
+        "12.1"
+      ]
+    },
+    {
+      "id": "imaj-04-54",
+      "soru": "Kitaptaki \"sağır kurbağa\" hikâyesinden çıkarılan ders aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yarışmalara katılmamak",
+        "Olumsuz düşünen insanları duymamak",
+        "Seyircilerin görüşüne önem vermek",
+        "Yüksek hedefler koymamak",
+        "Başkalarını taklit etmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kuleye yalnızca olumsuz sözleri duymayan sağır kurbağa çıkar; olumsuz düşünenler ümitlerimizi çalar.",
+      "onemli": [
+        "12.2"
+      ]
+    },
+    {
+      "id": "imaj-04-55",
+      "soru": "Çocukların yetenek ve zekâlarının aileleri, öğretmenleri ve arkadaşları tarafından sürekli eleştirilmesi, Ziglar'a göre zayıf kişisel imajın hangi nedenidir?",
+      "secenekler": [
+        "Kusur bulucular",
+        "Yetersiz aile eğitimi",
+        "Kıyaslama",
+        "Başarısızlığın genellenmesi",
+        "Olumsuz çevre"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu neden \"kusur bulucular\"dır; sonunda kişi kendini onların gözüyle görmeye başlar.",
+      "onemli": [
+        "12.3"
+      ]
+    },
+    {
+      "id": "imaj-04-56",
+      "soru": "Ziglar'a göre ana babaların çocuklarını disipline etmekteki isteksizliği hangi nedene örnektir ve ne ile sonuçlanır?",
+      "secenekler": [
+        "Kusur bulucular – aşırı özgüven",
+        "Olumsuz çevre – başarı",
+        "Kıyaslama – kıskançlık",
+        "Yetersiz aile eğitimi – otoriteye saygının yitirilmesi",
+        "Zayıf hafıza – unutkanlık"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yetersiz aile eğitiminde denetim, sevgi ve saygı yitirilir; otoriteye saygının yitirilmesi ona karşı çıkmanın ilk adımıdır.",
+      "onemli": [
+        "12.4"
+      ]
+    },
+    {
+      "id": "imaj-04-57",
+      "soru": "Ziglar'a göre zayıf kişisel imajların en kötüsü hangi durumda ortaya çıkar?",
+      "secenekler": [
+        "Zayıf hafızada",
+        "Kusursuzluk isteğinde",
+        "Toplumsal ayrımcılıkta",
+        "Deneyimleri karşılaştırmada",
+        "Olumsuz çevrede"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Zayıf imajların en kötüsü, yetkililerin azınlık grubun yetkisiz üyeleriyle karşılaştığı toplumsal ayrımcılıkta ortaya çıkar.",
+      "onemli": [
+        "12.5"
+      ]
+    },
+    {
+      "id": "imaj-04-58",
+      "soru": "En kötü yönümüzü başka birinin en iyi yönüyle karşılaştırmak, Ziglar'a göre zayıf kişisel imajın hangi nedenidir?",
+      "secenekler": [
+        "Kıyaslama",
+        "Deneyimleri karşılaştırma",
+        "Kusursuzluk isteği",
+        "Başarısızlığın genellenmesi",
+        "Kusur bulucular"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu \"kıyaslama\"dır. Kusursuzluk isteği ise gerçek dışı standartlar koymaktır.",
+      "onemli": [
+        "12.6"
+      ]
+    },
+    {
+      "id": "imaj-04-59",
+      "soru": "Kitapta Ziglar'ın zayıf kişisel imajın nedenleri arasında görüşlerini andığı bilim insanları hangi seçenekte birlikte verilmiştir?",
+      "secenekler": [
+        "Newton ve Einstein",
+        "Pavlov ve Skinner",
+        "Maslow ve Rogers",
+        "Piaget ve Vygotsky",
+        "Darwin ve Freud"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ziglar, insanın maymundan türediğini söyleyen Darwin ile davranışların bilinçaltınca yönlendirildiğini söyleyen Freud'un görüşlerini zayıf imajın nedenleri arasında sayar.",
+      "onemli": [
+        "12.7"
+      ]
+    },
+    {
+      "id": "imaj-04-60",
+      "soru": "Gezegenlerin konumunun grup davranışlarımızı ölçülemez biçimde etkilediği görüşü kime aittir ve bu görüşün özgüvenimizi olumsuz etkilediğini kim belirtir?",
+      "secenekler": [
+        "Sigmund Freud – Zig Ziglar",
+        "Edward Dewey – Og Mandino",
+        "Og Mandino – Edward Dewey",
+        "Charles Darwin – Bob Burg",
+        "Zig Ziglar – Ann Demarais"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Gezegen görüşü Profesör Edward Dewey'e aittir; özgüveni olumsuz etkilediğini Og Mandino belirtir.",
+      "onemli": [
+        "12.8"
+      ]
+    },
+    {
+      "id": "imaj-04-61",
+      "soru": "Kitaba göre aşağıdakilerden hangisi zayıf bir kişisel imajın belirtilerinden biri **değildir**?",
+      "secenekler": [
+        "Başkalarının başarısı karşısında kıskançlıkla sinirlenmek",
+        "Dedikodu yapmak",
+        "Bahaneci olmak",
+        "Kendine gülebilmek ve eleştiriyi olgunlukla karşılamak",
+        "Başkalarına yalnızca hoşlarına gideni söylemek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Zayıf imajlı kişiler eleştiriye tahammül edemez ve kendilerine gülemez.",
+      "onemli": [
+        "13.1",
+        "13.2"
+      ]
+    },
+    {
+      "id": "imaj-04-62",
+      "soru": "Kitaba göre zayıf kişisel imaja sahip olanlar aşağıdakilerden hangisine aşırı önem verir?",
+      "secenekler": [
+        "Ahlak kurallarına",
+        "Başladıkları işi bitirmeye",
+        "Kendi doğal hâllerine",
+        "Araba, para, sıra dışı giysi ve modaya",
+        "Yalnız kalmaya"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Zayıf imajlı kişiler araba, para, sıra dışı giysi ve modaya aşırı önem verir; ahlak kurallarını önemsemez, başladığı işi nadiren bitirir.",
+      "onemli": [
+        "13.3"
+      ]
+    },
+    {
+      "id": "imaj-04-63",
+      "soru": "Kitaba göre uyuşturucu ya da alkole bağımlı insanların çoğuyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Çok güçlü bir öz imajları vardır.",
+        "Sağlıksız bir kişisel imajları vardır.",
+        "Motivasyonları çok yüksektir.",
+        "Kendilerini oldukları gibi severler.",
+        "Değişim için zor yolları seçerler."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bağımlıların çoğunun sağlıksız kişisel imajı vardır; kendilerini sevmez, değişmek için kolay yol ararlar. Motivasyon eksikliği de zayıf imajın belirtisidir.",
+      "onemli": [
+        "13.4"
+      ]
+    }
+  ]
+}

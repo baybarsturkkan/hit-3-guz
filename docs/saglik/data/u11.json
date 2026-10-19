@@ -1,0 +1,611 @@
+{
+  "unite": 11,
+  "kartlar": [
+    {
+      "on": "Anaakım medya (mainstream)",
+      "arka": "Birçok dağıtım kanalıyla kitle iletişimi yapan medya; finansman nedeniyle iktidara bağımlı, konjonktüre aykırı yayın yapmaz."
+    },
+    {
+      "on": "Medya neden dördüncü kuvvet olamıyor?",
+      "arka": "Küresel ekonomik işleyiş finansman için iktidara bağımlı kılar; medya iktidar yapılarına eklemlenir."
+    },
+    {
+      "on": "Alternatif medya",
+      "arka": "Anaakım medyanın bağımlılığına alternatif olarak oluşturulmuştur."
+    },
+    {
+      "on": "Medya okuryazarlığının aşamaları",
+      "arka": "Erişim → analiz (çözümleme) → değerlendirme → üretme (Bernhardt ve Cameron)."
+    },
+    {
+      "on": "Binark ve Gencel-Bek'e göre medya okuryazarlığı",
+      "arka": "Metinlerin hangi nedenlerle, hangi koşullarda, kimler tarafından üretildiğini bilmeyi de kapsar; arka planı bilmeden okumak eksik okumadır."
+    },
+    {
+      "on": "Metalaşma ve şeyleşme",
+      "arka": "Metalaşma: piyasa ilişkilerine tabi olma, satın alınabilir olma.\nŞeyleşme: açık, görünür, somut şey hâline gelme."
+    },
+    {
+      "on": "Mosco'dan Özdemir ve Özdemir: iki eksen",
+      "arka": "1) Sağlık medya üretim süreci içinde (dışladıkları).\n2) Sağlığın medya ürünü olarak kurgulanışı."
+    },
+    {
+      "on": "Medyanın dışladığı sağlık konuları",
+      "arka": "Eşitsiz gelirden doğan sorunlar, emek gücünün yeniden üretimi, sağlıksız çalışma koşulları ve iş kazaları (şanssızlık denir); bireysel sorumluluğu öne çıkarır."
+    },
+    {
+      "on": "Sağlığın medyada kurgulanışı: söylem",
+      "arka": "Egemen sınıfın söylemine dayanır; genel kabul görecek anlatıyla çevrelenir; kolektif hak bireysel hakka, hasta müşteriye indirgenir."
+    },
+    {
+      "on": "Sağlığın sahnelendiği yerler",
+      "arka": "Ana haber bültenleri, kadın programları, özel sağlık programları."
+    },
+    {
+      "on": "Korku ve estetik",
+      "arka": "Sağlık korku üretiminde araç, neredeyse terör malzemesi; hayati ihtiyaçlar yerine estetik kaygılar öne çıkar."
+    },
+    {
+      "on": "Medyatikleştirilmiş tıp",
+      "arka": "Sağlık haberlerinin ilgi, çekicilik, sansasyon ve sözde yeni bilimsel buluş eksenine oturtulması."
+    },
+    {
+      "on": "Yardımsever medya",
+      "arka": "Yoksul hastalar sağlık kurumlarına değil medyaya yönlendirilip sömürülür; sağlık hak değil vicdan sorunu olur."
+    },
+    {
+      "on": "Burjuva hijyeni",
+      "arka": "Pis ve sağlıksız koşullarda yaşayan yoksulların sağlığı tehdit eden unsur olarak kodlanması."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-11-01",
+      "soru": "Anaakım medyanın bağımsız habercilik yapmasını engelleyen temel etken aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Küresel ekonomik işleyişin medyayı finansman için iktidara bağımlı kılması",
+        "Okuyucuların haber istememesi",
+        "Gazetecilerin yetersizliği",
+        "Teknolojik altyapı eksikliği",
+        "Medya okuryazarlığının çok yüksek olması"
+      ],
+      "cevap": 0,
+      "aciklama": "Küresel ekonomik işleyiş, anaakım medyanın finansman için iktidara bağımlı olmasına ve ulusal–küresel iktidar yapılarına aykırı üretim yapmamasına yol açar; bu yüzden dördüncü kuvvet olmak yerine iktidar yapılarına eklemlenir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "saglik-11-02",
+      "soru": "Medyanın kamu yararına aykırı işleyişinin sağlık alanında daha yıkıcı sonuçlar doğurmasının nedeni nedir?",
+      "secenekler": [
+        "Sağlık haberlerinin az olması",
+        "Sağlık muhabirlerinin yetersizliği",
+        "Sağlık haberlerinin pahalı olması",
+        "Sağlığın bir kamu sorunu olması",
+        "Hekimlerin medyaya karşı olması"
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık toplumun bütününe ilişkin bir alandır, yani sağlık sorunları kamu sorunlarıdır; bu yüzden medyanın kamu yararına aykırı işleyişi sağlıkta daha yıkıcıdır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "saglik-11-03",
+      "soru": "Anaakım medya (mainstream media) için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca tek bir dağıtım kanalı olan medyadır.",
+        "Ticari ya da devlet elinde olmasına bakılmaksızın finansmana bağlı olarak iktidara bağımlıdır ve konjonktüre aykırı yayın yapması beklenemez.",
+        "Her zaman iktidara muhalif yayın yapar.",
+        "Yalnızca internet yayıncılığıdır.",
+        "Reklam almayan medyadır."
+      ],
+      "cevap": 1,
+      "aciklama": "Anaakım medya birçok dağıtım kanalıyla kitle iletişimi yapar; ticari olması ya da devlet elinde olması bağımlılığını değiştirmez.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "saglik-11-04",
+      "soru": "Merkez Batı ülkeleri ile çevre kapitalist ülkelerin anaakım medyası karşılaştırıldığında hangisi söylenebilir?",
+      "secenekler": [
+        "Merkez ülke medyası tamamen bağımsızdır.",
+        "Çevre ülke medyası daha bağımsızdır.",
+        "İkisi de alternatif medyadır.",
+        "Aralarında hiçbir fark yoktur.",
+        "Merkez ülke medyası görece daha bağımsız ve farklı metinlere yer verir; ama o da dünya konjonktürüne aykırı içerik üretmez."
+      ],
+      "cevap": 4,
+      "aciklama": "Merkez ülke medyası çevre ülkelere göre görece daha bağımsızdır; ancak içerik bakımından dikkatle bakıldığında dünya konjonktürüne aykırı bir yapılanmaya girmez.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "saglik-11-05",
+      "soru": "Anaakım medyanın bağımlılığının alternatifi olarak neden oluşturulmuştur?",
+      "secenekler": [
+        "Alternatif medya",
+        "Kitle medyası",
+        "Devlet medyası",
+        "Ticari medya",
+        "Yerel medya"
+      ],
+      "cevap": 0,
+      "aciklama": "Anaakım medyanın bağımsız habercilik yapmaması karşısında alternatif olarak alternatif medya oluşturulmuştur.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "saglik-11-06",
+      "soru": "Sağlığa ilişkin neoliberal politikalara yönelik değerlendirme ve eleştiriler anaakım medyada nasıl yer alır?",
+      "secenekler": [
+        "Çok geniş yer alır.",
+        "Haber bültenlerinin merkezindedir.",
+        "Yer almaz.",
+        "Yalnızca yerel gazetelerde yer alır.",
+        "Yalnızca hekimlerce yazılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Medya sağlıkta da temel çizgisini değiştirmez; sağlığa ilişkin neoliberal politikalara yönelik değerlendirme ve eleştiriler anaakım medyada yer almaz.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "saglik-11-07",
+      "soru": "Aşağıdakilerden hangileri medya kültürüyle ilişkilidir?\nI. Medya sahipleri\nII. Medya yayıncılığı yapanlar\nIII. Okuyucular/dinleyiciler/izleyiciler",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Medya kültürü yalnızca medyaya sahip olanlar ve yayıncılık yapanlarla değil, okuyucu, dinleyici ve izleyicilerle de ilişkilidir; bu yüzden yalnızca anaakım medyayı incelemek yetmez.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "saglik-11-08",
+      "soru": "Bernhardt ve Cameron'a göre medya okuryazarlığı nasıl tanımlanır?",
+      "secenekler": [
+        "Medya sahiplerinin gelirini artırma becerisi",
+        "Yalnızca gazete okuma alışkanlığı",
+        "Farklı medya türlerinde iletişime erişim, iletişimi analiz etme, değerlendirme ve üretme becerisi",
+        "Yalnızca televizyon izleme becerisi",
+        "Yalnızca medya yayıncılığı yapma becerisi"
+      ],
+      "cevap": 2,
+      "aciklama": "Bernhardt ve Cameron, medya okuryazarlığını farklı medya türlerinde iletişime erişim, analiz, değerlendirme ve üretme becerisi olarak tanımlar.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "saglik-11-09",
+      "soru": "Medya okuryazarlığının aşamaları aşağıdakilerden hangisinde doğru sıralanmıştır?",
+      "secenekler": [
+        "Üretme, analiz, değerlendirme, erişim",
+        "Analiz, erişim, üretme, değerlendirme",
+        "Değerlendirme, erişim, analiz, üretme",
+        "Erişim, analiz (çözümleme), değerlendirme, üretme",
+        "Erişim, üretme, analiz, değerlendirme"
+      ],
+      "cevap": 3,
+      "aciklama": "Medya okuryazarlığı önce erişim, sonra analiz (çözümleme), ardından değerlendirme ve son olarak üretme aşamalarından oluşur.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "saglik-11-10",
+      "soru": "Binark ve Gencel-Bek'ten aktaran Sezgin'e göre medya okuryazarlığı kapsamında aşağıdakilerden hangisi **yer almaz**?",
+      "secenekler": [
+        "Metinlerin hangi nedenlerle üretildiğini bilmek",
+        "Metinleri yalnızca düz okuyup kabul etmek",
+        "Metinlerin hangi koşullarda üretildiğini bilmek",
+        "Metinlerin kimler tarafından üretildiğini bilmek",
+        "Medyanın arka planını bilmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Medya okuryazarlığı metinlerin nedenlerini, koşullarını ve üreticilerini bilmenin yaratacağı farkındalığı kapsar; düz okuyup kabul etmek okuryazarlık değildir, eksik okumadır.",
+      "onemli": [
+        "1.10"
+      ]
+    },
+    {
+      "id": "saglik-11-11",
+      "soru": "Özdemir ve Özdemir'e göre \"metalaşma\" nedir?",
+      "secenekler": [
+        "Sağlık hizmetlerinin ücretsiz verilmesi",
+        "Sağlığın kolektif hak olarak tanınması",
+        "Medya ürünlerinin ucuzlaması",
+        "Hekimlerin devlete bağlanması",
+        "İnsan ilişkilerinin ekonomik disipline ya da piyasa ilişkilerine tabi olması; sağlıkta hizmetlerin yalnızca piyasadan satın alınabilir hâle getirilmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Metalaşma, insan ilişkilerinin piyasa ilişkilerine tabi olmasıdır; sağlıkta hizmetlerin yalnızca piyasadan satın alınabilir kılınmasıyla oluşur.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "saglik-11-12",
+      "soru": "Sağlık hizmetlerinin piyasada alınıp satılabilmesi için açık, görünür, somut bir şey hâline dönüşmesine ne ad verilir?",
+      "secenekler": [
+        "Şeyleşme",
+        "Metalaşma",
+        "Bireyselleşme",
+        "Özelleştirme",
+        "Medyatikleştirme"
+      ],
+      "cevap": 0,
+      "aciklama": "Özdemir ve Özdemir'e göre metalaşma, hizmetlerin açık/görünür/somut bir şey hâline dönüşmesini, yani şeyleşmesini gerektirir.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "saglik-11-13",
+      "soru": "Mosco'dan aktaran Özdemir ve Özdemir sağlığın medyada nasıl kurgulandığını hangi iki eksende değerlendirir?",
+      "secenekler": [
+        "Bireysel ve toplumsal eksen",
+        "Yerel ve ulusal eksen",
+        "Yazılı ve görsel eksen",
+        "Sağlığın medya üretim süreci içinde ele alınması; sağlığın bir medya ürünü olarak kurgulanması",
+        "Ticari ve kamusal eksen"
+      ],
+      "cevap": 3,
+      "aciklama": "Birinci eksende sağlık medya üretim süreci içinde ele alınır (iktidar bağı nedeniyle sorunlar dışlanır); ikinci eksende sağlığın bir medya ürünü olarak nasıl kurgulandığı incelenir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "saglik-11-14",
+      "soru": "Aşağıdakilerden hangisi medya üretiminin sağlık konusunda dışladıkları ile ilgili **yanlış** bir ifadedir?",
+      "secenekler": [
+        "Gelirin eşitsiz dağılımından kaynaklanan sağlık sorunlarını tartışmaz.",
+        "Bireysel sorumluluk anlayışını arka plana atar.",
+        "Emek gücünün toplumsal yeniden üretimi konusunu dışlar.",
+        "Sağlıksız çalışma koşullarından doğan sorunları haber konusu yapmaz.",
+        "Bütünsel ve topluma dayalı açıklamaları arka plana atar."
+      ],
+      "cevap": 1,
+      "aciklama": "Medya bireysel sorumluluk anlayışını arka plana atmaz, tam tersine ön plana çıkarır.",
+      "onemli": [
+        "2.4",
+        "2.5",
+        "2.6",
+        "2.7"
+      ]
+    },
+    {
+      "id": "saglik-11-15",
+      "soru": "Medya, sağlıksız çalışma koşullarından doğan sağlık sorunlarını ve iş kazalarını nasıl sunar?",
+      "secenekler": [
+        "Ayrıntılı haber konusu yapar.",
+        "Habere konu yapmaz; şanssızlık olarak tanımlayıp sınıf ayrımlarını üretilen değil kadere bağlı ayrımlar gibi sunar.",
+        "Yalnızca işverenleri eleştirir.",
+        "Yasal düzenleme önerir.",
+        "Sendikaları destekler."
+      ],
+      "cevap": 1,
+      "aciklama": "Medya bu sorunları haber yapmaz; şanssızlık olarak tanımlama yolunu seçerek sınıf ayrımlarını üretilen değil verili, kadere bağlı ayrımlar olarak sunar.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "saglik-11-16",
+      "soru": "Sağlığın bir medya ürünü olarak kurgulanmasına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "Kolektif hak anlayışına dayanan bir çerçeveye alınır.",
+        "Sağlık sorunlarının bireysel yönleri görünmez kılınır.",
+        "Hayati ihtiyaçlar ön plana çıkarılır.",
+        "Korku üretiminden kaçınılır.",
+        "Egemen sınıfın söylemine dayandırılır."
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlık medyada egemen sınıfın söylemine dayandırılır; kamusal yönleri görünmez kılınır, korku araç olarak kullanılır, estetik kaygılar öne çıkarılır ve kolektif haktan bireysel haklara indirgenir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "saglik-11-17",
+      "soru": "Medyada sağlık iletilerinin muhataplarına göre nasıl kurulduğu ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Genel kabul görecek bir anlatıyla çevrelenir ve iletilere muhatap olanların bilgilerine, alışkanlıklarına ve değerlerine dayandırılır.",
+        "Muhataplardan tamamen bağımsız kurulur.",
+        "Yalnızca hekimlerin bilgisine dayanır.",
+        "Yalnızca yabancı kaynaklara dayanır.",
+        "Hiçbir anlatıya dayanmaz."
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlık medyada genel kabul görecek bir anlatıyla çevrelenir ve sağlık iletilerine muhatap olanların bilgi, alışkanlık ve değerlerine dayandırılır.",
+      "onemli": [
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
+      "id": "saglik-11-18",
+      "soru": "Medya sağlığı hangi çerçeveye alarak hizmet alanları nasıl konumlandırır?",
+      "secenekler": [
+        "Kolektif hak çerçevesi; yurttaş",
+        "Kamusal hizmet çerçevesi; hasta",
+        "Bireysel haklar çerçevesi; tüketici/müşteri",
+        "Dinî çerçeve; mümin",
+        "Hukuki çerçeve; sanık"
+      ],
+      "cevap": 2,
+      "aciklama": "Kolektif hak anlayışından çıkarılıp bireysel haklara dönüştürülen çerçevede sağlık hizmeti alanları tüketici ya da müşteri konumuna indirgenir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "saglik-11-19",
+      "soru": "Özdemir ve Özdemir'e göre medya, liberal söylemle bireyi nasıl yeniden biçimlendirir?",
+      "secenekler": [
+        "Bireyi çıkarını azamileştiren rasyonel bir varlık olduğuna inandırır ve sağlığın kolektif hak olduğu anlayışının bireyce reddedilmesinin koşullarını hazırlar.",
+        "Bireyi kolektif haklara bağlı kılar.",
+        "Bireyi sağlığın tamamen devletin görevi olduğuna inandırır.",
+        "Bireyi hekim olmaya yöneltir.",
+        "Bireyi medya okuryazarı yapar."
+      ],
+      "cevap": 0,
+      "aciklama": "Medya yalnızca ürünü değil bireyi de yeniden biçimlendirir: birey çıkarını maksimize eden rasyonel varlık olduğuna inandırılır ve sağlığın kolektif hak olduğu anlayışı bireyce reddedilir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "saglik-11-20",
+      "soru": "Aşağıdakilerden hangisi sağlığın medyada sahnelendiği yerlerden biri **değildir**?",
+      "secenekler": [
+        "Ana haber bültenleri",
+        "Kadın programları",
+        "Özel sağlık programları",
+        "Hekimlerin kapalı toplantıları",
+        "Hepsi sayılan yerlerdendir."
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık medyada ana haber bültenlerinde, kadın programlarında ya da özel sağlık programlarında sahnelenir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "saglik-11-21",
+      "soru": "Medyada sağlık hizmeti hangi hizmet olarak tanımlanır ve bu hizmetin hangi yolla yerine getirileceği vurgulanır?",
+      "secenekler": [
+        "Ücretsiz kamu hizmeti; kamulaştırma",
+        "Dinî hizmet; vakıflar",
+        "Askerî hizmet; kışlalar",
+        "Piyasaya sunulması gerekli hizmet; özelleştirme ve özel sigorta biçimleri",
+        "Eğitim hizmeti; okullar"
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık piyasaya sunulması gerekli bir hizmet olarak anlatılır; bunun sağlıkta özelleştirme ve özel sigorta biçimleriyle yapılabileceği vurgulanır.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "saglik-11-22",
+      "soru": "Medyada sağlık sorunları nasıl ele alınır?",
+      "secenekler": [
+        "Kamusal yönleri vurgulanarak",
+        "Kamusal yönleri görünmez kılınarak",
+        "Kolektif haklar çerçevesinde",
+        "Bütünsel ve topluma dayalı açıklamalarla",
+        "Sınıfsal analizlerle"
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık sorunları kamusal yönleri görünmez kılınarak ele alınır.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "saglik-11-23",
+      "soru": "Aşağıdakilerden hangisi sağlığın medya ürünü olarak kurgulanmasına ilişkin **yanlış** bir ifadedir?",
+      "secenekler": [
+        "Korku üretiminde araç olarak kurgulanır.",
+        "Sağlıksız üretimlerin ahlaki bakımdan olumsuz insanlardan kaynaklandığı vurgulanır.",
+        "Medyatikleştirilmiş tıp olarak kurgulanır.",
+        "Hayati ihtiyaçlar yerine estetik kaygılar öne çıkarılır.",
+        "Piyasaya sunulması gereken bir hizmet olarak tanımlanmasından kaçınılır."
+      ],
+      "cevap": 4,
+      "aciklama": "Medya sağlığı piyasaya sunulması gereken hizmet olarak tanımlar; bundan kaçınmaz.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "saglik-11-24",
+      "soru": "Medyada sağlığın korku ile ilişkisi hakkında aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Korkudan kaçınılır.",
+        "Korku yalnızca hekimlerce kullanılır.",
+        "Sağlık korku üretiminde bir araç olarak kurgulanır; neredeyse bir terör malzemesi hâline getirilir.",
+        "Korku hiç kullanılmaz.",
+        "Korku yalnızca çocuk programlarında kullanılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık medyada korku üretiminde bir araç olarak kurgulanır ve neredeyse terör malzemesine dönüştürülür.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "saglik-11-25",
+      "soru": "Medyada sağlıksız üretimlerin nedeni olarak neyin vurgulandığı ve neyin göz ardı edildiği söylenir?",
+      "secenekler": [
+        "Ahlaki bakımdan olumsuz insanlardan kaynaklandığı vurgulanır; toplumsal ve yapısal bileşenler göz ardı edilir.",
+        "Toplumsal ve yapısal bileşenler vurgulanır; bireyler göz ardı edilir.",
+        "Hükümet politikaları vurgulanır; bireyler göz ardı edilir.",
+        "Kültürel etkenler vurgulanır; ekonomik etkenler göz ardı edilir.",
+        "Teknoloji vurgulanır; hukuk göz ardı edilir."
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlıksız üretimlerin ahlaki bakımdan olumsuz insanlardan kaynaklandığı vurgulanır, bu üretim biçimine yol açan toplumsal ve yapısal bileşenler göz ardı edilir.",
+      "onemli": [
+        "3.9"
+      ]
+    },
+    {
+      "id": "saglik-11-26",
+      "soru": "Medya sağlıkta hangi ihtiyaçları öne çıkarır?",
+      "secenekler": [
+        "Hayati ihtiyaçları",
+        "Barınma ihtiyaçlarını",
+        "Beslenme ihtiyaçlarını",
+        "Estetik kaygı ve ihtiyaçları",
+        "Eğitim ihtiyaçlarını"
+      ],
+      "cevap": 3,
+      "aciklama": "Hayati ihtiyaçlar değil estetik kaygı ve ihtiyaçlar ön plana çıkarılır.",
+      "onemli": [
+        "3.10"
+      ]
+    },
+    {
+      "id": "saglik-11-27",
+      "soru": "\"Medyatikleştirilmiş tıp\" olarak kurgulanan sağlık haberleri hangi eksene oturtulur?",
+      "secenekler": [
+        "Bilimsel doğruluk ve kamu yararı",
+        "İlgi, çekicilik, sansasyon ve sözde yeni bilimsel buluş",
+        "Hukuki denetim ve etik",
+        "Sendikal haklar ve iş güvenliği",
+        "Halk sağlığı ve koruyucu hekimlik"
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık haberleri ilgi, çekicilik, sansasyon ve sözde yeni bilimsel buluş ekseninde kurulur.",
+      "onemli": [
+        "3.11"
+      ]
+    },
+    {
+      "id": "saglik-11-28",
+      "soru": "\"Yardımsever medya\" konsepti sağlığı nasıl bir soruna dönüştürür?",
+      "secenekler": [
+        "Bir hak sorununa",
+        "Bir hukuk sorununa",
+        "Bir eğitim sorununa",
+        "Bir ekonomi sorununa",
+        "Bir vicdan sorununa; hastalar sağlık kurumlarına değil medyaya yönlendirilerek sömürülür"
+      ],
+      "cevap": 4,
+      "aciklama": "Yardımsever medya kavramıyla çaresiz ve yoksul hastalar medyaya yönlendirilerek sömürülür; böylece sağlık bir hak olarak değil vicdan sorunu olarak yerleştirilir.",
+      "onemli": [
+        "3.12"
+      ]
+    },
+    {
+      "id": "saglik-11-29",
+      "soru": "Medyada yoksulların \"burjuva hijyeni\" içinde nasıl kodlandığı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sağlığı koruyan unsurlar",
+        "Toplumsal dayanışmanın temsilcileri",
+        "Pis ve sağlıksız koşullarda yaşayan, sağlığı tehdit eden unsurlar",
+        "Sağlık hizmetinin sunucuları",
+        "Medya okuryazarları"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık \"burjuva hijyeni\" içinde tanımlanır ve pis, sağlıksız koşullarda yaşayan yoksullar sağlığı tehdit eden unsurlar olarak kodlanır.",
+      "onemli": [
+        "3.13"
+      ]
+    },
+    {
+      "id": "saglik-11-30",
+      "soru": "Özdemir ve Özdemir'in sağlığın medyada kurgulanışına dair maddeleri neden yalnızca Türk medyasıyla sınırlı değildir?",
+      "secenekler": [
+        "Çünkü maddeler genel olarak neoliberal politikalarla hareket eden tüm anaakım medyaların sağlık alanıyla ilişkisini anlatır.",
+        "Çünkü başka ülkelerde medya yoktur.",
+        "Çünkü Türk medyası dünyadaki tek örnektir.",
+        "Çünkü makale yabancı medyayı incelemiştir.",
+        "Çünkü maddeler yalnızca internet için geçerlidir."
+      ],
+      "cevap": 0,
+      "aciklama": "Maddeler Türk medyası incelenerek çıkarılmıştır; ancak kitaba göre neoliberal politikalarla hareket eden tüm anaakım medyaların sağlıkla ilişkisini de anlatır.",
+      "onemli": [
+        "3.14"
+      ]
+    },
+    {
+      "id": "saglik-11-31",
+      "soru": "Medya okuryazarlığı düzeyi yüksek kişiler ile düşük kişiler arasındaki fark aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yüksek olanlar medya metinlerini koşulsuz kabul eder; düşük olanlar etmez.",
+        "İkisi de metinleri koşulsuz kabul eder.",
+        "İkisi de medyayı hiç kullanmaz.",
+        "Yüksek olanlar medyanın kurguya dayalı ürünler oluşturduğunun bilincindedir ve metinleri koşulsuz kabul etmez; düşük olanlar koşulsuz kabul edebilir.",
+        "Düşük olanlar medyayı daha iyi analiz eder."
+      ],
+      "cevap": 3,
+      "aciklama": "Medya okuryazarlığı yüksek kişiler medyanın kurguya dayalı ürünler oluşturduğunun bilincindedir ve sağlık ya da haber metinlerini koşulsuz kabul etmez; düşük düzeydekiler koşulsuz kabul edebilir.",
+      "onemli": [
+        "3.15"
+      ]
+    },
+    {
+      "id": "saglik-11-32",
+      "soru": "Medyanın sağlık bilgilerini hedef kitleye ulaşabilmek için basitleştirerek vermesi, sağlık okuryazarlığı düşük kişilerde ne gibi bir sonuç doğurabilir?",
+      "secenekler": [
+        "Bilgilerin tamamen reddedilmesi",
+        "Basit bilgilerin temel bilgi olarak özümsenmesi ve kişilerin kendilerini bu konularda çok bilgili sanması",
+        "Hekimlere duyulan güvenin artması",
+        "Sağlık okuryazarlığının hızla yükselmesi",
+        "Medya kullanımının azalması"
+      ],
+      "cevap": 1,
+      "aciklama": "Basitleştirilmiş bilgiler, sağlık okuryazarlığı düşük kişilerce temel bilgi olarak özümsenebilir, hatta kişi kendini çok bilgili sanabilir; bu toplum sağlığı için potansiyel risk taşır.",
+      "onemli": [
+        "3.16"
+      ]
+    },
+    {
+      "id": "saglik-11-33",
+      "soru": "Medyada sağlık metinlerini okumak ne gerektirir?",
+      "secenekler": [
+        "Yalnızca medya okuryazarlığını",
+        "Yalnızca sağlık okuryazarlığını",
+        "Hem medya okuryazarlığını hem de sağlık okuryazarlığını",
+        "Yalnızca bilgisayar okuryazarlığını",
+        "Hiçbir okuryazarlığı"
+      ],
+      "cevap": 2,
+      "aciklama": "Medyadaki sağlık metinlerini okumak için medya ve sağlık okuryazarlığı birlikte gerekir; okuryazarlık, metni bağlamı içinde okumaktır.",
+      "onemli": [
+        "3.17"
+      ]
+    },
+    {
+      "id": "saglik-11-34",
+      "soru": "Sağlığın bir medya ürünü olarak kurgulanmasına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Egemen sınıfın söylemine dayandırılır.",
+        "Kolektif hak anlayışı bireysel hak anlayışına dönüştürülür.",
+        "Sağlık sorunlarının kamusal yönleri görünmez kılınır.",
+        "Hizmet alanlar tüketici/müşteri konumuna indirgenir.",
+        "Sağlık hizmeti alanlar yurttaş olarak güçlendirilir."
+      ],
+      "cevap": 4,
+      "aciklama": "Medya hizmet alanları tüketici ya da müşteri konumuna indirger; yurttaş olarak güçlendirmez.",
+      "onemli": [
+        "3.3"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,474 @@
+{
+  "unite": 8,
+  "kartlar": [
+    { "on": "Gardner'a göre izlenim yönetimi", "arka": "Bireyin kendisiyle ilgili arzulanan algıları yaratmak ve sürdürmek için gösterdiği davranışların bütünü." },
+    { "on": "Leary'ye göre izlenim yönetiminin üç işlevi", "arka": "Bireylerarası etki, kişiliğini geliştirme ve sürdürme, duygusal düzenleme." },
+    { "on": "Goffman'ın modeli", "arka": "Dramatik model (1959, The Presentation of Self in Everyday Life): yaşam bir tiyatro, birey bir aktör." },
+    { "on": "Goffman'a göre çevre", "arka": "Eşya, dekor, fiziksel yerleşim planı ve diğer arka plan unsurları." },
+    { "on": "Sibernetik izlenim yönetimi modeli", "arka": "Bozeman ve Kacmar (1997). Arzu edilen kimlik ile geribildirim arasındaki uyumsuzluk karşılaştırıcı (comparator) ile belirlenir." },
+    { "on": "Senaryoyu kanunlaştırma", "arka": "Arzu edilen imaj gerçekleştiğinde kullanılan taktiğin sürdürülmesi (sibernetik model)." },
+    { "on": "İçerik temelli / ilişki temelli mesaj", "arka": "İçerik temelli: aktöre odaklı.\nİlişki temelli: hedef kitleye ve aktör–hedef ilişkisine odaklı." },
+    { "on": "Kişisel gözlem (self-monitoring)", "arka": "Kendini ifade davranışını kontrol etme yeteneği. Yüksek olanlar izlenimlerini aktif yönetir." },
+    { "on": "Makyavelistler izlenim yönetimini neden kullanır?", "arka": "Kısa sürede kendilerine daha çok yarar sağlamak için; yalvarma ve korkutmaya bile başvururlar." },
+    { "on": "Jones ve Pittman'ın beş taktiği (1982)", "arka": "Göze girme, kişisel sunum, örnek olma, yalvarma, gözdağı verme." },
+    { "on": "Sözlü kişisel sunumun 7 alt kategorisi", "arka": "Kişisel tanımlamalar, fikir uyumu, açıklama yapma, özür dileme, onaylama, diğerlerini güçlendirme, kayırma." },
+    { "on": "Bostrom: İzleyici büyüklüğü", "arka": "Grup büyüdükçe olası iletişim sayısı dramatik artar; 2 kişiden 3 kişiye geçince 2'den 9'a çıkar." },
+    { "on": "Tedeschi ve Melburg (1984)", "arka": "2x2 tipoloji: kendini tanıtma–sunma taktikleri ve savunmacı taktikler." },
+    { "on": "Engel koyma", "arka": "Olası başarısızlık için önceden mazeret öne sürmek; sebebi başka kişi ya da olaylarda göstermek." },
+    { "on": "Wayne ve Ferris (1990)", "arka": "İş odaklı, birey odaklı ve yönetici odaklı taktikler." }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-08-01",
+      "soru": "Psikolojik açıdan \"izlenim\" aşağıdakilerden hangisiyle tanımlanır?",
+      "secenekler": [
+        "Bireyin etkileşimde olduğu kişiler hakkında zihninde oluşan imgeler",
+        "Kurumun kamuoyuna verdiği resmî mesajlar",
+        "Bireyin kendine ilişkin duyguları",
+        "Bir ürünün ambalajındaki görsel ögeler",
+        "Bireyin sahip olduğu yetenekler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Psikolojik tanımda izlenim, bireyin etkileşimde bulunduğu kişilere dair zihninde oluşan imgelerdir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "imaj-08-02",
+      "soru": "İzlenim yönetimini, kişinin kendisi hakkında istediği algıları oluşturmak ve korumak için sergilediği davranışların toplamı olarak tanımlayan kimdir?",
+      "secenekler": ["Goffman", "Leary", "Gardner", "Pfeffer", "Bostrom"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu tanım Gardner'a aittir. Goffman dramatik modeli, Leary ise üç temel işlevi ortaya koymuştur.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "imaj-08-03",
+      "soru": "Örgütsel açıdan izlenim yönetimi aşağıdakilerden hangisi olarak tanımlanır?",
+      "secenekler": [
+        "Çalışanların kılık kıyafet yönetmeliği",
+        "Yöneticinin astlarına yönelik ceza sistemi",
+        "Tek seferlik bir reklam kampanyası",
+        "Çevresel tehditleri en aza indirme ve kurum itibarını artırma çabalarından oluşan döngüsel süreç",
+        "Kurumun mali tablolarının kamuya açıklanması"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Örgütsel bakışta izlenim yönetimi, tehditleri azaltma ve itibarı artırmaya yönelik döngüsel bir süreçtir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "imaj-08-04",
+      "soru": "İzlenim yönetimi konusu uzun süre ağırlıklı olarak hangi disiplin içinde tartışılmış ve hangi alanların ilgi odağı olmuştur?",
+      "secenekler": [
+        "Hukuk; muhasebe ve finans",
+        "Tarih; arkeoloji ve antropoloji",
+        "Sosyal psikoloji; reklamcılık ve siyaset bilimi",
+        "Mühendislik; mimarlık ve tasarım",
+        "Tıp; hemşirelik ve eczacılık"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Konu daha çok sosyal psikolojide tartışılmış, reklamcılık ve siyaset biliminin ilgi odağı olmuştur; işletme ve iletişim alanına girişi yenidir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "imaj-08-05",
+      "soru": "İzlenim yönetimine ilişkin farklı tanımların ortak paydası aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Aktörün belirli bir kimlik yaratma ve sürdürme hedefine sahip olması",
+        "İzlenim yönetiminin yalnızca bilinçsiz olması",
+        "İzlenim yönetiminin yalnızca sözlü iletişimle yapılması",
+        "İzlenim yönetiminin sadece siyasetçilere özgü olması",
+        "İzlenim yönetiminin her zaman olumsuz sonuç vermesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Tanımların ortak noktası, her aktörün belirli bir kimlik yaratma ve sürdürme amacı taşımasıdır; buna sözlü ve sözsüz davranışlarla ulaşılır.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "imaj-08-06",
+      "soru": "Bireyin hem başkalarının kendisi hakkındaki algılarına uyum sağlaması hem de aldığı geribildirimle çevresini etkileyip kimliğini kabul ettirmeye çalışması, izlenim yönetiminin hangi özelliğini gösterir?",
+      "secenekler": [
+        "Tek yönlü olmasını",
+        "Rastlantısal olmasını",
+        "Yalnızca örgütsel olmasını",
+        "Kalıtsal olmasını",
+        "İki yönlü bir süreç olmasını"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Birey hem çevreye uyum sağlar hem de çevresini etkiler; bu yüzden izlenim yönetimi iki yönlü bir süreçtir. Kişilerarası iletişim açısından konuya bakmanın dört temel nedeni vardır.",
+      "onemli": ["2.1", "2.2"]
+    },
+    {
+      "id": "imaj-08-07",
+      "soru": "Leary'nin izlenim yönetiminin bireyler için temel işlevleri arasında saydıkları aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Planlama, örgütleme, denetleme",
+        "Bireylerarası etki, kişiliğini geliştirme ve sürdürme, duygusal düzenleme",
+        "Göze girme, kişisel sunum, örnek olma",
+        "İş odaklı, birey odaklı, yönetici odaklı",
+        "Sözlü, sözsüz, simge/obje"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Leary üç işlev sayar: bireylerarası etki, kişiliğini geliştirme ve sürdürme, duygusal düzenleme. C şıkkı Jones ve Pittman'ın, D şıkkı Wayne ve Ferris'in taktikleridir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "imaj-08-08",
+      "soru": "Bireylerin iş arkadaşları, astları ve üstlerinin kararlarını etkilemek için kullandıkları \"etki taktikleri\" arasında aşağıdakilerden hangisi **sayılmaz**?",
+      "secenekler": ["Pazarlık etme", "Akıl yürütme", "Koalisyonlar", "Kendini gösterme (assertiveness)", "Kronemi"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Etki taktikleri pazarlık, akıl yürütme, dostluk, kendini gösterme ve koalisyonlar gibi stratejilerdir. Kronemi zamanın sözsüz iletişimde kullanımıdır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "imaj-08-09",
+      "soru": "Leary'nin \"kişiliğini geliştirme ve sürdürme\" işlevinde bireylerin izlenim yönetimine başvurma sebepleri arasında hangisi yer alır?",
+      "secenekler": [
+        "İzlenim yönetiminin kökleşmiş bir alışkanlık olması",
+        "Maddi kazancı artırması",
+        "Hukuki bir zorunluluk olması",
+        "Fiziksel sağlığı iyileştirmesi",
+        "Yalnızca yöneticilere özgü olması"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Üç sebep öz saygının korunması, kimliğin yapılandırılıp sürdürülmesi ve izlenim yönetiminin kökleşmiş bir alışkanlık olmasıdır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "imaj-08-10",
+      "soru": "İzlenim yönetimi konusundaki ilk teorik temeller hangi çalışmayla atılmıştır?",
+      "secenekler": [
+        "Bozeman ve Kacmar'ın sibernetik modeli (1997)",
+        "Jones ve Pittman'ın taktik sınıflandırması (1982)",
+        "Tedeschi ve Melburg'un 2x2 tipolojisi (1984)",
+        "Goffman'ın \"The Presentation of Self in Everyday Life\" (1959)",
+        "Wayne ve Ferris'in yönetici–çalışan çalışması (1990)"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İlk teorik temeller Goffman'ın 1959 tarihli eseriyle atılmıştır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "imaj-08-11",
+      "soru": "Goffman'ın modelinde yaşam alanları neye benzetilir ve bu model nasıl adlandırılır?",
+      "secenekler": [
+        "Bir makineye; sibernetik model",
+        "Bir pazara; ekonomik model",
+        "Bir tiyatro oyununa; dramatik model",
+        "Bir orduya; hiyerarşik model",
+        "Bir aileye; sistemik model"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Goffman sosyal yaşamı tiyatro oyununa, bireyi aktöre benzetir; model dramatik izlenim yönetimi modelidir.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "imaj-08-12",
+      "soru": "Goffman'a göre \"çevre\" kavramı aşağıdakilerden hangisini kapsamaz?",
+      "secenekler": ["Eşya", "Dekor", "Fiziksel yerleşim planı", "Aktörün kişisel farkındalığı", "Diğer arka plan unsurları"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Goffman çevreyi eşya, dekor, fiziksel yerleşim planı ve arka plan unsurları olarak tanımlar. Kişisel farkındalık aktörün bireysel özelliğidir (Schlenker).",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "imaj-08-13",
+      "soru": "\"Kişisel farkındalığa sahip bireylerin davranışları daha stratejiktir; bu kişiler çevreden gelen bilgiye daha duyarlıdır.\" görüşü kime aittir?",
+      "secenekler": ["Schlenker", "Jones", "Leary", "Pfeffer", "Eagly"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Schlenker, aktörün kişisel farkındalığının izlenim yönetimi davranışını etkilediğini savunur.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "imaj-08-14",
+      "soru": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Zenna ve Pack – Aktörler çekici izleyicileri etkilemeye daha çok önem verir",
+        "Jones – Aktörler yüksek statülü izleyicilerle etkileşime daha çok önem verir",
+        "Bostrom – Grup büyüdükçe olası iletişim sayısı artar",
+        "Schlenker – Kişisel farkındalık izlenim davranışını etkiler",
+        "Goffman – Sibernetik izlenim yönetimi modeli"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sibernetik model Bozeman ve Kacmar'a aittir; Goffman dramatik modeli geliştirmiştir.",
+      "onemli": ["4.5", "5.1"]
+    },
+    {
+      "id": "imaj-08-15",
+      "soru": "Belirli bir durumda uygun davranış dizisine rehberlik eden, sosyal etkileşimlerin tekrarıyla öğrenilip incelen bilişsel yapılara ne ad verilir?",
+      "secenekler": ["Etki taktikleri", "Bilişsel senaryolar", "Simge göstergeleri", "Karşılaştırıcılar", "Savunma mekanizmaları"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bilişsel senaryolar hem aktörün hem izleyicinin durumu tanımlamasına yardım eder ve tekrarla öğrenilir.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "imaj-08-16",
+      "soru": "Bozeman ve Kacmar'ın sibernetik modeline göre izlenim yönetimi motivasyonu nedir?",
+      "secenekler": [
+        "Maddi ödül beklentisi",
+        "Yöneticinin verdiği emir",
+        "Arzu edilen sosyal kimlik ile gelen geribildirim arasında algılanan uyumsuzluk",
+        "Kalıtsal kişilik özellikleri",
+        "Örgütün resmî yönetmelikleri"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Motivasyon, aktörün arzu ettiği kimlik ile hedeften gelen geribildirim arasındaki algılanan uyumsuzluktur; bu uyumsuzluk karşılaştırıcı (comparator) ile belirlenir.",
+      "onemli": ["5.1", "5.2"]
+    },
+    {
+      "id": "imaj-08-17",
+      "soru": "Sibernetik modelde, aktörün yansıtmak istediği imaj gerçekleştiğinde kullanılan taktiğin sürdürülmesine ne ad verilir?",
+      "secenekler": ["Senaryo geliştirme", "Senaryo izleme", "Engel koyma", "Senaryoyu kanunlaştırma", "Yansıyan itibar"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İmaj gerçekleşirse taktik devam eder; buna senaryoyu kanunlaştırma denir. Uyumsuzlukta ise senaryo izleme ve geliştirmeye gidilir.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "imaj-08-18",
+      "soru": "Sibernetik modelde hedef kitleye ve aktörle hedef kitle arasındaki ilişkinin doğasına odaklanan geribildirim mesajları nasıl adlandırılır?",
+      "secenekler": ["İçerik temelli mesajlar", "Sözsüz mesajlar", "Savunmacı mesajlar", "Simge mesajları", "İlişki temelli mesajlar"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlişki temelli mesajlar hedef kitleye ve ilişkiye; içerik temelli mesajlar ise aktörün kendisine odaklanır.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "imaj-08-19",
+      "soru": "Pozitif izlenim yaratmak isteyenlerce **en sık** kullanılan izlenim yönetimi taktikleri hangileridir?",
+      "secenekler": [
+        "Yalvarma, gözdağı verme, inkâr",
+        "Göze girme, kişisel sunum, örnek olma",
+        "Engel koyma, vazgeçme, özür dileme",
+        "Gözdağı verme, kayırma, açıklama",
+        "Yalvarma, örnek olma, engel koyma"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Göze girme, kişisel sunum ve örnek olma en sık kullanılır; yalvarma ve gözdağı verme olumsuz etki yaratan taktikler sayılır.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "imaj-08-20",
+      "soru": "Eagly'nin rol teorisine göre cinsiyet ve izlenim yönetimi ilişkisi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kadınlar izlenimlerini daha agresif yönetir",
+        "Cinsiyetin izlenim yönetimine etkisi yoktur",
+        "Erkekler izlenimlerini daha aktif ve agresif yönetir",
+        "Erkekler daha pasif bir duruş sergiler",
+        "Kadın ve erkek aynı yöntemleri kullanır"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bireyler cinsiyet rolleriyle tutarlı davranır; erkek rolü mücadeleci davranışla uyumludur, kadınlar daha pasif bir duruş sergiler.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "imaj-08-21",
+      "soru": "Bireyin kendini ifade davranışını kontrol etme yeteneğine ne ad verilir?",
+      "secenekler": ["Makyavelizm", "Göze girme", "Kişisel sunum", "Kişisel gözlem (self-monitoring)", "Fikir uyumu"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kişisel gözlem kendini ifadeyi kontrol etme yeteneğidir; yüksek olanlar izlenimlerini aktif yönetir.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "imaj-08-22",
+      "soru": "İzlenim yönetimini kısa sürede kendilerine daha çok yarar sağlamak için kullanan ve yalvarma, korkutma gibi taktiklere de başvuran bireyler hangi özelliğe yüksek düzeyde sahiptir?",
+      "secenekler": ["Makyavelizm", "Kişisel gözlem", "Duygusal düzenleme", "Örnek olma", "Kişisel farkındalık"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yüksek Makyavelistler kısa vadeli çıkar için geniş bir taktik yelpazesi kullanır. Yüksek kişisel gözlemciler ise çoğunlukla başkalarını memnun etmek için izlenim yönetir.",
+      "onemli": ["6.4"]
+    },
+    {
+      "id": "imaj-08-23",
+      "soru": "Jones ve Pittman'ın (1982) beş izlenim yönetimi taktiği arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": ["Göze girme", "Kişisel sunum", "Yalvarma", "Engel koyma", "Gözdağı verme"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Jones ve Pittman'ın taktikleri göze girme, kişisel sunum, örnek olma, yalvarma ve gözdağı vermedir. Engel koyma savunmacı taktiklerdendir.",
+      "onemli": ["7.1"]
+    },
+    {
+      "id": "imaj-08-24",
+      "soru": "İşe herkesten erken gelip en geç ayrılarak ve gönüllü fazla mesai yaparak kendini adanmış biri olarak göstermeye çalışan bir çalışan hangi taktiği kullanmaktadır?",
+      "secenekler": ["Göze girme (ingratiation)", "Yalvarma (supplication)", "Örnek birey olma (exemplification)", "Gözdağı verme (intimidation)", "Kayırma (favor)"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Örnek olma, görev başında olup adanmış görünmektir. Göze girme ise pohpohlayarak sevilmeye çalışmaktır.",
+      "onemli": ["7.2"]
+    },
+    {
+      "id": "imaj-08-25",
+      "soru": "Zayıflıklarını özellikle öne çıkararak yardıma muhtaç görünmeye çalışan birey hangi taktiği kullanır?",
+      "secenekler": ["Kişisel sunum", "Gözdağı verme", "Fikir uyumu", "Örnek olma", "Yalvarma (supplication)"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yalvarma taktiğinde birey zayıflığını göstererek yardım ister. Gözdağı vermede ise korkutma ve tehdit kullanılır.",
+      "onemli": ["7.3"]
+    },
+    {
+      "id": "imaj-08-26",
+      "soru": "Schneider'e göre izlenim yönetimi davranışının en önemli ve göze çarpan türü hangisidir?",
+      "secenekler": ["Kişisel sunum (self-presentation)", "Yalvarma", "Engel koyma", "Simge göstergeleri", "Gözdağı verme"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Schneider'e göre en göze çarpan tür, bireyin kendisi hakkındaki bilgiyi kullandığı kişisel sunumdur.",
+      "onemli": ["7.4"]
+    },
+    {
+      "id": "imaj-08-27",
+      "soru": "\"Dil, yöneticilerin kendi faaliyetlerini haklı göstermeye ve meşrulaştırmaya çalıştıkları bir araçtır.\" görüşü kime aittir?",
+      "secenekler": ["Goffman", "Pfeffer", "Bostrom", "Leary", "Gardner"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu görüş Pfeffer'e aittir; yöneticiler sözlü davranışları arzu edilen imajları iletmek için kullanır.",
+      "onemli": ["7.5"]
+    },
+    {
+      "id": "imaj-08-28",
+      "soru": "Aşağıdakilerden hangisi sözlü kişisel sunumların yedi alt kategorisinden biri **değildir**?",
+      "secenekler": ["Kişisel tanımlamalar", "Fikir uyumu", "Kayırma", "Özür dileme", "Simge/obje göstergeleri"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Simge/obje göstergeleri Schneider'in ayrı bir davranış türüdür. Yedi sözlü kategori: kişisel tanımlamalar, fikir uyumu, açıklama yapma, özür dileme, onaylama, diğerlerini güçlendirme, kayırma.",
+      "onemli": ["7.6"]
+    },
+    {
+      "id": "imaj-08-29",
+      "soru": "Bir çalışanın toplantıda \"Size tamamen katılıyorum, aynı biçimde düşünüyoruz\" diyerek benzerlik etkisi yaratmaya çalışması hangi sözlü sunum taktiğidir?",
+      "secenekler": ["Açıklama yapma", "Kişisel tanımlama", "Fikir uyumu (konsensüs)", "Engel koyma", "Özür dileme"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Fikir uyumu, izleyicinin düşünce, değer ve normlarına uygun fikirler dile getirerek benzerlik ve birliktelik etkisi yaratmaktır.",
+      "onemli": ["7.7"]
+    },
+    {
+      "id": "imaj-08-30",
+      "soru": "Gardner ve Martinko'nun sözlü kişisel sunumlarda izleyici özelliklerine ilişkin araştırmasında ele alınan boyutlar arasında hangisi **yoktur**?",
+      "secenekler": ["Düşük ve yüksek statü", "İzleyiciyi tanıma ve tanımama", "İkili ve grup ilişkileri", "İzleyicinin dini inancı", "İç ve dış izleyiciler"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Gardner ve Martinko statü, tanıma–tanımama, ikili–grup ve iç–dış izleyici boyutlarını incelemiştir.",
+      "onemli": ["7.8"]
+    },
+    {
+      "id": "imaj-08-31",
+      "soru": "Bostrom'a göre iki kişilik etkileşimden üç kişilik gruba geçildiğinde olası etkileşim sayısı nasıl değişir?",
+      "secenekler": ["İkiden dörde çıkar", "İkiden dokuza çıkar", "Değişmez", "Üçten altıya çıkar", "Azalır"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bostrom'a göre grup büyüdükçe olası iletişim dramatik artar; ikiliden üçlüye geçince olası etkileşim ikiden dokuza çıkar.",
+      "onemli": ["7.9"]
+    },
+    {
+      "id": "imaj-08-32",
+      "soru": "Jones ve Wortman'a göre aktörün tanıdıklarının kendisi hakkındaki izlenimlerine ilgisi neye bağlı olarak azalır?",
+      "secenekler": [
+        "İzleyicinin statüsü yükseldikçe",
+        "Grup büyüdükçe",
+        "İzleyicinin aktör hakkındaki fikri daha iyi bilindikçe",
+        "Aktörün yaşı ilerledikçe",
+        "İzleyici çekici oldukça"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İzleyicinin aktör hakkındaki fikri bilindikçe ilgi azalır; bu yüzden aktörler tanımadıkları kişilerde ilk izlenimi yönetmeye daha çok özen gösterir.",
+      "onemli": ["7.10"]
+    },
+    {
+      "id": "imaj-08-33",
+      "soru": "Sözsüz davranışların izlenim yönetimi açısından önemi ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Sözsüz davranışa dayalı izlenimlerden kaçınmak güçtür",
+        "Bazı sözsüz davranışlar duygularla doğrudan bağlantılıdır",
+        "Birey kendi sözsüz davranışları hakkında başkalarından daha çok bilgiye sahiptir",
+        "Sözle anlatılması zor anlamlar sözsüz davranışla daha kolay iletilir",
+        "Hareketsiz kalmak bile karşı tarafa bir mesaj verebilir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Tersine, birey kendi sözsüz davranışları hakkında başkalarından daha az bilgiye sahiptir; başkaları bu davranışları gözleyebilir ve sözsüz davranışlar kişiyi ele verebilir.",
+      "onemli": ["7.11"]
+    },
+    {
+      "id": "imaj-08-34",
+      "soru": "Polisin gücü simgelemek, korku ve saygı yaratmak için cop ve üniforma kullanması hangi izlenim yönetimi davranışına örnektir?",
+      "secenekler": ["Simge/obje göstergeleri (artifactual displays)", "Sözlü kişisel sunum", "Yalvarma", "Fikir uyumu", "Engel koyma"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Simge/obje göstergeleri fiziksel görüntü, ortam ve objelerin imaj için kullanılmasıdır.",
+      "onemli": ["7.12"]
+    },
+    {
+      "id": "imaj-08-35",
+      "soru": "İzlenim yönetimi taktiklerini 2x2 tipolojiyle \"kendini tanıtma–sunma\" ve \"savunmacı\" taktikler olarak sınıflandıranlar kimlerdir?",
+      "secenekler": ["Jones ve Pittman", "Wayne ve Ferris", "Gardner ve Martinko", "Bozeman ve Kacmar", "Tedeschi ve Melburg"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: 1984'te geliştirilen 2x2 tipoloji Tedeschi ve Melburg'a aittir.",
+      "onemli": ["8.1"]
+    },
+    {
+      "id": "imaj-08-36",
+      "soru": "Tedeschi ve Melburg'a göre savunmacı taktikler hangi amaçla kullanılır?",
+      "secenekler": [
+        "Yeni müşteri kazanmak için",
+        "Zayıf performansa yanıt vermek için",
+        "Belirli bir hedef kitlede itibar kurmak için",
+        "Yöneticinin kişisel yaşamıyla ilgilenmek için",
+        "Grup sayısını artırmak için"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Savunmacı taktikler zayıf performansa yanıt vermek, kendini sunma taktikleri ise belirli bir hedef kitlede itibar kurmak için kullanılır.",
+      "onemli": ["8.2"]
+    },
+    {
+      "id": "imaj-08-37",
+      "soru": "Tedeschi ve Melburg'a göre kendini tanıtma–sunma amaçlı taktikler hangi iki gruba ayrılır?",
+      "secenekler": [
+        "Sözlü ve sözsüz",
+        "İçerik temelli ve ilişki temelli",
+        "Bireyin kendisi odaklı ve diğerleri odaklı",
+        "İç ve dış",
+        "Aktif ve pasif"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kendini sunma taktikleri bireyin kendisi odaklı (kişisel sunum, yetki verme vb.) ve diğerleri odaklı (diğerlerini güçlendirme, fikir uyumu) olarak ikiye ayrılır.",
+      "onemli": ["8.3"]
+    },
+    {
+      "id": "imaj-08-38",
+      "soru": "Bir çalışanın imajını güçlendirmek için daha önce çalıştığı prestijli kurumları ve tanıdığı ünlü kişileri sık sık anması hangi taktiktir?",
+      "secenekler": ["Engellerin üstesinden gelme", "Kişisel hikâyeler", "Diğerlerini güçlendirme", "Yansıyan itibarı sürdürme", "Yalvarma"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yansıyan itibarı sürdürme, prestijli kurum ya da figürlerden yararlanarak imajı güçlendirmektir.",
+      "onemli": ["8.4"]
+    },
+    {
+      "id": "imaj-08-39",
+      "soru": "Savunma taktiklerini altı kategoride ele alan yeni sınıflandırmada aşağıdakilerden hangisi **yer almaz**?",
+      "secenekler": ["Açıklama yapma", "Vazgeçme", "Onarma–düzeltme", "Engel koyma", "Göze girme"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Altı kategori açıklama yapma, özür dileme, vazgeçme, engel koyma, onarma–düzeltme ve sosyal eğilimli davranıştır. Göze girme Jones ve Pittman'ın taktiğidir.",
+      "onemli": ["8.5"]
+    },
+    {
+      "id": "imaj-08-40",
+      "soru": "\"Açıklama yapma\" taktiğinin alt kategorileri aşağıdakilerin hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Masumiyetin savunulması–inkâr, mazeret–özür bildirme, haklı gösterme",
+        "Pohpohlama, kayırma, fikir uyumu",
+        "Kişisel sunum, yetki verme, kişisel hikâyeler",
+        "İş odaklı, birey odaklı, yönetici odaklı",
+        "Göze girme, örnek olma, yalvarma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Açıklama yapma; masumiyetin savunulması–inkâr, mazeret–özür bildirme ve haklı gösterme olarak üçe ayrılır.",
+      "onemli": ["8.6"]
+    },
+    {
+      "id": "imaj-08-41",
+      "soru": "Müşteri şikâyeti üzerine distribütörün \"Muhasebe elemanı fiyatı yanlış girmeseydi bu şikâyet olmazdı\" demesi, yani olası eleştiriden kurtulmak için sebebi başkasında göstermesi hangi taktiktir?",
+      "secenekler": ["Haklı gösterme", "Engel koyma", "Özür dileme", "Fikir uyumu", "Kişisel sunum"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Engel koymada birey başarısızlığın nedenini kendinde değil başka kişi ya da olaylarda gösterir ve önceden mazeret hazırlar.",
+      "onemli": ["8.7"]
+    },
+    {
+      "id": "imaj-08-42",
+      "soru": "Sorumluluğu kabul edip kötü şans, yorgunluk gibi gerekçelerle olumsuz tepkiyi azaltmaya çalışan, ancak kişilerarası ilişkilerde sık kullanıldığında inanılırlığını yitiren savunma taktiği hangisidir?",
+      "secenekler": ["İnkâr", "Engel koyma", "Gözdağı verme", "Kayırma", "Özür dileme"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Özür dileme öz saygıyı artırma gibi olumlu etkiler yaratsa da sık kullanılırsa izleyici açısından inanılırlığını kaybeder.",
+      "onemli": ["8.8"]
+    },
+    {
+      "id": "imaj-08-43",
+      "soru": "Wayne ve Ferris'e (1990) göre çalışanın yöneticisinin kişisel yaşamıyla ilgilenmesi ve bu yönde jestler yapması hangi tür taktiktir?",
+      "secenekler": ["İş odaklı", "Bireyin kendisi odaklı", "Yönetici (supervisor) odaklı", "Savunmacı", "İçerik temelli"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Wayne ve Ferris taktikleri iş, birey ve yönetici odaklı olarak üçe ayırır; yöneticiyi memnun etmeye yönelik işle ilgisiz davranışlar yönetici odaklıdır.",
+      "onemli": ["8.9", "8.10"]
+    }
+  ]
+}

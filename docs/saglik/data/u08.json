@@ -1,0 +1,499 @@
+{
+  "unite": 8,
+  "kartlar": [
+    { "on": "Sağlık iletişiminin etkin olduğu sorunlar", "arka": "Yapısal sorunlar değil, sağlık hizmetlerindeki iletişim sorunlarından doğan sağlık sorunları." },
+    { "on": "İngiltere ve ABD/Avustralya tanımları", "arka": "İngiltere: hasta–doktor söz alışverişi (dar).\nABD/Avustralya: insan etkileşiminin sağlıktaki rolü, aktif araştırma alanı (geniş)." },
+    { "on": "Healthy People 2010", "arka": "1979'da sağlık iletişimine ilk kez bölüm ayıran ulusal savunma programı; bilgilendirme, etkileme ve motive etme teknik ve sanatı." },
+    { "on": "Schiavo'nun altı niteliği", "arka": "Bilgilendirme–karar etkileme, motive etme, davranış değiştirme, bilgi–anlayışı artırma ve güçlendirme, iki yönlü iletişim, değişimi destekleme–sürdürme." },
+    { "on": "Sağlık iletişiminin yapamayacakları", "arka": "Yerel alt yapı ve beceri eksikliğini karşılamak; tedavi–önlem eksikliğini ve teşhis yetersizliğini telafi etmek; tüm konularda eşit etkili olmak." },
+    { "on": "Sağlık sosyolojisi", "arka": "Bağımsız disiplin olarak 1940'ların sonunda ABD'de, 1950'lerde Avrupa'da gelişti; sağlık iletişimi daha yeni bir kavram." },
+    { "on": "Illich: sağlığın iki yönü", "arka": "Özgürlük ve haklar. Sağlık otonomi alanıdır; belli yoğunluğun üstündeki sağlık hizmeti sağlığı engeller." },
+    { "on": "Tıbbi model", "arka": "Sağlık = hastalık/sakatlığın yokluğu. Psikiyatrik, koruyucu hekimlik ve sosyal sebepli hastalıkları kapsamaz; asimetrik hasta–doktor ilişkisi." },
+    { "on": "DSÖ modeli", "arka": "Bütüncül; 1947 tanımı: fiziksel, ruhsal ve sosyal tam iyilik hâli. Sosyal boyut diğer disiplinleri sağlık alanına soktu." },
+    { "on": "İyilik hâli modeli", "arka": "Daha yüksek iyilik hâli ve rezerv sağlık; hastalıksızlığın ötesi. Eleştiri: kültüre ve yaşa göre değişir." },
+    { "on": "Çevresel uyumlanma modeli", "arka": "Sağlık = çevreye uyum kapasitesi; doğrusal bağlantı. Örnek: astım. Illich'in uyum yaklaşımına benzer." },
+    { "on": "Sağlık iletişiminin doğuşu", "arka": "1970'lerin sonunda tıbbi modelin asimetrik ilişkisine tepki; \"hasta eğitim hareketi\" veya \"tüketicilik\" bağlamı." },
+    { "on": "Sosyal pazarlamanın ortaya çıkışı", "arka": "Pazarlamanın sağlık hizmetleri sistemine dâhil olmasıyla sağlık iletişimi resmî olarak ortaya çıktı." },
+    { "on": "Sağlık iletişiminin destek aldığı alanlar", "arka": "İletişim, halkla ilişkiler, kamu savunuculuğu (public advocacy), toplumun harekete geçirilmesi; ayrıca sağlık eğitimi, pazarlama, psikoloji, antropoloji, sosyoloji." }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-08-01",
+      "soru": "Sağlık iletişiminin hangi tür sağlık sorunlarını gidermede etkin olduğu söylenebilir?",
+      "secenekler": [
+        "Kapitalizme içkin yapısal sağlık sorunlarını",
+        "Yoksulluktan kaynaklanan sağlık sorunlarını",
+        "Sağlık hizmetlerinde iletişim sorunlarından doğan sağlık sorunlarını",
+        "Çevresel bozulmadan doğan sorunları",
+        "Tedavi eksikliğinden doğan sorunları"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık iletişimi yapısal sorunları değil, sağlık hizmetlerindeki iletişim sorunlarından doğan sağlık sorunlarını gidermede etkindir.",
+      "onemli": ["1.1", "1.2"]
+    },
+    {
+      "id": "saglik-08-02",
+      "soru": "Sezgin'e göre sağlık iletişiminin İngiltere'deki tanımı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sağlık hizmetleri ortamında hasta ile doktor arasındaki söz alışverişi",
+        "İnsan etkileşiminin sağlıktaki rolü ve aktif araştırma alanı",
+        "Kitle iletişim araçlarıyla sağlık kampanyası yürütme",
+        "Halk sağlığı politikalarının belirlenmesi",
+        "Sağlık sigortası pazarlaması"
+      ],
+      "cevap": 0,
+      "aciklama": "İngiltere'de sağlık iletişimi hasta–doktor söz alışverişi (dar) olarak tanımlanırken ABD ve Avustralya'da insan etkileşiminin sağlıktaki rolü ve aktif araştırma alanı olarak daha geniş tanımlanır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "saglik-08-03",
+      "soru": "ABD ve Avustralya'daki geniş kapsamlı sağlık iletişimi tanımında iki temel parametre hangileridir?",
+      "secenekler": [
+        "Hasta ve hekim",
+        "İletişim alanı ve sağlık hizmetleri alanı",
+        "Devlet ve piyasa",
+        "Medya ve reklam",
+        "Eğitim ve araştırma"
+      ],
+      "cevap": 1,
+      "aciklama": "Geniş tanımda bir yandan iletişim alanı, öte yandan sağlık hizmetleri alanı sağlık iletişiminin iki temel parametresidir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "saglik-08-04",
+      "soru": "Sağlığı iyileştirmek için kişi ve toplum kararlarını etkileyen iletişim stratejilerini araştırıp uygulama tanımı hangi kuruma aittir?",
+      "secenekler": [
+        "Dünya Sağlık Örgütü",
+        "Dünya Bankası",
+        "Hastalık Kontrol ve Önleme Merkezleri",
+        "T.C. Sağlık Bakanlığı",
+        "UNICEF"
+      ],
+      "cevap": 2,
+      "aciklama": "Schiavo'dan aktaran Sezgin'e göre bu tanım ABD Hastalık Kontrol ve Önleme Merkezleri'ne aittir (ABD Sağlık ve Beşeri Hizmetler Dairesi, 2001).",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "saglik-08-05",
+      "soru": "Sağlık iletişimi ile ilgili bir bölüme ilk kez yer veren ve ulusal bir savunma programı sağlamak amacıyla hazırlanan belge hangisidir?",
+      "secenekler": [
+        "Ottawa Sözleşmesi",
+        "Lalonde Raporu",
+        "Alma-Ata Bildirgesi",
+        "Healthy People 2010 (Sağlıklı İnsan 2010)",
+        "Washington Uzlaşması"
+      ],
+      "cevap": 3,
+      "aciklama": "1979'da sağlık iletişimi bölümüne ilk kez yer veren ve ulusal bir savunma programı sağlamak için hazırlanan belge Healthy People 2010'dur.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "saglik-08-06",
+      "soru": "Healthy People 2010'a göre sağlık iletişimi nedir?",
+      "secenekler": [
+        "Yalnızca hasta–doktor görüşmesi",
+        "Kişi, kurum ve toplulukları önemli sağlık konularında bilgilendirme, etkileme ve harekete geçirme sanatı ve tekniği",
+        "Sağlık harcamalarını azaltma yöntemi",
+        "Tıbbi cihaz pazarlama yöntemi",
+        "Hastalık teşhis yöntemi"
+      ],
+      "cevap": 1,
+      "aciklama": "Healthy People 2010 sağlık iletişimini birey, kurum ve toplulukları bilgilendirme, etkileme ve motive etme teknik ve sanatı olarak tanımlar; kapsamı hastalıktan korunma, sağlığın geliştirilmesi ve sağlık hizmeti politikası ve faaliyetini içerir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "saglik-08-07",
+      "soru": "Aşağıdakilerden hangisi Schiavo'nun saydığı sağlık iletişiminin yaygın nitelikleri arasında **değildir**?",
+      "secenekler": [
+        "Bireysel ve toplumsal kararları etkilemek",
+        "Bireyleri motive etmek",
+        "Davranışları değiştirmek",
+        "Bilgi alışverişi, iki yönlü iletişim",
+        "Değişimden kaçınmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Altı nitelik: bilgilendirme–karar etkileme, motive etme, davranış değiştirme, bilgi–anlayışı artırma ve güçlendirme, iki yönlü iletişim, değişimi destekleme ve sürdürme. Değişimden kaçınmak bunlardan biri değildir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "saglik-08-08",
+      "soru": "Sezgin'in kapsamlı tanımına göre sağlık iletişimi aşağıdakilerden hangisini içerir?",
+      "secenekler": [
+        "Yalnızca ilaç tanıtımı",
+        "Yalnızca hasta kayıtlarının tutulması",
+        "Bilinçlendirme, farkındalık, doğru bilgi, sağlık okuryazarlığı ve sağlık hakkının tanınması için iletişim strateji ve yöntemlerinin kullanılması",
+        "Yalnızca tedavi yöntemlerinin belirlenmesi",
+        "Yalnızca sağlık sigortası satışı"
+      ],
+      "cevap": 2,
+      "aciklama": "Sezgin tanımına bireylerin, kurumların ve toplumların bilinçlendirilmesini, sağlık okuryazarlığının oluşturulmasını, sağlık hakkının tanınmasını ve sağlıklı çevrede yaşama hakkının korunmasını katar.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "saglik-08-09",
+      "soru": "Schiavo'ya göre hedef kitle merkezli sağlık iletişiminde amaç yalnızca hedef kitleye yönelik plan ve kampanya yapmak mıdır?",
+      "secenekler": [
+        "Evet, yalnızca kampanya yapılır.",
+        "Hayır; sağlık konuları incelenir ve kültüre uygun, uygun maliyetli çözümler bulunur.",
+        "Evet, yalnızca reklam yapılır.",
+        "Hayır; yalnızca tedavi yöntemleri belirlenir.",
+        "Hayır; yalnızca yasal düzenleme yapılır."
+      ],
+      "cevap": 1,
+      "aciklama": "Amaç yalnızca plan ve kampanya yapmak değildir; sağlık konularını incelemek, kültüre uygun ve uygun maliyetli çözümler bulmaktır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "saglik-08-10",
+      "soru": "Schiavo'ya göre sağlık iletişiminde davranış değişimi kimler tarafından belirlenir ve hangi tür bir çevre yaratılması amaçlanır?",
+      "secenekler": [
+        "Yalnızca uzmanlar; hedef kitlenin konuşamadığı bir çevre",
+        "Yalnızca devlet; denetimli bir çevre",
+        "Hem bireyin içinde yaşadığı hem onu etkileyenler; hedef kitlenin konuyu tartışabileceği ve aile ile sağlık uzmanlarınca desteklendiği bir çevre",
+        "Yalnızca medya; reklam odaklı bir çevre",
+        "Yalnızca birey; tamamen bireysel bir çevre"
+      ],
+      "cevap": 2,
+      "aciklama": "Davranış değişimi bireyin içinde yaşadığı çevre ve onu etkileyenlerce belirlenir; amaç hedef kitlenin konuyu tartışabileceği, aile fertleri ve sağlık uzmanlarınca desteklendiği bir çevre yaratmaktır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "saglik-08-11",
+      "soru": "Sağlık iletişimiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Birçok bilim dalından yararlanır.",
+        "Süreç yönelimlidir.",
+        "İyi bir strateji ve eylem planı gerektirir.",
+        "Kendi başına bir disiplin olduğu için disiplinlerarası yaklaşım izlemez.",
+        "Sağlık eğitimi ve sosyal pazarlamadan yararlanır."
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık iletişimi disiplinlerarası bir yaklaşım izler; sağlık eğitimi, sosyal pazarlama, davranış ve sosyal değişim kuramları gibi birçok bilim dalından yararlanır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "saglik-08-12",
+      "soru": "Aşağıdakilerden hangisi sağlık iletişimi yoluyla etki sağlanabilen konulardan **biri değildir**?",
+      "secenekler": [
+        "Sağlık hizmetlerine olan talebi artırmak",
+        "Sağlıklı beceriler göstermek",
+        "Sağlık ürünlerine ve hizmetlerine erişimi savunmak",
+        "Hizmet sunanlar ile hasta ilişkilerini iyileştirmek",
+        "Yerel alt yapı ve beceri eksikliğini karşılamak"
+      ],
+      "cevap": 4,
+      "aciklama": "Yerel alt yapı ve beceri eksikliğini karşılamak sağlık iletişiminin yapamayacakları arasındadır.",
+      "onemli": ["3.4", "3.5"]
+    },
+    {
+      "id": "saglik-08-13",
+      "soru": "Sağlık iletişimiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Ülkeler çalışmalarını kendi öznel koşullarını dikkate alarak planlamalıdır.",
+        "Kural ve uygulamaları değiştirmek ve paydaşların desteğini almak sağlanabilecek yararlardandır.",
+        "Sağlık iletişimi süreç yönelimlidir.",
+        "Etki sağlanabilen sorunların yanında sağlanamayan sorunlar da vardır.",
+        "Tedavi ve önlem eksikliğini ve teşhis yetersizliğini telafi etmek sağlanabilecek yararlardandır."
+      ],
+      "cevap": 4,
+      "aciklama": "Tedavi ve önlem eksikliğini ve teşhis yetersizliğini telafi etmek sağlık iletişiminin yapamayacakları arasındadır.",
+      "onemli": ["3.5", "3.7"]
+    },
+    {
+      "id": "saglik-08-14",
+      "soru": "Yoksulluk, çevresel bozulma ve sağlık hizmetlerinin yetersizliği sorunları neden sağlık iletişimiyle çözülemez?",
+      "secenekler": [
+        "Çünkü bu sorunlar ulusal ve küresel kapital dinamiklere bağlı yapısal sorunlardır ve sağlık iletişimi bu yapıyı dönüştüremez.",
+        "Çünkü bu sorunlar yalnızca bireysel tercihlerden doğar.",
+        "Çünkü bu sorunlar kültürel değildir.",
+        "Çünkü bu sorunlar hiç var olmamıştır.",
+        "Çünkü sağlık iletişimi yalnızca hastaneler içinde yapılır."
+      ],
+      "cevap": 0,
+      "aciklama": "Bu sorunlar ulusal ve küresel kapital dinamiklere bağlı yapısal sorunlar olduğundan sağlık iletişimiyle bu yapı üzerinde dönüştürücü bir etki beklenemez.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "saglik-08-15",
+      "soru": "Sağlık sosyolojisi bağımsız bir disiplin olarak ilk kez nerede ve ne zaman gelişmiştir?",
+      "secenekler": [
+        "1920'lerde İngiltere'de",
+        "1940'ların sonunda ABD'de, 1950'lerde Avrupa'da",
+        "1970'lerde Türkiye'de",
+        "1990'larda Avustralya'da",
+        "1960'larda Kanada'da"
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık sosyolojisi bağımsız bir disiplin olarak ilk kez 1940'ların sonunda ABD'de, sonra 1950'lerde Avrupa'da gelişmiştir; sağlık iletişimi bundan daha yeni bir kavramdır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "saglik-08-16",
+      "soru": "Sağlık iletişimine ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kavramsal tanımı ve uygulamaları ilk olarak ABD'de gerçekleştirilmiştir.",
+        "Kavramsal tanımı ve uygulamaları ilk olarak Almanya'da gerçekleştirilmiştir.",
+        "ABD'de 20. yüzyıl ortalarında sağlık hizmetlerinin bir kurum olarak yükselmesi gelişiminde temel belirleyici olmuştur.",
+        "Araştırma ve uygulamalar 1980'lerde ve 1990'ların başında artmıştır.",
+        "İlk uygulamalar modern tıptan önce halk tıbbının pratisyenlerince gayriresmî yapılmıştır."
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık iletişiminin kavramsal tanımı ve uygulamaları ilk olarak ABD'de gerçekleştirilmiştir.",
+      "onemli": ["4.2", "4.3", "4.6"]
+    },
+    {
+      "id": "saglik-08-17",
+      "soru": "ABD'de sağlığın bir \"takıntı\"ya ve giderek bir değere dönüştüğünü belirten isim kimdir?",
+      "secenekler": ["Lupton", "Thomas", "Illich", "Schiavo", "Larson"],
+      "cevap": 1,
+      "aciklama": "Sezgin, Thomas'ın ifadesiyle sağlığın ABD'de 20. yüzyılın ikinci yarısında bir \"takıntı\"ya ve değere dönüştüğünü aktarır. Lupton ise araştırma ve uygulamaların 1980'lerde ve 90'ların başında arttığını belirtir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "saglik-08-18",
+      "soru": "Illich'e göre sağlığın iki yönü hangileridir?",
+      "secenekler": [
+        "Beden ve ruh",
+        "Birey ve toplum",
+        "Hastalık ve tedavi",
+        "Koruma ve iyileştirme",
+        "Özgürlük ve haklar"
+      ],
+      "cevap": 4,
+      "aciklama": "Illich'e göre sağlığın biri özgürlük, diğeri haklar olmak üzere iki yönü vardır; sağlık bireyin otonomi alanıdır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "saglik-08-19",
+      "soru": "Illich'e göre belli bir yoğunluk düzeyinin üstünde verilen sağlık hizmeti ne sonuç doğurur?",
+      "secenekler": [
+        "Özgürlük demek olan sağlığı engellemeye başlar.",
+        "Sağlığı güçlendirir.",
+        "Hiçbir etkisi olmaz.",
+        "Hasta sayısını azaltır.",
+        "Tıbbi müdahaleyi gereksiz kılar."
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlığın adil dağılımı güvence altına alınsa bile belli yoğunluğun üstünde verilen sağlık hizmeti, özgürlük demek olan sağlığı engellemeye başlar; bu yüzden sağlık hizmeti aynı zamanda özgürlüklerin düzenlenmesi demektir.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "saglik-08-20",
+      "soru": "ABD'de sağlık iletişiminin ilk biçimi kimler tarafından ve nasıl yapılmıştır?",
+      "secenekler": [
+        "Devlet bakanlıkları tarafından resmî olarak",
+        "Thomas'ın \"halk tıbbının pratisyenleri\" dediği kişilerce, gayriresmî olarak",
+        "Üniversitelerdeki iletişim fakülteleri tarafından",
+        "Sigorta şirketleri tarafından",
+        "Uluslararası örgütlerce"
+      ],
+      "cevap": 1,
+      "aciklama": "ABD'de ilk sağlık iletişimini, modern tıp ortaya çıkmadan önce Thomas'ın \"halk tıbbı pratisyenleri\" dediği kişiler resmî olmayan biçimde yürütmüştür.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "saglik-08-21",
+      "soru": "Larson'dan aktaran Sezgin'e göre sağlığa ilişkin yaklaşımları açıklayan dört model hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Tıbbi, sosyolojik, iyilik hâli, kültürel",
+        "Tıbbi, DSÖ, iyilik hâli, çevresel uyumlanma",
+        "Biyolojik, DSÖ, ekonomik, çevresel",
+        "Tıbbi, psikolojik, iyilik hâli, sosyal",
+        "DSÖ, Ottawa, iyilik hâli, tıbbi"
+      ],
+      "cevap": 1,
+      "aciklama": "Dört model: Tıbbi Model, Dünya Sağlık Örgütü Modeli, İyilik Hali Modeli ve Çevresel Uyumlanma Modeli.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "saglik-08-22",
+      "soru": "Sağlığı bir sakatlık veya hastalığın bulunmayışı olarak tanımlayan model hangisidir?",
+      "secenekler": [
+        "Tıbbi model",
+        "DSÖ modeli",
+        "İyilik hâli modeli",
+        "Çevresel uyumlanma modeli",
+        "İyilik hâli ve çevresel uyumlanma modelleri"
+      ],
+      "cevap": 0,
+      "aciklama": "Tıbbi model sağlığı sakatlık veya hastalığın bulunmayışı olarak tanımlar; bu yüzden duygusal ve psikiyatrik rahatsızlıkları, koruyucu hekimliği ve sosyal sebepli hastalıkları kapsamaz.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "saglik-08-23",
+      "soru": "Aşağıdakilerden hangisi tıbbi modelle ilgili bir ifade **değildir**?",
+      "secenekler": [
+        "Koruyucu hekimliği kapsamaz.",
+        "Duygusal ve psikiyatrik rahatsızlıkları kapsamaz.",
+        "Hasta–doktor iletişimi asimetrik bir yapı kazanır.",
+        "Hasta ve çevresi sağlık alanının dışında bırakılır.",
+        "Sağlığı fiziksel, ruhsal ve sosyal tam iyilik hâli olarak tanımlar."
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlığı fiziksel, ruhsal ve sosyal tam iyilik hâli olarak tanımlayan model DSÖ modelidir; tıbbi model yalnızca hastalığın yokluğuna bakar.",
+      "onemli": ["5.2", "5.3"]
+    },
+    {
+      "id": "saglik-08-24",
+      "soru": "Sağlık süreçlerinde iletişimin özellikle 1960'larda ve 1970'lerde arka plana atılması ve hasta–doktor ilişkisinin asimetrik hâle gelmesi hangi modelle ilişkilidir?",
+      "secenekler": [
+        "Çevresel uyumlanma modeli",
+        "İyilik hâli modeli",
+        "DSÖ modeli",
+        "Tıbbi model",
+        "Hiçbiri"
+      ],
+      "cevap": 3,
+      "aciklama": "Tıbbi modelde hasta–doktor iletişimi sınırlı hâle gelir, tıp kurumsallaşır; karşılıklı olmayan ilişki asimetrik olur ve organizması hariç hasta ve çevresi sağlık alanının dışına bırakılır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "saglik-08-25",
+      "soru": "Sağlığı yalnızca hastalıksızlık değil, bedensel, ruhsal ve sosyal bakımdan tam iyilik sayan 1947 tarihli yaklaşım hangi modele dayanır?",
+      "secenekler": [
+        "Tıbbi model",
+        "İyilik hâli modeli",
+        "Çevresel uyumlanma modeli",
+        "Dünya Sağlık Örgütü modeli",
+        "Wellness modeli"
+      ],
+      "cevap": 3,
+      "aciklama": "DSÖ modeli sağlığı bütüncül (holistik) ele alır; 1947'de benimsenen tanım fiziksel, ruhsal ve sosyal tam iyilik hâlini vurgular.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "saglik-08-26",
+      "soru": "DSÖ modelinde sosyal iyilik hâlinin sağlığın bir bileşeni olması neyi göstermektedir?",
+      "secenekler": [
+        "Yalnızca hekimlerin sağlık alanında söz sahibi olduğunu",
+        "Diğer disiplinlerin de sağlık alanına girmeye başladığını",
+        "Sağlık iletişiminin sona erdiğini",
+        "Hastalıkların tamamen yok olduğunu",
+        "Koruyucu hekimliğin gereksizleştiğini"
+      ],
+      "cevap": 1,
+      "aciklama": "Sosyal iyilik hâlinin sağlığın bileşeni olması, diğer disiplinlerin de sağlık alanına girmeye başladığını gösterir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "saglik-08-27",
+      "soru": "Sağlık halini hastalıklı olmamanın dışında ayrıca bir iyilik hâlinin sağlanması (rezerv sağlık) olarak gören model hangisidir?",
+      "secenekler": [
+        "Tıbbi model",
+        "DSÖ modeli",
+        "İyilik hâli (wellness) modeli",
+        "Çevresel uyumlanma modeli",
+        "Sosyal pazarlama modeli"
+      ],
+      "cevap": 2,
+      "aciklama": "İyilik hâli modeline göre sağlık hastalıkların üstesinden gelme biçimidir ve bunu başardıkça rezerv bir sağlık sağlanır; her hasta olmama durumu iyilik hâli demek değildir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "saglik-08-28",
+      "soru": "İyilik hâli modeline yöneltilen eleştiri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yalnızca hastalığa odaklanması",
+        "İyilik hâlinin kültüre ve yaşa göre değişebilmesi ve sağlık kavramının küresel konularla sürekli genişlemesi",
+        "Koruyucu hekimliği dışlaması",
+        "Çevreyi hiç dikkate almaması",
+        "Doktor–hasta ilişkisini asimetrik kılması"
+      ],
+      "cevap": 1,
+      "aciklama": "Eleştiri, iyilik hâlinin kültüre ve yaşa göre değişebilmesi ve sağlık kavramının küresel konularla sürekli genişlemesidir.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "saglik-08-29",
+      "soru": "Kişinin çevresine uyum gücü ile sağlığı arasında doğrusal bir ilişki gören ve astım gibi hastalıkların çevre bağını inceleyen model hangisidir?",
+      "secenekler": [
+        "Tıbbi model",
+        "DSÖ modeli",
+        "İyilik hâli modeli",
+        "Wellness modeli",
+        "Çevresel uyumlanma modeli"
+      ],
+      "cevap": 4,
+      "aciklama": "Çevresel uyumlanma modeli sağlığı çevreye uyumlanma sorunu olarak ele alır; uyumlanma kapasitesi ile sağlık arasında doğrusal bağlantı (korelasyon) kurar.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "saglik-08-30",
+      "soru": "Illich'e göre sağlık nedir?",
+      "secenekler": [
+        "Yalnızca hastalığın yokluğu",
+        "Toplumca yaratılmış gerçekliklere karşı kültürün şekillendirdiği otonom bir tepki; uyum sağlama, iyileşme, acıya ve ölüme dayanabilme yeteneği",
+        "Yalnızca tıbbi müdahale",
+        "Yalnızca genetik özellik",
+        "Yalnızca ekonomik refah"
+      ],
+      "cevap": 1,
+      "aciklama": "Illich sağlığı çevredeki değişikliklere uyum sağlayabilme, büyüyebilme ve yaşlanabilme, zarar gördüğünde iyileşebilme, acı çekebilme ve ölümü huzurla bekleyebilme yeteneği olarak tanımlar.",
+      "onemli": ["5.8"]
+    },
+    {
+      "id": "saglik-08-31",
+      "soru": "Illich'e göre sağlıkta başarı neye bağlıdır?",
+      "secenekler": [
+        "Hekim sayısına",
+        "Kişinin kendini bilme ve kendini disipline etme yeteneklerine ve tinsel gücüne; bunlar kültürle biçimlenir",
+        "İlaç kullanımına",
+        "Hastane sayısına",
+        "Sigorta kapsamına"
+      ],
+      "cevap": 1,
+      "aciklama": "Illich sağlığı bir görev sayar; başarı kişinin günlük ritmini, diyetini ve etkinliğini ayarlayan kendini bilme ve disipline etme yeteneklerine ve tinsel gücüne bağlıdır; bunlar kültürce biçimlendirilir.",
+      "onemli": ["5.9"]
+    },
+    {
+      "id": "saglik-08-32",
+      "soru": "Sezgin'e göre sağlık iletişimi ne zaman ve neye tepki olarak ortaya çıkmıştır?",
+      "secenekler": [
+        "1940'larda, DSÖ modeline tepki olarak",
+        "1950'lerde, iyilik hâli modeline tepki olarak",
+        "1970'lerin sonuna doğru, tıbbi modelin gerektirdiği asimetrik ilişkiye tepki olarak",
+        "1990'larda, internetin yaygınlaşmasına tepki olarak",
+        "1960'larda, sosyal pazarlamaya tepki olarak"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık iletişimi 1970'lerin sonuna doğru tıbbi modelin asimetrik ilişkisine tepki olarak doğmuştur; kimileri bunu \"hasta eğitim hareketi\", kimileri \"tüketicilik\" bağlamında anlamlandırır.",
+      "onemli": ["5.10"]
+    },
+    {
+      "id": "saglik-08-33",
+      "soru": "Pazarlamanın sağlık hizmetleri sistemine dâhil olması sağlık iletişiminde hangi sonuçları doğurmuştur?",
+      "secenekler": [
+        "Sağlık iletişimini sona erdirmiştir.",
+        "Asimetrik yapıyı ortadan kaldırmıştır.",
+        "Sağlık iletişimi resmî olarak ortaya çıkmış ve sosyal pazarlama yaklaşımının doğmasında etkili olmuştur.",
+        "Koruyucu hekimliği güçlendirmiştir.",
+        "Hasta eğitim hareketini başlatmıştır."
+      ],
+      "cevap": 2,
+      "aciklama": "Sezgin'e göre asimetrik yapı 21. yüzyılda da sürmektedir; pazarlamanın sağlık hizmetleri sistemine dâhil olmasıyla sağlık iletişimi resmî olarak ortaya çıkmış ve sosyal pazarlama yaklaşımı doğmuştur.",
+      "onemli": ["5.11"]
+    },
+    {
+      "id": "saglik-08-34",
+      "soru": "Sağlık iletişiminin yöntem ve araçlarını aldığı ve destek aldığı alanlar hangileridir?\nI. Sosyal pazarlama\nII. Psikoloji\nIII. Sosyoloji\nIV. Halkla ilişkiler ve kamu savunuculuğu",
+      "secenekler": ["Yalnız I", "I ve II", "II ve III", "I, II ve III", "I, II, III ve IV"],
+      "cevap": 4,
+      "aciklama": "Sağlık iletişimi sağlık eğitimi, pazarlama, sosyal pazarlama, psikoloji, antropoloji ve sosyolojiden yararlanır; iletişim, halkla ilişkiler, kamu savunuculuğu ve toplumun harekete geçirilmesinden de destek alır.",
+      "onemli": ["5.12"]
+    },
+    {
+      "id": "saglik-08-35",
+      "soru": "Kitaba göre iletişimin özü ve sağlık iletişimiyle doğrudan ilgili politik alan araçları hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "İletişim özünde bilgilendirmedir; araçlar reklam ve sponsorluktur.",
+        "İletişim özünde ikna etmeyi amaçlayan politik bir süreçtir; halkla ilişkiler, kamu savunuculuğu ve toplumun harekete geçirilmesi ilgili alanlardır.",
+        "İletişim özünde eğlendirmedir; araçlar dizi ve filmdir.",
+        "İletişim özünde denetimdir; araçlar yasa ve cezadır.",
+        "İletişim özünde ticarettir; araçlar ihale ve satıştır."
+      ],
+      "cevap": 1,
+      "aciklama": "İletişim özünde ikna etmeyi amaçlayan, yani politik bir süreçtir; halkla ilişkiler, kamu savunuculuğu ve toplumun harekete geçirilmesi piyasa mantığı içindeki sağlık iletişimiyle doğrudan ilgili alanlardır.",
+      "onemli": ["5.13"]
+    }
+  ]
+}

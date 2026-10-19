@@ -1,0 +1,607 @@
+{
+  "unite": 12,
+  "kartlar": [
+    {
+      "on": "Risk Toplumu kavramı",
+      "arka": "Ulrich Beck: modern toplumlar kendi ürettikleri risklerle yüzleşir."
+    },
+    {
+      "on": "Sorun (issue)",
+      "arka": "Kurumun kararları hakkında kamusal endişe ve görüş ayrılığı. Chase: karar aşamasına gelmiş, çözülmemiş mesele."
+    },
+    {
+      "on": "Üç sorun türü",
+      "arka": "Görüş birliği olan (Mattel geri çağırması), görüş ayrılığı bulunan (BP CEO maaşı), toplumsal ön-varlık (obezite)."
+    },
+    {
+      "on": "Sorun, risk, kriz sırası",
+      "arka": "Çözülmemiş mesele = sorun; zarar ihtimali = risk; gerçekleşip itibarı tehdit etmesi = kriz."
+    },
+    {
+      "on": "En tehlikeli kriz kaynağı",
+      "arka": "Yönetsel kibir ve içe kapanıklık (örnek: ABN AMRO bonus kararı)."
+    },
+    {
+      "on": "Kriz yönetiminin iki sütunu",
+      "arka": "Öngörü/önleme (anticipation) ve örgütsel dayanıklılık (resilience)."
+    },
+    {
+      "on": "Parakriz",
+      "arka": "Kamuoyuna açık, ama anlık müdahaleyle krize dönüşmeden durdurulabilen tehdit (örnek: H&M)."
+    },
+    {
+      "on": "Mitroff–Pearson 5 düzey",
+      "arka": "1 asgari planlama, 2 hasar sınırlama, 3 prosedür+eğitim, 4 paydaş risk değerlendirmesi, 5 erken uyarı ve çevresel tarama."
+    },
+    {
+      "on": "Mengü'nün 5 ilkesi",
+      "arka": "Mevcut ilişkiler, müttefik olarak medya, itibara yönelik öncelikler, hızlı karşılık, eksiksiz açıklama."
+    },
+    {
+      "on": "Hızlı karşılık ilkesi",
+      "arka": "Büyük krizde ilk resmî mesaj için hedef 1 saat (daha az dikkat çeken krizde 5–6 saat)."
+    },
+    {
+      "on": "Belirsizlik paradigması",
+      "arka": "Afet fiziksel olaydan çok, topluluktaki iletişim ve bilgi akışı krizidir."
+    },
+    {
+      "on": "Sosyal medya: fırsat ve tehdit",
+      "arka": "Fırsat: anlık nabız ve aracısız güven mesajı. Tehdit: dezenformasyonun hızlı yayılması."
+    },
+    {
+      "on": "Krizde sessiz kalmak",
+      "arka": "Bilgi gizleme algısı yaratır, söylenti ve dezenformasyonu besler."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-12-01",
+      "soru": "Modern toplumların kendi ürettikleri teknolojik, çevresel ve sosyal risklerle yüzleştiğini vurgulayan \"Risk Toplumu\" kavramının sahibi kimdir?",
+      "secenekler": [
+        "Max Weber",
+        "Auguste Comte",
+        "Karl Marx",
+        "Ulrich Beck",
+        "Emile Durkheim"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap B: Risk Toplumu kavramı Ulrich Beck'e aittir; halk sağlık, güvenlik, çevre ve terör gibi konulara çok duyarlıdır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "kurumsal-12-02",
+      "soru": "11 Eylül sonrasında havayolu güvenliği kaygısının tüm sivil havacılıkta krize yol açması ve Sabena ile Swissair'in iflasına uzanması kitapta neyin örneğidir?",
+      "secenekler": [
+        "Önemsenmeyen ya da yanlış yönetilen riskler ve büyüyen sorunların krizlerin zeminini oluşturmasının",
+        "Yönetsel kibrin",
+        "Parakrizin",
+        "Mitroff–Pearson 5. düzeyinin",
+        "Sorunların görüş birliği içinde çözülmesinin"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Göz ardı edilen riskler ve toplumsal sorunlar krizlerin temel zeminidir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "kurumsal-12-03",
+      "soru": "Aşağıdakilerden hangisi kriz yönetimi ve kriz iletişiminin iki yönlü çabasından biridir?",
+      "secenekler": [
+        "Yalnızca kriz sonrası özür dilemek",
+        "Kamuoyu denetimini engellemek",
+        "Krizleri medyadan gizlemek",
+        "Sorumluluğu başka kuruma devretmek",
+        "Olası krizlere karşı öngörü ve eylem planları (contingency plans) geliştirmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap B: İki yön: öngörü ve eylem planları geliştirmek; kriz patlayınca zararı sınırlayacak iletişim becerilerine sahip olmak.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "kurumsal-12-04",
+      "soru": "Günümüzde kurumların toplumsal muhalefet ve kamuoyu baskısı karşısındaki tutumu için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Pasif ve savunmacıdır.",
+        "Algıyla çatışmak yerine kendi duruşunu kamuoyuna ve siyasi karar alıcılara aktaran stratejik bir yaklaşımdır.",
+        "Tamamen sessizliktir.",
+        "Yalnızca hukuki yollardır.",
+        "Medyayı devre dışı bırakmaktır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kurumlar kurumsal reklam, lobicilik ve paydaş katılımı gibi sorun yönetimi programlarına yatırım yapar.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-05",
+      "soru": "Sorun yönetiminin temel mantığı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kriz çıktıktan sonra özür dilemek",
+        "Yalnızca reklam yapmak",
+        "Medyayla iletişimi kesmek",
+        "Kamu politikalarının oluşum süreçlerine erkenden dâhil olarak kurumu yıpratıcı eleştirilerden korumak ve fırsatları avantaja çevirmek",
+        "Rakipleri izlemek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap B: Sorun yönetimi proaktiftir ve paydaşlarla yapıcı ilişkilerden doğan fırsatları kurumsal avantaja çevirmeyi amaçlar.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "kurumsal-12-06",
+      "soru": "Karar aşamasına gelmiş, kamuoyunu ilgilendiren ama henüz çözüme kavuşturulmamış ve kurumun geleceğini etkileyebilecek meselelere ne ad verilir?",
+      "secenekler": [
+        "Sorun (issue)",
+        "Kriz",
+        "Dedikodu",
+        "İtibar kaybı",
+        "Afet"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap B: Howard Chase sorunu \"karar aşamasına gelmiş, çözüme kavuşturulmamış meseleler\" diye tanımlar.",
+      "onemli": [
+        "2.1",
+        "2.2"
+      ]
+    },
+    {
+      "id": "kurumsal-12-07",
+      "soru": "Bir şirketin hatalı ya da zararlı ürününü fark ettiği an kabul edip piyasadan geri çağırması (Mattel örneği) sorun türlerinden hangisine örnektir?",
+      "secenekler": [
+        "Dezenformasyon kaynaklı durumlar",
+        "Görüş ayrılığı bulunan sorunlar",
+        "Görüş birliği olan sorunlar",
+        "Toplumsal ön-varlık",
+        "Gizli krizler"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap B: Mattel hatasını kabul ettiği için kamuoyuyla görüş ayrılığı yaşanmamış, yalnızca süreç yönetilmiştir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "kurumsal-12-08",
+      "soru": "2016'da BP hissedarlarının, şirket zarar açıklayıp işçi çıkarırken yöneticiye maaş zammı yapılmasına itiraz etmesi hangi sorun türüne örnektir?",
+      "secenekler": [
+        "Görüş birliği olan sorun",
+        "Afet",
+        "Toplumsal ön-varlık",
+        "Parakriz",
+        "Görüş ayrılığı bulunan sorun"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap B: Kurum uygulaması ile toplumsal beklentinin çeliştiği değer çatışması söz konusudur.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "kurumsal-12-09",
+      "soru": "Obezite ve sağlıklı beslenme tartışmasının Coca-Cola ya da McDonald's hedeflenmeden önce toplumda genel bir konu olarak var olması hangi sorun türüne örnektir?",
+      "secenekler": [
+        "Görüş birliği olan sorunlar",
+        "Toplumsal ön-varlık (makro sorunlar)",
+        "Görüş ayrılığı bulunan sorunlar",
+        "Ad-hoc sorunlar",
+        "Kurumsal sorunlar"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap C: Konu henüz tek bir kuruma yönelmeden genel bir tartışma ya da kamusal ruh hâli olarak vardır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-10",
+      "soru": "Sorun ile kriz arasındaki ilişki ve sorun yönetiminin niteliği için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Sorun hiçbir zaman krize dönüşmez.",
+        "Sorun yönetimi yalnızca kriz sonrasında uygulanır.",
+        "Zamanında fark edilmeyen sorun krize evrilir; sorun yönetimi proaktif bir süreçtir.",
+        "Kriz sorun yönetiminden önce gelir.",
+        "Sorun yönetimi reaktiftir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap B: Sorun yönetiminin amacı konunun kamuoyunda tırmanmasını engelleyip krizi doğmadan ortadan kaldırmaktır.",
+      "onemli": [
+        "2.6",
+        "2.7"
+      ]
+    },
+    {
+      "id": "kurumsal-12-11",
+      "soru": "Kitaba göre aşağıdakilerden hangisi bir olayı krize dönüştüren temel unsurlardan biri **değildir**?",
+      "secenekler": [
+        "Büyüyen kamuoyu baskısı ve yoğun medya ilgisi",
+        "Can/mal güvenliğine yönelik doğrudan tehditler",
+        "Zaman baskısı ve belirsizlik duygusu",
+        "Kurumun reklam bütçesinin artması",
+        "Karar alıcılar üzerindeki baskı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Krizi tetikleyenler kamuoyu ve medya baskısı, can/mal güvenliği tehdidi, zaman baskısı ve belirsizliktir.",
+      "onemli": [
+        "3.1",
+        "3.2"
+      ]
+    },
+    {
+      "id": "kurumsal-12-12",
+      "soru": "Kurum yönetiminin dış dünyadan kopuk, içe kapalı olması ve kamuoyu hassasiyetlerini görmezden gelmesi kitaba göre neyi ifade eder ve hangi örnekle açıklanır?",
+      "secenekler": [
+        "Yönetsel kibir (körlük) – ABN AMRO'nun yöneticilerine bonus ödemesi",
+        "Parakriz – H&M örneği",
+        "Dayanıklılık – Challenger kazası",
+        "Erken uyarı – Mitroff düzeyi 5",
+        "Görüş birliği – Mattel"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: 2015'te kamu yardımıyla kurtarılan ABN AMRO'nun yöneticilere bonus ödemesi mevzuata uygun olsa da adalet duygusuna aykırıydı; yönetimin savunması krizi büyüttü.",
+      "onemli": [
+        "3.3",
+        "3.4"
+      ]
+    },
+    {
+      "id": "kurumsal-12-13",
+      "soru": "Bhopal, Çernobil ve Challenger felaketlerinde teknolojik yetersizliğin ötesindeki temel neden kitaba göre nedir?",
+      "secenekler": [
+        "Yalnızca teknik arıza",
+        "Reklam hataları",
+        "Medyanın olayı büyütmesi",
+        "Doğal afetin şiddeti",
+        "Uzmanların uyarılarını yok sayan yönetim kararları ve erken uyarı sinyallerinin yanlış sınıflandırılması"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap B: İnsan hatası ile teknolojinin karmaşık etkileşimi ve zayıf sinyallerin ihmali krizi kaçınılmaz kılar.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-14",
+      "soru": "Kriz yönetiminin iki temel sütunu hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Planlama ve denetim",
+        "Öngörü/önleme (anticipation) ve örgütsel dayanıklılık (resilience)",
+        "Savunma ve saldırı",
+        "Reklam ve halkla ilişkiler",
+        "Risk ve sorun"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Öngörü kriz öncesi risk tespiti ve erken müdahaleyi, dayanıklılık kriz anındaki başa çıkma kapasitesini anlatır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "kurumsal-12-15",
+      "soru": "Kriz belirtisi gösteren, kamuoyuna açık ama doğru ve anlık müdahaleyle tam krize dönüşmeden durdurulabilen tehditlere ne ad verilir?",
+      "secenekler": [
+        "Görüş ayrılığı",
+        "Afet",
+        "Dezenformasyon",
+        "Parakriz",
+        "Makro sorun"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap A: H&M'in satılmayan kıyafetleri çöpe attığı iddiasına hızlı yanıt vermesi parakriz örneğidir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "kurumsal-12-16",
+      "soru": "Kriz anında çalışan ve yöneticilerin katı kurallara sıkışmadan anlık doğru kararlar alabilme ve zihinsel esneklik gösterebilme kapasitesine ne ad verilir?",
+      "secenekler": [
+        "Örgütsel dayanıklılık",
+        "Parakriz",
+        "Öngörü",
+        "Çevresel tarama",
+        "Hasar sınırlama"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap C: Dayanıklılık yetki devri, kriz simülasyonları ve eğitimlerle güçlenir; sert yönetimler krizde felç olur.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "kurumsal-12-17",
+      "soru": "Mitroff ve Pearson'ın modeline göre yangında bina tahliyesi ve yaralanan çalışana ilk yardım gibi temel müdahaleleri kapsayan kriz hazırlık düzeyi hangisidir?",
+      "secenekler": [
+        "5. düzey",
+        "3. düzey",
+        "4. düzey",
+        "2. düzey",
+        "1. düzey (asgari planlama)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: 1. düzey asgari (temel) acil durum planlamasıdır ve dar kapsamlıdır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "kurumsal-12-18",
+      "soru": "Mitroff ve Pearson'a göre hasarı sınırlamayı (damage containment) ve operasyonların hızla normale dönmesini (business recovery) amaçlayan düzey hangisidir?",
+      "secenekler": [
+        "1. düzey",
+        "2. düzey (genişletilmiş hasar sınırlama ve iyileştirme)",
+        "3. düzey",
+        "4. düzey",
+        "5. düzey"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: 2. düzeyde odak hâlâ doğal afetler ve insan hatalarıdır; ama hasar sınırlama ve iyileşme planlanır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-19",
+      "soru": "Ayrıntılı kriz prosedürlerine ek olarak personelin düzenli eğitim ve tatbikatlara tabi tutulduğu Mitroff–Pearson düzeyi hangisidir?",
+      "secenekler": [
+        "1. düzey",
+        "2. düzey",
+        "3. düzey (kapsamlı prosedürler ve personel eğitimi)",
+        "4. düzey",
+        "5. düzey"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: 3. düzeyde yalnızca plan değil, sahada eksiksiz uygulama için eğitim de vardır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-20",
+      "soru": "Tipik felaketlerin çok ötesine geçen, ürün kusuru, sabotaj, tedarik zinciri aksaması ve çevresel/etik sorunların tüm paydaşlar üzerindeki etkisini değerlendiren paydaş odaklı risk analizi hangi düzeydedir?",
+      "secenekler": [
+        "1. düzey",
+        "2. düzey",
+        "3. düzey",
+        "4. düzey (kurum genelinde paydaş ve risk değerlendirmesi)",
+        "5. düzey"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: 4. düzey bütüncül, kurum geneli paydaş odaklı bir risk taramasıdır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-21",
+      "soru": "Çevresel tarama (environmental scanning) ve erken uyarı sistemleriyle zayıf sinyalleri yakalayıp krizleşmeyi baştan önlemeyi hedefleyen, kriz hazırlığının en ileri ve proaktif düzeyi hangisidir?",
+      "secenekler": [
+        "1. düzey",
+        "2. düzey",
+        "3. düzey",
+        "4. düzey",
+        "5. düzey"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: 5. düzey önceki dört düzeyin tüm gereklerini kapsar ve ek olarak erken uyarı mekanizmalarını kurumsal yapıya entegre eder.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "kurumsal-12-22",
+      "soru": "Mengü'ye göre stratejik kriz yönetiminin beş ilkesi arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Mevcut ilişkiler ilkesi",
+        "Müttefik olarak medya ilkesi",
+        "Bilgiyi saklama ilkesi",
+        "Hızlı karşılık ilkesi",
+        "İtibara yönelik öncelikler ilkesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap E: Beşinci ilke eksiksiz açıklamadır; bilgiyi saklamak ilkelerden biri değil, onlara aykırıdır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "kurumsal-12-23",
+      "soru": "Kriz anında haber medyasını engelleme aracı yerine kamuoyunu bilgilendirme müttefiki olarak görebilmenin temel şartı nedir?",
+      "secenekler": [
+        "Medyaya mali destek vermek",
+        "Sadece magazin basınıyla çalışmak",
+        "Bilgiyi günler sonra duyurmak",
+        "Gazeteci sorularını cevapsız bırakmak",
+        "Açık, doğru ve şeffaf bilgi paylaşma konusunda istekli olmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap B: Medyanın olumsuz tutumu genellikle kurumun bilgi paylaşmaktaki isteksizliğinden kaynaklanır.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "kurumsal-12-24",
+      "soru": "Mengü'ye göre can güvenliğinden sonra kriz anındaki en temel öncelik nedir?",
+      "secenekler": [
+        "Kâr",
+        "İtibar",
+        "Reklam",
+        "Rekabet",
+        "Yeni yatırım"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İtibara yönelik öncelikler ilkesine göre kriz, sosyal sorumluluğu ve güvenilirliği yeniden göstermek için fırsata çevrilmelidir.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "kurumsal-12-25",
+      "soru": "Hızlı karşılık ilkesine göre büyük bir krizde ilk resmî açıklamayı hazırlamak için standart süre nedir?",
+      "secenekler": [
+        "24 saat",
+        "12 saat",
+        "1 saat",
+        "3 gün",
+        "1 hafta"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap A: Büyük krizlerde standart süre 1 saat, daha az dikkat çeken krizlerde 5–6 saattir.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "kurumsal-12-26",
+      "soru": "Eksiksiz açıklama ilkesine göre kriz anında bilgi eksikliği varken sessiz kalmak neden tehlikelidir?",
+      "secenekler": [
+        "Sosyal medyayı kapatır.",
+        "Sessiz kalmak kanunen yasaktır.",
+        "Tüm çalışanların işten ayrılmasına yol açar.",
+        "Sessizlik bilgiyi gizleme algısı yaratır ve söylenti ile dezenformasyonu besler.",
+        "Yanlış bilgiyi kendiliğinden engeller."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap A: Kurum bilinen tüm gerçekleri paylaşmalı; bilinmeyenler için makul gerekçe sunmalıdır.",
+      "onemli": [
+        "4.11"
+      ]
+    },
+    {
+      "id": "kurumsal-12-27",
+      "soru": "Krizde karmaşayı ve bilgi kirliliğini önlemek için kriz öncesinde yapılması gereken en temel hazırlık hangisidir?",
+      "secenekler": [
+        "Kriz eylem planını ve yetkili tek bir resmî sözcüyü önceden belirlemek",
+        "Her departmandan farklı kişilerin konuşmasına izin vermek",
+        "Medyanın kendiliğinden aramasını beklemek",
+        "Kriz bitene dek susmak",
+        "Sosyal medya hesaplarını kapatmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap C: Tek sözcü ve önceden hazırlanmış eylem planı çelişkili açıklamaları ve karmaşayı önler.",
+      "onemli": [
+        "4.12"
+      ]
+    },
+    {
+      "id": "kurumsal-12-28",
+      "soru": "Afet iletişiminde \"belirsizlik paradigması\" afeti temelde nasıl tanımlar?",
+      "secenekler": [
+        "Kaçınılmaz bir kader",
+        "Cihazların bozulması",
+        "Yanlış bir ekonomik karar",
+        "Yalnızca dış güçlerin eseri",
+        "Topluluk içinde yaşanan iletişim ve bilgi akışı krizi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap B: Afet yalnızca fiziksel bir olay değil, toplumun hazırlık düzeyi ve iletişim akışıyla şekillenen sosyal bir krizdir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "kurumsal-12-29",
+      "soru": "Modern afet yaklaşımında bir afetin yıkıcılığını ve sonuçlarını belirleyen ana unsur nedir?",
+      "secenekler": [
+        "Sadece olayın fiziksel büyüklüğü",
+        "Yerin sosyal yapısı, hazırlık düzeyi ve kırılganlıkları",
+        "Olayın mevsimi",
+        "Olayın gece ya da gündüz olması",
+        "Televizyon yayınlarının uzunluğu"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap C: Afet yalnızca depremin şiddeti gibi fiziki büyüklükle açıklanamaz.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "kurumsal-12-30",
+      "soru": "Kriz sırasında sosyal medyanın yöneticilere sunduğu en büyük stratejik kazanç nedir?",
+      "secenekler": [
+        "Teyit gerekliliğini ortadan kaldırması",
+        "Açıklama yükümlülüğünü kaldırması",
+        "Klasik medyayı yok etmesi",
+        "Kamuoyunun o anki algısını görüp hızlı geri bildirim alabilmek",
+        "Bilgi akışını durdurabilmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap B: Halkın duygusunu ve ihtiyacını anında görmek (nabız tutmak) kriz yönetimini kıvraklaştırır.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "kurumsal-12-31",
+      "soru": "Sosyal medyanın kriz iletişiminde yarattığı en büyük risk nedir?",
+      "secenekler": [
+        "Yanlış bilginin, dezenformasyonun ve manipülasyonun çok hızlı yayılabilmesi",
+        "Yanıt süresini uzatması",
+        "Görsel kullanıma izin vermemesi",
+        "Yalnızca yaşlı nüfusun kullanması",
+        "İletişimi tek yönlü hâle getirmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap B: Teyit edilmemiş bilgi kriz anında yangın gibi yayılıp kaos, korku ve güven kaybı yaratır.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "kurumsal-12-32",
+      "soru": "Kitaba göre dijital yerli gençlere kriz anında ulaşmanın birincil yolu hangisidir?",
+      "secenekler": [
+        "Basılı gazete ilanları",
+        "Radyo yayınları",
+        "Sosyal medya platformları",
+        "Posta yoluyla mektup",
+        "Dergi kapakları"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap B: Gençlere 15–30 saniyelik net kısa videolarla (TikTok/Reels) ulaşılması önerilir.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "kurumsal-12-33",
+      "soru": "Kriz anlarında asılsız iddialara \"Söylenti / Gerçek\" formatında anında görsel yanıtlar üreten proaktif ekip kitapta nasıl adlandırılır?",
+      "secenekler": [
+        "Tahliye ekibi",
+        "Yeşil bant ekibi",
+        "Kriz nabzı ekibi",
+        "Oryantasyon ekibi",
+        "Dezenformasyon savar (mit-savar) ekibi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap A: Yeşil bant doğrulanmış bilgi rozetidir; kriz nabzı haritaları yapay zekâyla filtrelenen talepleri gösterir.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "kurumsal-12-34",
+      "soru": "Enformasyon çağında teknolojinin kurumların iletişim üzerindeki konumuna etkisi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kurumların iletişim üzerindeki kontrolünü artırmıştır.",
+        "Paydaşlara endişelerini anında kamusal alana taşıma gücü vererek kurumların mutlak kontrolünü azaltmış, onları kamusal denetimle karşı karşıya getirmiştir.",
+        "Kamusal denetimi ortadan kaldırmıştır.",
+        "Krizleri imkânsız hâle getirmiştir.",
+        "Yalnızca iç iletişimi etkilemiştir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Paydaşlar risklerden hızla haberdar olur ve tepkilerini anında yayabilir; bu, kurumların geleneksel iletişim üzerindeki mutlak kontrolünü elinden alır.",
+      "onemli": [
+        "1.1"
+      ]
+    }
+  ]
+}

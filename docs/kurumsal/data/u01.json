@@ -1,0 +1,399 @@
+{
+  "unite": 1,
+  "kartlar": [
+    { "on": "Kurumlar neden doğmuştur?", "arka": "İnsanların tek başına karşılayamadığı ihtiyaçları ortak bir çabayla giderme arayışından." },
+    { "on": "\"Kurum\" sözcüğünün Türkçe kökü", "arka": "\"Kurmak\": kurum belirli bir amaçla, planlı ve kurallı biçimde inşa edilmiş yapıdır." },
+    { "on": "\"Corporate\" sözcüğünün kökü", "arka": "Latince corpus (beden) ve corporare (tek vücut hâline getirmek). Kurum tek bir beden gibi bütünleşik ele alınır." },
+    { "on": "İşlevselciliğe göre kurum", "arka": "Toplumsal düzeni ve istikrarı korur; odak: uyum, entegrasyon, ortak değerler." },
+    { "on": "Eleştirel/Marksist yaklaşıma göre kurum", "arka": "Egemen sınıfların çıkarını ve statükoyu korur; odak: eşitsizlik, güç, ideoloji." },
+    { "on": "Weberci yaklaşıma göre kurum", "arka": "Eylemleri akılcılaştırır, bürokratik düzen kurar; odak: kuralcılık, hiyerarşi, demir kafes." },
+    { "on": "Yeni kurumsalcılığa göre kurum", "arka": "Çevreye uyum sağlar, meşruiyet kazanır; odak: benzeşme (eşbiçimlilik), simgesel yapılar." },
+    { "on": "Toplumsal inşacılığa göre kurum", "arka": "Bireysel etkileşimlere anlam ve öngörülebilirlik kazandırır; odak: gündelik rutinler, nesnelleşme." },
+    { "on": "Sosyal oyun kuralları yaklaşımı", "arka": "Kurumlar \"toplumsal oyunun kuralları\"dır: etkileşimleri sınırlar, düzenler, öngörülebilir kılar (Başak)." },
+    { "on": "Ticari kurumların üç aşaması", "arka": "1) Erken kapitalizm (16–17. yy, Doğu Hindistan Şirketleri)\n2) 20. yy Fordist kitlesel üretim\n3) 1970 sonrası neoliberal dönem." },
+    { "on": "Neoliberal dönemde kurumlar", "arka": "Rekabet ve sermaye küreselleşti; kurumlar markalaşmak ve kurumsal imaj inşa etmek zorunda kaldı (Harvey)." },
+    { "on": "Kurumsal iletişimin tanımı", "arka": "Organizasyonun tüm iletişim faaliyetlerinin stratejik bir anlayışla yönetilmesi." },
+    { "on": "Kurumsal iletişimin üç yaklaşımı (Kaya, 2003)", "arka": "Fonksiyonel (mesaj aktarımı), anlam merkezli (ortak anlam inşası), birleştirici (açık sistem, sistem teorisi)." },
+    { "on": "Birleştirici yaklaşımda iletişimin rolü", "arka": "İK, halkla ilişkiler, pazarlama, kriz yönetimi gibi alt sistemleri bir arada tutan \"tutkal\"." }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-01-01",
+      "soru": "\"Kurum\" sözcüğünün Türkçede \"kurmak\" kökünden türemesi, kavramın hangi özelliğini öne çıkarır?",
+      "secenekler": [
+        "Kendiliğinden ve rastlantısal biçimde ortaya çıkmasını",
+        "Belirli bir amaçla planlı ve kurallı biçimde inşa edilmesini",
+        "Yalnızca devlet eliyle oluşturulmasını",
+        "Geçici toplulukları anlatmasını",
+        "Bireysel tercihlerden tamamen bağımsız olmasını"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"Kurmak\" parçaları bir araya getirmek, düzenlemek, inşa etmek demektir; kurum rastgele bir birliktelik değil, amaçlı ve planlı bir yapıdır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "kurumsal-01-02",
+      "soru": "\"Corporate\" sözcüğünün Latince corpus (beden) kökünden gelmesi kurumsal yapı açısından hangi düşünceyi destekler?",
+      "secenekler": [
+        "Kurumun yalnızca yöneticilerden oluştuğunu",
+        "Kurumların fiziksel mekânlarla sınırlı olduğunu",
+        "Kurum içindeki birimlerin birbirinden bağımsız çalışması gerektiğini",
+        "Kurumların toplumdan bağımsız hareket ettiğini",
+        "Kurumu oluşturan birimlerin tek bir beden gibi bütünleşik ele alınması gerektiğini"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Corpus \"beden\", corporare \"tek vücut hâline getirmek\" demektir. Kurumun birimleri bağımsız parçalar değil, uyumlu çalışan tek bir organizmadır.",
+      "onemli": ["1.4", "1.5"]
+    },
+    {
+      "id": "kurumsal-01-03",
+      "soru": "Türk Dil Kurumu'nun \"kurum\" tanımında aşağıdaki ifadelerden hangisi yer alır?",
+      "secenekler": [
+        "Evlilik, aile, ortaklık, mülkiyet gibi köklü bir yapıyı içeren, genellikle devletle ilişkili yapı; müessese",
+        "Yalnızca kâr amacı güden ticari işletme",
+        "Kısa süreli bir amaç için bir araya gelmiş geçici topluluk",
+        "Bir ülkenin silahlı güçlerinin tamamı",
+        "Sanatsal faaliyetlerin ayrıldığı kategoriler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: TDK kurumu evlilik, aile, ortaklık, mülkiyet gibi köklü bir yapıyı içeren, genellikle devletle ilişkisi olan yapı veya birlik, yani müessese olarak tanımlar.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "kurumsal-01-04",
+      "soru": "Ünitede bir organizasyonu rastgele bir insan topluluğundan ayıran unsurlar arasında aşağıdakilerden hangisi **sayılmaz**?",
+      "secenekler": [
+        "Belirli kurallar",
+        "Ortak amaçlar",
+        "Hiyerarşik bir yapı",
+        "Tek bir binada bulunma zorunluluğu",
+        "Kendi içinde tutarlı bir iletişim sistemi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Organizasyonu ayıran unsurlar kurallar, ortak amaçlar, hiyerarşi ve tutarlı bir iletişim sistemidir. Fiziksel olarak tek binada olmak bir ölçüt değildir.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "kurumsal-01-05",
+      "soru": "Kurumların ortaya çıkış nedeni en doğru biçimde hangi seçenekte verilmiştir?",
+      "secenekler": [
+        "Devletlerin vergi toplama ihtiyacı",
+        "Yalnızca ticari kâr elde etme isteği",
+        "İnsanların tek başına karşılayamadığı ihtiyaçları ortak çabayla giderme arayışı",
+        "Sanayi Devrimi'nin teknik zorunlulukları",
+        "Dijital teknolojilerin yaygınlaşması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kurumlar, insanların tek başına karşılayamadığı ihtiyaçlarını ortak bir çabayla giderme arayışından doğmuş sosyal yapılardır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "kurumsal-01-06",
+      "soru": "İşlevselci yaklaşıma göre kurumların toplumdaki temel işlevi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Egemen sınıfların çıkarlarını korumak",
+        "Toplumsal düzeni ve istikrarı korumak",
+        "Bürokratik hiyerarşiyi güçlendirmek",
+        "Bireysel etkileşimleri ortadan kaldırmak",
+        "Kurumlar arası rekabeti artırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İşlevselcilik kurumun işlevini toplumsal düzen ve istikrarı korumak olarak görür; odağı uyum, entegrasyon ve ortak değerlerdir. A seçeneği Marksist yaklaşıma aittir.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "kurumsal-01-07",
+      "soru": "Kurumları ağırlıklı olarak eşitsizlik, güç ve ideoloji ilişkileri açısından değerlendiren yaklaşım hangisidir?",
+      "secenekler": [
+        "İşlevselcilik",
+        "Weberci yaklaşım",
+        "Yeni kurumsalcılık",
+        "Toplumsal inşacılık",
+        "Eleştirel/Marksist yaklaşım"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Eleştirel/Marksist yaklaşıma göre kurum egemen sınıfların çıkarlarını ve statükoyu korur; odağı eşitsizlik, güç ve ideolojidir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "kurumsal-01-08",
+      "soru": "\"Kuralcılık, hiyerarşi ve demir kafes\" odak noktaları hangi yaklaşımla eşleşir?",
+      "secenekler": [
+        "Weberci yaklaşım",
+        "Toplumsal inşacılık",
+        "İşlevselcilik",
+        "Yeni kurumsalcılık",
+        "Sosyal oyun kuralları yaklaşımı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Weberci yaklaşımda kurum eylemleri akılcılaştırır ve bürokratik düzen kurar; demir kafes bu bürokratik düzenin simgesidir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "kurumsal-01-09",
+      "soru": "Kurumun ana işlevini toplumsal çevreye uyum sağlamak ve meşruiyet kazanmak olarak gören, odağına benzeşmeyi (eşbiçimlilik) koyan yaklaşım hangisidir?",
+      "secenekler": [
+        "Eleştirel/Marksist yaklaşım",
+        "İşlevselcilik",
+        "Yeni kurumsalcılık",
+        "Weberci yaklaşım",
+        "Kurallar ve alışkanlıklar yaklaşımı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yeni kurumsalcılık kurumun çevreye uyum ve meşruiyet arayışını öne çıkarır; odağı benzeşme (eşbiçimlilik) ve simgesel yapılardır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "kurumsal-01-10",
+      "soru": "Toplumsal inşacılık yaklaşımına göre kurumun temel işlevi ve odak noktası hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Statükoyu korumak – ideoloji",
+        "Eylemleri akılcılaştırmak – demir kafes",
+        "Meşruiyet kazanmak – eşbiçimlilik",
+        "Bireysel etkileşimlere anlam ve öngörülebilirlik kazandırmak – gündelik rutinler ve nesnelleşme",
+        "Toplumsal istikrarı korumak – ortak değerler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Toplumsal inşacılıkta kurum bireysel etkileşimlere anlam ve öngörülebilirlik kazandırır; odağı gündelik rutinler ve nesnelleşmedir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "kurumsal-01-11",
+      "soru": "\"Sosyal oyun kuralları\" yaklaşımına göre kurumlar aşağıdakilerden hangisini sağlar?",
+      "secenekler": [
+        "Toplumsal etkileşimleri tamamen ortadan kaldırır.",
+        "Etkileşimleri sınırlayıp düzenleyerek onlara öngörülebilir bir çerçeve kazandırır.",
+        "İnsan davranışını yalnızca yazılı yasalarla sınırlar.",
+        "Kurumları toplumun etkisinden tamamen yalıtır.",
+        "Değişimi durdurup kurumları hep aynı biçimde korur."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Başak'a göre kurumlar toplumsal oyunun kurallarıdır; ekonomik, siyasal ve sosyal etkileşimleri sınırlar, düzenler ve öngörülebilir kılar. Etkileşim tek yönlü değildir, kurumlar da dönüşür.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "kurumsal-01-12",
+      "soru": "Kurumu, kişilerin tutum ve davranışlarını şekillendiren yazılı (formel) ve yazılı olmayan (informel) kurallar bütünü olarak gören ve sistemsel yaklaşıma göre daha az yapısal kalan yaklaşım hangisidir?",
+      "secenekler": [
+        "Weberci yaklaşım",
+        "Eleştirel yaklaşım",
+        "Yeni kurumsalcılık",
+        "İşlevselcilik",
+        "Kurallar ve alışkanlıklar yaklaşımı"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ana akım ve liberal bir yaklaşım olan kurallar ve alışkanlıklar yaklaşımı insan ve alışkanlık merkezlidir; sistemsel yaklaşıma göre daha az yapısaldır (Başak, 2017).",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "kurumsal-01-13",
+      "soru": "Kurumlarla ilgili yaklaşımların ortak görüşüne göre aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kurumlar belirli amaçlar için süreklilik kazanmıştır.",
+        "Kurumlar diğer yapılarla etkileşim içinde dönüşür.",
+        "Kurumlar işlevlerini yalnızca kendileri belirler, yapısal dönüşümden etkilenmez.",
+        "Süreklilik temel nitelikleri olsa da değişime uyum esastır.",
+        "Her kurumun işlevi diğer kurumlarla ilişkisine göre şekillenir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre kurumlar işlevlerini yalnızca kendileri belirlemez; genel toplumsal (yapısal) dönüşüm kurumların işlevini ve niteliğini de etkiler.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "kurumsal-01-14",
+      "soru": "16.–17. yüzyılda kurulan Doğu Hindistan Şirketleri türündeki ilk ulusötesi ticari yapıların temel görevi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Hammadde akışını ve uzak pazarlar arasındaki ticareti yönetmek",
+        "Yalnızca yerel pazarlarda üretim yapmak",
+        "Çalışanların sosyal ihtiyaçlarını karşılamak",
+        "Devletlerin ekonomik faaliyetlerini ortadan kaldırmak",
+        "Dijital iletişim ağlarını geliştirmek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: 16.–17. yüzyılda sömürgeci keşifler ve ticaret rotalarıyla doğan bu şirketler hammadde akışını ve uzak pazarlar arası ticareti yönetmiştir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "kurumsal-01-15",
+      "soru": "Ünitede ilk ulusötesi ticari kurumları şekillendiren etkenler arasında aşağıdakilerden hangisi **sayılmaz**?",
+      "secenekler": [
+        "Merkantilist ekonomi anlayışı",
+        "Yeni gelişen pazarlar",
+        "Protestanlık",
+        "Erken dönem kapitalizm",
+        "Dijital teknolojiler"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Erken dönem ticari yapıları merkantilizm, yeni pazarlar, Protestanlık ve erken kapitalizm şekillendirmiştir. Dijital teknolojiler günümüze ait bir etkendir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "kurumsal-01-16",
+      "soru": "20. yüzyılın başlarındaki Fordist ticari kurumların temel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Esnek ve yatay örgütlenme",
+        "Sosyal medya merkezli iletişim",
+        "Paydaşlarla sürekli çift yönlü iletişim",
+        "Kitlesel üretim, fabrika düzeni ve katı hiyerarşik yapı",
+        "Kurumsal imajın üretimden daha önemli görülmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: 20. yüzyıl başının kurumları üretim kapasitesi, fabrika düzeni ve fiziksel varlıklarıyla öne çıkan, hiyerarşik ve katı Fordist yapılardı; iletişim tek yönlü ve yukarıdan aşağıydı.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "kurumsal-01-17",
+      "soru": "Neoliberal dönemde ticari kurumların dönüşümünü açıklayan temel gelişme aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Rekabetin yalnızca yerel pazarlara çekilmesi",
+        "Kurumların yalnızca fiziksel üretim kapasitesine odaklanması",
+        "Sermayenin ve rekabetin küresel ölçekte hareket kazanması",
+        "Markalaşmanın önemini yitirmesi",
+        "Kurumsal itibarın öneminin azalması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: 1970'lerden itibaren neoliberalizm rekabeti küresel ölçeğe taşıdı; sermayenin serbest dolaşımıyla kurumlar markalaşmak ve imaj inşa etmek zorunda kaldı.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "kurumsal-01-18",
+      "soru": "Neoliberalizmin toplumsal ve ekonomik hayatın her alanını piyasa mantığıyla yeniden şekillendirdiğini vurgulayan teorisyen kimdir?",
+      "secenekler": [
+        "Max Weber",
+        "David Harvey",
+        "Paul Watzlawick",
+        "Joep Cornelissen",
+        "Henry Ford"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ünitede neoliberalizmin her alanı piyasa mantığıyla yeniden şekillendirdiği David Harvey'e atfedilir.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "kurumsal-01-19",
+      "soru": "Günümüzde kurumsal itibarın geçmişe göre daha kırılgan hâle gelmesinin temel nedenlerinden biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Paydaşların kurumlarla artık hiç iletişim kurmaması",
+        "Küresel rekabetin azalması",
+        "Kurumların markalaşmaya önem vermemesi",
+        "Tüketicilerin kurumsal davranışlarla ilgilenmemesi",
+        "Dijital teknolojilerin kriz ve itibar kayıplarını hızla görünür kılması"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dijital teknolojilerin hızlı gelişimi, skandallar ve krizlerin hızla duyulmasını sağlar; paydaşlar da daha talepkârdır. Bu yüzden itibar çok kırılgandır.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "kurumsal-01-20",
+      "soru": "Bir organizasyonun varlığını sürdürmesi, hedeflerine ulaşması ve paydaşlarla güçlü bağ kurması için yürütülen tüm iletişim faaliyetlerinin stratejik bir anlayışla yönetilmesine ne ad verilir?",
+      "secenekler": [
+        "Kurumsal iletişim",
+        "Pazarlama iletişimi",
+        "Reklam yönetimi",
+        "Kriz iletişimi",
+        "Örgüt kültürü"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu, kitabın kurumsal iletişim tanımıdır. Diğer seçenekler kurumsal iletişimin yalnızca bir parçasını anlatır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "kurumsal-01-21",
+      "soru": "Kaya'ya (2003) göre kurumsal iletişim süreçlerini açıklayan üç ana yaklaşım hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Klasik, neoklasik, modern",
+        "İşlevselcilik, Marksizm, Webercilik",
+        "Fonksiyonel, anlam merkezli, birleştirici",
+        "Dikey, yatay, çapraz",
+        "Biçimsel, biçimsel olmayan, karma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kurumsal iletişim yaklaşımları fonksiyonel (işlevsel), anlam merkezli ve birleştirici (bütünleşik) yaklaşımlardır. B seçeneği kurumu açıklayan toplumsal yaklaşımlardandır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "kurumsal-01-22",
+      "soru": "Fonksiyonel (işlevsel) kurumsal iletişim yaklaşımının temel odağı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sembollerin ve ortak anlamların kurumda nasıl oluştuğu",
+        "Kurumun dış çevreyle kültürel alışverişi",
+        "Çalışanların kuruma duygusal bağlılığı",
+        "Bilgi ve mesajların kurum içinde dikey ve yatay olarak nasıl aktarıldığı",
+        "Kurumsal hikâyelerin nasıl oluşturulduğu"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Fonksiyonel yaklaşım iletişimi mekanik bir araç olarak görür ve mesajın kurum içinde nasıl aktarıldığına bakar. A ve E anlam merkezli yaklaşımın konularıdır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "kurumsal-01-23",
+      "soru": "Şirket içi duyurular, görev tanımları, resmî raporlamalar ve iş akışı kanalları hangi kurumsal iletişim yaklaşımına dayanır?",
+      "secenekler": [
+        "Fonksiyonel yaklaşım",
+        "Anlam merkezli yaklaşım",
+        "Birleştirici yaklaşım",
+        "Toplumsal inşacılık",
+        "Yeni kurumsalcılık"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu kanallar iletişimi kurumsal hedeflere ulaşmak için kullanılan somut bir işlev olarak gören fonksiyonel yaklaşıma dayanır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "kurumsal-01-24",
+      "soru": "Anlam merkezli yaklaşım iletişimi öncelikle nasıl ele alır?",
+      "secenekler": [
+        "Tek yönlü bilgi aktarımı olarak",
+        "Yöneticilerin kullandığı bir denetim aracı olarak",
+        "Raporların personele duyurulması olarak",
+        "Dış çevreyi denetim altında tutma yolu olarak",
+        "Ortak anlamların inşa edildiği dinamik bir süreç olarak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Anlam merkezli yaklaşım iletişimi ortak anlam inşası olarak görür; kurumun ne söylediğinden çok paydaşların ne anlam çıkardığına odaklanır.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "kurumsal-01-25",
+      "soru": "Kurum kültürü, marka kimliği, kurum içi aidiyet duygusu ve liderlik dili hangi yaklaşımla şekillenir ve kitaba göre günümüz kurumsal iletişiminin temeli hangisidir?",
+      "secenekler": [
+        "Fonksiyonel yaklaşım",
+        "Anlam merkezli yaklaşım",
+        "Weberci yaklaşım",
+        "Birleştirici yaklaşım",
+        "Eleştirel yaklaşım"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitaba göre anlam merkezli yaklaşım günümüz kurumsal iletişiminin dayandığı temeldir; kültür, kimlik, aidiyet ve liderlik dili bu yaklaşımla şekillenir.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "kurumsal-01-26",
+      "soru": "Birleştirici (bütünleşik) yaklaşımın temel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İletişimi sadece iç bilgi akışından ibaret sayması",
+        "Kurumu dış çevreden yalıtılmış kapalı bir sistem sayması",
+        "Kurumsal iletişimi pazarlamaya indirgemesi",
+        "Sistem teorisine dayanarak fonksiyonel yapı ile anlam inşasını birleştirmesi ve kurumu açık sistem olarak görmesi",
+        "İletişimde yalnızca dikey kanalları önemsemesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Birleştirici yaklaşım sistem teorisine dayanır; iletişimi alt sistemleri bir arada tutan ve çevreye uyumu sağlayan bir \"tutkal\" olarak görür.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "kurumsal-01-27",
+      "soru": "Çetintaş'a (2016) göre aşağıdakilerden hangisi kurumsal iletişimin işlevlerinden biri **değildir**?",
+      "secenekler": [
+        "Görev tanımlarını yapmak ve işin yapılış biçimini bildirmek",
+        "Dedikodu ve söylentilerin önünü kesmek",
+        "Çalışanların kurum kültürüyle özdeşleşmesini sağlamak",
+        "Çalışanlar arasındaki işbirliğini engelleyerek rekabeti artırmak",
+        "Kurum ile çalışanın bütünleşmesini kolaylaştırmak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Çetintaş'a göre kurumsal iletişim her düzeyde çalışanın işbirliği ve uyum içinde çalışmasını sağlar; işbirliğini engellemek bir işlevi değildir.",
+      "onemli": ["4.8"]
+    }
+  ]
+}

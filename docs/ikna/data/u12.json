@@ -1,0 +1,562 @@
+{
+  "unite": 12,
+  "kartlar": [
+    {
+      "on": "İhtiyaç nedir?",
+      "arka": "Bireyin hissettiği fizyolojik, psikolojik ya da sosyal eksiklik; motivasyonel bir güç. Yoğunluğu davranışın yönünü ve şiddetini belirler."
+    },
+    {
+      "on": "İhtiyaç kuramları ne açıklar?",
+      "arka": "Çeşitli güçlerin çevreyle etkileşerek bireyi belli bir davranışa nasıl yönelttiğini."
+    },
+    {
+      "on": "Psikososyal araştırmalardaki ihtiyaçlar",
+      "arka": "Bağlanma, aidiyet, kendini gerçekleştirme, özerklik, güç, gelişme, güvenlik, öz saygı, sosyal onay."
+    },
+    {
+      "on": "Hissedilme eşiği",
+      "arka": "Eşiği aşamayan ihtiyaç fark edilmez; birey onun için harekete geçmez."
+    },
+    {
+      "on": "İhtiyaç / güdü",
+      "arka": "İhtiyaç: yokluğun yarattığı gerilim.\nGüdü: uyarılmış ihtiyaç (ekmek kokusuyla açlığı fark etmek)."
+    },
+    {
+      "on": "Maslow'un hiyerarşisi (alttan üste)",
+      "arka": "Fizyolojik → güvenlik → sevgi-ait olma → saygınlık → kendini gerçekleştirme."
+    },
+    {
+      "on": "Maslow'un üç varsayımı",
+      "arka": "İnsan daima isteyen canlıdır (doyan ihtiyaç güdülemez); gereksinimler ağı karmaşıktır; gereksinimler hiyerarşiktir."
+    },
+    {
+      "on": "Maslow'un mentorları",
+      "arka": "Max Wertheimer (Gestalt) ve Ruth Benedict (antropolog, Boas'ın öğrencisi)."
+    },
+    {
+      "on": "Güvenlik ihtiyacı ne zaman baskın olur?",
+      "arka": "Savaş, hastalık, doğal afet, suç dalgası, sosyal düzensizlik, otoritenin yıkılması gibi durumlarda."
+    },
+    {
+      "on": "Saygınlık ihtiyacının iki bileşeni",
+      "arka": "Kendini yeterli ve başarılı algılama; beğenilme ve saygı görme."
+    },
+    {
+      "on": "Kendini gerçekleştirme",
+      "arka": "Kişinin ne olabiliyorsa onu yapması; en az belirgin ihtiyaç; insanı hayvandan ayıran aşama."
+    },
+    {
+      "on": "VİG yaklaşımı",
+      "arka": "Alderfer: Var olma, İlişki kurma, Gelişme. Maslow'un uzantısı."
+    },
+    {
+      "on": "VİG – Maslow karşılıkları",
+      "arka": "Var olma = fizyolojik + güvenlik.\nİlişki = sevgi + başkalarından saygı.\nGelişme = saygınlık + kendini gerçekleştirme."
+    },
+    {
+      "on": "Alderfer'in Maslow'dan farkı",
+      "arka": "Katı hiyerarşi yok; birden çok ihtiyaç aynı anda; hayal kırıklığında alt düzeye gerileme; daha esnek."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-12-01",
+      "soru": "Ünitede ihtiyaç kavramı nasıl tanımlanır?",
+      "secenekler": [
+        "Bireyin hissettiği fizyolojik, psikolojik ya da sosyal eksiklik",
+        "Yalnızca bedensel bir hastalık durumu",
+        "Toplumun bireye dayattığı kurallar",
+        "Bireyin sahip olduğu yetenekler",
+        "Kişinin geçmiş anılarının toplamı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İhtiyaç bireyin hissettiği fizyolojik, psikolojik ya da sosyal eksikliktir; motivasyonel bir güce sahiptir ve yoğunluğu davranışın yönünü ve şiddetini belirler.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "ikna-12-02",
+      "soru": "Çeşitli güçlerin çevreyle etkileşerek bireyi belirli bir davranış göstermeye nasıl yönelttiğini açıklamaya çalışan kuramlar hangileridir?",
+      "secenekler": [
+        "Kişilik kuramları",
+        "İhtiyaç kuramları",
+        "Retorik kuramları",
+        "Kitle kuramları",
+        "Öğrenme kuramları"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İhtiyaç kuramları ihtiyaçları farklı açılardan sınıflandırır ve bireyi davranışa yönelten güçleri açıklar; kaynağın hedefi analiz etmesine katkı sağlar.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-12-03",
+      "soru": "I. Özerklik\nII. Güç\nIII. Bağlanma\nIV. Sosyal onay\nV. Güvenlik\nBunlardan hangileri psikososyal araştırmalarda üzerinde durulan ihtiyaçlar arasında sayılır?",
+      "secenekler": [
+        "I, II ve III",
+        "I, III ve V",
+        "I, II, III ve IV",
+        "II, IV ve V",
+        "I, II, III, IV ve V"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bilgin'e göre psikososyal ihtiyaçlar bağlanma, aidiyet, kendini gerçekleştirme, özerklik, güç, gelişme, güvenlik, öz saygı ve sosyal onaydır; verilenlerin hepsi bu listededir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "ikna-12-04",
+      "soru": "Bir ihtiyacın birey tarafından fark edilip onu harekete geçirebilmesi için neyi aşması gerekir?",
+      "secenekler": [
+        "Ahlak sınırını",
+        "Kültürel normları",
+        "Hissedilme eşiğini",
+        "Gerçeklik ilkesini",
+        "Toplumsal onayı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hissedilme eşiğini aşamayan ihtiyaç fark edilmez; birey fark etmediği bir şey için harekete geçmez.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-12-05",
+      "soru": "Ünitede ihtiyacın özellikleri olarak sayılanlardan hangisi **yanlıştır**?",
+      "secenekler": [
+        "Karşılandığında haz ve mutluluk verir.",
+        "Karşılandıkça şiddetini kaybeder.",
+        "Zaman içinde sık sık kendini tekrarlar.",
+        "Kesin ve değişmez bir sınırı vardır.",
+        "Alışkanlık hâline gelebilir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İhtiyaç herhangi bir sınırı olmayan öznel bir duygu durumudur.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "ikna-12-06",
+      "soru": "İhtiyaç kavramıyla ilgili aşağıdakilerden hangisi **yanlış** bir tanımlamadır?",
+      "secenekler": [
+        "İhtiyaç, bireyin hissettiği fizyolojik eksikliktir.",
+        "İhtiyaçlar bireyden bireye farklılık göstermez.",
+        "İhtiyacın hissedilme eşiği oldukça önemlidir.",
+        "İhtiyaç karşılandığında bireyde haz ve mutluluk yaratır.",
+        "İhtiyaç, bireyin hissettiği psikolojik eksikliktir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İhtiyaçlar her bireyde farklı görünür ve bireyin onlara verdiği cevap da farklıdır; tepkiyi kalıtımsal ve çevresel etmenler biçimlendirir.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "ikna-12-07",
+      "soru": "Maslow'un İhtiyaçlar Hiyerarşisi Kuramı ile ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Motivasyon konusunda ortaya atılan ilk içerik teorilerindendir ve ihtiyaçları beş basamakta toplar.",
+        "İhtiyaçları üç kategoride toplar.",
+        "İhtiyaçların hiyerarşik olmadığını savunur.",
+        "Yalnızca hayvan davranışlarını açıklar.",
+        "Freud'un psikoseksüel kuramının bir uzantısıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Maslow'un kuramı ilk içerik teorilerindendir; motivasyonu ihtiyaçlara bağlar ve beş basamaklı bir piramit önerir. Üç kategori Alderfer'e aittir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "ikna-12-08",
+      "soru": "Maslow'un kuramının klinik psikolojide bilinir olduğu ve örgütlerde yaygın ilgi görmeye başladığı dönemler hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "1900'ler – 1920'ler",
+        "1920'ler – 1930'lar",
+        "1940'ların ortası ve 1950'ler – 1960'lar",
+        "1970'ler – 1980'ler",
+        "1990'lar – 2000'ler"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kuram 1940'ların ortası ve 1950'lerde klinik psikolojide bilinir oldu; 1960'lardan itibaren örgütlerde insan davranışının önem kazanmasıyla yaygın ilgi gördü.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "ikna-12-09",
+      "soru": "Maslow'un Brooklyn Koleji'nde tanıştığı iki önemli mentoru hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Max Wertheimer ve Ruth Benedict",
+        "Sigmund Freud ve Carl Gustav Jung",
+        "Eric Berne ve Paul Federn",
+        "Clayton Alderfer ve Franz Boas",
+        "Charcot ve Theodor Meynert"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Maslow'un iki mentoru Gestalt psikoloğu Max Wertheimer ve Franz Boas'ın öğrencisi antropolog Ruth Benedict'tir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ikna-12-10",
+      "soru": "\"Fırından gelen ekmek kokusunu duyan kişinin açlığını fark edip harekete geçmesi\" örneğinde açlığın dönüştüğü şey ve tanımı hangisidir?",
+      "secenekler": [
+        "Dürtü – toplumsal kural",
+        "Güdü – uyarılmış ihtiyaç",
+        "Tutum – öğrenilmiş eğilim",
+        "Arketip – ilkel imge",
+        "Kompleks – bastırılmış duygu"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İhtiyaç bir şeyin yokluğunun yarattığı gerilimdir; uyarılınca güdüye dönüşür. Güdü, ihtiyacın giderilmesi için davranışı tetikleyen uyarıcıdır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "ikna-12-11",
+      "soru": "Maslow'a göre \"insan daima isteyen bir canlıdır\" varsayımının sonucu hangisidir?",
+      "secenekler": [
+        "Doyurulan gereksinimlerin güdüleyiciliği artar.",
+        "Davranışı yalnızca doyurulmuş gereksinimler etkiler.",
+        "Davranışı henüz doyurulmamış gereksinimler etkiler; doyurulanın güdüleyiciliği kalkar.",
+        "İnsan hiçbir zaman güdülenmez.",
+        "Gereksinimler yalnızca çocuklukta etkilidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Maslow'a göre doyurulan gereksinim artık güdülemez; davranışı henüz doyurulmamış gereksinimler yönlendirir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "ikna-12-12",
+      "soru": "Maslow'un İhtiyaçlar Hiyerarşisi kuramına göre aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Doyurulan gereksinimlerin güdüleyiciliği ortadan kalkar.",
+        "Bireyler çeşitli gereksinimlerden aynı anda farklı biçimlerde etkilenebilir.",
+        "Gereksinimler ağı insan için çok karmaşıktır.",
+        "İnsan ihtiyaçlarının temelini güdülenme oluşturur.",
+        "İhtiyaçlar genel olarak sosyolojik ve realisttir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Maslow'a göre ihtiyaçlar genel olarak biyolojik ve duygusaldır; sosyolojik ve realist değildir.",
+      "onemli": [
+        "2.6",
+        "3.7"
+      ]
+    },
+    {
+      "id": "ikna-12-13",
+      "soru": "Maslow'a göre bir üst basamaktaki gereksinim ne zaman ortaya çıkar?",
+      "secenekler": [
+        "Alt düzeydeki gereksinim doyurulduğunda",
+        "Tüm basamaklar aynı anda doyurulduğunda",
+        "Kişi bir hayal kırıklığı yaşadığında",
+        "Kişi ergenliğe girdiğinde",
+        "Toplum bunu onayladığında"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Maslow'a göre gereksinimler önem derecesine göre hiyerarşiktir; alttaki doyurulunca üstteki ortaya çıkar ve doyum bekler.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "ikna-12-14",
+      "soru": "Maslow'un temel gereksinimlere ve insan davranışına ilişkin görüşü hangisidir?",
+      "secenekler": [
+        "Temel gereksinimler kültürden kültüre tamamen farklıdır; davranış tek güdülüdür.",
+        "Temel gereksinimler yalnızca Batı kültüründe görülür.",
+        "Temel gereksinimler hemen her kültürde aynıdır; insan davranışı çok güdülüdür.",
+        "Davranış her zaman tek bir güdüye bağlanmalıdır.",
+        "Güdüler birbirinden tamamen bağımsızdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Maslow'a göre temel gereksinimler hemen her kültürde aynıdır; güdüler birbiriyle ilişkilidir ve davranış tek bir güdüye bağlanmamalıdır.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "ikna-12-15",
+      "soru": "Maslow'un İhtiyaçlar Hiyerarşisi'nin alttan üste doğru doğru sıralaması hangisidir?",
+      "secenekler": [
+        "Güvenlik – fizyolojik – saygınlık – sevgi – kendini gerçekleştirme",
+        "Fizyolojik – güvenlik – sevgi ve ait olma – saygınlık – kendini gerçekleştirme",
+        "Fizyolojik – sevgi – güvenlik – kendini gerçekleştirme – saygınlık",
+        "Var olma – ilişki kurma – gelişme – saygınlık – güvenlik",
+        "Sevgi – fizyolojik – güvenlik – saygınlık – kendini gerçekleştirme"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Maslow'un piramidi zeminden zirveye fizyolojik, güvenlik, sevgi-ait olma, saygınlık ve kendini gerçekleştirme ihtiyaçlarından oluşur.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-12-16",
+      "soru": "Aşağıdakilerden hangisi Maslow'un ihtiyaçlar piramidinde yer alan basamaklardan biri **değildir**?",
+      "secenekler": [
+        "Fizyolojik ihtiyaçlar",
+        "Güvenlik ihtiyacı",
+        "Saygınlık ihtiyacı",
+        "Kendini etkin kılma ihtiyacı",
+        "İlişki kurma ihtiyacı"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlişki kurma ihtiyacı Alderfer'in VİG yaklaşımına aittir. Kendini etkin kılma, kendini gerçekleştirme basamağının diğer adıdır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-12-17",
+      "soru": "Maslow'un hiyerarşisinde fizyolojik ihtiyaçlarla ilgili hangisi **yanlıştır**?",
+      "secenekler": [
+        "Yeme, içme, uyku, cinsellik ve nefes almayı kapsar.",
+        "Homeostaz mekanizmasıyla doğrudan ilişkilidir.",
+        "Diğer ihtiyaçlardan daha baskın olabilir.",
+        "Birinin karşılanması diğerlerinin yokluğunu da giderir.",
+        "Hiyerarşinin en alt basamağıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Fizyolojik ihtiyaçlar birbirine benzer ama bağımsızdır; birinin karşılanması diğerinin yokluğunu gidermez.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "ikna-12-18",
+      "soru": "Maslow'a göre normalde aktif bir güdüleyici olmayan, ancak savaş, hastalık, doğal afet, suç dalgası ve sosyal düzensizlik gibi durumlarda baskın hâle gelen ihtiyaç hangisidir?",
+      "secenekler": [
+        "Saygınlık ihtiyacı",
+        "Kendini gerçekleştirme ihtiyacı",
+        "Güvenlik ihtiyacı",
+        "Sevgi ihtiyacı",
+        "Gelişme ihtiyacı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Güvenlik ihtiyacı toplum düzeni ve güvenceler nedeniyle çoğu zaman aktif değildir; kriz durumlarında bireyi tümüyle güvenlik arayan bir mekanizmaya dönüştürür.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "ikna-12-19",
+      "soru": "Maslow'un hiyerarşisinde, kişinin bir eşin, sevgilinin, arkadaşın ya da çocuğun yokluğunu her zamankinden yoğun hissettiği ve başkalarıyla birlikte olmayı özlediği basamak hangisidir?",
+      "secenekler": [
+        "Var olma ihtiyacı",
+        "Bağlanma ihtiyacı",
+        "İlişki kurma ihtiyacı",
+        "Mensubiyet, ait olma ve sevgi ihtiyacı",
+        "Saygınlık ihtiyacı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu, Maslow'un üçüncü basamağı olan mensubiyet-ait olma-sevgi ihtiyacıdır; karşılanmazsa yalnızlık ve yabancılaşma ortaya çıkar. Var olma ve ilişki kurma Alderfer'in kavramlarıdır.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "ikna-12-20",
+      "soru": "Maslow'a göre saygınlık ihtiyacının iki bileşeni hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Yeme-içme ve barınma",
+        "Arkadaşlık ve aşk",
+        "Korunma ve istikrar",
+        "Kendini yeterli ve başarılı algılama ile beğenilme ve saygı görme",
+        "Var olma ve gelişme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Maslow'a göre saygı ihtiyacının iki bileşeni vardır; ayrıca gerçek benlik saygısı aşırı övgüye değil gerçek yeterlilik ve başarıya dayanmalıdır.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "ikna-12-21",
+      "soru": "\"Bir müzisyen müzik yapmalı, bir ressam resim yapmalı, bir şair şiir yazmalıdır\" sözüyle anlatılan ve Maslow'a göre insanı hayvanlardan ayıran ihtiyaç hangisidir?",
+      "secenekler": [
+        "Saygınlık",
+        "Güvenlik",
+        "Sevgi ve ait olma",
+        "Fizyolojik",
+        "Kendini gerçekleştirme"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kendini gerçekleştirme (kendini etkin kılma), kişinin ne olabiliyorsa onu yapmasıdır; çoğu insan yeteneklerinin farkına bile varmadığı için en az belirgin ihtiyaçtır.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "ikna-12-22",
+      "soru": "Maslow'un kuramının insan motivasyonuna bakışı için hangisi söylenebilir?",
+      "secenekler": [
+        "Kötümser bir görüştür; insanın büyüme kapasitesini reddeder.",
+        "İhtiyaçların yaşam boyu değişmediğini savunur.",
+        "Yalnızca hastalıklı bireyleri açıklar.",
+        "İnsan davranışını yalnızca cezayla açıklar.",
+        "İyimser bir görüştür; her insanın büyümek ve potansiyelini en üst düzeye çıkarmak istediği varsayımına dayanır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Maslow'un kuramı insan motivasyonu hakkında iyimser bir görüştür; ihtiyaçlar doyuruldukça yerlerini yenileri alır ve bu süreç ömür boyu sürer.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "ikna-12-23",
+      "soru": "Maslow'un İhtiyaçlar Hiyerarşisi açısından ikna sürecine ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Bireyin hangi basamakta olduğunun bilinmesi gerekir.",
+        "Bireyin basamağı doğru belirlenip o ihtiyaca yönelik mesaj göndermek başarıyı artırır.",
+        "Henüz baskın hâle gelmemiş bir ihtiyaçla bireyi davranışa yöneltmek zordur.",
+        "Bireyin hangi basamakta olduğuna bakmadan standart güdülemeler yapmak başarıyı artırır.",
+        "Dengesi bozulan birey denge ararken çevresiyle daha çok etkileşime girer."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İknada başarının koşulu bireyin hangi basamakta olduğunu doğru belirlemektir; standart güdülemeler başarıyı artırmaz.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "ikna-12-24",
+      "soru": "Alderfer'in VİG yaklaşımının Maslow'un kuramıyla ilişkisi hangisidir?",
+      "secenekler": [
+        "Maslow'un kuramını tamamen reddeden, onunla hiçbir bağı olmayan bir kuramdır.",
+        "Maslow'un kuramının uzantısıdır; onu desteklemek ve eksiklerini gidermek için ortaya atılmıştır.",
+        "Freud'un kişilik kuramının uzantısıdır.",
+        "Maslow'un beş basamağını yediye çıkarır.",
+        "Maslow'dan önce ortaya atılmıştır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: VİG'in başlangıç noktası Maslow'un hiyerarşisidir; Alderfer beş kategoride kavramsal sorunlar olduğunu düşünüp onları üçe indirmiştir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "ikna-12-25",
+      "soru": "Alderfer'in ihtiyaçlar kuramında yer alan ihtiyaçlar hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Güç – bağlanma – var olma",
+        "Gelişme – bağlanma – güç",
+        "Var olma – güç – bağlanma",
+        "Gelişme – var olma – aidiyet",
+        "Var olma – ilişki kurma – gelişme"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: VİG kısaltması Var olma, İlişki kurma ve Gelişme ihtiyaçlarından gelir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-12-26",
+      "soru": "İnsanın varlığını korumasını ve sürdürmesini içeren, Maslow'un fizyolojik ve güvenlik ihtiyaçlarını kapsayan Alderfer ihtiyacı hangisidir?",
+      "secenekler": [
+        "Var olma ihtiyacı",
+        "İlişki kurma ihtiyacı",
+        "Gelişme ihtiyacı",
+        "Kendini etkin kılma ihtiyacı",
+        "Güç ihtiyacı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Var olma ihtiyacı beslenme, barınma, ücret ve iş koşulları gibi maddi ve fizyolojik ihtiyaçlardır; büyük ölçüde çalışarak kazanılan parayla giderilir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "ikna-12-27",
+      "soru": "Alderfer'e göre diğer kişilerle duygu ve düşüncelerin paylaşımıyla doyurulan ihtiyaç hangisidir?",
+      "secenekler": [
+        "Var olma ihtiyacı",
+        "Kendini gerçekleştirme ihtiyacı",
+        "İlişki kurma ihtiyacı",
+        "Gelişme ihtiyacı",
+        "Fizyolojik ihtiyaç"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İlişki kurma ihtiyacı açık, doğru ve dürüst etkileşimle doyurulur; Maslow'un sevgi-ait olma ve başkalarından saygı görme ihtiyaçlarına karşılık gelir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "ikna-12-28",
+      "soru": "Kişinin kendisi ya da çevresi üzerinde yaratıcı ve üretici etkiler yapma, yeteneklerini kullanma ve yeni yetenekler geliştirme isteklerini kapsayan Alderfer ihtiyacı hangisidir?",
+      "secenekler": [
+        "İlişki kurma ihtiyacı",
+        "Var olma ihtiyacı",
+        "Güvenlik ihtiyacı",
+        "Gelişme ihtiyacı",
+        "Aidiyet ihtiyacı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Gelişme ihtiyacı kendini gerçekleştirmeyle ilgilidir; Maslow'un saygınlık ve kendini gerçekleştirme ihtiyaçlarına denk gelir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "ikna-12-29",
+      "soru": "Alderfer'in ihtiyaçlar düzeyine ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "İhtiyaçların karşılanması katı bir hiyerarşik düzeni izler.",
+        "Uzun süre giderilmeyen ihtiyaç kişide içine kapanmaya yol açabilir.",
+        "Maslow'un modeline göre daha esnektir.",
+        "Eğitim, aile geçmişi ve kültürel çevre gereksinimlerin önemini değiştirebilir.",
+        "Bireysel farklılıklarla daha uyumludur."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Alderfer'e göre ihtiyaçların karşılanması katı bir hiyerarşi izlemez; alttakiler karşılanmadan üst düzey bir ihtiyaç duyulabilir ve birden çok ihtiyaç aynı anda güdüleyebilir.",
+      "onemli": [
+        "4.6",
+        "4.8"
+      ]
+    },
+    {
+      "id": "ikna-12-30",
+      "soru": "Alderfer'e göre sosyal ilişkilerinde istediğini bulamayan birinin daha çok para ya da daha iyi çalışma koşulları istemeye başlaması neyi gösterir?",
+      "secenekler": [
+        "Kendini gerçekleştirmeyi",
+        "Üst düzeydeki hayal kırıklığının alt düzeye gerilemeye yol açmasını",
+        "Güvenlik ihtiyacının ortadan kalkmasını",
+        "Katı hiyerarşinin geçerliliğini",
+        "Doyurulan ihtiyacın güdüleyiciliğinin artmasını"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Alderfer'e göre üst düzeydeki bir gereksinimde hayal kırıklığı yaşayan kişinin alt düzeydeki gereksinime isteği artar; yani kişi alt düzeye geriler.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "ikna-12-31",
+      "soru": "Maslow ve Alderfer'in ikna sürecine katkısıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "İki kurama göre de hedefin ihtiyaçları önemsizdir.",
+        "Alderfer'e göre hedef her zaman en üst ihtiyacını karşılamaya hazırdır.",
+        "Maslow'a göre hedefin basamağı belirlenmeli; Alderfer'e göre hedefin o ihtiyaca hazır olmayabileceği ve alt düzey ihtiyaçları arzulayabileceği unutulmamalıdır.",
+        "Maslow'a göre basamaktan bağımsız standart mesajlar en etkilisidir.",
+        "İki kuram da yalnızca kitle iletişiminde geçerlidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kaynak Maslow'la hedefin basamağını anlamaya çalışırken, Alderfer'e göre hedefin daha alt seviyedeki ihtiyaçları arzulayabileceğini de göz önünde tutmalıdır.",
+      "onemli": [
+        "4.7",
+        "3.8"
+      ]
+    }
+  ]
+}

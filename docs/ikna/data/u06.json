@@ -1,0 +1,639 @@
+{
+  "unite": 6,
+  "kartlar": [
+    {
+      "on": "Allport'a göre tutum",
+      "arka": "Yaşantılar sonucu oluşan, davranışı yönlendiren ruhsal ve sinirsel bir hazırlık durumu."
+    },
+    {
+      "on": "Tutumun üç ögesi",
+      "arka": "Düşünce (bilişsel öge), duygu, davranış. Tutum için üçü birden gerekir."
+    },
+    {
+      "on": "Tutumun bilişsel ögesi",
+      "arka": "Düşünce: kişinin tutum konusundaki bilgi ve düşünceleri."
+    },
+    {
+      "on": "Sosyal tutumlar",
+      "arka": "Bireylerin bir grup ya da toplulukla özdeşleşmek için öğrendikleri normlar."
+    },
+    {
+      "on": "Tutumların işlevleri",
+      "arka": "Uyum sağlamaya, amaçlara ulaşmaya ve kendini korumaya (savunma mekanizmaları) yardım eder."
+    },
+    {
+      "on": "Tutumlar nasıl oluşur?",
+      "arka": "Öğrenme ve taklit yoluyla. En güçlü tutumlar erken yaşta edinilir; tek kaynak ebeveyn değildir."
+    },
+    {
+      "on": "Tutum değişimini açıklayan 4 kuram",
+      "arka": "Öğrenme, sosyal yargı, tutarlılık, işlevsel."
+    },
+    {
+      "on": "Sosyal yargı kuramı",
+      "arka": "Algılama anında ortaya çıkan fikirlerin bilinçaltında ayıklanması; güçlü bağlılıkta karşıt görüş reddedilir."
+    },
+    {
+      "on": "Tutarlılık kuramı",
+      "arka": "Düşünce, duygu ve davranışın bütünlük oluşturması beklenir; davranışın tutuma etkisi vardır."
+    },
+    {
+      "on": "İşlevsel kuram",
+      "arka": "Tutumun yararı (işlevi) tükenince kişi tutumu değiştirir."
+    },
+    {
+      "on": "Leon Festinger",
+      "arka": "Bilişsel çelişki (uyumsuzluk) kuramı; bireyler karşıt görüşleri sansürler, kendi görüşlerine uygun olanı seçer."
+    },
+    {
+      "on": "Fritz Heider",
+      "arka": "Sağduyu psikolojisi; psikolojik denge; birbirini sevenlerin üçüncü bir şeye tutumları benzer olabilir."
+    },
+    {
+      "on": "Tutum değişikliğinin 3 nedeni",
+      "arka": "Yeni bilgi, grup bağlılığındaki değişiklik, yaşanan tecrübeler."
+    },
+    {
+      "on": "İnsan davranışının 3 özelliği",
+      "arka": "Bir nedene dayanır, bir hedefe yöneliktir, ardında güdü vardır. Davranış rastgele değildir."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-06-01",
+      "soru": "Tutumun üç ögesi aşağıdakilerin hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Duygu – düşünce – empati",
+        "Duygu – düşünce – sağduyu",
+        "Duygu – düşünce – davranış",
+        "Duygu – düşünce – güven",
+        "Duygu – önsezi – ikna"
+      ],
+      "cevap": 2,
+      "aciklama": "Tutumun üç ögesi düşünce (bilişsel), duygu ve davranıştır; tutumdan söz etmek için üçü birden gerekir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-06-02",
+      "soru": "Tutumla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Tutumlar ödül ve cezayla ilişkilidir.",
+        "Tutumlar ihtiyaç ve amaçlara ulaşmaya yardım eder.",
+        "Tutum değişikliği, kişinin bir konudaki görüşünün değişmesi anlamına gelmez.",
+        "Tutumlar uyum sağlamaya yardım eder.",
+        "Tutumlar çevrenin ve ilişkilerin ürünüdür."
+      ],
+      "cevap": 2,
+      "aciklama": "Tutum değişimi tam da kişinin bir konudaki görüşlerinin değişmesidir; eski görüşün yerine yenisi konur.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "ikna-06-03",
+      "soru": "Aşağıdakilerden hangisi tutum değişimini açıklayan dört yaklaşımdan biri **değildir**?",
+      "secenekler": [
+        "Kitle iletişim kuramı",
+        "Öğrenme kuramı",
+        "Sosyal yargı kuramı",
+        "Tutarlılık kuramı",
+        "İşlevsel kuram"
+      ],
+      "cevap": 0,
+      "aciklama": "Dört yaklaşım öğrenme, sosyal yargı, tutarlılık ve işlevsel kuramdır.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-06-04",
+      "soru": "\"Sağduyu psikolojisi\" kavramıyla anılan ve ilişkilerde denge arayışı içinde insanların birbirinin tutumlarını nasıl etkilediğini araştıran psikolog kimdir?",
+      "secenekler": [
+        "Adler",
+        "Festinger",
+        "Freud",
+        "Jung",
+        "Heider"
+      ],
+      "cevap": 4,
+      "aciklama": "Fritz Heider sağduyu psikolojisi ve psikolojik denge kavramlarıyla anılır.",
+      "onemli": [
+        "4.11"
+      ]
+    },
+    {
+      "id": "ikna-06-05",
+      "soru": "İnsanların davranış ve düşüncelerini hayat tecrübelerine ve değerlerine (inanç, tutum, beklenti, ihtiyaç) göre oluşturduğunu savunan Bilişsel Çelişki Kuramı'nın sahibi kimdir?",
+      "secenekler": [
+        "Aristoteles",
+        "Festinger",
+        "Heider",
+        "Freud",
+        "Allport"
+      ],
+      "cevap": 1,
+      "aciklama": "Bilişsel Çelişki Kuramı'nı Leon Festinger geliştirmiştir.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "ikna-06-06",
+      "soru": "Tutumlarla ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Psikolojik bir nesneye ilişkin düşünce, duygu ve davranışlarla biçimlenen eğilimdir.",
+        "Tepki verme ile karakterize edilir.",
+        "Kişinin kendini korumasına yardım eder.",
+        "Uyum sağlamaya yardım eder.",
+        "Davranışlar tutumun nedeni olarak görülür."
+      ],
+      "cevap": 4,
+      "aciklama": "Tutumlar değerlendirme içerdiğinden davranışlar tutumun nedeni değil, sonucu olarak görülür.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "ikna-06-07",
+      "soru": "Tutumların oluşumuyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Tutumlar öğrenme yoluyla oluşur.",
+        "Taklit tutum oluşumunda etkilidir.",
+        "Toplumsal hiyerarşi tutum farklılıklarının nedenlerindendir.",
+        "Tutumların tek kaynağı ebeveynlerdir.",
+        "Kişisel inançların birçok tutum üzerinde diğer kültür etmenlerinden daha etkili olduğu savunulur."
+      ],
+      "cevap": 3,
+      "aciklama": "Tutumların tek kaynağı ebeveynler değildir; öğretmenler, akranlar, ünlü figürler ve arkadaş grupları da etkilidir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "ikna-06-08",
+      "soru": "\"Algılama anında ortaya çıkan fikirlerin bilinçaltında ayıklanması\" hangi kuramı tanımlar?",
+      "secenekler": [
+        "Öğrenme kuramı",
+        "İşlevsel kuram",
+        "Tutarlılık kuramı",
+        "Sosyal yargı kuramı",
+        "Kitle iletişim kuramı"
+      ],
+      "cevap": 3,
+      "aciklama": "Bu tanım sosyal yargı kuramına aittir; güçlü bağlanılan görüşlerde karşıt görüşün reddedilme olasılığı yüksektir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "ikna-06-09",
+      "soru": "Davranışla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Esas olarak bir nedene dayanır.",
+        "Bir hedefe ve amaca yöneliktir.",
+        "Rastgele ortaya çıkar.",
+        "Oluşumuna yol açan bir güdü vardır.",
+        "Her davranışın bir dış uyaranı vardır."
+      ],
+      "cevap": 2,
+      "aciklama": "Davranış nedenli, hedefe yönelik ve güdülüdür; bu yüzden rastgele değildir.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "ikna-06-10",
+      "soru": "Kişinin düşünce, duygu ve davranışlarının bir bütünlük oluşturmasının beklendiği kuram hangisidir?",
+      "secenekler": [
+        "Sosyal yargı kuramı",
+        "İşlevsel kuram",
+        "Öğrenme kuramı",
+        "Kitle iletişim kuramı",
+        "Tutarlılık kuramı"
+      ],
+      "cevap": 4,
+      "aciklama": "Tutarlılık kuramında düşünce, duygu ve davranışın bütünlük oluşturması beklenir; çelişki varsa kişi tutumunu davranışı yönünde değiştirir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "ikna-06-11",
+      "soru": "Tutumu \"yaşantı ve deneyimler sonucu oluşan, davranış üzerinde yönlendirici ya da dinamik etkisi olan ruhsal ve sinirsel bir hazırlık durumu\" olarak tanımlayan isim kimdir?",
+      "secenekler": [
+        "Festinger",
+        "G. H. Allport",
+        "Heider",
+        "Sakallı",
+        "Oktay"
+      ],
+      "cevap": 1,
+      "aciklama": "Bu tanım G. H. Allport'a aittir ve pek çok sosyal psikolog için çıkış noktası olmuştur.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "ikna-06-12",
+      "soru": "Yüksel'e göre tutum aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kişinin psikolojik bir nesneye ilişkin düşünce, duygu ve davranışlarıyla biçimlenen eğilimi",
+        "Kişinin yalnızca bilgi birikimi",
+        "Bir grubun yazılı kuralları",
+        "Kişinin fiziksel refleksleri",
+        "Kişinin kalıtsal özellikleri"
+      ],
+      "cevap": 0,
+      "aciklama": "Yüksel tutumu, psikolojik bir nesneye ilişkin düşünce, duygu ve davranışlarla biçimlenen eğilim olarak tanımlar.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-06-13",
+      "soru": "Tutumların gözlemlenebilirliği için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Tutumlar doğrudan gözlemlenebilir.",
+        "Tutumlar yalnızca anketlerle doğrudan ölçülür.",
+        "Tutumlar bireyseldir ve doğrudan gözlemlenemez; dışavurumlardan çıkarılan varsayımlardır.",
+        "Tutumlar herkeste aynıdır.",
+        "Tutumlar yalnızca grup düzeyinde vardır."
+      ],
+      "cevap": 2,
+      "aciklama": "Tutumlar bireyseldir ve doğrudan gözlemlenemez; gözlenebilen dışavurumlardan izlenen varsayımlardır.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "ikna-06-14",
+      "soru": "Tutumun bilişsel ögesi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Duygu",
+        "Davranış",
+        "Güdü",
+        "Düşünce",
+        "Alışkanlık"
+      ],
+      "cevap": 3,
+      "aciklama": "Düşünce, kişinin tutum konusundaki bilgi ve düşüncelerinden oluşur; bu nedenle tutumun bilişsel ögesidir.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "ikna-06-15",
+      "soru": "Bireylerin bir grup ya da toplulukla özdeşleşmesini sağlamak için öğrendikleri normlara ne ad verilir?",
+      "secenekler": [
+        "Bireysel tutumlar",
+        "Önermeler",
+        "Güdüler",
+        "Sosyal tutumlar",
+        "Alışkanlıklar"
+      ],
+      "cevap": 3,
+      "aciklama": "Sosyal tutumlar, insanların bir topluluk ya da grupla özdeşleşmesi için öğrendikleri normlardır.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "ikna-06-16",
+      "soru": "Tutumların güdülenmeyle ilişkisi için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Güçlü tutum, o yönde davranma ihtimalini artırır.",
+        "Tutumların güdülenmeyle ilişkisi yoktur.",
+        "Güçlü tutum davranma ihtimalini azaltır.",
+        "Tutumlar yalnızca refleksle ilgilidir.",
+        "Tutumlar hiçbir zaman tepkiye yol açmaz."
+      ],
+      "cevap": 0,
+      "aciklama": "Tutumlar tepki verme ile karakterize edilir ve güdülenmeyle ilişkilidir; güçlü tutumlar o yönde davranma ihtimalini artırır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "ikna-06-17",
+      "soru": "Topluluğun duygu ve inançlarına uygun davrananın ödüllendirilip karşıt davrananın cezalandırılması, tutumların hangi yönüyle ilgilidir?",
+      "secenekler": [
+        "Kalıtsal olmalarıyla",
+        "Gözlemlenebilir olmalarıyla",
+        "Ödül-ceza ve kabul görme-dışlanmayla",
+        "Mantıksal kanıtlarla",
+        "Kitle iletişim araçlarıyla"
+      ],
+      "cevap": 2,
+      "aciklama": "Tutumlar ödül ve cezayla ilişkilidir; bu yüzden kabul görme ya da dışlanmayla yakından ilgilidir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ikna-06-18",
+      "soru": "Bir gruba duyulan olumsuz tutumun kişinin kendi grubuyla gurur duymasına yol açması, tutumların hangi işlevine örnektir?",
+      "secenekler": [
+        "Kendini koruma (savunma mekanizmalarını destekleme)",
+        "Bilgi edinme",
+        "Taklit",
+        "Öğrenme",
+        "Uyumsuzluk yaratma"
+      ],
+      "cevap": 0,
+      "aciklama": "Tutumlar kişinin kendini korumasına yardım eder ve savunma mekanizmalarını destekler.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "ikna-06-19",
+      "soru": "Ünitede kişiye duyulan güvensizliğin en önemli nedenlerinden biri olarak ne gösterilir?",
+      "secenekler": [
+        "Kişinin eğitimli olması",
+        "Kişinin tutarsız davranması",
+        "Kişinin sessiz olması",
+        "Kişinin yaşlı olması",
+        "Kişinin gruba üye olması"
+      ],
+      "cevap": 1,
+      "aciklama": "Duygu, düşünce ve inançlarına uygun davranmayan kişi tutarsız davranmış olur; bu, güvensizliğin en önemli nedenlerindendir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "ikna-06-20",
+      "soru": "Sakallı'ya göre tutumlar nasıl oluşur?",
+      "secenekler": [
+        "Kalıtım yoluyla",
+        "Yalnızca medya yoluyla",
+        "Yalnızca zorlama yoluyla",
+        "Öğrenme yoluyla",
+        "Hiç değişmeyecek biçimde doğuştan"
+      ],
+      "cevap": 3,
+      "aciklama": "Sakallı'ya göre tutumlar öğrenme yoluyla oluşur; bu yüzden yaşam boyunca yeni tutumlar öğrenilir ve var olanlar değişebilir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-06-21",
+      "soru": "En güçlü tutumlarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yetişkinlikte edinilir.",
+        "Yalnızca okulda edinilir.",
+        "Erken yaşta edinilir.",
+        "Yalnızca medya aracılığıyla edinilir.",
+        "Kolayca değişir."
+      ],
+      "cevap": 2,
+      "aciklama": "En güçlü tutumlar erken yaşta edinilir; erken deneyimler sarsılmaz olumlu ya da olumsuz tutumlar doğurur.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "ikna-06-22",
+      "soru": "Birçok tutum üzerinde diğer kültür etmenlerinden daha etkili olduğu savunulan dizge hangisidir?",
+      "secenekler": [
+        "Ekonomi–gelir–meslek",
+        "Din–Tanrı–Ahlak",
+        "Okul–sınav–diploma",
+        "Medya–reklam–tüketim",
+        "Spor–takım–taraftar"
+      ],
+      "cevap": 1,
+      "aciklama": "Din–Tanrı–Ahlak dizgesindeki kişisel inançların birçok tutum üzerinde diğer kültür etmenlerinden daha etkili olduğu savunulur.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "ikna-06-23",
+      "soru": "Ünitede çocuklarda davranış bozukluğunun ya da uyum eksikliğinin temelinde ne olduğu belirtilir?",
+      "secenekler": [
+        "Zekâ eksikliği",
+        "Kalıtım",
+        "Aşırı ilgi",
+        "Güvensizlik",
+        "Beslenme"
+      ],
+      "cevap": 3,
+      "aciklama": "Davranış bozukluğunun ya da uyum eksikliğinin temelinde güvensizlik yatar; çocuk sorunlarını davranışlarıyla yansıtır.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "ikna-06-24",
+      "soru": "Toplumsal hiyerarşi ve toplumsal değerlerin tutumlarla ilişkisi için hangisi doğrudur?",
+      "secenekler": [
+        "Tutumlar üzerinde etkisi yoktur.",
+        "Tutumları her zaman aynılaştırır.",
+        "Yalnızca ebeveynleri etkiler.",
+        "Yalnızca çocukluk döneminde önemlidir.",
+        "İnsanların tutumlarının farklı olmasının nedenleri arasındadır."
+      ],
+      "cevap": 4,
+      "aciklama": "Toplumsal hiyerarşi, katmanların çeşitliliği ve değerler, bir insanın tutumlarının diğerlerinden farklı olmasının nedenlerindendir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "ikna-06-25",
+      "soru": "Öğrenme kuramına göre tutum değişimiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Tutum değişimi bir öğrenme sürecidir ve etkili iletişim önemlidir.",
+        "Tutumun yararı tükenince değişim olur.",
+        "Fikirler bilinçaltında ayıklanır.",
+        "Davranışın tutuma etkisi vardır.",
+        "Tutumlar hiç değişmez."
+      ],
+      "cevap": 0,
+      "aciklama": "Öğrenme kuramında tutum değişimi bir öğrenme süreci içinde ele alınır; yeni bilgi eskisini destekler, güçlendirir ya da geçersiz kılar.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "ikna-06-26",
+      "soru": "Tutumların kişiye sağladığı yarar tükendiğinde tutumun değiştiğini öne süren kuram hangisidir?",
+      "secenekler": [
+        "Sosyal yargı kuramı",
+        "Tutarlılık kuramı",
+        "İşlevsel kuram",
+        "Öğrenme kuramı",
+        "Bilişsel çelişki kuramı"
+      ],
+      "cevap": 2,
+      "aciklama": "İşlevsel kurama göre tutumların işlevleri vardır; işlev bitince kişi tutumu değiştirebilir.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "ikna-06-27",
+      "soru": "Tutum değişimi yaratmada en sık kullanılan yöntemlerden biri hangisidir?",
+      "secenekler": [
+        "Zor kullanma",
+        "Taklit ettirme",
+        "Ödül vermeme",
+        "Sessiz kalma",
+        "Sözlü iletişim"
+      ],
+      "cevap": 4,
+      "aciklama": "Tutum değişiminde en sık kullanılan yöntemlerden biri sözlü iletişimdir; tutumun üç ögesi de sözlü iletişimle etkilenebilir.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "ikna-06-28",
+      "soru": "Festinger'e göre bireyler inandıkları değerleri korumak için ne yapar?",
+      "secenekler": [
+        "Karşıt görüşleri sansürler ve kendi görüşlerine en uygun olanı seçer.",
+        "Her zaman rasyonel aklın seçtiğini seçer.",
+        "Karşıt görüşleri hemen benimser.",
+        "Değerlerinden kolayca vazgeçer.",
+        "Kararlarını tesadüfe bırakır."
+      ],
+      "cevap": 0,
+      "aciklama": "Festinger'e göre bireyler inandıklarını korumak için karşıt görüşleri sansürler; seçimde kendi görüşlerine en uygun olanı tercih eder, bu da pragmatik davrandıklarını gösterir.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "ikna-06-29",
+      "soru": "I. Yeni bilgi edinilmesi\nII. Grup bağlılığında ya da üyeliğinde değişiklik\nIII. Yaşanan tecrübeler\nYukarıdakilerden hangileri tutum değişikliğinin nedenleri arasında yer alır?",
+      "secenekler": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Tutum değişikliği yeni bilgi, grup bağlılığındaki değişiklik ve yaşanan tecrübelerden birine ya da birkaçına bağlıdır.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "ikna-06-30",
+      "soru": "\"Birbirini seven insanların üçüncü bir şeye karşı tutumlarının benzer olabileceğini\" belirten ve psikolojik dengeye vurgu yapan isim kimdir?",
+      "secenekler": [
+        "Festinger",
+        "Allport",
+        "Sakallı",
+        "Heider",
+        "Oktay"
+      ],
+      "cevap": 3,
+      "aciklama": "Fritz Heider psikolojik denge kavramına vurgu yapar ve birbirini seven kişilerin üçüncü bir şeye tutumlarının benzer olabileceğini söyler.",
+      "onemli": [
+        "4.11"
+      ]
+    },
+    {
+      "id": "ikna-06-31",
+      "soru": "Tutarlılık kuramına göre tutum ile davranış arasındaki etki yönü nasıldır?",
+      "secenekler": [
+        "Yalnızca tutum davranışı etkiler.",
+        "Davranışın tutuma etkisi vardır; kişi tutumunu davranışı yönünde değiştirir.",
+        "İkisi arasında hiçbir ilişki yoktur.",
+        "Tutum ve davranış her zaman çelişir.",
+        "Davranış yalnızca dış uyarana bağlıdır."
+      ],
+      "cevap": 1,
+      "aciklama": "Tutarlılık kuramına göre düşünce ile davranış çelişirse kişi tutumunu davranışı yönünde değiştirir; bu kuramda davranışın tutuma etkisi vardır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "ikna-06-32",
+      "soru": "Oktay'a göre kişi tutumlarla ilgili olarak genellikle nasıl davranır?",
+      "secenekler": [
+        "Var olan tutumlarıyla uyumlu tutumları benimser, uyumsuz olanları reddeder.",
+        "Var olan tutumlarıyla çelişen tutumları tercih eder.",
+        "Tüm yeni tutumları kabul eder.",
+        "Hiçbir yeni tutum benimsemez.",
+        "Tutumlarını rastgele seçer."
+      ],
+      "cevap": 0,
+      "aciklama": "Genel kanıya göre kişi var olan tutumlarıyla benzerlik gösteren tutumları benimser, uyumsuz olanları reddeder.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "ikna-06-33",
+      "soru": "İnsanların ya da hayvanların anlamlı ve yorumlanabilir faaliyetlerine ne ad verilir?",
+      "secenekler": [
+        "Tutum",
+        "Güdü",
+        "Davranış",
+        "Önerme",
+        "Norm"
+      ],
+      "cevap": 2,
+      "aciklama": "Davranış, insanların ya da hayvanların anlamlı ve yorumlanabilir faaliyetlerini kapsar.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "ikna-06-34",
+      "soru": "Organizmayı harekete geçiren ve genellikle ihtiyaçlara dayanan içsel dürtü ya da güç hangisidir?",
+      "secenekler": [
+        "Tutum",
+        "Güdüleme",
+        "Alışkanlık",
+        "Norm",
+        "Önerme"
+      ],
+      "cevap": 1,
+      "aciklama": "Güdüleme, organizmayı harekete geçiren içsel bir dürtü ya da güçtür ve genellikle ihtiyaçlara dayanır.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "ikna-06-35",
+      "soru": "Ekranına bakan bir çalışanın ya da taksi süren bir şoförün davranışı için ünitede ne söylenir?",
+      "secenekler": [
+        "Tamamen bireysel ve toplumdan bağımsızdır.",
+        "Tutumla hiçbir ilişkisi yoktur.",
+        "Rastgele bir davranıştır.",
+        "Güdüsüz bir davranıştır.",
+        "Bireysel görünse de aslında sosyaldir; iş bölümü çerçevesinde gelişir."
+      ],
+      "cevap": 4,
+      "aciklama": "Bireysel görünen pek çok davranış aslında sosyaldir; tüm davranış ve roller iş bölümü çerçevesinde gelişir.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "ikna-06-36",
+      "soru": "İkna edici iletişimde nihai amaç aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Hedefte istenen yönde davranış değişikliği yaratmak",
+        "Hedefe yalnızca bilgi vermek",
+        "Hedefi korkutmak",
+        "Kaynağı tanıtmak",
+        "Hedefin tutumunu sabit tutmak dışında hiçbir şey yapmamak"
+      ],
+      "cevap": 0,
+      "aciklama": "İkna edici iletişimde nihai amaç hedefte istenen yönde davranış değişikliği yaratmaktır; bu yüzden davranışın temellerini bilmek gerekir.",
+      "onemli": [
+        "6.5"
+      ]
+    }
+  ]
+}

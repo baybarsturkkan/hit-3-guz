@@ -1,0 +1,560 @@
+{
+  "unite": 3,
+  "kartlar": [
+    {
+      "on": "Hedef nedir?",
+      "arka": "Mesajın ulaşması amaçlanan kişi, grup ya da kitle; mesajı kendi duygu, düşünce ve deneyimiyle çözümler."
+    },
+    {
+      "on": "Kaynağın hedefe yönelik niyetleri",
+      "arka": "Eyleme/kanaate yönlendirmek, bir düşünceden vazgeçirmek, ilişki kurmak, ürün/hizmet satmak."
+    },
+    {
+      "on": "Hedefin ikna edilebilirliğini etkileyen özellikler",
+      "arka": "Öz saygı/öz güven, duygu durumu, görüş birlikteliği, bağlanma düzeyi, zekâ düzeyi, savunma amaçlı tepkiler."
+    },
+    {
+      "on": "Öz güven / öz saygı",
+      "arka": "İdeal ben ile gerçek ben arasındaki fark. İkisi yakınsa öz güven yüksek, uzaksa düşük."
+    },
+    {
+      "on": "Öz güveni yüksek hedef",
+      "arka": "Tutumunu kolay değiştirmez, temkinlidir; iknaya daha dirençlidir."
+    },
+    {
+      "on": "Bağlanma düzeyi",
+      "arka": "Hedefin kendi tutumunu ne derecede önemsediği; tutuma bağlılık şiddeti."
+    },
+    {
+      "on": "Zekâ ve ikna",
+      "arka": "Zekâ ikna edilebilirlikte çok etkili değildir; aralarında doğrusal ilişki yoktur. Zeki kişi tutarsız tartışmalardan az etkilenir."
+    },
+    {
+      "on": "Yuvarlak masa neden tercih edilir?",
+      "arka": "Kişi mesajın kendisine yönelmediğine inanırsa ikna artar; yuvarlak masa aynı düzlemde olunduğunu hissettirir."
+    },
+    {
+      "on": "Cüceloğlu'na göre mesaj",
+      "arka": "Kaynaktaki içeriğin bir seçim sürecinden geçerek hedefe aktarılan ifadesi."
+    },
+    {
+      "on": "Mesajda dikkat edilecek 10 nokta",
+      "arka": "Basit dil, sosyokültürel uygunluk, gerektiği kadar tekrar, uygun araç, çift yönlülük, kanıt, yol haritası, korku, mizah, ortam."
+    },
+    {
+      "on": "Reklamlarda dil düzeyi",
+      "arka": "13–14 yaşındaki bir izleyicinin anlayabileceği dil; böylece tüm kitlenin anlaması garanti edilir."
+    },
+    {
+      "on": "Çift yönlü mesaj",
+      "arka": "Hem duygulara hem bilişlere seslenen mesaj. Omo \"Kirlenmek güzeldir\" duygusal mesaj örneğidir."
+    },
+    {
+      "on": "Korku faktörü",
+      "arka": "Belli dozda dikkat çeker; aşırısında hedef \"Bu benim başıma gelmez\" diye savunmaya geçer."
+    },
+    {
+      "on": "Mesajın içerik ve ilişki özelliği",
+      "arka": "İçerik: bilgi düzeyi. İlişki: kaynağın kişisel özellikleri ve alıcıya dair düşünceleri."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-03-01",
+      "soru": "Kişinin zihninde tasarladığı ideal ben ile gerçek ben arasındaki farka ne ad verilir?",
+      "secenekler": [
+        "Empati",
+        "Sempati",
+        "Öz güven / öz saygı",
+        "Önsezi",
+        "Bağlanma düzeyi"
+      ],
+      "cevap": 2,
+      "aciklama": "Öz güven/öz saygı ideal ben ile gerçek ben arasındaki farktır; ikisi ne kadar yakınsa öz güven o kadar yüksektir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "ikna-03-02",
+      "soru": "Aşağıdakilerden hangisi hedefin ikna edilebilirliğini etkileyen kişilik özelliklerinden biri olarak **sayılmaz**?",
+      "secenekler": [
+        "Zekâ düzeyi",
+        "Duygu durumu",
+        "Öz güven",
+        "Empati yeteneği",
+        "Bağlanma düzeyi"
+      ],
+      "cevap": 3,
+      "aciklama": "Hedefin özellikleri öz saygı/öz güven, duygu durumu, görüş birlikteliği, bağlanma düzeyi, zekâ düzeyi ve savunma amaçlı tepkilerdir. Empati yeteneği bu listede yoktur.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-03-03",
+      "soru": "Aşağıdakilerden hangisi ikna edici mesaj hazırlanırken dikkat edilecek noktalardan biri **değildir**?",
+      "secenekler": [
+        "Yalan",
+        "Mizah",
+        "Kanıt",
+        "Basit dil kullanımı",
+        "Korku"
+      ],
+      "cevap": 0,
+      "aciklama": "Mesajda basit dil, kanıt, korku ve mizah gibi unsurlar gözetilir. Yalan ikna edici mesajın unsuru değildir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "ikna-03-04",
+      "soru": "Aşağıdakilerden hangisi ikna edici iletişimin amacıdır?",
+      "secenekler": [
+        "Hedefi kandırmak",
+        "Hedefi zorlamak",
+        "Hedefin kafasını karıştırmak",
+        "Hedefi dolandırmak",
+        "Hedefte tutum ve davranış değişikliği yaratmak"
+      ],
+      "cevap": 4,
+      "aciklama": "İkna edici iletişimin amacı hedefte istenen yönde tutum ve davranış değişikliği yaratmaktır; kandırma ve zorlama ikna değildir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-03-05",
+      "soru": "İkna edici iletişimle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Hedefin kendi tutumuna bağlılık derecesi iletiyi kabul etmesini etkiler.",
+        "Mesaj gerektiği kadar tekrar edilerek hafızada yer etmesi sağlanmalıdır.",
+        "Zeki bir insanı ikna etmek imkânsızdır.",
+        "En uygun aracın seçilmesi iknanın başarısını doğrudan etkiler.",
+        "Söylemin eylem yaratmasında görüş birlikteliği belirleyicidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Zeki insanları ikna etmek imkânsız değildir; yalnızca daha çok çaba ve mantıklı gerekçe gerekir.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "ikna-03-06",
+      "soru": "Aşağıdakilerden hangisi ikna edici söylemin alıcıda eylem yaratmasında belirleyici etkenler arasında **sayılmaz**?",
+      "secenekler": [
+        "Kaynakla görüş birlikteliği",
+        "Konuya ilişkin bilgi düzeyi",
+        "Eğitim",
+        "Motivasyon unsurları",
+        "Empati yeteneği"
+      ],
+      "cevap": 4,
+      "aciklama": "Görüş birlikteliği, bilgi düzeyi, eğitim, zekâ, tutum-bağlanma, motivasyon ve kişilik özellikleri belirleyicidir. Empati yeteneği sayılmaz.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "ikna-03-07",
+      "soru": "\"Hedefin kendi tutumunu ne derecede önemsediği\" ifadesi hangi kavramı tanımlar?",
+      "secenekler": [
+        "Bilgi düzeyi",
+        "Bağlanma düzeyi",
+        "Zekâ düzeyi",
+        "Duygu durumu",
+        "Öz güven"
+      ],
+      "cevap": 1,
+      "aciklama": "Bağlanma düzeyi, hedefin tutumuna bağlılık derecesidir. Kaynak önce bu bağlılığın şiddetini bilmelidir.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "ikna-03-08",
+      "soru": "Zekâ düzeyi ile ikna arasındaki ilişkiye dair aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Zekâ düzeyi ikna edilebilirlikte çok etkili değildir.",
+        "Zekâsı yüksek kişiler tutarsız tartışmalardan daha az etkilenir.",
+        "Zeki insanları ikna etmek kolaydır.",
+        "İkna ile zekâ arasında tam doğrusal bir ilişki yoktur.",
+        "Zeki insanlar karşısındakini daha iyi analiz edebilir."
+      ],
+      "cevap": 2,
+      "aciklama": "Zeki insanları ikna etmek daha çok çaba ve mantıklı gerekçe gerektirir; kolay olduğu söylenemez.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "ikna-03-09",
+      "soru": "İkna sürecinde mesajın özelliklerine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Mesaj hedefin eğitim ve algılama seviyesine uygun olmalıdır.",
+        "Mesaj anlaşılır ve bilinen kavramlar üzerine kurulmalıdır.",
+        "Mesaj olabildiğince sık tekrar edilmelidir.",
+        "Mesaj en uygun araçla iletilmelidir.",
+        "Mesaj hem duygulara hem bilişlere seslenmelidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Mesaj gerektiği kadar tekrar edilmelidir; çok sık tekrar dikkatin kaybolmasına ve bıkkınlığa yol açar.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "ikna-03-10",
+      "soru": "Duygu durumunun ikna üzerindeki etkisiyle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Olumsuz duygu, kişinin çıkış yolu aramasını hızlandırır.",
+        "Dengesi bozulmuş kişiyi dengeye getirme çabasında iknanın başarısı azalır.",
+        "Olumlu duygu durumu öğrenme arzusunu ve yaratıcılığı artırabilir.",
+        "Olumsuz duygu kişinin diğer mesajlara kapanmasına yol açabilir.",
+        "Olumlu duygu durumunda yüz gergin değildir, ses tonu sakindir."
+      ],
+      "cevap": 1,
+      "aciklama": "Ünitede dengesi bozulmuş kişiyi dengeye getirme çabasında iknanın başarıyla gerçekleştirilebileceği belirtilir; başarı azalmaz.",
+      "onemli": [
+        "2.3",
+        "2.4"
+      ]
+    },
+    {
+      "id": "ikna-03-11",
+      "soru": "Başok ve Değirmen'e göre iletişim ve ikna sürecinde hedef nasıl tanımlanır?",
+      "secenekler": [
+        "Mesajın ulaşması amaçlanan kişi, grup ya da kitle",
+        "Mesajı kodlayan taraf",
+        "Mesajı taşıyan kanal",
+        "İletişimi engelleyen unsur",
+        "Mesajı ilk üreten kurum"
+      ],
+      "cevap": 0,
+      "aciklama": "Hedef, mesajın ulaşması amaçlanan kişi, grup ya da kitledir; mesajı kendi duygu, düşünce ve deneyimiyle çözümler.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "ikna-03-12",
+      "soru": "Aynı kaynağa hedef olan ve aynı sunumu dinleyen kişilerin ikna olma düzeyleri için ne söylenebilir?",
+      "secenekler": [
+        "Herkes aynı ölçüde ikna olur.",
+        "Kaynak aynıysa sonuç da aynıdır.",
+        "Topluluk içinde olmak etkiyi değiştirmez.",
+        "Yalnızca zekâ düzeyi farkı belirler.",
+        "İkna olma eşikleri farklıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Aynı sunumu dinleyenlerin ikna olma eşikleri farklıdır; mesaja tek başına ya da topluluk içinde maruz kalmak da etkiyi değiştirir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "ikna-03-13",
+      "soru": "Öz güveni yüksek hedef kişiler için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İknaya karşı daha dirençlidir.",
+        "Kararlarını başkalarının görüşüne göre kolayca değiştirir.",
+        "Her mesajdan istenen yönde etkilenir.",
+        "Öneri ve isteklere temkinsiz yaklaşır.",
+        "İdeal ben ile gerçek ben arasındaki farkları büyüktür."
+      ],
+      "cevap": 0,
+      "aciklama": "Öz güveni yüksek kişiler tutumlarını kolay değiştirmez, temkinlidir ve iknaya daha dirençlidir.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "ikna-03-14",
+      "soru": "İknanın, var olan bir tutumu güçlendirmek amacıyla yapılması durumunda ne beklenir?",
+      "secenekler": [
+        "İstenen etkinin yaratılması daha kolay olur.",
+        "İkna imkânsız hâle gelir.",
+        "Hedef her zaman direnç gösterir.",
+        "Mesajın tekrarına gerek kalmaz.",
+        "Kaynağın güvenilirliği önemini yitirir."
+      ],
+      "cevap": 0,
+      "aciklama": "Var olan tutumu güçlendirmeye yönelik ikna daha kolay etki yaratır. Örneğin seçmenler daha önce oy verdikleri partiye yine oy vermeye eğilimlidir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "ikna-03-15",
+      "soru": "İknada karşılıklı oturmak yerine yuvarlak masa düzeninin tercih edilmesinin nedeni nedir?",
+      "secenekler": [
+        "Kaynağın otoritesini vurgulamak",
+        "Gürültüyü artırmak",
+        "Toplantıyı kısaltmak",
+        "Hedefin mesajın kendisine yönelmediğini hissetmesini ve aynı düzlemde olunduğunu düşünmesini sağlamak",
+        "Hedefi savunmaya geçirmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Kendini hedef olarak hisseden kişi direnç geliştirir. Yuvarlak masa aynı düzlemde olunduğunu hissettirerek iknanın etkisini artırır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "ikna-03-16",
+      "soru": "Mesajı \"kaynaktaki içeriğin bir seçim sürecinden geçerek hedefe aktarılan ifadesi\" olarak tanımlayan isim kimdir?",
+      "secenekler": [
+        "Kaypakoğlu",
+        "Cüceloğlu",
+        "Güngör",
+        "Oskay",
+        "Doruk"
+      ],
+      "cevap": 1,
+      "aciklama": "Bu mesaj tanımı Cüceloğlu'na aittir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-03-17",
+      "soru": "Mesajın ortaya çıkışı için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Mesaj, kaynağın iletmek istediklerini sözlü ya da sözsüz kodlara ve simgelere dönüştürmesiyle oluşur.",
+        "Mesaj yalnızca ağızdan çıkan sözcüklerden oluşur.",
+        "Mesaj kanalın kendisidir.",
+        "Mesaj yalnızca yazılı olabilir.",
+        "Mesajın kodlanması önemsizdir."
+      ],
+      "cevap": 0,
+      "aciklama": "Gürüz ve Eğinli'ye göre mesaj, kaynağın iletmek istediklerini kodlara ve simgelere dönüştürmesiyle ortaya çıkar.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "ikna-03-18",
+      "soru": "Pek çok iletişim bilimciye göre alıcıda daha çok etki yaratan nedir?",
+      "secenekler": [
+        "Ne söylendiği",
+        "Mesajın uzunluğu",
+        "Nasıl söylendiği (bağlam)",
+        "Kullanılan kelime sayısı",
+        "Kaynağın yaşı"
+      ],
+      "cevap": 2,
+      "aciklama": "İletişim bilimcilerin çoğuna göre ne söylendiğinden çok nasıl söylendiği, içerikten çok bağlam etkilidir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "ikna-03-19",
+      "soru": "Reklam mesajları, bütün hedef kitlenin anlamasını garanti altına almak için hangi yaştaki izleyicinin anlayabileceği dille hazırlanır?",
+      "secenekler": [
+        "7–8 yaş",
+        "10–11 yaş",
+        "13–14 yaş",
+        "17–18 yaş",
+        "20–21 yaş"
+      ],
+      "cevap": 2,
+      "aciklama": "Reklamlarda 13–14 yaşındaki izleyicinin anlayabileceği bir dil tercih edilir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "ikna-03-20",
+      "soru": "\"Toplumdan dışlanma\" korkusunun yoğun olduğu ve kararların başkalarının değerlendirmesine göre verildiği toplumlar hangileridir?",
+      "secenekler": [
+        "Bireyselci toplumlar",
+        "Toplulukçu toplumlar",
+        "Sanayi toplumları",
+        "Bilgi toplumları",
+        "Göçebe toplumlar"
+      ],
+      "cevap": 1,
+      "aciklama": "Toplulukçu yapıdaki toplumlarda dışlanma korkusu yoğundur ve kararlar başkalarının değerlendirmesine göre şekillenir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-03-21",
+      "soru": "Araç kullanılmadığı ve geri bildirim anında alındığı için en etkili iletişim türü olarak gösterilen hangisidir?",
+      "secenekler": [
+        "Kitle iletişimi",
+        "Yazılı iletişim",
+        "Telefonla iletişim",
+        "Yüz yüze iletişim",
+        "Sosyal medya iletişimi"
+      ],
+      "cevap": 3,
+      "aciklama": "Yüz yüze iletişimde araç kullanılmaz; yanlış anlamalar anında fark edilir ve geri bildirim hemen alınır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "ikna-03-22",
+      "soru": "Omo'nun \"Kirlenmek güzeldir\" sloganı hangi tür mesaja örnektir?",
+      "secenekler": [
+        "Bilişlere yönelik mesaj",
+        "Korku içeren mesaj",
+        "Kanıta dayalı mesaj",
+        "Duygulara yönelik mesaj",
+        "Mizah içeren mesaj"
+      ],
+      "cevap": 3,
+      "aciklama": "\"Siz kirletin, biz temizleriz\" anlamı taşıyan bu slogan duygulara yöneliktir. Deterjanın ne kadar iyi temizlediğini anlatan mesajlar ise bilişseldir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "ikna-03-23",
+      "soru": "Reklamlarda kanıt olarak en çok başvurulan kaynaklar aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Bilimsel laboratuvarlar ve araştırma enstitüleri",
+        "Rakip firmaların reklamları",
+        "Söylentiler",
+        "Kaynağın kişisel tahminleri",
+        "Tarihî efsaneler"
+      ],
+      "cevap": 0,
+      "aciklama": "Reklamlarda kullanılan kanıtlar çoğunlukla bilimsel laboratuvarlardan ya da araştırma enstitülerinden alınır; ünlü kullanımı da kanıt kategorisindedir.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "ikna-03-24",
+      "soru": "İkna mesajının sonunda hedeften ne yapmasının beklendiğinin açıkça söylenmesi hangi ilkeyle ilgilidir?",
+      "secenekler": [
+        "Mizah faktörü",
+        "Ortam özellikleri",
+        "Hedefe yol haritası çizilmesi",
+        "Sosyokültürel uygunluk",
+        "Tekrar"
+      ],
+      "cevap": 2,
+      "aciklama": "Hedefe yol haritası çizmek, nelerle karşılaşacağını ve ne yapması gerektiğini açıkça göstermektir; hedef ne yapacağını bilemez hâlde bırakılmamalıdır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "ikna-03-25",
+      "soru": "Mesajda aşırı korku unsuru kullanıldığında hedefin vermesi beklenen tepki aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Mesajı hemen uygulaması",
+        "Mizahla karşılık vermesi",
+        "Kaynağa daha çok güvenmesi",
+        "Mesajı daha iyi hatırlaması",
+        "\"Bu kadar kötüsü benim başıma gelmez\" diyerek savunmaya geçmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Çok korkutucu mesaj karşısında hedef savunma mekanizmasıyla tehlikeyi kendinden uzak görür. Bu yüzden korkunun dozu iyi ayarlanmalıdır.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "ikna-03-26",
+      "soru": "Reklamda komedyen kullanılırken dikkat edilmesi gereken en önemli nokta nedir?",
+      "secenekler": [
+        "Komedyenin çok tanınmamış olması",
+        "Mesajın yalnızca bilişsel olması",
+        "Reklamın korku içermesi",
+        "Komedyen imajı ile marka imajının örtüşmesi",
+        "Komedyenin ürünü kullanmaması"
+      ],
+      "cevap": 3,
+      "aciklama": "Markalar komedyenin pozitif enerjisini markaya aktarmak ister; bunun için komedyen imajı ile marka imajı örtüşmelidir.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "ikna-03-27",
+      "soru": "Mesajın ortam özellikleri bakımından ikna başarısının önündeki en önemli engellerden biri hangisidir?",
+      "secenekler": [
+        "Rahatlatıcı renkler",
+        "Çalışan havalandırma",
+        "Hedefin dikkatini dağıtan unsurlar",
+        "Hedefin kaynağa odaklanması",
+        "Sessiz ortam"
+      ],
+      "cevap": 2,
+      "aciklama": "Gürültü, kalabalık, sıcaklık gibi dikkat dağıtıcı unsurlar mesajın istenen etkiyi yaratmasının en önemli engellerindendir.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "ikna-03-28",
+      "soru": "Gürüz ve Eğinli'ye göre mesajın iki temel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kod ve kanal",
+        "İçerik ve ilişki",
+        "Ses ve görüntü",
+        "Korku ve mizah",
+        "Tekrar ve araç"
+      ],
+      "cevap": 1,
+      "aciklama": "Mesajın içerik (bilgi düzeyi) ve ilişki (kaynağın kişisel özellikleri ve alıcıya dair düşünceleri) olmak üzere iki temel özelliği vardır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "ikna-03-29",
+      "soru": "Aşağıdakilerden hangisi kaynağın hedefe yönelik niyetlerinden biri olarak ünitede **yer almaz**?",
+      "secenekler": [
+        "Bir eyleme ya da kanaate yönlendirmek",
+        "Bir düşünceden vazgeçirmek",
+        "Kişiler arası ilişki kurmak",
+        "Bir ürün ya da hizmeti satmak",
+        "Hedefi cezalandırmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Kaynağın niyetleri yönlendirmek, vazgeçirmek, ilişki kurmak ve satmaktır. Cezalandırmak bunlardan biri değildir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-03-30",
+      "soru": "Tekrarla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Tekrar öğrenmeyi zorlaştırır.",
+        "Az tekrar kitleye ulaşmayı kolaylaştırır.",
+        "Tekrar sayısı arttıkça etki her zaman artar.",
+        "Tekrar öğrenmenin en etkili yöntemlerinden biridir ama aşırısı bıkkınlık yaratır.",
+        "Slogan kullanmak hatırlamayı zayıflatır."
+      ],
+      "cevap": 3,
+      "aciklama": "Tekrar öğrenmenin en etkili yollarındandır; ancak çok sık tekrar dikkatin kaybolmasına ve bıkkınlığa yol açar, az tekrar ise kitleye ulaşmayı zorlaştırır.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "ikna-03-31",
+      "soru": "Olumlu duygu durumunun hedef üzerindeki etkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kişiyi her türlü mesaja kapatır.",
+        "Gerginliği artırır.",
+        "Kaşların çatılmasına yol açar.",
+        "İknayı imkânsız kılar.",
+        "Öğrenme arzusunu ve yaratıcılığı artırabilir; kişi mesajı kabul etmese bile dinlemeye razı olur."
+      ],
+      "cevap": 4,
+      "aciklama": "Olumlu duygu durumu gerginliğin olmadığı hâldir; öğrenme arzusunu ve yaratıcılığı destekler, kişi en azından dinlemeye razı olur.",
+      "onemli": [
+        "2.4"
+      ]
+    }
+  ]
+}

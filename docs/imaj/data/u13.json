@@ -1,0 +1,803 @@
+{
+  "unite": 13,
+  "kartlar": [
+    {
+      "on": "Para-linguistik",
+      "arka": "Sesin tonu, şiddeti, tınısı, hızı, duraksamaları, vurguları gibi kelimeler dışındaki vokal unsurlar (dil ötesi iletişim)."
+    },
+    {
+      "on": "Sesin dört niteliği",
+      "arka": "Ton, yükseklik, tını (rezonans), tempo. Normal konuşma hızı dakikada 150 sözcük."
+    },
+    {
+      "on": "Dolgu malzemeleri",
+      "arka": "\"mmm\", \"eee\", \"şey\", \"yani\": konuşmacının rahatsızlığını yansıtır, dikkati dağıtır."
+    },
+    {
+      "on": "Şive ve ağız",
+      "arka": "Şive: dilin kültür düzeylerine göre değişimi (Türkiye Türkçesi).\nAğız: şive içindeki bölgesel söyleyiş (Muğla ağzı)."
+    },
+    {
+      "on": "Ses ve ikna",
+      "arka": "Daha hızlı konuşma, daha çok vurgu, daha yüksek ses ve daha az duraksama ikna başarısını artırır."
+    },
+    {
+      "on": "PSE",
+      "arka": "Allen Bell'in psikolojik gerilimölçeri; sesteki titreşimden (8–14 devir/sn) yalanı saptar."
+    },
+    {
+      "on": "Susma tipleri (Zıllıoğlu)",
+      "arka": "Psiko-linguistik, etkileşimsel (karar verme, akıl yürütme, denetim kurma), sosyo-kültürel."
+    },
+    {
+      "on": "Etkin iletişim dengesi",
+      "arka": "%40 konuşma, %60 dinleme."
+    },
+    {
+      "on": "Proksemi",
+      "arka": "Kişisel alan ve mekân kullanımını inceleyen uzamsal iletişim; Yunanca \"yaklaşmak\". Kavramı Hall ortaya attı (1959)."
+    },
+    {
+      "on": "Hall'a göre kişisel alan ölçüleri",
+      "arka": "Mahrem 46 cm; kişisel 46–120 cm; sosyal 120–350 cm; genel 3,5 m'den fazla."
+    },
+    {
+      "on": "Türkiye'de alan ölçüleri",
+      "arka": "Acar ve Zuhal Baltaş: alanlar ABD'dekinden daha dar; mahrem alan 25 cm yarıçaplı."
+    },
+    {
+      "on": "Proksemik yasa",
+      "arka": "Etkileşim mesafeye bağlıdır; iki kültür coğrafi olarak ne kadar yakınsa o kadar çok ortak öğe içerir."
+    },
+    {
+      "on": "Kritik alan / kaçış alanı",
+      "arka": "Kritik alan ihlali savunma/saldırı doğurur; kaçış alanı kritik alanın ötesinde kaçılabilecek bölgedir."
+    },
+    {
+      "on": "Belirlenmiş / yarı belirlenmiş alan",
+      "arka": "Belirlenmiş: taşınamayan (duvar, kapı).\nYarı belirlenmiş: taşınabilen (mobilya)."
+    },
+    {
+      "on": "Restoranda köşe masa",
+      "arka": "Mağara dönemi atalarımızın sırtını duvara yaslayarak korunmasına dayanan genetik miras."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-13-01",
+      "soru": "Ünitede belirtilen oranlamaya göre iletişimde beden dili, kelimeler ve ses özellikleri sırasıyla ne kadar önem taşır?",
+      "secenekler": [
+        "%55 – %7 – %38",
+        "%7 – %38 – %55",
+        "%38 – %55 – %7",
+        "%65 – %35 – %0",
+        "%60 – %10 – %30"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Beden dili %55, kelimeler %7, ses özellikleri %38 önem taşır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-13-02",
+      "soru": "Aşağıdakilerden hangisi nesnel iletişim kapsamındaki çalışma alanlarından biri **değildir**?",
+      "secenekler": [
+        "Proksemi",
+        "Para-linguistik",
+        "Kronemi",
+        "Estetik iletişim",
+        "Haptik"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Para-linguistik sesli iletişimin konusudur. Nesnel iletişim; proksemi, haptik, kronemi, estetik iletişim, fiziksel ve genel görünüşü kapsar.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-13-03",
+      "soru": "Sesin tonu, şiddeti, tınısı ve konuşmanın akıcılığı gibi kelimeler dışında kalan vokal unsurlara ne ad verilir?",
+      "secenekler": [
+        "Proksemi",
+        "Kinezik",
+        "Para-linguistik",
+        "Haptik",
+        "Etos"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Para-linguistik (yarı dilsel kanallar, dil ötesi iletişim) söylenenleri destekleyen vokal efektleri kapsar.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-13-04",
+      "soru": "Gülme, ağlama, bağırma ve homurdanma gibi kelime olmayan ama herkesçe anlaşılan seslere ne ad verilir?",
+      "secenekler": [
+        "Dolgu malzemeleri",
+        "Telaffuz",
+        "Şive",
+        "Ses şifreleri",
+        "Tını"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ses şifreleri; gülme, ağlama gibi seslerin yanında şive ve ağzı da kapsar.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-13-05",
+      "soru": "\"Mmm\", \"eee\", \"şey\", \"yani\" gibi sözcük ve seslerin konuşmada kullanılması hakkında hangisi doğrudur?",
+      "secenekler": [
+        "Etkili ses özelliğidir",
+        "Sesin tınısını artırır",
+        "İkna gücünü yükseltir",
+        "Yalnızca yabancı dilde kullanılır",
+        "Dolgu malzemeleridir; konuşmacının rahatsızlığını yansıtır ve dinleyicinin dikkatini dağıtabilir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bunlar dolgu malzemeleridir; alışkanlık olabilir ama konuşmacının rahatsızlığını yansıtır.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "imaj-13-06",
+      "soru": "Ünitedeki örneğe göre \"Türkiye Türkçesi\" ile \"Muğla ağzı\" aşağıdakilerden hangisiyle doğru eşleşir?",
+      "secenekler": [
+        "Şive – ağız",
+        "Ağız – şive",
+        "Şive – şive",
+        "Ağız – ağız",
+        "Diksiyon – telaffuz"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Türkiye Türkçesi bir şivedir; Muğla ağzı ise bu Türkçe içinde bir bölgedeki söyleyiş farklarının adıdır. (Kitap bir yerde \"şive ağız içinde ele alınır\" der; ancak verdiği örnek ağzın şive içinde yer aldığını gösterir.)",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "imaj-13-07",
+      "soru": "Sesin dört niteliği hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Hız, güç, renk, boy",
+        "Ton, yükseklik, tını, tempo",
+        "Vurgu, kelime, cümle, anlam",
+        "Mimik, jest, postür, mesafe",
+        "Logos, patos, etos, kairos"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Cooper'a göre sesin nitelikleri ton, yükseklik, tını (rezonans) ve tempodur.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "imaj-13-08",
+      "soru": "Dinleyende otoriter, mantıklı ve pratik bir etki uyandıran, ticari imajı olan ses rengi hangisidir?",
+      "secenekler": [
+        "Beyaz ton",
+        "Gırtlaktan gelen ton",
+        "Koyu ton",
+        "Gergin ton",
+        "Genizden gelen ton"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Koyu ton ticari bir imaj taşır; otoriter, mantıklı ve pratik algılanır. Beyaz ton ergenliğe ulaşmamış erkek çocuklarının arı, saf sesidir.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "imaj-13-09",
+      "soru": "Normal konuşma hızı ünitede dakikada kaç sözcük olarak verilir?",
+      "secenekler": [
+        "50",
+        "100",
+        "250",
+        "150",
+        "300"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Normal konuşma hızı dakikada 150 sözcüktür; belirgin biçimde az sözcük dinleyicinin dikkatini dağıtır.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "imaj-13-10",
+      "soru": "Tempo ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Otoritesi zayıf kişiler yavaş ve yumuşak konuşarak etkilerini artırır",
+        "Duraklamalar abartılsa da ilgiyi artırır",
+        "Yavaş konuşma her zaman güvenilirliği düşürür",
+        "Hızlı konuşma her zaman mesajı kolaylaştırır",
+        "Güçlü ve saygın kişiler yumuşak, yavaş konuşup herkesi bekletebilir; otoritesi zayıf kişiler böyle konuşursa etkisini kaybedebilir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yavaş ve yumuşak tempo güçlü ve saygın kişiler için bir lükstür; otoritesi zayıf olanlar etkileme gücünü kaybedebilir.",
+      "onemli": [
+        "1.10"
+      ]
+    },
+    {
+      "id": "imaj-13-11",
+      "soru": "Etkili ses özellikleriyle ilgili araştırmaya göre her koşulda uyulması gereken ses özelliği hangisidir?",
+      "secenekler": [
+        "Normal tonlu ve tınılı ses",
+        "Monoton ton",
+        "Çok yüksek ses",
+        "Fısıltıyla konuşma",
+        "Sürekli bağırarak konuşma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Hangi koşul geçerli olursa olsun normal tonlu ve tınılı ses uyulması gereken özelliktir; ton ise değişken olmalıdır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-13-12",
+      "soru": "İyi seçilmiş duraklamalar uygun beden dili ile desteklendiğinde konuşmacı dinleyicilerin gözünde nasıl görünür?",
+      "secenekler": [
+        "Çekingen ve kararsız",
+        "Düşünen, ilgili, dikkatli ve dürüst",
+        "Sıkıcı ve monoton",
+        "Öfkeli ve baskın",
+        "Teatral ve yapmacık"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yerinde duraklamalar konuşmacının güvenilirliğini artırır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-13-13",
+      "soru": "Etkili olsun diye bağırarak konuşmanın sonucu ünitede nasıl belirtilir?",
+      "secenekler": [
+        "Dinleyeni ikna eder",
+        "Güvenilirliği artırır",
+        "Dinleyeni savunmaya iter ve ses kirliliği yaratır",
+        "Sesin tınısını güzelleştirir",
+        "Etkisi hiç olmaz ama zararı da yoktur"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bağırarak konuşmak dinleyeni savunmaya iter ve ses kirliliği yaratır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-13-14",
+      "soru": "Neşeli bir sesin özellikleri hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Alçak ton, aşağı doğru ton farkı, yavaş tempo",
+        "Gergin ton, aksak tempo",
+        "Monoton ton, yavaş tempo",
+        "Yüksek ton, ton farkı yukarı doğru, hızlı tempo, normal süreklilik",
+        "Fısıltı ve çok yavaş tempo"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Neşeli ses yüksek tonludur; ton farkı hep yukarı doğrudur, tempo hızlıdır, süreklilik normaldir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-13-15",
+      "soru": "1976 Demokrat Parti adaylığı konuşmalarının karşılaştırılmasında kendinden emin, yavaş, melodiden yoksun konuşan \"otoriter ve sıkıcı\" bulunan aday ile seçimi kazanan aday sırasıyla kimlerdir?",
+      "secenekler": [
+        "Jimmy Carter – Jerry Brown",
+        "Richard Nixon – Jimmy Carter",
+        "Jerry Brown – Jerry Brown",
+        "Jimmy Carter – Jimmy Carter",
+        "Jerry Brown – Jimmy Carter"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Brown otoriter ve duygudan yoksun bulunmuş; düzensiz tempolu, kendine güvensiz bulunan Carter ise seçimi kazanıp 39. başkan olmuştur.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-13-16",
+      "soru": "İkna sürecinde sesle ilgili aşağıdakilerden hangisi olumlu etki yapar?",
+      "secenekler": [
+        "Daha hızlı konuşma, daha fazla vurgu, daha yüksek ses ve daha az duraksama",
+        "Daha yavaş konuşma ve daha az vurgu",
+        "Daha çok duraksama",
+        "Monoton ton",
+        "Sesi sürekli kısmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Hızlı konuşma, fazla vurgu, yüksek ses ve az duraksama ikna başarısını artırır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "imaj-13-17",
+      "soru": "Ses tonundaki ani yükselişler ile ani inişler sırasıyla neyi yansıtır?",
+      "secenekler": [
+        "Mutluluğu – kızgınlığı",
+        "Kızgınlığı – mutsuzluk ve çaresizliği",
+        "Sıkıntıyı – sevinci",
+        "Güveni – korkuyu",
+        "Şaşkınlığı – hayranlığı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ani yükselişler kızgınlığı, ani inişler mutsuzluk ve çaresizliği gösterir; monoton ses ise sıkıntıyı yansıtır.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "imaj-13-18",
+      "soru": "Olumlu kelimelerin olumsuz bir ses tonuyla söylenmesi sonucunda mesaj nasıl algılanır ve hangi mesaja daha çok inanılır?",
+      "secenekler": [
+        "Samimi; sözel mesaja",
+        "Net; hiçbirine",
+        "Alaycı; sözsüz olarak ifade edilene",
+        "Resmî; sözel mesaja",
+        "Şaşırtıcı; yazılı mesaja"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Çift çıkarımlı mesaj çoğunlukla alaycı algılanır ve kişiler söylenenden çok sözsüz olanın doğruluğuna inanır.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "imaj-13-19",
+      "soru": "Allen Bell'in geliştirdiği, insanın vücuduna takılmadan sesteki titreşimlerden yalanı saptayan alet hangisidir?",
+      "secenekler": [
+        "Poligraf",
+        "EMG",
+        "FACS",
+        "Psikolojik gerilimölçer (PSE)",
+        "Kinezik atlas"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: PSE seste kulakla algılanamayan titreşimleri ölçer; ses saniyede 8–14 devirle titreşir, yalanda bu düzen bozulur.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "imaj-13-20",
+      "soru": "Psikologlara göre kişilerarası iletişimde iletişim yokluğunun etkisi ile ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca aile içinde olumludur",
+        "Sürekli tartışmadan daha olumlu sonuç doğurur",
+        "Hiçbir etkisi yoktur",
+        "Yalnızca iş yerlerinde olumsuzdur",
+        "Sürekli tartışmadan daha olumsuz sonuç doğurur"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İletişim yokluğu, sürekli tartışmanın yaşandığı gerilimli iletişimlerden daha olumsuz sonuçlara neden olur.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-13-21",
+      "soru": "Zıllıoğlu'na göre susma tipleri hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Psiko-linguistik, etkileşimsel ve sosyo-kültürel susma",
+        "Bireysel, grup ve kitle susması",
+        "Kısa, orta ve uzun susma",
+        "Sessiz, sesli ve nesnel susma",
+        "Karar, akıl ve denetim susması"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Üç ana tip psiko-linguistik, etkileşimsel ve sosyo-kültürel susmadır; karar, akıl yürütme ve denetim ise etkileşimsel susmanın alt gruplarıdır.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-13-22",
+      "soru": "Konuşma sürecinde sözlerin gerekli yerlerde durdurulmasıyla kaynağa ve hedefe düşünme süresi sağlayan susma tipi hangisidir?",
+      "secenekler": [
+        "Sosyo-kültürel susma",
+        "Psiko-linguistik susma",
+        "Denetim kurma amaçlı susma",
+        "Meditatif susma",
+        "Akıl yürütme susması"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Psiko-linguistik susma zihinsel zaman sağlar; kısa susmalar gramer yapısından, uzun susmalar zihinsel süreçlerden kaynaklanır.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-13-23",
+      "soru": "Etkileşimsel susmanın alt gruplarından biri **değildir**?",
+      "secenekler": [
+        "Karar vermeye ilişkin susma",
+        "Akıl yürütmeye ilişkin susma",
+        "Bütünleşme amaçlı susma",
+        "Denetim kurma amacıyla susma",
+        "Meditasyon amaçlı susma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Etkileşimsel susmanın üç alt grubu karar verme, akıl yürütme ve denetim kurma amaçlı susmadır. Meditatif susma sosyo-kültürel susmaya örnektir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-13-24",
+      "soru": "Dikkat çekmek ya da otoriteyi hissettirmek için yapılan konuşmama eylemi hangi susma türüdür?",
+      "secenekler": [
+        "Psiko-linguistik susma",
+        "Karar vermeye ilişkin susma",
+        "Sosyo-kültürel susma",
+        "Denetim kurma amacıyla susma",
+        "Akıl yürütmeye ilişkin susma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Denetim kurma amaçlı susma, sonraki mesajın önemini vurgulamak ya da kişinin kendi gücünü hissettirmek için yapılır.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-13-25",
+      "soru": "\"Söz gümüşse sükût altındır\" anlayışı, geleneksel kültürlerde kadının erkekler arasında susması ve Budist rahiplerin meditatif susması hangi susma tipine örnektir?",
+      "secenekler": [
+        "Psiko-linguistik",
+        "Etkileşimsel",
+        "Karar verme",
+        "Akıl yürütme",
+        "Sosyo-kültürel"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sosyo-kültürel susma kişilerle değil toplum ve kültürle ilgilidir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-13-26",
+      "soru": "\"Bilenler konuşmaz, bilmeyenler konuşur\" özdeyişi hangi kültürde düşünerek konuşmayı olumlar?",
+      "secenekler": [
+        "Japon",
+        "Tayvan",
+        "Amerikan",
+        "Alman",
+        "Filipin"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Japonya'da susmak konuşma kadar değerlidir ve bu Japonca özdeyişle olumlanır.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-13-27",
+      "soru": "Etkin iletişim için gereken konuşma ve dinleme dengesi ünitede nasıl verilir?",
+      "secenekler": [
+        "%60 konuşma, %40 dinleme",
+        "%40 konuşma, %60 dinleme",
+        "%50 – %50",
+        "%20 konuşma, %80 dinleme",
+        "%80 konuşma, %20 dinleme"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Etkin iletişim için %40 konuşma, %60 dinleme dengesi gerekir.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-13-28",
+      "soru": "Kişilerin sosyal ve kişisel alanlarını kullanma ve algılamalarını inceleyen, \"yaklaşmak\" anlamındaki Yunanca kelimeden türeyen çalışma alanı hangisidir?",
+      "secenekler": [
+        "Haptik",
+        "Kronemi",
+        "Proksemi",
+        "Kinezik",
+        "Paralinguistik"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Proksemi (uzamsal iletişim) kişisel alan ve mekân kullanımını inceler.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-13-29",
+      "soru": "Hayvanlar için \"kaç-savaş sınırı\", \"kritik alan\", \"canlı alanı\" ve \"sosyal alan\" kavramlarını belirleyen Alman zoolog kimdir?",
+      "secenekler": [
+        "Edward T. Hall",
+        "Robert Sommer",
+        "Augustus Kinzel",
+        "Heini Hediger",
+        "Charles Darwin"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu kavramlar Alman zoolog Heini Hediger'e aittir; proksemi çalışmalarının kökeninde hayvan davranışlarının incelenmesi (etoloji) yatar.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-13-30",
+      "soru": "Proksemi kavramını ilk kez ortaya koyan kişi ve yılı ile proksemiye temel olan çalışmanın yılı sırasıyla hangisidir?",
+      "secenekler": [
+        "Hall – 1966 – 1959",
+        "Hall – 1963 – 1959",
+        "Sommer – 1959 – 1966",
+        "Hediger – 1963 – 1959",
+        "Hall – 1959 – 1963"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kavramı E. T. Hall 1959'da ortaya koymuş; temel oluşturan çalışması 1963'tür. Sommer görüşleri bölgesel davranışla birleştirmiştir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-13-31",
+      "soru": "Bir ofisteki duvar, pencere ve kapılar ile mobilya sırasıyla hangi alan türüne girer?",
+      "secenekler": [
+        "Belirlenmiş – yarı belirlenmiş",
+        "Yarı belirlenmiş – belirlenmiş",
+        "Kritik – kaçış",
+        "Mahrem – sosyal",
+        "Her ikisi de belirlenmiş"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Taşınamayan eşyalar belirlenmiş, yeri değiştirilebilen mobilya yarı belirlenmiş alandır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-13-32",
+      "soru": "Kişisel alana Hall ve Augustus F. Kinzel'in verdiği adlar sırasıyla nedir?",
+      "secenekler": [
+        "Kabuk – kale",
+        "Balon – bedenin tampon bölgesi",
+        "Çember – elips",
+        "Duvar – tampon",
+        "Balon – kaçış alanı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hall kişisel alanı \"balon\", Kinzel \"bedenin tampon bölgesi\" olarak adlandırmıştır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-13-33",
+      "soru": "Etnolojide iki kültür alanı coğrafi olarak ne kadar yakınsa o kadar çok ortak öğe içereceğini söyleyen yasa hangisidir?",
+      "secenekler": [
+        "Kinezik yasa",
+        "Beklenti ihlali yasası",
+        "Proksemik yasa",
+        "Etos yasası",
+        "Sergileme kuralı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Proksemik yasa, etkileşimlerin mesafeye bağlı olarak azalıp çoğalmasını ifade eder.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-13-34",
+      "soru": "Kişisel alanın dört bölgesi hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Özel, kamusal, resmî ve gayriresmî alan",
+        "Belirlenmiş, yarı belirlenmiş, kritik ve kaçış alanı",
+        "Yakın, orta, uzak ve çok uzak alan",
+        "Mahrem, kişisel, sosyal ve genel alan",
+        "Mahrem, kritik, sosyal ve kaçış alanı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kişisel alan mahrem (çok yakın), kişisel, sosyal ve genel alan olarak dörde ayrılır. Kritik ve kaçış alanları farklı ölçütlerle tanımlanır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-13-35",
+      "soru": "Hall'un ABD'de yaptığı araştırmaya göre mahrem alan, kişisel alan, sosyal alan ve genel alan sırasıyla hangi ölçülerdedir?",
+      "secenekler": [
+        "46 cm – 46-120 cm – 120-350 cm – 3,5 m'den fazla",
+        "25 cm – 25-100 cm – 100-300 cm – 3 m'den fazla",
+        "100 cm – 200 cm – 300 cm – 400 cm",
+        "30 cm – 60 cm – 90 cm – 120 cm",
+        "46 cm – 100 cm – 300 cm – 700 cm"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Hall'un ölçüleri bunlardır. B şıkkındaki ölçüler Türkiye'de Baltaşlar'ın bulduğu daha dar alanlardır.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "imaj-13-36",
+      "soru": "Türkiye'de kişisel alan ölçülerini araştıran Acar ve Zuhal Baltaş'ın bulgusu nedir?",
+      "secenekler": [
+        "Alanlar ABD'dekinden çok daha dardır; mahrem alan bedenden 25 cm yarıçaplı çemberdir",
+        "Alanlar ABD'dekinden daha geniştir",
+        "Türkiye'de kişisel alan yoktur",
+        "Alanlar ABD ile aynıdır",
+        "Yalnızca sosyal alan farklıdır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Alanlar Amerikalılara göre çok daha dardır; bunun nedeni Türk insanının yapısı ve kültürüdür (sarılıp öpüşme gibi).",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "imaj-13-37",
+      "soru": "Orta Doğu ülkeleri, Eskimolar ve Polinezya yerlileri neden birbirinin nefesinin kokusunu alacak kadar yakın durmayı normal karşılar?",
+      "secenekler": [
+        "Soğuk iklim nedeniyle",
+        "Nefes kişinin ruhu ve yaşamı sayıldığı için, nefesi paylaşmak \"seninle ruhumu paylaşıyorum\" anlamına gelir",
+        "Kalabalık nüfus yüzünden",
+        "Dil engeli nedeniyle",
+        "Hijyen kuralları nedeniyle"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu kültürlerde nefes ruh ve yaşamın kendisi olarak algılanır.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "imaj-13-38",
+      "soru": "Kişisel alan sınırlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kadınlar genellikle erkeklerden daha büyük alana ihtiyaç duyar",
+        "Yaş ilerledikçe kişisel alan daralır",
+        "Kadınlar genellikle daha küçük alana ihtiyaç duyar; yaş ilerledikçe alan genişler",
+        "Dokunmaktan rahatsız olan kişilerin alanı daha dardır",
+        "Cinsiyetin etkisi yoktur"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kadınlar genelde daha küçük alana ihtiyaç duyar, erkekler statü gösterirken mesafeyi geniş tutar; yaş ilerledikçe kişisel alan genişler.",
+      "onemli": [
+        "4.11"
+      ]
+    },
+    {
+      "id": "imaj-13-39",
+      "soru": "Mahrem alanı işlerinin bir parçası olarak ihlal eden meslekler hangileridir?",
+      "secenekler": [
+        "Hekimlik ve mühendislik",
+        "Avukatlık ve hâkimlik",
+        "Bankacılık ve muhasebe",
+        "Polislik ve öğretmenlik",
+        "Gazetecilik ve yazarlık"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Polisler zanlıyı sorgularken, öğretmenler sınavda kopyayı önlemek için mahrem alana girer; ama bu adrenalini artırıp kişiyi daha saldırgan yapabilir.",
+      "onemli": [
+        "4.12"
+      ]
+    },
+    {
+      "id": "imaj-13-40",
+      "soru": "Kişisel olmayan etkinliklerin yapıldığı, iki meslektaşın ya da üst ile astın arasında bulunan mesafe hangi alandır ve iş ortamında bu alanın baş koruyucusu nedir?",
+      "secenekler": [
+        "Mahrem alan – koltuk",
+        "Yakın genel alan – toplantı odası",
+        "Uzak genel alan – kapı",
+        "Kişisel alan – masa lambası",
+        "Yakın sosyal alan – çalışma masası"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yakın sosyal alan (100–200 cm) kişisel olmayan etkinlikler içindir; iş ortamında sosyal alanın baş koruyucusu çalışma masasıdır.",
+      "onemli": [
+        "4.13"
+      ]
+    },
+    {
+      "id": "imaj-13-41",
+      "soru": "Konuşmanın biçimselleştiği, kişinin konuşmaktan çok konferans verdiği ve mesafe 10 metreyi geçtiğinde iletişimin zorlaştığı alan hangisidir?",
+      "secenekler": [
+        "Yakın genel alan",
+        "Kişisel alan",
+        "Yakın sosyal alan",
+        "Mahrem alan",
+        "Kaçış alanı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yakın genel alanda birey konferans verir; çoğu üniversite öğretim üyesi öğrencilerle bu mesafeyi tercih eder ve ilişki yabancılaşır.",
+      "onemli": [
+        "4.14"
+      ]
+    },
+    {
+      "id": "imaj-13-42",
+      "soru": "Bireyin kişiliğini tehdit eden birinin alanına girmesi durumunda savunma ve saldırı eğilimi doğuran alan ile tehdit karşısında canlının kaçabileceği, bunun ötesindeki bölge sırasıyla nedir?",
+      "secenekler": [
+        "Kaçış alanı – kritik alan",
+        "Kritik alan – kaçış alanı",
+        "Mahrem alan – genel alan",
+        "Sosyal alan – kişisel alan",
+        "Genel alan – kritik alan"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kritik alan ihlalinde birey kendini savunur; kaçış alanı, kritik alanın ötesinde kaçılabilecek bölgedir (vazoyu kıran çocuğun öfkeli ebeveynden kaçması gibi).",
+      "onemli": [
+        "4.15"
+      ]
+    },
+    {
+      "id": "imaj-13-43",
+      "soru": "Kritik alanla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Hayvanın kritik alanı büyüklüğüyle ilgisizdir",
+        "Koltuğun arkasında durup yazılanı okumak kritik alanı ihlal etmez",
+        "Hayvanların kritik alanı kendi büyüklükleriyle orantılıdır",
+        "Kritik alan yalnızca insanlarda vardır",
+        "Kritik alan yalnızca elips biçimindedir ve ihlalde iktidar talebi algılanmaz"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Farenin kritik alanı filinkinden küçüktür. Koltuğun arkasında durup yazılanı okumak ya da masaya oturmak iktidar talep eden davranış olarak algılanır.",
+      "onemli": [
+        "4.16"
+      ]
+    },
+    {
+      "id": "imaj-13-44",
+      "soru": "Waal ve arkadaşlarına (2000) göre kalabalık ortamlarda sıkıştırıldığında gerilimi artan canlı hangisidir?",
+      "secenekler": [
+        "İnsanlar",
+        "Maymunlar",
+        "Kediler",
+        "Fareler",
+        "Kuşlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Fareler hızlı ürediklerinden yer için birbirlerini öldürür; insanlar ise sıkıştıkça mutsuz olur ama şiddet eğilimleri artmaz.",
+      "onemli": [
+        "4.17"
+      ]
+    },
+    {
+      "id": "imaj-13-45",
+      "soru": "Restoranlarda köşe ve duvara dayalı masaların tercih edilmesinin ünitede belirtilen kökeni nedir?",
+      "secenekler": [
+        "Garsonlara yakın olma isteği",
+        "Ekonomik nedenler",
+        "Gürültüden kaçınma",
+        "Manzara görme isteği",
+        "Mağara dönemi atalarımızın sırtlarını duvara yaslayarak korumasına dayanan genetik miras"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Atalarımız silahları olmadığı için sırtlarını duvara yaslamış, biz de bu genetik hediye ile sırtımızı güvene almak isteriz.",
+      "onemli": [
+        "4.18"
+      ]
+    },
+    {
+      "id": "imaj-13-46",
+      "soru": "ABD'de Atlanta'da bir park alanında 400 sürücü üzerinde yapılan araştırmanın bulgusu hangisidir?",
+      "secenekler": [
+        "Motorcular yerlerini belirleme ve korumada hassastır; park yerinden çıkanlar park yeri arayanlardan daha yavaş davranır",
+        "Park yerinden çıkanlar daha hızlı davranır",
+        "Motorcular alan ihlallerini önemsemez",
+        "Kadınlar daha hızlı park eder",
+        "Hiçbir fark gözlenmemiştir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Araştırmaya göre motorcular yerlerini korumada hassas, park yerinden çıkanlar ise park yeri arayanlardan daha yavaş davranmaktadır.",
+      "onemli": [
+        "4.19"
+      ]
+    }
+  ]
+}

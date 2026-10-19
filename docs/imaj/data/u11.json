@@ -1,0 +1,755 @@
+{
+  "unite": 11,
+  "kartlar": [
+    {
+      "on": "Kinezik",
+      "arka": "Beden hareketleri bilimi; terimi ilk kez Ray L. Birdwhistell kullandı (Introduction to Kinesics, 1952)."
+    },
+    {
+      "on": "Birdwhistell: günlük konuşma süresi",
+      "arka": "Mesleği konuşma olmayan biri günde 10–11 dakika konuşur; bir cümle ~2,5 saniye sürer."
+    },
+    {
+      "on": "Edward T. Hall'un kavramları",
+      "arka": "Proksemi teorisi; polychronic–monochronic zaman; yüksek–düşük bağlam kültürler. Eserleri: Sessiz Dil (1959), Gizli Boyut (1969)."
+    },
+    {
+      "on": "Mehrabian: ilişki boyutu",
+      "arka": "Sözler %7; ses %38; beden dili %55 (toplam %93 sözsüz)."
+    },
+    {
+      "on": "Knapp: İlişkiye başlama",
+      "arka": "İlişkiyi kabul (7–15 sn) → deneme → pekiştirme → bütünleşme → bağ kurma."
+    },
+    {
+      "on": "Knapp: İlişki bitirme",
+      "arka": "Farklılaşma (biz yerine ben) → sınırlandırma → durgunlaşma → uzaklaşma → sona erdirme."
+    },
+    {
+      "on": "Desmond Morris / Julius Fast",
+      "arka": "Morris: zoolog-etolog, Çıplak Maymun (1967).\nFast: tıp doktoru, Body Language (1970)."
+    },
+    {
+      "on": "Beklenti ihlali teorisi",
+      "arka": "Judee Burgoon. İhlal değeri olumsuz (sert bakış), olumlu (uzun göz teması) ya da belirsiz (sırt sıvazlama)."
+    },
+    {
+      "on": "Ekman'ın 6 evrensel duygusu",
+      "arka": "Öfke, tiksinti, korku, mutluluk, üzüntü, şaşırma (1972)."
+    },
+    {
+      "on": "Mikro ifadeler",
+      "arka": "Ekman; dakikanın 1/45'i kadar sürede yüzden geçen, gözle görülmeyen ifadeler."
+    },
+    {
+      "on": "Etkileşimsel senkronizasyon",
+      "arka": "Karşıdakinin beden dilini aynalama; \"aynalama hareketleri\", \"duruş yankısı\"."
+    },
+    {
+      "on": "Sözel–sözsüz ilişkinin dört boyutu",
+      "arka": "Yerine geçme, destekleme (tamamlama), vurgulama, çatışma. Çatışmada sözsüz daha güvenilir."
+    },
+    {
+      "on": "İçerik ve ilişki boyutu",
+      "arka": "İçerik: mesajın konusu (daha çok sözel).\nİlişki: taraflar arası ilişki düzeyi (daha çok sözsüz)."
+    },
+    {
+      "on": "Obama dokunuşu",
+      "arka": "Tokalaşırken diğer elle omza/kola dokunup konuşmayı bitirme; \"beni dinledi\" mesajı da verir."
+    },
+    {
+      "on": "İlk izlenim süresi",
+      "arka": "Kalabalıkta 7 saniye; fikir alışverişi olursa 4 dakikaya kadar."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-11-01",
+      "soru": "Ünitede sözsüz iletişimle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "İstendiğinde kontrol edilebilir",
+        "Farkında olunmadan kendiliğinden de akabilir",
+        "Uzun süre rol yaparak karşıdakini yönlendirmek her zaman mümkündür",
+        "Kişilerarası iletişimin çıkış noktalarından biridir",
+        "Kişinin imajını destekleyip renklendirir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Uzun süre rol yaparak karşıdakini yönlendirmek mümkün değildir; kişinin gerçek özellikleri er geç devreye girer.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-11-02",
+      "soru": "Ünitenin yaklaşımına göre kişisel imajda sözsüz iletişimin doğru kullanımı hangisidir?",
+      "secenekler": [
+        "Öz benlikle örtüşmeyen \"cilalanmış\" bir imaj yaratmak",
+        "Duyguları tamamen gizlemek",
+        "Karşıdakini sürekli manipüle etmek",
+        "Gerçek kişilikle bağlantılı imajı desteklemek ve renklendirmek",
+        "Sözel iletişimi tümüyle devre dışı bırakmak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Sözsüz iletişim sahte bir dışavurum aracı değil, gerçek kişilikle bağlantılı imajı destekleyen bir iletişim biçimidir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-11-03",
+      "soru": "Konuşmalardaki beden hareketlerini yavaş çekimle inceleyen ve \"kinezik\" kelimesini ilk kez kullanan antropolog kimdir?",
+      "secenekler": [
+        "Edward T. Hall",
+        "Mark L. Knapp",
+        "Albert Scheflen",
+        "Paul Ekman",
+        "Ray L. Birdwhistell"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Birdwhistell bulgularını 1952'de \"Kinezik'e Giriş\" eserinde yayımlamış ve terimi ilk kez kullanmıştır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-11-04",
+      "soru": "Birdwhistell'e göre mesleği konuşma üzerine kurulu olmayan bir insan günde toplam ne kadar süre sözcüklerle konuşur?",
+      "secenekler": [
+        "10–11 dakika",
+        "1–2 dakika",
+        "45 dakika",
+        "2 saat",
+        "4 saat"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Günde yaklaşık 10–11 dakika konuşulur ve bir cümle ortalama 2,5 saniye sürer; bu yüzden sözsüz iletişime çok daha sık başvurulur.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-11-05",
+      "soru": "Birdwhistell'in jestler ve mimikler hakkındaki görüşü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Jestler evrenseldir, kültürden etkilenmez",
+        "Jestler evrensel değildir; mimikler benzer okunsa da kültürel değer bakımından farklılık taşıyabilir",
+        "Mimikler hiçbir kültürde benzer okunmaz",
+        "Jestler yalnızca hayvanlarda görülür",
+        "Jestler ve mimikler tamamen kalıtsaldır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Birdwhistell jestlerin evrensel olmadığını vurgulamıştır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-11-06",
+      "soru": "Proksemi alanında çalışan ve \"çoklu zaman (polychronic) – tekli zaman (monochronic)\" ile \"yüksek bağlam – düşük bağlam kültürler\" kavramlarını literatüre kazandıran antropolog kimdir?",
+      "secenekler": [
+        "Desmond Morris",
+        "Julius Fast",
+        "Edward T. Hall",
+        "Judee Burgoon",
+        "Albert Mehrabian"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu kavramlar Edward Twitchell Hall'a aittir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-11-07",
+      "soru": "\"Sessiz Dil\" (The Silent Language, 1959) ve \"Gizli Boyut\" (The Hidden Dimension, 1969) adlı eserlerin yazarı kimdir?",
+      "secenekler": [
+        "Albert Scheflen",
+        "Mark L. Knapp",
+        "Paul Ekman",
+        "Edward T. Hall",
+        "Ray L. Birdwhistell"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu eserler Edward T. Hall'a aittir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-11-08",
+      "soru": "Ayakta yapılan ikili sohbetlerde iletişime açık–kapalı duruşları, flört hareketlerini ve şizofrenlerin beden dilini inceleyen Amerikalı psikiyatrist kimdir?",
+      "secenekler": [
+        "Paul Ekman",
+        "Judee Burgoon",
+        "Julius Fast",
+        "Mark L. Knapp",
+        "Albert Scheflen"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Scheflen, günümüzde genel kabul gören temel beden dili ifadelerini ortaya koyan psikiyatristtir.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "imaj-11-09",
+      "soru": "Mehrabian'ın araştırmasına göre mesajın ilişki boyutunda dinleyiciler söylenen sözlerin yüzde kaçını algılar?",
+      "secenekler": [
+        "%7",
+        "%35",
+        "%38",
+        "%55",
+        "%93"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Dinleyiciler sözlerin yalnızca %7'sini algılar; kalan %93'ü ses (%38) ve beden dilinden (%55) yorumlar.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "imaj-11-10",
+      "soru": "Knapp'ın İlişkiye Başlama Modeli'nin aşamaları doğru sırayla hangisinde verilmiştir?",
+      "secenekler": [
+        "Deneme – ilişkiyi kabul – bütünleşme – pekiştirme – bağ kurma",
+        "İlişkiyi kabul – deneme – pekiştirme – bütünleşme – bağ kurma",
+        "Farklılaşma – sınırlandırma – durgunlaşma – uzaklaşma – sona erdirme",
+        "İlişkiyi kabul – pekiştirme – deneme – bağ kurma – bütünleşme",
+        "Bağ kurma – bütünleşme – pekiştirme – deneme – ilişkiyi kabul"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sıra ilişkiyi kabul, deneme, pekiştirme, bütünleşme ve bağ kurmadır. C şıkkı İlişki Bitirme Modeli'dir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-11-11",
+      "soru": "Knapp'ın modeline göre yalnızca 7–15 saniye süren, tarafların standart selamlaşmayla etkili izlenim oluşturmaya çalıştığı aşama hangisidir?",
+      "secenekler": [
+        "Deneme",
+        "Pekiştirme",
+        "İlişkiyi kabul",
+        "Bütünleşme",
+        "Bağ kurma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İlk aşama olan ilişkiyi kabul çok kısadır, 7–15 saniye sürer.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-11-12",
+      "soru": "Knapp'ın modelinde bireylerin karşılıklı sorularla birbirleri hakkında bilgi edindiği ve birçok ilişkinin son bulduğu aşama hangisidir?",
+      "secenekler": [
+        "Bağ kurma",
+        "Bütünleşme",
+        "Pekiştirme",
+        "Deneme",
+        "Durgunlaşma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Deneme aşamasında devam edip etmeme kararı verilir; birçok ilişki burada biter.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-11-13",
+      "soru": "Tarafların birlikte aktiviteler yaptığı, çevrece \"çift\" olarak tanımlandığı ve ortak ilişki kimliğinin başladığı aşama hangisidir?",
+      "secenekler": [
+        "Pekiştirme",
+        "Farklılaşma",
+        "Deneme",
+        "İlişkiyi kabul",
+        "Bütünleşme"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bütünleşme aşamasında ortak ilişki kimliği başlar. Resmî/yasal ilişki ise son aşama olan bağ kurmadır.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-11-14",
+      "soru": "Aşağıdakilerden hangisi Knapp'ın İlişki Bitirme Modeli'nin aşamalarından biri **değildir**?",
+      "secenekler": [
+        "Pekiştirme",
+        "Sınırlandırma",
+        "Durgunlaşma",
+        "Farklılaşma",
+        "Uzaklaşma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Pekiştirme ilişkiye başlama modelinin aşamasıdır. Bitirme modeli: farklılaşma, sınırlandırma, durgunlaşma, uzaklaşma, sona erdirme.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-11-15",
+      "soru": "Tarafların \"biz\" yerine \"ben\" kavramını tercih etmeye, bağımsızlıklarını ilan etmeye ve ayrı hobiler edinmeye başladığı ilişki bitirme aşaması hangisidir?",
+      "secenekler": [
+        "Uzaklaşma",
+        "Farklılaşma",
+        "Sona erdirme",
+        "Durgunlaşma",
+        "Sınırlandırma"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Farklılaşma, ilişki bitirme modelinin ilk aşamasıdır; bir uyarı sinyali de olabilir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-11-16",
+      "soru": "Sözsüz iletişimin, özellikle beden dilinin geniş kitlelere tanıtılmasında ve popülerlik kazanmasında öne çıkan iki isim kimlerdir?",
+      "secenekler": [
+        "Paul Ekman ve Wallace Friesen",
+        "Edward T. Hall ve Judee Burgoon",
+        "Desmond Morris ve Julius Fast",
+        "Koerner ve Fitzpatrick",
+        "Birdwhistell ve Scheflen"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Beden dilini popülerleştiren isimler Desmond Morris ve Julius Fast'tir.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-11-17",
+      "soru": "Dünya çapındaki ününü 1967'de yayımlanan \"Çıplak Maymun\" (The Naked Ape) kitabıyla kazanan İngiliz zoolog ve etolog kimdir?",
+      "secenekler": [
+        "Charles Darwin",
+        "Julius Fast",
+        "Edward T. Hall",
+        "Desmond Morris",
+        "Paul Ekman"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Desmond Morris, insanın primatlara benzer özelliklerini anlatan bu eserle ün kazanmıştır.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-11-18",
+      "soru": "Tıp doktoru ve roman yazarı olan, gündelik dili ve zengin örnekleriyle beden dilini geniş kitlelere sevdiren \"Body Language\" (1970) kitabının yazarı kimdir?",
+      "secenekler": [
+        "Ray L. Birdwhistell",
+        "Desmond Morris",
+        "Mark L. Knapp",
+        "Albert Scheflen",
+        "Julius Fast"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: \"Beden Diliniz Siz Sussanız da Konuşur\" (Body Language) Julius Fast'in en önemli eseridir.",
+      "onemli": [
+        "3.9"
+      ]
+    },
+    {
+      "id": "imaj-11-19",
+      "soru": "İlk hâliyle Edward T. Hall'un çalışmalarını destekler biçimde kişisel alan ihlallerine odaklanan Beklenti İhlali Teorisi kime aittir?",
+      "secenekler": [
+        "Judee Burgoon",
+        "Paul Ekman",
+        "Mark L. Knapp",
+        "Albert Mehrabian",
+        "Desmond Morris"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Beklenti İhlali Teorisi Judee Burgoon'a aittir; 1980'lerin ortasında yüz ifadeleri, göz teması ve dokunmayı da kapsayacak şekilde genişletilmiştir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-11-20",
+      "soru": "Burgoon'un teorisine göre hoşlanılan kişiyle gereğinden uzun göz teması kurmaya çalışmak hangi tür ihlal değerine örnektir?",
+      "secenekler": [
+        "Olumsuz",
+        "Olumlu",
+        "Belirsiz",
+        "Nötr",
+        "Kültürel"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu olumlu ihlal değeridir. Susturmak için sert bakış olumsuz, sırt sıvazlama belirsiz ihlale örnektir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-11-21",
+      "soru": "Wallace Friesen ile birlikte Yüz Hareketleri Kodlama Sistemi'ni (FACS) geliştiren, günümüzün en tanınmış sözsüz iletişim uzmanı kimdir?",
+      "secenekler": [
+        "Ray L. Birdwhistell",
+        "Albert Mehrabian",
+        "Paul Ekman",
+        "Edward T. Hall",
+        "Julius Fast"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: FACS, Paul Ekman ve Wallace Friesen'in çalışmasıdır.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-11-22",
+      "soru": "Ekman'ın yalanı ortaya çıkarmak için tanımladığı, dakikanın 1/45'i kadar kısa sürede yüzden geçen ve insan gözüyle izlenemeyen ifadelere ne ad verilir?",
+      "secenekler": [
+        "Duchenne gülüşü",
+        "Duruş yankısı",
+        "Atavik stigmata",
+        "Mikro ifadeler",
+        "Etkileşimsel senkronizasyon"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bunlar mikro ifadelerdir (microexpressions); film kareleri yavaşlatılınca görülebilir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-11-23",
+      "soru": "Ekman'ın 1972 araştırmasına göre biyolojik olarak evrensel olan altı temel duygu arasında hangisi **yoktur**?",
+      "secenekler": [
+        "Öfke",
+        "Tiksinti",
+        "Korku",
+        "Şaşırma",
+        "Suçluluk"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Altı temel duygu öfke, tiksinti, korku, mutluluk, üzüntü ve şaşırmadır. Suçluluk 90'larda genişletilen listeye eklenmiştir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-11-24",
+      "soru": "Hoşlanmadığımız birinin başarısızlığına içten içe sevinsek bile onu teselli ederken gülümsememiz, sözsüz mesajlarla ilgili hangi tespiti örnekler?",
+      "secenekler": [
+        "Sosyal normlar sözsüz iletişimin ifade edilmesini etkileyebilir",
+        "Sözsüz mesajlar tamamen denetimsizdir",
+        "Sözsüz mesajlar kültürden bağımsızdır",
+        "Gülümseme evrensel bir saldırganlık işaretidir",
+        "Sözsüz mesajlar yalnızca sözel mesajların yerine geçer"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sözsüz mesajlar tümüyle denetimsiz değildir; sosyal kurallar ifadelerini şekillendirir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-11-25",
+      "soru": "Sözsüz duyarlılık profil testi araştırmalarının bulgularıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Sözsüz duyarlılık yaşla birlikte azalır",
+        "Sözsüz duyarlılık yaşla gelişir ve başarılı insanlar bu konuda daha ileridedir",
+        "Başarılı insanlar sözsüz duyarlılıkta daha geridedir",
+        "Psikopatolojik rahatsızlığı olanlarda hiçbir farklılık görülmez",
+        "Erkekler sözsüz mesajları fark etmede kadınlardan daha beceriklidir"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sözsüz duyarlılık yaşla gelişir; başarılı kişiler daha ileri düzeydedir. Kadınlar fark etme ve göndermede erkeklerden daha beceriklidir.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-11-26",
+      "soru": "Araştırmalara göre kadınların sözsüz mesajlar konusundaki durumu hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Hem fark etmede hem çelişkili mesajları çözmede erkeklerden daha başarılıdır",
+        "Her konuda erkeklerden daha başarısızdır",
+        "Fark etme ve göndermede daha becerikli, ama çelişkili/yanıltıcı mesajlarda gizli mesajı anlamada daha başarısızdır",
+        "Erkeklerle aynı düzeydedir",
+        "Yalnızca çelişkili mesajları çözmede daha başarılıdır"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kadınlar sözsüz mesajları fark etme ve göndermede daha beceriklidir; ancak çelişkili mesajlarda gizli anlamı yakalamada daha başarısızdır. Bu fark cinsiyet odaklı yetiştirme stratejilerine bağlanır.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-11-27",
+      "soru": "Araştırmalara göre kalabalık bir ortamda ilk kez karşılaşan kişiler birbirleri hakkında ne kadar sürede izlenim edinir?",
+      "secenekler": [
+        "2 saniye",
+        "4 dakika",
+        "30 saniye",
+        "7 saniye",
+        "15 dakika"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İzlenim 7 saniyede edinilir; fikir alışverişi olursa bu süre 4 dakikaya kadar uzayabilir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-11-28",
+      "soru": "Sahte ama etkileyici sözsüz mesajların uzun soluklu ilişkilerde kişinin gerçek yüzünü ortaya çıkarması ünitede nasıl adlandırılır?",
+      "secenekler": [
+        "Aynalama",
+        "Vurgulama",
+        "Senkronizasyon",
+        "Adaptasyon",
+        "Sızıntı"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Gerçek olmayan sözsüz dışavurumlar uzun ilişkilerde \"sızıntı\" yapar.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-11-29",
+      "soru": "İletişimde anlamın taraflar arasında ileri geri atılan bir top gibi el değiştirdiğini ve sözsüz ipuçlarının kişilerin birbirine uyumunda etkili araçlar olduğunu ortaya koyan teori hangisidir?",
+      "secenekler": [
+        "Etkileşim Adaptasyonu Teorisi",
+        "Beklenti İhlali Teorisi",
+        "Sibernetik Teori",
+        "Proksemi Teorisi",
+        "İlişkisel Basamak Modeli"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu, Burgoon, Stern ve Dillman'ın Etkileşim Adaptasyonu Teorisi'dir.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "imaj-11-30",
+      "soru": "Kişinin, iletişim kurduğu kişinin beden dilini aynalaması ya da ses kalıplarını tekrar etmesi, gündelik dilde \"duruş yankısı\" olarak da bilinen hangi kavramla açıklanır?",
+      "secenekler": [
+        "Beklenti ihlali",
+        "Etkileşimsel senkronizasyon",
+        "Mikro ifade",
+        "Kinezik",
+        "Sızıntı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Etkileşimsel senkronizasyon (eşleme), taklit hissi uyandırmazsa kişileri aynı frekansa getirir.",
+      "onemli": [
+        "5.7"
+      ]
+    },
+    {
+      "id": "imaj-11-31",
+      "soru": "Ünitede sözel ve sözsüz becerilerin ilişkili olduğu alanlar nasıl eşleştirilmiştir?",
+      "secenekler": [
+        "Sözel – duygular; sözsüz – fikirler",
+        "İkisi de yalnızca fikirlerle ilgilidir",
+        "Sözel – fikirler; sözsüz – duygular",
+        "İkisi de yalnızca duygularla ilgilidir",
+        "Sözel – ilişki boyutu; sözsüz – içerik boyutu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sözel beceriler daha çok fikirlerle, sözsüz beceriler daha çok duygularla ilgilidir.",
+      "onemli": [
+        "5.8"
+      ]
+    },
+    {
+      "id": "imaj-11-32",
+      "soru": "Evliliklerde eşlerin birbirlerinin sözsüz dışavurumlarını doğru okuyabilmesinin ilişki tatminini doğrudan artırdığını gösteren araştırmacılar kimlerdir?",
+      "secenekler": [
+        "Burgoon ve Stern",
+        "Hogg ve Vaughan",
+        "Ekman ve Friesen",
+        "Koerner ve Fitzpatrick",
+        "Beebe ve Redmond"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu bulgu Koerner ve Fitzpatrick'in araştırmasına aittir.",
+      "onemli": [
+        "5.9"
+      ]
+    },
+    {
+      "id": "imaj-11-33",
+      "soru": "Ünitede söz sırasının yaşa, yakınlığa ve kıdeme göre geçtiği, konuşanın fikrini \"bowling\" oynar gibi attığı ve fikirlerin çarpışmadan paralel gittiği konuşma tarzı hangi kültüre aittir?",
+      "secenekler": [
+        "ABD",
+        "Türkiye",
+        "Meksika",
+        "İtalya",
+        "Japonya"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Japon konuşma tarzı bowlinge, Batı tarzı ise basketbol, voleybol ya da tenise benzetilir.",
+      "onemli": [
+        "5.10"
+      ]
+    },
+    {
+      "id": "imaj-11-34",
+      "soru": "\"Pencereyi açıversene\", \"Lütfen pencereyi açar mısınız?\" ve \"Pencereyi aç!\" cümlelerinde aynı kalan ve değişen boyutlar hangileridir?",
+      "secenekler": [
+        "İçerik boyutu aynı, ilişki boyutu değişir",
+        "İlişki boyutu aynı, içerik boyutu değişir",
+        "Her iki boyut da aynı kalır",
+        "Her iki boyut da değişir",
+        "Yalnızca sözsüz boyut değişir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Üç cümlenin de içeriği pencerenin açılmasıdır; ama yakınlık, saygı ya da ezme gibi ilişki boyutu farklıdır.",
+      "onemli": [
+        "5.11"
+      ]
+    },
+    {
+      "id": "imaj-11-35",
+      "soru": "Konuşmayı bitirmek isterken sağ eliyle tokalaşıp sol eliyle karşısındakinin omzuna ya da üst koluna dokunarak hem \"konuşmayı bitir\" hem de \"seni dinledim\" mesajı verme davranışı literatürde ne olarak adlandırılır?",
+      "secenekler": [
+        "Çatı hareketi",
+        "Obama dokunuşu",
+        "Duruş yankısı",
+        "Duchenne dokunuşu",
+        "Caz selamı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu davranış ABD'nin 44. Başkanı Obama'ya atfen \"Obama dokunuşu\" olarak anılır.",
+      "onemli": [
+        "5.12"
+      ]
+    },
+    {
+      "id": "imaj-11-36",
+      "soru": "Sözel ve sözsüz iletişim arasındaki ilişkinin dört boyutu hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Logos, patos, etos, kairos",
+        "Kodlama, kod açma, geribildirim, gürültü",
+        "Yerine geçme, destekleme, vurgulama, çatışma",
+        "Farklılaşma, sınırlandırma, durgunlaşma, uzaklaşma",
+        "Kinezik, proksemi, haptik, kronemi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Dört boyut yerine geçme, destekleme (tamamlama), vurgulama ve çatışmadır.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-11-37",
+      "soru": "Bir soruya \"evet\" demek yerine başı aşağı yukarı sallamak, sözel ve sözsüz iletişim arasındaki hangi ilişkiye örnektir; ünitede bu hareket için hangi ülkelerde dikkatli olunması önerilir?",
+      "secenekler": [
+        "Vurgulama – Japonya, Çin",
+        "Çatışma – Meksika, ABD",
+        "Destekleme – Almanya, Avusturya",
+        "Yerine geçme – Hindistan, Bulgaristan, Arnavutluk",
+        "Yerine geçme – İtalya, İspanya"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Başı sallamak sözel \"evet\"in yerine geçer; Hindistan, Bulgaristan ve Arnavutluk'ta \"evet\" için baş iki yana sallanır.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-11-38",
+      "soru": "\"Avladığım balık tam bir buçuk metreydi\" derken kolları iki yana açmak hangi ilişkiye örnektir?",
+      "secenekler": [
+        "Çatışma",
+        "Yerine geçme",
+        "Beklenti ihlali",
+        "Sızıntı",
+        "Destekleme (tamamlama)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sözsüz hareket sözel mesajı görsel olarak zenginleştirerek destekler ve tamamlar.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-11-39",
+      "soru": "Yöneticinin \"Konuşmak için zamanım var\" derken saatine bakması ve dosyaları karıştırması durumunda alıcı hangi mesajı esas almalıdır ve neden?",
+      "secenekler": [
+        "Sözsüz mesajı; çünkü sözsüz mesajlar plansız ve doğaldır, daha az yanıltıcıdır",
+        "Sözel mesajı; çünkü sözler planlanır ve daha güvenilirdir",
+        "Hiçbirini; çünkü çatışma varsa iletişim yoktur",
+        "Sözel mesajı; çünkü yönetici her zaman doğruyu söyler",
+        "Sözsüz mesajı; çünkü sözsüz mesajlar her zaman planlanır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Çatışma durumunda sözsüz mesaj daha güvenilir sayılır; sözel mesajlar zihinde planlanırken sözsüz mesajlar içten ve plansızdır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-11-40",
+      "soru": "Ünitede bir kişinin iletişimci olarak güvenilirlik ve beceri düzeyinin neyle doğru orantılı olduğu belirtilir?",
+      "secenekler": [
+        "Kullandığı kelime sayısıyla",
+        "Sözsüz mesajları ile sözel ifadeleri arasındaki dürüstlük bağıyla",
+        "Eğitim düzeyiyle",
+        "Ses tonunun yüksekliğiyle",
+        "Giydiği kıyafetin markasıyla"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Güvenilirlik, sözsüz mesajlar ile sözel ifadeler arasındaki dürüstlük bağıyla doğru orantılıdır.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-11-41",
+      "soru": "Ünitede beden dili dışavurumlarının Güney Avrupa ve Kuzey Avrupa'da nasıl değerlendirildiği belirtilir?",
+      "secenekler": [
+        "Güney: rahatlık ve doğallık; Kuzey: eğitim ve terbiye",
+        "Her ikisinde de saygısızlık işareti",
+        "Güney: eğitim ve terbiye; Kuzey: rahatlık ve doğallık",
+        "Güney: zenginlik; Kuzey: yoksulluk",
+        "Her ikisinde de önemsiz sayılır"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Güney Avrupa'da beden dili eğitim ve terbiyenin, Kuzey Avrupa'da rahatlık ve doğallığın göstergesidir.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-11-42",
+      "soru": "Çocukları başlarından okşamanın, başın kutsal ve ruhsal güç merkezi sayılması nedeniyle hoş karşılanmadığı ülkeler hangileridir?",
+      "secenekler": [
+        "Meksika ve Brezilya",
+        "Almanya ve Avusturya",
+        "İtalya ve Yunanistan",
+        "Tayland ve Malezya",
+        "ABD ve Kanada"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Tayland ve Malezya'da baş kutsal ve entelektüel merkez sayılır.",
+      "onemli": [
+        "6.7"
+      ]
+    },
+    {
+      "id": "imaj-11-43",
+      "soru": "Toplantıda kollarını kavuşturan bir kişi için ünitenin önerdiği yaklaşım hangisidir?",
+      "secenekler": [
+        "Kesinlikle savunmaya geçmiştir, hemen sözü kesilmelidir",
+        "Bu hareket hiçbir anlam taşımaz",
+        "Her zaman üşüdüğü anlamına gelir",
+        "Her zaman konuşmacıyı onayladığını gösterir",
+        "Kişi ve ortam incelenmeden kesin yorum yapılmamalı; ipuçları bir bütün olarak değerlendirilmelidir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kol kavuşturma savunma, üşüme ya da yorgunluk gibi farklı anlamlar taşıyabilir; hiçbir sözsüz ipucu bağlamından koparılarak tek başına yorumlanmamalıdır.",
+      "onemli": [
+        "6.8"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,647 @@
+{
+  "unite": 1,
+  "kartlar": [
+    {
+      "on": "İletişimin en genel tanımı",
+      "arka": "Bir mesajın kaynaktan alıcıya bir kanal aracılığıyla aktarılma süreci."
+    },
+    {
+      "on": "Güz'e göre ikna",
+      "arka": "Zor kullanmadan tutum ve davranışları etkilemeyi amaçlayan iletişim süreci."
+    },
+    {
+      "on": "Kitabın ortak ikna tanımı",
+      "arka": "Hedefin tutum ve davranışını istenen yönde değiştirmeyi ya da aynı kalmasını amaçlayan, hedefin rızasıyla gerçekleşen bilinçli iletişim süreci."
+    },
+    {
+      "on": "Aristoteles'e göre iletişimin üç ögesi",
+      "arka": "Konuşmacı, konuşma, dinleyiciler (\"Konuşma Sanatı\" / Rhetoric)."
+    },
+    {
+      "on": "Sağlıklı iletişimin temel koşulu",
+      "arka": "Tarafların ortak (benzer) simgeler sistemine sahip olması; yani birikmiş deneyimlerinin ortak olması."
+    },
+    {
+      "on": "İletişim/ikna sürecinin ögeleri",
+      "arka": "Kaynak, mesaj, kanal, araç, alıcı ve geri bildirim; hepsi bir bağlam içinde. Engellere gürültü denir."
+    },
+    {
+      "on": "Kaynağın en etkili özelliği",
+      "arka": "Güvenilirlik. Onu sağlayan dürüstlüktür; uzmanlık güvenilirliği artırır."
+    },
+    {
+      "on": "Empati",
+      "arka": "İnsanların gerçeği nasıl algılayıp yorumladığını, kendi görüşünden vazgeçmeden anlama yetisi."
+    },
+    {
+      "on": "İletinin iki ögesi",
+      "arka": "İçerik (anlam) ve yapı (simgeler, göstergeler, kodlar)."
+    },
+    {
+      "on": "Etkili mesajın üç özelliği",
+      "arka": "Her iki taraf için anlaşılır, açık ve net, en uygun araçla iletilmiş."
+    },
+    {
+      "on": "Kanal ve araç farkı",
+      "arka": "Kanal iletiyi taşır, araç iletiyi oluşturur. Konuşmada ses telleri kanal, ses ve sözler araçtır."
+    },
+    {
+      "on": "Araç türleri",
+      "arka": "Sunumsal (zaman-mekânla sınırlı), temsili (zaman-mekândan bağımsız; kitap, resim), mekanik ve teknolojik (aktarma işlevi)."
+    },
+    {
+      "on": "Hedef ile alıcı farkı",
+      "arka": "Hedef, iletinin ulaşması istenen kişi; ileti başkasına ulaşırsa o kişi yalnızca alıcıdır."
+    },
+    {
+      "on": "Dört iletişim türü",
+      "arka": "İçsel, kişiler/gruplar arası, örgütsel/kurumsal, kitle iletişimi."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-01-01",
+      "soru": "İkna kavramıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "İkna, bireylerin tutumlarını etkilemeyi amaçlar.",
+        "İknada hedefin rızası önemlidir.",
+        "İkna, bireylerin düşüncelerini etkileyebilir.",
+        "İkna, bireylere çıkar sağlayarak ya da baskı uygulayarak onları yönlendirmektir.",
+        "İkna, mevcut bir tutumun aynı kalmasını da amaçlayabilir."
+      ],
+      "cevap": 3,
+      "aciklama": "İkna bilinçli, rızaya dayalı ve zora başvurmayan bir iletişim sürecidir. Rüşvet, baskı ya da zorlama ikna sayılmaz.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "ikna-01-02",
+      "soru": "\"Konuşma Sanatı\" (Rhetoric) adlı eserinde iletişimin üç temel ögesini konuşmacı, konuşma ve dinleyiciler olarak belirleyen düşünür kimdir?",
+      "secenekler": [
+        "Aristoteles",
+        "Platon",
+        "Sokrates",
+        "Saussure",
+        "McLuhan"
+      ],
+      "cevap": 0,
+      "aciklama": "Aristoteles (MÖ 384–322) Rhetoric eserinde iletişimin üç ögesini konuşmacı, konuşma ve dinleyiciler olarak ortaya koymuştur.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "ikna-01-03",
+      "soru": "Alıcının, kaynağın gönderdiği mesajın kodunu açıp yorumlayabilmesi için öncelikle neyin yeterli olması gerekir?",
+      "secenekler": [
+        "Gürültü düzeyinin",
+        "Kullanılan aracın",
+        "Kaynağın fiziki görünümünün",
+        "Konuşma hızının",
+        "Bilgi birikiminin"
+      ],
+      "cevap": 4,
+      "aciklama": "Alıcının mesajın kodunu çözebilmesi için bilgi birikimi (bilgi düzeyi) yeterli olmalıdır; bu yoruma dayanarak geri bildirimde bulunur.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "ikna-01-04",
+      "soru": "Soydaş'ın aktardığı, kaynağın iletişimde başarılı olması için gereken özellikler arasında aşağıdakilerden hangisi **yer almaz**?",
+      "secenekler": [
+        "Güvenilirlik",
+        "Empati yeteneği",
+        "Güzel ya da yakışıklı olmak",
+        "Kişilik",
+        "İletişim becerisi"
+      ],
+      "cevap": 2,
+      "aciklama": "Listede güvenilirlik, iletişim becerisi, sevilmek, saygınlık, fiziki görünüm, kişilik, empati, eğitim seviyesi ve çevresel-toplumsal-kültürel ögeler vardır. Fiziki görünüm giyim kuşamı da kapsar; güzellik/yakışıklılık ayrı bir özellik olarak sayılmaz.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "ikna-01-05",
+      "soru": "Aşağıdakilerden hangisi ünitede sayılan dört ana iletişim türünden biri **değildir**?",
+      "secenekler": [
+        "Resmî iletişim",
+        "İçsel iletişim",
+        "Kişiler/gruplar arası iletişim",
+        "Örgütsel/kurumsal iletişim",
+        "Kitle iletişimi"
+      ],
+      "cevap": 0,
+      "aciklama": "Dört ana tür içsel, kişiler/gruplar arası, örgütsel/kurumsal ve kitle iletişimidir. \"Resmî iletişim\" bu sınıflandırmada yoktur.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "ikna-01-06",
+      "soru": "Kaynakla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "İletişim sürecinin en önemli unsurudur.",
+        "İletinin ortaya çıkışına başlatıcı kimliğiyle katılır.",
+        "Anlamları simgeler kullanarak gönderen birey ya da gruplardır.",
+        "Empati düzeyi, tutum üzerinde diğer tüm unsurlardan daha yüksek etkiye sahiptir.",
+        "Fiziki görünümü iknada önem taşır."
+      ],
+      "cevap": 3,
+      "aciklama": "Tutum üzerinde diğer unsurlardan daha yüksek etkiye sahip olan özellik empati değil güvenilirliktir.",
+      "onemli": [
+        "4.1",
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-01-07",
+      "soru": "\"İnsanların gerçeği nasıl algılayıp yorumladığını, kendi görüşünden vazgeçmeden anlayabilme yetisi\" aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sempati",
+        "Karizma",
+        "Kişilik",
+        "Saygınlık",
+        "Empati"
+      ],
+      "cevap": 4,
+      "aciklama": "Bu tanım empatiye aittir. Empati, karşıdakinin bakışını anlamayı ama kendi görüşünü bırakmamayı içerir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "ikna-01-08",
+      "soru": "Aşağıdakilerden hangisi etkili bir mesajın özelliklerinden biri olarak **sayılmaz**?",
+      "secenekler": [
+        "Her iki taraf için anlaşılır olması",
+        "Açık olması",
+        "Ayrıntılı (detaylı) olması",
+        "Net olması",
+        "En uygun araçla iletilmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Mesaj anlaşılır, açık-net ve en uygun araçla iletilmiş olmalıdır. Detaylılık bu özellikler arasında sayılmaz; tersine sade anlatım istenir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "ikna-01-09",
+      "soru": "Zaman ve mekândan bağımsız olan, kitap ve resim gibi kültürel değerlerin aktarılmasında kullanılan araçlara ne ad verilir?",
+      "secenekler": [
+        "Sunumsal araçlar",
+        "Temsili araçlar",
+        "Mekanik araçlar",
+        "Teknolojik araçlar",
+        "Kişisel araçlar"
+      ],
+      "cevap": 1,
+      "aciklama": "Temsili araçlar zaman ve mekândan bağımsızdır (kitap, resim). Sunumsal araçlar ise zaman-mekânla sınırlıdır.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "ikna-01-10",
+      "soru": "Hedef/alıcıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Mesajın kodunu açabilmesi için bilgi birikimi yeterli olmalıdır.",
+        "Hedefi tanıyan kaynağın etki gücü artar.",
+        "Kaynak ile hedefe eşit önem verilmelidir.",
+        "Yorumuna bağlı olarak kaynağa geri bildirimde bulunmalıdır.",
+        "İletişim sürecinin görünüşteki öznesidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Alıcı sürecin görünüşteki nesnesidir; özne kaynaktır (gönderici). Diğer ifadeler doğrudur.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "ikna-01-11",
+      "soru": "İknayı, tutum ve davranışları zor kullanmadan etkilemeyi amaçlayan bir iletişim süreci olarak tanımlayan isim kimdir?",
+      "secenekler": [
+        "Madran",
+        "Güz",
+        "Hogan",
+        "Deniz",
+        "Türkan"
+      ],
+      "cevap": 1,
+      "aciklama": "Bu tanım Güz'e aittir. Madran iknayı bilinçli ve planlı etkileme çabası olarak tanımlar.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "ikna-01-12",
+      "soru": "İknayı \"bireyleri bilinçli ve planlı bir şekilde etkileme çabası\" olarak tanımlayan isim aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Madran",
+        "Kaya",
+        "Bilgin",
+        "Babacan",
+        "Kasar"
+      ],
+      "cevap": 0,
+      "aciklama": "Bu kısa tanım Madran'a aittir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ikna-01-13",
+      "soru": "İknayı, bir bireyin etkisiyle başkalarının biliş, tutum veya davranışlarında değişiklik yaratılması olarak tanımlayanlar kimlerdir?",
+      "secenekler": [
+        "Raven ve Haley",
+        "Brembeck ve Howell",
+        "Hovland ve Janis",
+        "Petty ve Cacioppo",
+        "Kağıtçıbaşı ve Soydaş"
+      ],
+      "cevap": 0,
+      "aciklama": "Biliş-tutum-davranış değişikliği vurgusu Raven ve Haley'nin tanımıdır. Brembeck ve Howell güdülerin manipülasyonunu vurgular.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "ikna-01-14",
+      "soru": "Bilgin'e göre ikna, tutumu değiştirilmek istenen kişiyi nasıl inandırmayı içerir?",
+      "secenekler": [
+        "Ödül ve ceza yoluyla",
+        "Duygusal baskı yoluyla",
+        "Akıl yürütme ve kanıtlama yoluyla",
+        "Tekrar ve alışkanlık yoluyla",
+        "Otorite kullanarak"
+      ],
+      "cevap": 2,
+      "aciklama": "Bilgin'e göre ikna, zorlama ya da manipülasyon yerine akıl yürütme ve kanıtlama yoluyla inandırmadır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "ikna-01-15",
+      "soru": "\"İletişimde başarı veya başarısızlığın en büyük faktörü iknadır\" görüşü kime aittir?",
+      "secenekler": [
+        "Ergeç",
+        "Hogan",
+        "Kaya",
+        "Deniz",
+        "Yüksel"
+      ],
+      "cevap": 4,
+      "aciklama": "Bu görüş Yüksel'e aittir.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "ikna-01-16",
+      "soru": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Deniz – İkna, düşünceleri kelimelerle istenen biçimde oluşturma sanatıdır.",
+        "Hogan – İkna, düşünce ve davranışları belli stratejilerle etkileme yeteneğidir.",
+        "Brembeck ve Howell – İkna, insan güdülerinin manipülasyonu yoluyla düşünce ve eylemleri değiştirme girişimidir.",
+        "Madran – İkna, akıl yürütme ve kanıtlama yoluyla inandırmadır.",
+        "Babacan – İkna, hedefin olumlu tutum oluşturmasını ya da tutumunu değiştirmesini sağlama çabasıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Akıl yürütme ve kanıtlama vurgusu Bilgin'e aittir. Madran iknayı bilinçli ve planlı etkileme çabası olarak tanımlar.",
+      "onemli": [
+        "2.3",
+        "2.5",
+        "2.7",
+        "2.8"
+      ]
+    },
+    {
+      "id": "ikna-01-17",
+      "soru": "Zıllıoğlu'na göre iletişim sürecini oluşturan en temel ögeler aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Konuşmacı, konuşma, dinleyiciler",
+        "Kod, gürültü, bağlam",
+        "Ethos, pathos, logos",
+        "Kaynak, ileti, kanal, araç, alıcı/hedef",
+        "Dikkat, ilgi, istek, eylem"
+      ],
+      "cevap": 3,
+      "aciklama": "Zıllıoğlu temel ögeleri kaynak, ileti, kanal, araç ve alıcı/hedef olarak sıralar. Konuşmacı-konuşma-dinleyiciler üçlüsü Aristoteles'indir.",
+      "onemli": [
+        "2.9",
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-01-18",
+      "soru": "İletişimin gerçekleşmesini engelleyen unsurlara genel olarak ne ad verilir?",
+      "secenekler": [
+        "Geri bildirim",
+        "Bağlam",
+        "Kod",
+        "Gürültü",
+        "Kanal"
+      ],
+      "cevap": 3,
+      "aciklama": "Sürece dahil olsalar bile iletişimin gerçekleşmesini engelleyen unsurlara gürültü denir (Soydaş).",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "ikna-01-19",
+      "soru": "İletişim süreci ile ikna süreci arasındaki ilişki için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İkna, iletişimden tamamen bağımsız bir süreçtir.",
+        "İkna sürecinde kaynak yer almaz.",
+        "İkna süreci de iletişim süreciyle benzer ögeler üzerinden işler.",
+        "İkna yalnızca kitle iletişim araçlarıyla gerçekleşir.",
+        "İletişim sürecinde geri bildirim yoktur."
+      ],
+      "cevap": 2,
+      "aciklama": "İkna bir iletişim sürecidir ve kaynak, mesaj, araç, hedef gibi aynı ögeler üzerinden işler.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "ikna-01-20",
+      "soru": "Kaynağın güvenilirliğini sağlayan temel özellik aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Dürüstlük",
+        "Zenginlik",
+        "Fiziki çekicilik",
+        "Yaş",
+        "Ses tonu"
+      ],
+      "cevap": 0,
+      "aciklama": "Güvenilirliği sağlayan özellik dürüstlüktür; çıkar gözetmemek ve konuda uzman olmak da güvenilirliği artırır.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "ikna-01-21",
+      "soru": "Ünitede iletişimin \"en önemli etkileyicisi ve belirleyicisi\" olarak hangi kaynak özelliği gösterilir?",
+      "secenekler": [
+        "Eğitim seviyesi",
+        "Saygınlık",
+        "Fiziki görünüm",
+        "Sevilmek",
+        "Kişilik"
+      ],
+      "cevap": 4,
+      "aciklama": "Kişilik, kaynağın iletişimi kendine özgü biçimde kurmasını sağladığı için iletişimin en önemli etkileyicisi ve belirleyicisi sayılır.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "ikna-01-22",
+      "soru": "İletinin iki ögesi ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İçerik kodlarla, yapı anlamla ilgilidir.",
+        "Yapı yalnızca kullanılan araçtır.",
+        "İçerik ve yapı aynı şeyi ifade eder.",
+        "İçerik anlamla, yapı simge, gösterge ve kodlarla ilgilidir.",
+        "İçerik yalnızca görsel ögelerden oluşur."
+      ],
+      "cevap": 3,
+      "aciklama": "İleti içerik ve yapıdan oluşur: içerik anlatılmak istenen anlamı, yapı ise simgeleri, göstergeleri ve kodları kapsar.",
+      "onemli": [
+        "5.1",
+        "5.2"
+      ]
+    },
+    {
+      "id": "ikna-01-23",
+      "soru": "İkna mesajında olumlu bilgilerin yanında olumsuz bilgilere de yer verilmesinin etkisi nedir?",
+      "secenekler": [
+        "Mesajın anlaşılırlığını azaltır.",
+        "Kaynağın güvenilirliğini ve samimiyetini vurgular.",
+        "Alıcıyı her zaman olumsuz etkiler.",
+        "Gürültüyü artırır.",
+        "Mesajın yalnızca duygulara yönelmesini sağlar."
+      ],
+      "cevap": 1,
+      "aciklama": "Hem olumlu hem olumsuz bilginin verilmesi kaynağın güvenilir ve samimi görünmesini sağlar ve alıcıyı olumlu etkiler.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "ikna-01-24",
+      "soru": "Yüz yüze konuşmada kanal ve araç aşağıdakilerin hangisinde doğru eşleştirilmiştir?",
+      "secenekler": [
+        "Kanal: ses telleri – Araç: ses ve sözler",
+        "Kanal: ses ve sözler – Araç: ses telleri",
+        "Kanal: jest ve mimik – Araç: kulak",
+        "Kanal: dinleyici – Araç: konuşmacı",
+        "Kanal: kitap – Araç: resim"
+      ],
+      "cevap": 0,
+      "aciklama": "Konuşmada ses telleri kanaldır; ortaya çıkan ses ve sözler araçtır. Kanal taşır, araç iletiyi oluşturur.",
+      "onemli": [
+        "6.1",
+        "6.2"
+      ]
+    },
+    {
+      "id": "ikna-01-25",
+      "soru": "Bireylerin orada bulunmasını gerektiren, zaman ve mekânla sınırlı olan ve ses, yüz, beden hareketlerini kapsayan araçlar hangileridir?",
+      "secenekler": [
+        "Temsili araçlar",
+        "Mekanik araçlar",
+        "Teknolojik araçlar",
+        "Kitle iletişim araçları",
+        "Sunumsal araçlar"
+      ],
+      "cevap": 4,
+      "aciklama": "Sunumsal araçlar bireylerin varlığını gerektirir ve zaman-mekânla sınırlıdır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "ikna-01-26",
+      "soru": "Telefon, radyo ve televizyonun dahil olduğu, temel özelliği aktarma işlevi olan araç türü hangisidir?",
+      "secenekler": [
+        "Sunumsal araçlar",
+        "Temsili araçlar",
+        "Mekanik ve teknolojik araçlar",
+        "Sözsüz araçlar",
+        "İçsel araçlar"
+      ],
+      "cevap": 2,
+      "aciklama": "Mekanik ve teknolojik araçların temel özelliği aktarma işlevidir.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "ikna-01-27",
+      "soru": "Kaynağın iletiyi ulaştırmak istediği kişi yerine iletinin başka birine ulaşması durumunda, iletiyi alan bu kişi için ne söylenir?",
+      "secenekler": [
+        "Hem hedef hem alıcıdır.",
+        "Yalnızca hedeftir.",
+        "Yalnızca alıcıdır.",
+        "Kaynaktır.",
+        "Kanaldır."
+      ],
+      "cevap": 2,
+      "aciklama": "Hedef, iletinin ulaşması istenen kişidir. İleti başka birine ulaşırsa o kişi yalnızca alıcıdır; önemli olan hedefin aynı zamanda alıcı olmasıdır.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "ikna-01-28",
+      "soru": "Alıcının kaynağa geri bildirimde bulunmasının iletişim sürecine etkisi nedir?",
+      "secenekler": [
+        "İletişimi tek yönlü hâle getirir.",
+        "Alıcıyı kaynak konumuna geçirerek iletişimi çift yönlü yapar.",
+        "Gürültüyü ortadan kaldırır.",
+        "Kaynağın güvenilirliğini düşürür.",
+        "Mesajın içeriğini yapıya dönüştürür."
+      ],
+      "cevap": 1,
+      "aciklama": "Geri bildirimde bulunan alıcı kaynak konumuna geçer ve iletişim çift yönlü işler.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "ikna-01-29",
+      "soru": "I. Mesajın algılanması\nII. Mesajın kaydedilmesi\nIII. Mesajın yeniden hatırlanması\nİkna sürecinde hedef/alıcı açısından yukarıdakilerden hangileri önemlidir?",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Alıcının mesajı algılaması, kaydetmesi ve yeniden hatırlaması iknada önemlidir; ileti ne kadar hatırlanırsa o kadar etkilidir.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "ikna-01-30",
+      "soru": "İkna sürecinde hazırlanacak mesajların taşıması gereken özellikler arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Dikkat çekici olmak",
+        "İlgi uyandırıcı olmak",
+        "İstek geliştirici olmak",
+        "Harekete geçirici olmak",
+        "Korkutucu olmak"
+      ],
+      "cevap": 4,
+      "aciklama": "İkna mesajı dikkat çekici, ilgi uyandırıcı, istek geliştirici ve harekete geçirici olmalıdır. Korkutuculuk bu listede yer almaz.",
+      "onemli": [
+        "7.6"
+      ]
+    },
+    {
+      "id": "ikna-01-31",
+      "soru": "Aşağıdakilerden hangisi Fuchs'un iletişim tanımına uygundur?",
+      "secenekler": [
+        "En az iki kişi arasında sembollerin değiş tokuş edildiği ve bu sembollere anlam verildiği karşılıklı süreçtir.",
+        "Bir kişinin kendi kendisiyle konuşmasıdır.",
+        "Yalnızca kitle iletişim araçlarıyla yapılan aktarımdır.",
+        "Konuşmacı, konuşma ve dinleyicilerden oluşan sanattır.",
+        "Bilginin tek yönlü olarak aktarılmasıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Fuchs iletişimi en az iki kişi arasında sembollerin değiş tokuşu ve bu sembollere anlam verilmesi olarak tanımlar.",
+      "onemli": [
+        "1.1",
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-01-32",
+      "soru": "Hem sürekliliği hem de değişim ve gelişmeyi içeren kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kod",
+        "Süreç",
+        "Simge",
+        "Bağlam",
+        "Kanal"
+      ],
+      "cevap": 1,
+      "aciklama": "Süreç, bir olayın birbirini izleyen değişmelerle gelişip başka bir olaya dönüşmesidir; süreklilik ile değişim ve gelişmeyi birlikte içerir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "ikna-01-33",
+      "soru": "İletişimde \"anlatmak ve anlaşılmak\" kimin, \"anlamak\" kimin temel amacıdır?",
+      "secenekler": [
+        "Her ikisi de hedefin amacıdır.",
+        "Anlatmak ve anlaşılmak hedefin; anlamak iletişimi başlatanın amacıdır.",
+        "Anlatmak ve anlaşılmak iletişimi başlatanın; anlamak hedefin amacıdır.",
+        "Her ikisi de kanalın işlevidir.",
+        "Her ikisi de gürültünün sonucudur."
+      ],
+      "cevap": 2,
+      "aciklama": "İletişimi başlatan kişi ya da kurum anlatmak ve anlaşılmak ister; hedefin iletişime katılma amacı ise anlamaktır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-01-34",
+      "soru": "Doğru ve sağlıklı iletişimin temel koşulu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kaynağın yüksek sesle konuşması",
+        "Tarafların ortak simgeler sistemine sahip olması",
+        "Mesajın uzun olması",
+        "Kitle iletişim araçlarının kullanılması",
+        "Alıcının kaynaktan daha eğitimli olması"
+      ],
+      "cevap": 1,
+      "aciklama": "Tarafların benzer (ortak) simgeler sistemine, yani birikmiş ortak deneyimlere sahip olması sağlıklı iletişimin temel koşuludur.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "ikna-01-35",
+      "soru": "Ünitede toplumsallaşma sürecinin en temel aracı olarak gösterilen olgu hangisidir?",
+      "secenekler": [
+        "Eğitim",
+        "Ekonomi",
+        "Din",
+        "İletişim",
+        "Hukuk"
+      ],
+      "cevap": 3,
+      "aciklama": "Toplumsallaşma sürecinin en temel aracı iletişimdir; değer ve yargılar iletişimle paylaşılır ve kuşaklara aktarılır.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "ikna-01-36",
+      "soru": "İletişimin toplumsal rolleri ve yaşam biçimini öğrettiğini, var olanı olumladığını ve sistemin sürdürülüp yeniden üretilmesini sağladığını söyleyen isim kimdir?",
+      "secenekler": [
+        "Fiske",
+        "Fuchs",
+        "Oskay",
+        "Çamdereli",
+        "Güngör"
+      ],
+      "cevap": 2,
+      "aciklama": "Bu görüş Oskay'a aittir.",
+      "onemli": [
+        "1.8"
+      ]
+    }
+  ]
+}

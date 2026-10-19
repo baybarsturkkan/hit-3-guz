@@ -1,0 +1,848 @@
+{
+  "unite": 2,
+  "kartlar": [
+    {
+      "on": "İmaj zinciri",
+      "arka": "İmaj → algılama → inanç → düşünce → duygu → tavır ve davranış."
+    },
+    {
+      "on": "\"Nasıl algılanıyorsak öyle biliniriz\"",
+      "arka": "İnsanların bize davranışı, ne olduğumuzdan çok bizi nasıl bildiklerine bağlıdır."
+    },
+    {
+      "on": "Kişisel imajın iki yüzü",
+      "arka": "Dahili (kendimize dönük, genelde ihmal edilir) ve harici (başkalarının zihnindeki \"vekilimiz\")."
+    },
+    {
+      "on": "Öz imaj",
+      "arka": "Kişinin kendini iç aynasında görme biçimi; psikolojide benlik algısı. Öz gerçekten çok uzaksa kişi kendine saygısını yitirir."
+    },
+    {
+      "on": "Algılanan imaj",
+      "arka": "Başkalarının ne olduğumuzu \"sandığı\"; \"Merhumu nasıl bilirdiniz?\" sorusu bunu anlamaya yöneliktir."
+    },
+    {
+      "on": "İdeal (istenen) imaj",
+      "arka": "Kendimizi nasıl görmek ve göstermek istediğimiz; \"Nasıl bilinmek istersiniz?\" sorusu ipucu verir."
+    },
+    {
+      "on": "Karton kahramanlar",
+      "arka": "Karakter üzerine kurulmayan, maske gibi giydirilen ve ilk zorlukta çöken yapay imajlar."
+    },
+    {
+      "on": "Kişisel tutarlılığın ölçüsü",
+      "arka": "Kişisel imajın kişisel gerçeğe yakınlık ve uygunluk derecesi."
+    },
+    {
+      "on": "Kişisel imajın yedi ögesi",
+      "arka": "Görüntü, sözlü iletişim, sözsüz iletişim, diğer iletişim özellikleri, karakter, yeterlilikler, davranış ve tavırlar."
+    },
+    {
+      "on": "İmaj yönetiminin anahtar kelimesi",
+      "arka": "Tutarlılık. İmaj yönetiminin diğer adı algılanma yönetimidir."
+    },
+    {
+      "on": "Algılamanın üç kuralı",
+      "arka": "1) Algı yaratıcıdır (harita arazi değildir). 2) İmaj görsel yolla oluşur. 3) İmaj içten dışa oluşur."
+    },
+    {
+      "on": "Göz–beyin sinirleri",
+      "arka": "Kulak–beyin sinirlerinden yaklaşık 20 kat güçlüdür; bu yüzden isimleri unutur, yüzleri hatırlarız."
+    },
+    {
+      "on": "Kendi gözümüzdeki en önemli imaj",
+      "arka": "Gelecekteki hâlimize ilişkin imaj; çünkü hayal gücü yaratıcıdır."
+    },
+    {
+      "on": "Toplumun duyu organları",
+      "arka": "Kitle iletişim araçları. Aynı mesajın farklı kanallardan ya da tekrar tekrar alınması kalıcı imaj yaratır."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-02-01",
+      "soru": "Kitaba göre kişisel imaj, iş ve sosyal yaşamda başarının yolunu açan ve kişisel gelişimin önemli bir parçası olan nasıl bir beceridir?",
+      "secenekler": [
+        "Teknik bir beceri",
+        "Sosyal bir beceri",
+        "Doğuştan gelen bir yetenek",
+        "Fiziksel bir özellik",
+        "Akademik bir yeterlik"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap, başkaları üzerinde oluşturduğumuz etkiyi, yani kişisel imajı, kişisel gelişimin parçası olan sosyal bir beceri olarak tanımlar.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-02-02",
+      "soru": "Yaşamını başkalarına imaj oluşturarak kazananların tanımına göre aşağıdakilerden hangisi imajın kapsamında **yer almaz**?",
+      "secenekler": [
+        "Kendine güvenme",
+        "Kendini işinin ehli olarak gösterebilme",
+        "Kim olduğunu doğru biçimde anlatabilme",
+        "Kendi hakkındaki algı ile başkalarının algısını birleştirebilme",
+        "Başkalarını gerçek dışı bir görüntüyle etkileme"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İmaj danışmanlarına göre imaj; kendine güvenme, işin ehli görünme, kim olduğunu doğru anlatma ve iki algıyı birleştirme yeteneğidir. Gerçek dışı görüntüyle etkilemek imajın olumsuz tanımlarına (manipülasyon) yakındır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-02-03",
+      "soru": "Kitaptaki \"imaj zinciri\"nin halkaları hangi seçenekte doğru sırayla verilmiştir?",
+      "secenekler": [
+        "İmaj – duygu – düşünce – inanç – davranış",
+        "İmaj – algılama ve inanç – düşünce – duygu – tavır ve davranış",
+        "Davranış – duygu – düşünce – inanç – imaj",
+        "İmaj – davranış – duygu – düşünce – inanç",
+        "Düşünce – imaj – davranış – duygu – inanç"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İmaj algılamayı, imajın oluşturduğu inançlar düşünceleri, düşünceler duyguları, duygular da tavır ve davranışları belirler.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-02-04",
+      "soru": "\"Nasıl algılanıyorsak öyle biliniriz\" ifadesinin anlamı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İnsanların bize davranışı, ne olduğumuzdan çok bizi nasıl bildiklerine bağlıdır.",
+        "Gerçek karakterimiz er geç herkes tarafından bilinir.",
+        "Algı, kişinin kendi kontrolü dışındadır.",
+        "Kişiyi en iyi kendi ailesi tanır.",
+        "İlk izlenim zamanla tamamen silinir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitaba göre insanların bize davranış şekli, bizim ne olduğumuzdan çok bizi nasıl bildiklerine bağlıdır; bu yüzden nasıl bilinmek istiyorsak öyle davranmalıyız.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-02-05",
+      "soru": "Kitaba göre imaj, hangi etkileşimlerle biçimlenen bir imgedir?",
+      "secenekler": [
+        "Kalıtım, beslenme, çevre",
+        "Reklam, tanıtım, satış",
+        "Eğitim, meslek, gelir",
+        "Giyim, makyaj, aksesuar",
+        "Bilgilenme, yargılama, ilişkiler"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İmaj, kendi zihnimizde ya da başkalarının zihninde bilgilenme, yargılama, ilişkiler gibi etkileşimlerle biçimlenen bir imgedir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-02-06",
+      "soru": "Kitaba göre kişisel imajın iki yüzü ve insanların genellikle ihmal ettiği yüz hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Görsel ve işitsel yüz; ihmal edilen işitsel yüzdür",
+        "Resmî ve gayriresmî yüz; ihmal edilen resmî yüzdür",
+        "Dahili ve harici yüz; ihmal edilen dahili (kendimize dönük) yüzdür",
+        "Geçmiş ve gelecek yüz; ihmal edilen gelecek yüzdür",
+        "Dahili ve harici yüz; ihmal edilen harici (başkalarına dönük) yüzdür"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kişisel imajın kendimize dönük (dahili) ve başkalarına dönük (harici) iki yüzü vardır. İnsanlar başkalarının gözündeki imaja odaklandığından dahili yüzü ihmal eder.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-02-07",
+      "soru": "Biz yanlarında değilken insanların hakkımızdaki kararlarını, kafalarındaki \"vekilimiz\" üzerinden verdiği imaj hangisidir?",
+      "secenekler": [
+        "Harici imaj",
+        "Öz imaj",
+        "İdeal imaj",
+        "Kişisel gerçek",
+        "Dahili imaj"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Başkalarının zihnindeki görüntümüz, yani harici imaj, orada bizi temsil eden \"vekilimizdir\".",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-02-08",
+      "soru": "Psikolojide \"benlik algısı\" olarak da adlandırılan ve kişinin kendini iç aynasında görme biçimi olan imaj türü hangisidir?",
+      "secenekler": [
+        "Algılanan imaj",
+        "İdeal imaj",
+        "Sosyal imaj",
+        "Öz imaj",
+        "Harici imaj"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Öz imaj, kişinin kendini iç aynasında görme biçimidir; psikolojide benlik algısı denir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-02-09",
+      "soru": "Kitaba göre kişinin öz imajı ile öz gerçeği arasındaki fark çok açıksa ne olur?",
+      "secenekler": [
+        "Kişi daha karizmatik algılanır.",
+        "Kişinin algılanan imajı güçlenir.",
+        "Kişi ideal imajına daha kolay ulaşır.",
+        "Kişi kendine yönelik saygısını yitirir.",
+        "Kişinin sosyal imajı oluşur."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Öz imaj, sirkteki çarpıtan aynalar gibi yanıltıcı olabilir; öz gerçekle arasındaki fark çok açıksa kişi kendine saygısını yitirir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-02-10",
+      "soru": "Cenazelerde sorulan \"Merhumu nasıl bilirdiniz?\" sorusu, kişisel imajın hangi bileşenini anlamaya yöneliktir?",
+      "secenekler": [
+        "Öz imaj",
+        "İdeal imaj",
+        "Kişisel gerçek",
+        "Dahili imaj",
+        "Algılanan imaj"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu soru, başkalarınca nasıl bilindiğimizi, yani algılanan imajı anlamaya yöneliktir. \"Nasıl bilinmek istersiniz?\" ise ideal imaja ipucu verir.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "imaj-02-11",
+      "soru": "Kitaba göre bir kişinin gerçek karakteri ile başkalarınca algılanan imajı birbirinden çok uzaksa, insanlarda o kişiye karşı hangi duygular uyanır?",
+      "secenekler": [
+        "Hayranlıktan özenmeye kadar olumlu duygular",
+        "Merak ve heyecan",
+        "Kayıtsızlık ve ilgisizlik",
+        "Acıma ve şefkat",
+        "Tutarsızlık duygusundan sahtekârlık hissine kadar olumsuz duygular"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitaba göre bu fark büyükse tutarsızlıktan sahtekârlık hissine kadar pek çok olumsuz duygu ortaya çıkar.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "imaj-02-12",
+      "soru": "Bir kişinin \"Nasıl bilinmek istersiniz?\" sorusuna verdiği yanıt, kişisel imajın hangi bileşeni hakkında ipucu verir?",
+      "secenekler": [
+        "Öz imaj",
+        "Algılanan imaj",
+        "İdeal (istenen) imaj",
+        "Kişisel gerçek",
+        "Sosyal imaj"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İdeal imaj, kendimizi başkalarına nasıl göstermek istediğimizle ilgilidir; bu sorunun yanıtı ona ipucu verir.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "imaj-02-13",
+      "soru": "İdeal imaj tasarlanırken aşağıdakilerden hangisinin dikkate alınması kitapta önerilmez?",
+      "secenekler": [
+        "Kişinin gerçek karakter özellikleri",
+        "İşin ya da sosyal konumun gerekleri",
+        "İlişkide olunan kişi ya da kitlenin beklentileri",
+        "İçten (samimi) olunması",
+        "Başkalarının hoşuna gidecek, kişiye uymayan özelliklerin maske gibi eklenmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kişiye uymayan özellikleri maske gibi geçirmek hatalı ve kısa soluklu bir çalışmadır; ilk zorlukta \"karton kahramanlar\" ortaya çıkar.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "imaj-02-14",
+      "soru": "Kitaba göre imaj karakter üzerine temellendirilmezse ilk zorlukta ne ortaya çıkar?",
+      "secenekler": [
+        "Karton kahramanlar",
+        "Sosyal imaj",
+        "Başarı sarmalı",
+        "Kişisel gerçek",
+        "Görsel yoğunluk"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Karaktere dayanmayan, maske gibi giydirilen imajlar ilk zorlukta \"karton kahramanlar\" yaratır.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "imaj-02-15",
+      "soru": "Kitaba göre kişisel tutarlılığın ölçüsü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Öz imajın ideal imaja benzerliği",
+        "Algılanan imajın olumlu olması",
+        "Kişiyi tanıyan insan sayısı",
+        "Kişisel imajın kişisel gerçeğe yakınlık ve uygunluk derecesi",
+        "Giyimdeki renk uyumu"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kişisel tutarlılığın ölçüsü, kişisel imajın kişisel gerçeğe yakınlık ve uygunluk derecesidir.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "imaj-02-16",
+      "soru": "Kitaba göre imaj kavramı hangi dönemden sonra popüler olmuş ve yaygın kullanımla içi boşalmıştır?",
+      "secenekler": [
+        "1950 sonrası",
+        "1960 sonrası",
+        "1970 sonrası",
+        "1980 sonrası",
+        "2000 sonrası"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İmaj 1980 sonrasının popüler kavramlarından biri olmuş; olur olmaz her yerde kullanıldığı için içeriği boşalmıştır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-02-17",
+      "soru": "Kitaba göre aşağıdakilerden hangisi imajı doğru tanımlar?",
+      "secenekler": [
+        "Kendini gerçekte olamayacağı kadar iyi göstermek",
+        "İnsanları kandırmak için maske takmak",
+        "Yeteneğin ve bilginin yerine geçen bir hile",
+        "İletişimin tüm imkânlarını kullanarak kendini doğru ve etkileyici biçimde ifade etmek",
+        "Basit bir süslenme süreci"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Diğer şıklar kitabın \"imaj ne değildir\" başlığında saydığı yanlış anlamalardır.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-02-18",
+      "soru": "I. İmaj, içimizde saklı gerçek kimliği açığa çıkarmaktır.\nII. İmaj bir iletişim aracı ve bir reklam panosudur.\nIII. İmaj basit bir süslenme sürecidir.\n\nKitaba göre yukarıdaki ifadelerden hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre imaj gerçek kimliği açığa çıkarır, bir iletişim aracı ve reklam panosudur; basit bir süslenme süreci değil, iyi bir kariyerin temelidir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-02-19",
+      "soru": "Kitaba göre başkalarının kafasındaki kişisel imajımızı biçimlendirebilmenin ilk adımı nedir?",
+      "secenekler": [
+        "Giyim tarzımızı değiştirmek",
+        "Bir halkla ilişkiler uzmanı tutmak",
+        "Onların bizi nasıl algıladığını algılamak",
+        "Sosyal medyada görünür olmak",
+        "Kendi öz imajımızı yükseltmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Algıyı yönetmenin yolu algılama mekanizmasını bilmekten geçer; ilk adım, başkalarının bizi nasıl algıladığını algılamaktır.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-02-20",
+      "soru": "Kitaba göre aşağıdakilerden hangisi profesyonel imaja katkıda bulunan, görsel imajın uzantıları olarak sayılır?",
+      "secenekler": [
+        "Tavırlar, göze çarparlık ve şöhret",
+        "Kan grubu, boy ve kilo",
+        "Doğum yeri, yaş ve medeni durum",
+        "Gelir, vergi ve banka hesabı",
+        "Okul, diploma ve not ortalaması"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İmaj \"şemsiye\" bir kavramdır; tavırlar, göze çarparlık ve şöhret görsel imajın uzantılarıdır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-02-21",
+      "soru": "Kitapta sıralanan kişisel imaj ögeleri arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Görüntü",
+        "Sözsüz iletişim",
+        "Karakter",
+        "Yeterlilikler",
+        "Aile geçmişi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yedi öge görüntü, sözlü iletişim, sözsüz iletişim, diğer iletişim özellikleri, karakter, yeterlilikler, davranış ve tavırlardır; aile geçmişi sayılmaz.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-02-22",
+      "soru": "Kitaptaki kişisel imaj ögeleri sınıflamasında \"karizma, özgüven, özsaygı\" hangi başlık altında yer alır?",
+      "secenekler": [
+        "Yeterlilikler",
+        "Karakter",
+        "Davranış ve tavırlar",
+        "Diğer iletişim özellikleri",
+        "Görüntü"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Karizma, özgüven ve özsaygı karakter ögesindedir. Birikim, potansiyel, kişisel gelişim, deneyim ve göze çarparlık ise yeterliliklerdir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-02-23",
+      "soru": "Kitaptaki sınıflamada \"göze çarparlık\" hangi kişisel imaj ögesinin altında yer alır?",
+      "secenekler": [
+        "Karakter",
+        "Sözlü iletişim",
+        "Görüntü",
+        "Yeterlilikler",
+        "Sözsüz iletişim"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yeterlilikler ögesi birikim, potansiyel, kişisel gelişim, deneyim ve göze çarparlığı kapsar.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-02-24",
+      "soru": "Kitaba göre aşağıdakilerden hangisi kişisel imajın \"sözsüz iletişim\" ögesine dahil **değildir**?",
+      "secenekler": [
+        "Beden dili",
+        "Mekân ve zaman kullanımı",
+        "Giysiler ve renkler",
+        "Çevre ve donatılar",
+        "Konuşma ve ses kullanımı"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Konuşma ve ses kullanımı sözlü iletişim ögesidir. Sözsüz iletişim beden dili, mekân ve zaman kullanımı, giysiler, genel görüntü, renkler, çevre ve donatıları kapsar.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-02-25",
+      "soru": "Kitaba göre araba, dizüstü bilgisayar ve cep telefonu gibi modern yaşam ögeleri neyi simgeler?",
+      "secenekler": [
+        "Önemli olma, maddi başarı ve atılganlık",
+        "Alçakgönüllülük ve sadelik",
+        "Teknoloji bağımlılığı",
+        "Gelenekselcilik",
+        "Toplumsal sorumluluk"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu ögeler önemli olma, maddi başarı ve atılganlığı simgeler. Saat, çanta, kalem gibi aksesuarlar ise en kaliteli ve klasik versiyonlarından seçilmelidir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-02-26",
+      "soru": "Saat, el çantası ve kalem gibi aksesuarların seçimiyle ilgili kitapta verilen genel kural aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "En son moda ve renkli olanları seçmek",
+        "En ucuz ve pratik olanları seçmek",
+        "Elden gelen en iyi kalitede ve klasik versiyonlarını seçmek",
+        "Marka logosu belirgin olanları seçmek",
+        "Kurumun verdiği aksesuarları kullanmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Aksesuarlarda genel kural, elden gelen en iyi kaliteyi ve klasik versiyonları seçmektir; karar bulunmak istenen yere göre verilmelidir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-02-27",
+      "soru": "I. İyi davranışlar akılda kalmayabilir ama kötü davranışlar unutulmaz ve bağışlanmaz.\nII. İmajı oluşturan tek bir ögenin eksikliği imajı olumsuz etkiler.\nIII. Biriyle birlikteyken telefon etmek kabul görmüş bir davranıştır.\n\nKitaba göre yukarıdaki ifadelerden hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız I",
+        "I ve II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: I ve II kitapta açıkça yer alır. Biriyle birlikteyken telefon etmek ise kitaba göre oldukça kaba bir davranıştır.",
+      "onemli": [
+        "4.6",
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-02-28",
+      "soru": "İletişimin tüm imkânlarını doğru biçimde kullanarak kendini etkileyici biçimde ifade edebilmeye ne ad verilir ve bu çalışmaların diğer adı nedir?",
+      "secenekler": [
+        "İzlenim yönetimi – kriz yönetimi",
+        "İmaj yönetimi – algılanma yönetimi",
+        "Halkla ilişkiler – reklam",
+        "Kurumsal kimlik – marka yönetimi",
+        "Kişisel gelişim – koçluk"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu tanım imaj yönetimine aittir; kitap bu tarz çalışmalara imaj yönetimi ya da algılanma yönetimi dendiğini belirtir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-02-29",
+      "soru": "Kitaba göre imaj yönetiminde anahtar kelime hangisidir?",
+      "secenekler": [
+        "Tutarlılık",
+        "Şıklık",
+        "Değişim",
+        "Gizem",
+        "Hız"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Rollere uygun ve tutarlı bir profesyonel imaj çizilmelidir; tutarlılık anahtar kelimedir. Bir gün şık, ertesi gün özensiz giyinmek imajı zedeler.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-02-30",
+      "soru": "\"Ne kadar zihin varsa o kadar algı oluşur\" ifadesinden imaj yönetimi için çıkarılan sonuç hangisidir?",
+      "secenekler": [
+        "Algıyı yönetmek imkânsızdır.",
+        "Her zihne ayrı bir imaj sunulmalıdır.",
+        "Algı yalnızca kitle iletişim araçlarıyla yönetilebilir.",
+        "Az sayıda kişiyle iletişim kurmak en iyisidir.",
+        "Algılar arasındaki farklar ne kadar azaltılırsa algı o kadar başarılı yönetilir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitaba göre algı farklılıkları ne kadar azaltılabilirse algı o kadar başarılı yönetilmiş olur.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-02-31",
+      "soru": "Kitaba göre kişi, imaj oluşturmak için başlangıçta kimden, hedefleri büyüdükçe ek olarak kimden profesyonel yardım almalıdır?",
+      "secenekler": [
+        "Psikologdan – avukattan",
+        "Moda tasarımcısından – kuaförden",
+        "İmaj ve iletişim danışmanlarından – halkla ilişkiler uzmanlarından",
+        "Reklam ajansından – yaşam koçundan",
+        "Halkla ilişkiler uzmanından – imaj danışmanından"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Başlangıçta imaj ve iletişim danışmanlarına, hedefler büyüdükçe bunların yanı sıra halkla ilişkiler uzmanlarına başvurmak önerilir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-02-32",
+      "soru": "Algılamanın mekanizmasında akılda tutulması gereken ilk ilke aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Algı yaratıcıdır.",
+        "İmaj görsel yolla oluşur.",
+        "İmaj içten dışa oluşur.",
+        "İlk izlenim değişmez.",
+        "Algı nesneldir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İlk ilke \"algı yaratıcıdır\": bir gerçeğin algılanış biçimi o gerçeği yeniden yaratır. Görsellik ikinci, içten dışa oluşum üçüncü kuraldır.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-02-33",
+      "soru": "Kitaptaki harita–arazi benzetmesinde \"arazi\" ve \"harita\" neyi temsil eder?",
+      "secenekler": [
+        "Arazi imajı, harita gerçeği",
+        "Arazi kitle iletişim araçlarını, harita toplumu",
+        "Arazi gerçekleri (insanları), harita zihinlerdeki imajları",
+        "Arazi ilk izlenimi, harita son izlenimi",
+        "Arazi ideal imajı, harita öz imajı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Gerçekler (insanlar) arazidir, zihinlerdeki imajlar haritadır; \"harita arazinin kendisi değildir\".",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-02-34",
+      "soru": "Kitaba göre bir insanın kişisel imajlarının sayısı en az ne kadardır?",
+      "secenekler": [
+        "Onu tanıyan insanların sayısı kadardır.",
+        "Bir tanedir.",
+        "Üç tanedir (öz, algılanan, ideal).",
+        "Hayatındaki rol sayısı kadardır.",
+        "Bulunduğu kurum sayısı kadardır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bizi algılayan herkesin zihninde bir iz bırakırız; kişisel imajlarımızın sayısı en az bizi tanıyan insanların sayısı kadardır.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-02-35",
+      "soru": "Bir kişiyi tanıyanların çoğunun birbirinden bağımsız olarak onu \"karizmatik\" diye tanımlaması, yani pek çok kişinin kafasında aynı şekilde var olan izlenimler neyi oluşturur?",
+      "secenekler": [
+        "Öz imajı",
+        "İdeal imajı",
+        "Sosyal imajı",
+        "Dahili imajı",
+        "Kişisel gerçeği"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Pek çok insanın kafasında aynı biçimde bulunan izlenimler kişinin sosyal imajını yaratır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-02-36",
+      "soru": "Algılamanın ikinci kuralına göre kişisel imajın ham maddesi nedir?",
+      "secenekler": [
+        "Sözcükler",
+        "Sesler",
+        "Kokular",
+        "Görüntüler",
+        "Dokunuşlar"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İkinci kurala göre kişisel imaj görsel yolla oluşur; imajın ham maddesi görüntülerdir.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-02-37",
+      "soru": "Yeni tanıştığımız kişilerin isimlerini unutup yüzlerini hatırlamamızın nedeni kitapta nasıl açıklanır?",
+      "secenekler": [
+        "Kısa süreli belleğin sınırlı olması",
+        "İsimlerin kültürden kültüre değişmesi",
+        "Yüzlerin daha az ayrıntı içermesi",
+        "Göz–beyin sinirlerinin kulak–beyin sinirlerinden yaklaşık 20 kat daha güçlü olması",
+        "Kulağın yalnızca yüksek sesleri kaydetmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Göz–beyin sinirleri yaklaşık 20 kat güçlü olduğu için dünyayı görsel yoğunluk olarak algılarız; yüz bir resimdir ve daha güçlü kaydedilir. Televizyonun radyodan güçlü etkisi de buna bağlanır.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-02-38",
+      "soru": "\"Kendine güvenen bir insanın başkalarında bıraktığı izlenimlerden biri 'özgüvenli' olacaktır.\" Bu örnek algılamanın hangi kuralını açıklar?",
+      "secenekler": [
+        "Algı yaratıcıdır.",
+        "Harita arazinin kendisi değildir.",
+        "İmaj görsel yolla oluşur.",
+        "İmaj içten dışa doğru oluşur.",
+        "Ne kadar zihin varsa o kadar algı oluşur."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Üçüncü kurala göre imaj içten dışa oluşur; başkalarının bizi algılayışı kendimizi algılayışımıza bağlıdır.",
+      "onemli": [
+        "6.7"
+      ]
+    },
+    {
+      "id": "imaj-02-39",
+      "soru": "Kitaba göre çekingenlik nedir?",
+      "secenekler": [
+        "Doğuştan gelen ve değiştirilemeyen bir özellik",
+        "Bir olumsuz duygu koşullanması ve alışkanlık",
+        "Genetik bir rahatsızlık",
+        "Yalnızca çocukluk dönemine özgü bir durum",
+        "Özgüvenin doğal bir parçası"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitaba göre özgüven öğrenilebilir; çekingenlik ise olumsuz bir duygu koşullanması ve alışkanlıktır.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-02-40",
+      "soru": "Kitaba göre özgüvenli ve mutlu insanların başkalarını kendilerine çekmesinin nedeni aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Dikkatlerini başkalarına yöneltmeleri ve dışa dönük olmaları",
+        "Pahalı giyinmeleri",
+        "Çok konuşmaları",
+        "Yüksek mevkilerde bulunmaları",
+        "Herkesle aynı fikirde olmaları"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Özgüvenli ve mutlu insanlar dikkatlerini başkalarında yoğunlaştırır ve dışa dönüktür; başkalarına içten ilgi duymak onları kendilerine yaklaştırır.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-02-41",
+      "soru": "Kitaba göre başkalarının gözünde saygınlık kazanmanın yolu nedir?",
+      "secenekler": [
+        "Başkalarının beklentilerine her koşulda uymak",
+        "Statü sembollerine yatırım yapmak",
+        "Eleştirilere hiç kulak vermemek",
+        "Kendi gözümüzdeki saygınlığı korumak ve güçlendirmek",
+        "Sürekli başarılarımızdan söz etmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Başkalarının gözüne girmeden önce kendi gözümüze girmeliyiz; saygınlığın yolu kendi gözümüzdeki saygınlığı korumaktır.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-02-42",
+      "soru": "Kendi gözümüzdeki üç kişisel imaj içinde en önemlisi hangisidir ve neden?",
+      "secenekler": [
+        "Geçmişe ilişkin imaj; çünkü deneyimler kalıcıdır",
+        "Şimdiye ilişkin imaj; çünkü yalnızca bugün yaşanır",
+        "Geleceğe ilişkin imaj; çünkü hayal gücü yaratıcıdır",
+        "Geçmişe ilişkin imaj; çünkü başkaları onu hatırlar",
+        "Hepsi eşit önemdedir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kendimizi gelecekte nasıl hayal edersek ona dönüşme olasılığımız yüksektir; çünkü hayal gücü yaratıcıdır.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-02-43",
+      "soru": "Kitaba göre özellikle hızlı yükselen biri için başkalarının gözündeki hangi imaj sınırlayıcı olabilir ve ne yapılmalıdır?",
+      "secenekler": [
+        "Gelecekteki imaj; hedeflerden hiç söz edilmemelidir",
+        "Şimdiki imaj; görünürlük azaltılmalıdır",
+        "İdeal imaj; daha mütevazı davranılmalıdır",
+        "Öz imaj; danışman değiştirilmelidir",
+        "Geçmişteki imaj; tanıdıklara en son hâliyle sık sık görünülmelidir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Geçmişteki imaj hızlı yükselenleri sınırlayabilir; tanıdıklara en son hâlle görünmek ve neler yapıldığını anlatmak gerekir, yoksa kişiyi eski hâliyle bilirler.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-02-44",
+      "soru": "Kitaba göre yüz yüze iletişimde ilk birkaç dakikada yapılan kayıtlar neden çok önemlidir?",
+      "secenekler": [
+        "Çünkü ilk izlenimler kendilerinden sonra gelen izlenimleri biçimlendirir.",
+        "Çünkü sonradan tamamen silinirler.",
+        "Çünkü yalnızca sesler kaydedilir.",
+        "Çünkü karşı taraf bu sürede konsantre olamaz.",
+        "Çünkü bu kayıtlar yalnızca kısa süreli bellekte kalır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İlk izlenimler sonraki izlenimleri biçimlendirir; kirli sakal örneğinde olduğu gibi kişi ilk izlenimi doğrulayan noktalara odaklanır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-02-45",
+      "soru": "Yurt dışındaki Türk kızlarına sorulan \"Neden peçe takmıyorsun?\" sorusu kitapta hangi durumu örneklemek için kullanılır?",
+      "secenekler": [
+        "Algının görsel yolla oluşmasını",
+        "Arazi değiştiği hâlde haritanın aynı kalmasını",
+        "İmajın içten dışa oluşmasını",
+        "Sosyal imajın olumlu olmasını",
+        "Medyanın toplumun duyu organı olmasını"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Türklerin hâlâ tarihî kıyafetlerle yaşadığının sanılması, gerçek (arazi) değiştiği hâlde zihindeki imajın (harita) aynı kaldığını gösterir.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-02-46",
+      "soru": "Kitaba göre başkalarının kafasındaki eskimiş imajımızla ilgili en kontrollü ve kabul edilebilir tutum hangisidir?",
+      "secenekler": [
+        "Herkesin haritasını kendisinin güncellemesini beklemek",
+        "Eski tanıdıklarla görüşmeyi kesmek",
+        "İmajımızı en son gerçeğimize uygun olarak kendimizin yeniden oluşturması",
+        "Eski imajı korumak için değişmemek",
+        "Medya aracılığıyla yeni bir kimlik yaratmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Herkesin haritasını güncellemesi ideal ama pratikte zordur; daha kontrollü tutum imajı en son gerçeğe uygun olarak kendimizin yeniden oluşturmasıdır.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "imaj-02-47",
+      "soru": "Kitapta \"toplumun duyu organları\" olarak nitelenen şey hangisidir?",
+      "secenekler": [
+        "Aile",
+        "Okullar",
+        "Sivil toplum kuruluşları",
+        "Kamuoyu araştırma şirketleri",
+        "Kitle iletişim araçları"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitle iletişim araçları toplumun duyu organlarıdır; olayları aktararak algılama ve bilgilenme sürecimizi başlatır.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "imaj-02-48",
+      "soru": "Kitaba göre kafamızdaki izlenimleri kalıcı imajlara dönüştüren durum aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Mesajı yalnızca bir kez, tek kanaldan almak",
+        "Mesajı yorumsuz almak",
+        "Mesajı yalnızca yüz yüze almak",
+        "Aynı mesajı farklı kanallardan ya da aynı kanaldan tekrar tekrar almak",
+        "Çelişkili mesajlar almak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Farklı kanallardan aynı mesajı almak ya da aynı kanaldan tekrar tekrar almak izlenimleri kalıcı imajlara dönüştürür.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "imaj-02-49",
+      "soru": "Radyo DJ'lerinin seslerinden yola çıkarak yüzlerini zihnimizde canlandırmamız kitapta hangi durumun örneğidir?",
+      "secenekler": [
+        "Yüz yüze iletişim kurmadan oluşan imajların",
+        "Algılanan imajın kişisel gerçekle örtüşmesinin",
+        "Algının içten dışa oluşmasının",
+        "Dahili imajın ihmal edilmesinin",
+        "Başarı sarmalının"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yüz yüze iletişim olmadan da imaj oluşur; görsel veri olmadan oluşan bu imajlar gerçek görüntüyle karşılaşıldığında genelde hayal kırıklığı yaratır.",
+      "onemli": [
+        "9.3"
+      ]
+    }
+  ]
+}

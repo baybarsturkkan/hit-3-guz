@@ -1,0 +1,437 @@
+{
+  "unite": 9,
+  "kartlar": [
+    { "on": "Sağlık iletişiminin doğuş nedeni", "arka": "Farkındalık ve bilinç oluşturma gereği (arz) ile hastalıklardan korunma ilgisi (talep); kamu sağlığı sorunlarını gidermeye yönelik çözüm mekanizması." },
+    { "on": "SHDPP (1971)", "arka": "Stanford Kalp Hastalıklarından Korunma Programı; kardiyologlar ve iletişimciler birlikte; ilk dönüm noktası. Hedefler: egzersiz, sigarayı bırakma, beslenme, stres azaltma." },
+    { "on": "ICA'da 1972", "arka": "Uluslararası İletişim Derneği bünyesinde Tedavi Edici İletişim ilgi grubu kuruldu." },
+    { "on": "ICA'da 1975", "arka": "Tedavi Edici İletişim Bölümü'nün adı \"Sağlık İletişimi\" oldu; alanın ikinci dönüm noktası." },
+    { "on": "İsim değişikliğinin anlamı", "arka": "Kişilerarası iletişimle sınırlı alan; ikna süreci, kitle iletişimi, kampanyalar ve sağlık hizmeti organizasyonlarına açıldı." },
+    { "on": "Alanın odak noktaları", "arka": "Sağlık tutumları, inançlar, sağlık davranışı, iletişim ile sağlık arasındaki ilişkiler." },
+    { "on": "Ergun'a göre kuram", "arka": "Öneriler sistemi; geçicidir ama geçici kesinlik taşır; \"ne\" ve \"nedir\"i tanımlar, araştırma varsayımları kurmaya yarar." },
+    { "on": "Şencan'a göre kuram", "arka": "Belli ölçüde kanıtlanmış hipotezlere dayanan açıklama ve kanıtlar topluluğu; tek araştırma yetmez, birbirini teyit eden çok araştırma gerekir." },
+    { "on": "Krebs ve ark.: iki büyük araştırma alanı", "arka": "Sağlık hizmetleri dağıtım dalı ve sağlığın geliştirilmesi konusu; birbirine bağımlı." },
+    { "on": "Sağlık hizmetleri dağıtım dalı", "arka": "Hizmet sağlayıcı–hasta ilişkileri, tedavi edici iletişim, çalışanlar, hizmet kararları, sosyal destek." },
+    { "on": "Sağlığın geliştirilmesi konusu", "arka": "Medyanın kamu sağlığı için etkin kullanımı; ikna edici sağlık iletişim kampanyalarının geliştirilmesi, uygulanması, değerlendirilmesi." },
+    { "on": "Beş düzeyde araştırma", "arka": "Kişinin zihninde (içsel), kişilerarası, grup, kurumsal, toplumsal sağlık iletişimi." },
+    { "on": "Düzeylere örnekler", "arka": "Kişilerarası: hekim–hasta.\nGrup: destek grupları, etik komiteleri, aileler.\nKurumsal: kurum içi bilgi akışı.\nToplumsal: medya yoluyla sağlık bilgisi." },
+    { "on": "Beslendiği alanlar", "arka": "Kuramsal: sosyal bilimler (iletişim, sosyoloji, psikoloji, dilbilim, antropoloji). Teknik: beşeri bilimler (felsefe, etik, tiyatro, edebiyat…)." }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-09-01",
+      "soru": "Sağlık iletişimi nerede ve ne zaman ortaya atılmış ve hangi bilimler içinde gelişmeye başlamıştır?",
+      "secenekler": [
+        "1970'lerde ABD'de; Kuzey Amerika iletişim bilimleri içinde",
+        "1950'lerde Avrupa'da; sosyoloji içinde",
+        "1990'larda Türkiye'de; tıp bilimleri içinde",
+        "1920'lerde İngiltere'de; psikoloji içinde",
+        "1960'larda Kanada'da; ekonomi içinde"
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlık iletişimi 1970'lerde ABD'de ortaya atılmış ve Kuzey Amerika iletişim bilimleri çalışmaları içinde gelişmeye başlayan çok yönlü bir alan olarak kurumsallaşmıştır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "saglik-09-02",
+      "soru": "Aşağıdakilerden hangisi sağlık iletişimi alanının ortaya çıkışında etkili olmuş etkenlerden biri **değildir**?",
+      "secenekler": [
+        "Sağlık konusunda farkındalık oluşturma gereği",
+        "Sağlık konusunda bilinç oluşturma gereği",
+        "Hastalıklardan korunma konusundaki ilgi",
+        "Kamu sağlığı sorunlarının ve ihtiyaçlarının giderilmesine yönelik çözüm arayışı",
+        "Sağlık uzmanları dışındaki kişilerin bilinç oluşturmasının yanlış bulunması"
+      ],
+      "cevap": 4,
+      "aciklama": "Alan, farkındalık ve bilinç oluşturma gereği (arz) ile hastalıklardan korunma ilgisi (talep) nedeniyle, kamu sağlığı sorunlarını gidermeye yönelik bir çözüm bileşeni olarak doğmuştur.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "saglik-09-03",
+      "soru": "1971'de ABD'de yayımlanan ve sağlık iletişimi alanını bir dönüm noktasına ulaştıran program hangisidir?",
+      "secenekler": [
+        "Healthy People 2010",
+        "Lalonde Raporu",
+        "Stanford Kalp Hastalıklarından Korunma Programı (SHDPP)",
+        "Ottawa Sözleşmesi",
+        "Sağlıkta Dönüşüm Programı"
+      ],
+      "cevap": 2,
+      "aciklama": "Başlarda gelişigüzel ilerleyen alan 1971'de yayımlanan Stanford Kalp Hastalıklarından Korunma Programı (SHDPP) ile dönüm noktasına ulaşmıştır; program kardiyoloji uzmanları ile iletişimcilerin birlikte yürüttüğü kamu merkezli bir çabadır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "saglik-09-04",
+      "soru": "SHDPP'de halkın hangi konularda ikna edilmesi amaçlanmıştır?\nI. Düzenli egzersiz alışkanlığı\nII. Sigarayı bırakma\nIII. Beslenme değişiklikleri\nIV. Stresin azaltılması",
+      "secenekler": ["Yalnız I ve II", "II ve III", "I, II ve III", "I, III ve IV", "I, II, III ve IV"],
+      "cevap": 4,
+      "aciklama": "SHDPP düzenli egzersiz, sigarayı bırakma, beslenme değişiklikleri ve stresin azaltılması konularında halkı ikna etmeyi amaçlamıştır.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "saglik-09-05",
+      "soru": "Aşağıdaki konulardan hangisi için sağlık iletişimi yoluyla insanların ikna edilmeye çalışılması SHDPP'nin hedefleri açısından **anlamlı değildir**?",
+      "secenekler": [
+        "Her öğün kırmızı et yenmesi",
+        "Düzenli egzersiz alışkanlığı",
+        "Sigarayı bırakma",
+        "Beslenme değişiklikleri",
+        "Stresin azaltılması"
+      ],
+      "cevap": 0,
+      "aciklama": "Kalp hastalıklarından korunmak için egzersiz, sigarayı bırakma, beslenme değişiklikleri ve stres azaltma hedeflenir; her öğün kırmızı et yemek bunlardan değildir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "saglik-09-06",
+      "soru": "Sağlık iletişiminin ayrı ve özel bir alan olarak var olmasını haklılaştıran girişimler arasında aşağıdakilerden hangisi sayılır?",
+      "secenekler": [
+        "Tıp fakültelerinin açılması",
+        "Uyuşturucu ve madde bağımlılığından korunma ve AIDS gibi hastalıklar için yürütülen benzer girişimler",
+        "Sigorta şirketlerinin kurulması",
+        "Hıfzısıhha okullarının açılması",
+        "İlaç patentlerinin korunması"
+      ],
+      "cevap": 1,
+      "aciklama": "Sonraki yıllarda uyuşturucu–madde bağımlılığından korunma ve tedavi süreci belirsiz AIDS gibi hastalıklar için de benzer girişimler yapılmış; bunlar sağlık iletişiminin ayrı bir alan olarak var olmasını haklılaştırmıştır.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "saglik-09-07",
+      "soru": "1972'de Uluslararası İletişim Derneği (ICA) bünyesinde hangi grup kurulmuştur?",
+      "secenekler": [
+        "Sağlık İletişimi Bölümü",
+        "Sağlık Pazarlaması Grubu",
+        "Tedavi Edici İletişim ilgi grubu",
+        "Halk Sağlığı Komitesi",
+        "Medya ve Sağlık Birliği"
+      ],
+      "cevap": 2,
+      "aciklama": "İletişimin sağlık hizmetleri ve sağlığı geliştirmedeki rolüne ilişkin literatürün artması üzerine akademisyenler 1972'de ICA'da Tedavi Edici İletişim ilgi grubunu kurmuştur; bu, modern sağlık iletişiminin başlangıcındaki en etkili olaylardandır.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "saglik-09-08",
+      "soru": "ICA'nın 1975'teki yıllık toplantısında Tedavi Edici İletişim Bölümü üyeleri ne kararı almıştır?",
+      "secenekler": [
+        "Bölümü kapatmak",
+        "Bölümü sağlık bakanlıklarına bağlamak",
+        "Gruba \"Sağlık İletişimi\" adının verilmesini oylamak",
+        "Sosyal pazarlamayı yasaklamak",
+        "Kuramsal çalışmaları durdurmak"
+      ],
+      "cevap": 2,
+      "aciklama": "1975'te grubun adının \"Sağlık İletişimi\" olması oylanmış; bu, alanın ikinci dönüm noktası olmuş ve iletişimin sağlığı etkilediği birçok yönün bulunduğunu kesin biçimde ortaya koymuştur.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "saglik-09-09",
+      "soru": "\"Tedavi edici iletişim\" teriminden \"sağlık iletişimi\" terimine geçişin alana kazandırdığı genişleme aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Alanın yalnızca hekim–hasta ilişkisiyle sınırlanması",
+        "Alanın yalnızca ilaç tanıtımına odaklanması",
+        "Alanın tamamen tıp eğitimine dönüşmesi",
+        "Alanın ikna süreci, kitle iletişimi, iletişim kampanyaları ve sağlık hizmeti organizasyonlarıyla ilişkilendirilmesi",
+        "Alanın siyasetten ayrılması"
+      ],
+      "cevap": 3,
+      "aciklama": "Kişilerarası iletişimle sınırlı kalan alan, isim değişikliğiyle ikna süreci, kitle iletişimi, iletişim kampanyaları ve sağlık hizmeti organizasyonlarıyla da ilişkilendirilmiştir.",
+      "onemli": ["1.8"]
+    },
+    {
+      "id": "saglik-09-10",
+      "soru": "Aşağıdakilerden hangisi sağlık iletişimi alanında odaklanılan noktalardan biri **değildir**?",
+      "secenekler": [
+        "Sağlık tutumları",
+        "İnançlar",
+        "Sağlık davranışı",
+        "İletişim ile sağlık arasındaki ilişkiler",
+        "İletişim ile paleografi arasındaki bağlantılar"
+      ],
+      "cevap": 4,
+      "aciklama": "Alanın temel odak noktaları sağlık tutumları, inançlar, sağlık davranışı ve iletişim ile sağlık arasındaki ilişkilerdir; paleografi bunlar arasında yer almaz.",
+      "onemli": ["1.9"]
+    },
+    {
+      "id": "saglik-09-11",
+      "soru": "Aşağıdakilerden hangileri sağlık iletişimi alanının kurumsallaşmasında etkili olmuştur?\nI. İletişimin sağlık hizmetlerindeki ve sağlığın geliştirilmesindeki rolüne ilişkin literatürün artması\nII. İletişimin sağlığı ve sağlık hizmetlerini etkilediği birçok yönün anlaşılması\nIII. Sağlığın iletişim araştırmaları için meşru bir konu olması",
+      "secenekler": ["Yalnız I", "Yalnız II", "Yalnız III", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Üçü de kurumsallaşmada etkili olmuştur: literatürün artması, iletişimin sağlığı etkilediği çok sayıda yönün anlaşılması ve sağlığın iletişim araştırmaları için meşru bir konu olması.",
+      "onemli": ["1.6", "1.7"]
+    },
+    {
+      "id": "saglik-09-12",
+      "soru": "Ergun'a göre kuramla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "Kuramlar değişmez ve kesindir.",
+        "Kuram yalnızca deneylerden oluşur.",
+        "Kuram bir öneriler sistemidir; kuramlar bilimlerdeki evrimle değişir, bu onların geçici olduğunu gösterir ama geçici kesinlik taşımalarını engellemez.",
+        "Kuram araştırma yönteminden sonra kurulur.",
+        "Kuram yalnızca doğa bilimlerine özgüdür."
+      ],
+      "cevap": 2,
+      "aciklama": "Ergun'a göre kuram, gözlem, deney ve bilimsel verilerin kurduğu bir öneriler sistemidir; geçicidir ama geçici kesinlik taşır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "saglik-09-13",
+      "soru": "Ergun'a göre kuram hangi işleve sahiptir ve varsayım kurulduktan sonra sıra neye gelir?",
+      "secenekler": [
+        "\"Ne\" ve \"nedir\"i tanımlar, araştırma varsayımları kurmaya yarar; sıra yönteme gelir.",
+        "Sonuçları yorumlar; sıra yayına gelir.",
+        "Bütçeyi belirler; sıra uygulamaya gelir.",
+        "Veriyi toplar; sıra kuramın reddine gelir.",
+        "Hipotezi kanıtlar; sıra yeni kurama gelir."
+      ],
+      "cevap": 0,
+      "aciklama": "Kuram \"ne\" ve \"nedir\"i tanımlar ve araştırma varsayımları kurmaya yarar; Ergun'a göre varsayımın kurulmasından sonra araştırmaya uygulanacak yöntem gelir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "saglik-09-14",
+      "soru": "Erdoğan'a göre kuram nedir ve araştırma tasarımı neye oturtulur?",
+      "secenekler": [
+        "Veri toplama aracıdır; istatistiksel temele oturtulur.",
+        "Bir soruna bakış açısıdır; araştırma tasarımı kuramsal çerçeveyle epistemolojik bir temele oturtulur.",
+        "Deney sonucudur; laboratuvar temeline oturtulur.",
+        "Kanun maddesidir; hukuki temele oturtulur.",
+        "Yalnızca bir varsayımdır; ekonomik temele oturtulur."
+      ],
+      "cevap": 1,
+      "aciklama": "Erdoğan'a göre kuram, bilimde bir soruna bakış açısıdır; soru seçiminde, inceleme biçiminde ve yorumda farklı yaklaşımlar kuramdır. Tasarım, kuramsal çerçeveyle epistemolojik bir temele oturur.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "saglik-09-15",
+      "soru": "Şencan'a göre kuramla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kuram, belli ölçüde kanıtlanmış hipotezlere dayanan açıklama ve kanıtlar topluluğudur.",
+        "Kuram hipotezlerden üretilir ve yeni hipotezlerin üretilmesine olanak sağlar.",
+        "Çok sayıda araştırmanın birbirini teyit eden sonuçları kuramı güçlendirir.",
+        "Tek bir çalışma kuram kurmaya yeter.",
+        "Kuramsal çerçeve genel çerçeveyi ve daraltılmış özgün konu alanını yansıtmalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Şencan'a göre kuram tek bir çalışmayla kurulmaz; birbirini doğrulayan çok sayıda araştırma gerekir.",
+      "onemli": ["2.4", "2.5"]
+    },
+    {
+      "id": "saglik-09-16",
+      "soru": "Wright ve arkadaşlarına göre günümüzün sağlık sorunlarının azaltılması neyle olanaklıdır?",
+      "secenekler": [
+        "Yeni hastaneler kurarak",
+        "Sağlık harcamalarını kısarak",
+        "İlaç fiyatlarını yükselterek",
+        "Sağlık tedarikçileri, hastalar, araştırmacılar, kamu sağlığı liderleri ve halk arasındaki iletişimi geliştirerek",
+        "Sağlık iletişimini sınırlandırarak"
+      ],
+      "cevap": 3,
+      "aciklama": "Wright ve arkadaşlarına göre sorunlar; hizmet sağlayıcılar, hastalar, araştırmacılar, halk sağlığı liderleri ve halk arasındaki iletişim güçlendirilerek azaltılabilir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "saglik-09-17",
+      "soru": "İletişim dünyasından bakıldığında sağlık sorunlarının çoğunda üretici bir etken olarak ne görülür?",
+      "secenekler": [
+        "Yetersiz hekim sayısı",
+        "İletişimsizlik (yanlış iletişim dâhil)",
+        "Aşırı ilaç kullanımı",
+        "Hastanelerin çokluğu",
+        "Teknolojinin yaygınlığı"
+      ],
+      "cevap": 1,
+      "aciklama": "Temeldeki sorun sağlık olsa da bu sorunların çoğunda iletişimsizlik (yanlış iletişim de dâhil) üretici bir etkendir (Sezgin).",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "saglik-09-18",
+      "soru": "Wright ve arkadaşlarına göre sağlık iletişiminin etkileri arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Hastalıkların ortaya çıkma sıklığını düşürmeye yardımcı olmak",
+        "Bireylerin ıstıraplarını azaltmaya yardımcı olmak",
+        "Ölüm oranlarını düşürmeye yardımcı olmak",
+        "Toplum üyelerinin sağlık hizmetlerinden memnuniyetini sağlamak",
+        "Sağlık hizmetlerinin maliyetini sıfırlamak"
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlık iletişimi hastalık sıklığını, acıyı ve ölüm oranlarını düşürmeye ve toplumun sağlık hizmetlerinden memnuniyetini artırmaya yardım eder; maliyeti sıfırlamaktan söz edilmez.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "saglik-09-19",
+      "soru": "Üniteye göre fiziksel olarak sağlıklı kişinin psikolojik ve/veya sosyal sağlığı yerinde değilse ne söylenebilir?",
+      "secenekler": [
+        "Kişi tamamen sağlıklıdır.",
+        "Sağlıklı olma durumundan söz edilemez; psikolojik/sosyal sağlıksızlık da sağlık sorunudur.",
+        "Yalnızca psikologlar ilgilenmelidir.",
+        "Sağlık iletişimi bu kişiye uygulanamaz.",
+        "Sorun yalnızca ekonomiktir."
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlığın psikolojik ve sosyal boyutları da vardır; fiziksel olarak sağlıklı kişide psikolojik/sosyal sağlıksızlık varsa sağlıklı olma durumundan söz edilemez.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "saglik-09-20",
+      "soru": "Krebs ve arkadaşlarına göre sağlık iletişimi alanını kuramsal olarak ve teknik olarak hangi bilim gruplarından beslenir?",
+      "secenekler": [
+        "Kuramsal: beşeri bilimler; teknik: sosyal bilimler",
+        "Kuramsal: doğa bilimleri; teknik: mühendislik",
+        "Kuramsal ve teknik olarak yalnızca tıp",
+        "Kuramsal: sosyal bilimler (iletişim, sosyoloji, psikoloji, dilbilim, antropoloji); teknik: beşeri bilimler (konuşma sanatı, felsefe, sanat, etik, tiyatro, edebiyat)",
+        "Kuramsal: hukuk; teknik: ekonomi"
+      ],
+      "cevap": 3,
+      "aciklama": "Teoride interdisipliner olarak sosyal bilimlerden, teknik olarak beşeri bilimlerden beslenir; ayrıca birçok uzmanlık alanının (sağlık işkolları, eğitim, yönetim, hukuk, pazarlama, dinbilim) ilke ve kurallarını uygular.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "saglik-09-21",
+      "soru": "Krebs ve arkadaşlarının sağlık iletişimi alanına özgü olarak belirttiği birbirine bağımlı iki büyük araştırma alanı hangileridir?",
+      "secenekler": [
+        "Sağlık hizmetleri dağıtım dalı ve sağlığın geliştirilmesi konusu",
+        "Tıbbi model ve çevresel uyumlanma modeli",
+        "Kişilerarası ve kitle iletişimi",
+        "Sağlık hukuku ve sağlık ekonomisi",
+        "Kuram ve uygulama"
+      ],
+      "cevap": 0,
+      "aciklama": "İki alan: (1) sağlık hizmetleri dağıtım dalı, (2) medyanın halk sağlığını yükseltmek üzere nasıl ve hangi mesajlarla kullanılacağını inceleyen sağlığın geliştirilmesi.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "saglik-09-22",
+      "soru": "Sağlık hizmetleri dağıtım dalı hangi konulara odaklanır?",
+      "secenekler": [
+        "İkna edici sağlık kampanyalarının tasarımı",
+        "Medyanın kamu sağlığını geliştirmedeki rolü",
+        "Hizmet sağlayıcı–hasta ilişkileri, tedavi edici iletişim, çalışanlar, hizmet kararlarının verilmesi ve sosyal desteğin sağlanması",
+        "Sağlıkla ilgili kitle iletişimi içeriklerinin üretimi",
+        "İlaç reklamlarının düzenlenmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Dağıtım dalı sağlık hizmeti sunumunu doğrudan etkileyen yönlere odaklanır: hizmet sağlayıcı–hasta ilişkileri, tedavi edici iletişim, sağlık çalışanları, hizmet kararları ve sosyal destek.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "saglik-09-23",
+      "soru": "Sağlığın geliştirilmesi konusu hangi çalışmalara odaklanır?",
+      "secenekler": [
+        "Hastane yönetimi",
+        "Hekim–hasta görüşmeleri",
+        "Ağır sağlık risklerini önleyip halk sağlığını yükseltmeye yönelik ikna edici kampanyaların hazırlanması, yürütülmesi ve değerlendirilmesi",
+        "Tıp eğitiminin planlanması",
+        "Sağlık sigortası hesaplamaları"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlığın geliştirilmesi alanı, medyanın kamu sağlığını geliştirmek için etkin kullanımını ve ikna edici sağlık iletişim kampanyalarının geliştirilmesini, uygulanmasını ve değerlendirilmesini inceler.",
+      "onemli": ["3.8"]
+    },
+    {
+      "id": "saglik-09-24",
+      "soru": "Krebs ve arkadaşlarının sınıflamasına göre sağlık iletişimi araştırmaları hangi düzeylerde ele alınır?",
+      "secenekler": [
+        "Yerel, ulusal, uluslararası",
+        "Kişinin zihninde, kişilerarası, grup, kurumsal ve toplumsal",
+        "Tıbbi, ekonomik, hukuki, siyasi, kültürel",
+        "Bireysel ve toplumsal olmak üzere iki düzeyde",
+        "Yazılı, sözlü ve görsel"
+      ],
+      "cevap": 1,
+      "aciklama": "Beş düzey: kişinin kendi zihninde oluşan, kişilerarası, grup, kurumsal ve toplumsal sağlık iletişimi araştırmaları.",
+      "onemli": ["3.9"]
+    },
+    {
+      "id": "saglik-09-25",
+      "soru": "Aşağıdakilerden hangisi \"kişinin kendi zihninde oluşan sağlık iletişimi araştırmaları\" ile ilgilidir?",
+      "secenekler": [
+        "İnsanların sağlıkla ilgili mesajlara yönelik düşünceleri",
+        "Sağlık görüşmelerinde bilgi değiş tokuşu",
+        "Gündelik hayattaki ilişkilerin sağlığa etkisi",
+        "Sağlık kurumlarındaki bilgi akışı",
+        "Medya aracılığıyla iletilen sağlık bilgisinin yayılması"
+      ],
+      "cevap": 0,
+      "aciklama": "İçsel süreçler yani insanların tutumları, inançları, değerleri ve sağlık mesajlarına yönelik düşünceleri bu gruptadır.",
+      "onemli": ["3.10"]
+    },
+    {
+      "id": "saglik-09-26",
+      "soru": "Aşağıdakilerden hangisi \"kişilerarası sağlık iletişimi araştırmaları\" ile ilgilidir?",
+      "secenekler": [
+        "İnsanların sağlıkla ilgili mesajlara yönelik düşünceleri",
+        "Sağlık kurumlarındaki bilgi akışı",
+        "Medya aracılığıyla iletilen sağlık bilgisinin nasıl üretildiği",
+        "Kültürün hastalık algısındaki rolü",
+        "Hekim–hasta ilişkileri ve gündelik hayattaki ilişkilerin sağlığa etkisi"
+      ],
+      "cevap": 4,
+      "aciklama": "Kişilerarası araştırmalar ilişkilerin sağlık sonuçlarına etkisini inceler: tedarikçi/tüketici ilişkisi, sağlık eğitimi, tedavi edici etkileşim ve bilgi değiş tokuşu; örnek hekim–hasta ilişkileridir.",
+      "onemli": ["3.11"]
+    },
+    {
+      "id": "saglik-09-27",
+      "soru": "Aşağıdakilerden hangisi \"grup sağlık iletişimi araştırmaları\" ile ilgilidir?",
+      "secenekler": [
+        "Medya aracılığıyla iletilen sağlık bilgisi",
+        "Sağlık çalışanlarının, destek gruplarının, etik komitelerinin ve ailelerin önemli kararları alırken bilgiyi paylaşırken koordinasyonları",
+        "Kişinin tutum ve inançları",
+        "Sağlık kurumlarındaki çalışan–yönetim ilişkileri",
+        "Kültürün sağlık algısındaki rolü"
+      ],
+      "cevap": 1,
+      "aciklama": "Grup sağlık iletişimi araştırmaları sağlık çalışanlarının, destek gruplarının, etik komitelerinin ve ailelerin önemli sağlık kararları alırken sağlık bilgisini paylaşırken birbirleriyle koordinasyonunu inceler.",
+      "onemli": ["3.12"]
+    },
+    {
+      "id": "saglik-09-28",
+      "soru": "Aşağıdakilerden hangisi \"kurumsal sağlık iletişimi araştırmaları\" ile ilgilidir?",
+      "secenekler": [
+        "İnsanların sağlık mesajlarına yönelik düşünceleri",
+        "Hekim–hasta görüşmeleri",
+        "Sağlık kurumlarındaki bilgi akışı ve çalışan–yönetim ilişkileri",
+        "Medyadaki sağlık haberleri",
+        "Kültürlerarası sağlık farklılıkları"
+      ],
+      "cevap": 2,
+      "aciklama": "Kurumsal araştırmalar sağlık kurumlarına odaklıdır: kurumlardaki bilgi akışı, çalışan–yönetim ilişkileri, grupların koordinasyonu ve iletişimin hizmet sunum sistemlerinde yer alması.",
+      "onemli": ["3.13"]
+    },
+    {
+      "id": "saglik-09-29",
+      "soru": "\"Toplumsal sağlık iletişimi araştırmaları\" neye odaklanır?",
+      "secenekler": [
+        "Kurum içi çalışan ilişkilerine",
+        "Hekim–hasta ilişkisine",
+        "Kişinin içsel inançlarına",
+        "Etik komitelerinin koordinasyonuna",
+        "Medya aracılığıyla bireylere iletilen sağlık bilgisinin nasıl üretildiği, yayıldığı ve uygulandığına"
+      ],
+      "cevap": 4,
+      "aciklama": "Toplumsal araştırmalar, sağlık eğitimi, sağlığın geliştirilmesi ve hizmet uygulamalarını teşvik için medya aracılığıyla bireylere iletilen sağlık bilgisine ve onun üretimi, yayılması ve uygulanmasına odaklanır.",
+      "onemli": ["3.14"]
+    },
+    {
+      "id": "saglik-09-30",
+      "soru": "Aşağıdakilerden hangileri sağlık iletişimi araştırma alanları kapsamındadır?\nI. Grup sağlık iletişimi araştırmaları\nII. Toplumsal sağlık iletişimi araştırmaları\nIII. Sağlığın kültürlerarası boyutu üzerine araştırmalar\nIV. Medyanın sağlığa ilişkin algıyı şekillendirmedeki rolü üzerine araştırmalar\nV. Yeni teknolojilerin sağlık bilgisinin yayımındaki rolü üzerine araştırmalar",
+      "secenekler": ["I, II ve III", "II, III ve IV", "III, IV ve V", "I, II, III ve IV", "I, II, III, IV ve V"],
+      "cevap": 4,
+      "aciklama": "Beş düzeyin yanında kültürlerarası boyut, medyanın sağlık algısını şekillendirmedeki rolü ve yeni teknolojilerin bilgi yayımındaki rolü üzerine araştırmalar da vardır; hepsi kapsamdadır.",
+      "onemli": ["3.15"]
+    },
+    {
+      "id": "saglik-09-31",
+      "soru": "Kitaba göre sağlık iletişiminin geniş bir araştırma alanını kapsamasının nedeni nedir?",
+      "secenekler": [
+        "Yalnızca tek bir kanalı incelemesi",
+        "Yalnızca hekimleri incelemesi",
+        "İletişimin farklı düzeylerini ve kanallarını sosyal kapsamın geniş bir aralığında konu edinmesi",
+        "Yalnızca medyaya odaklanması",
+        "Yalnızca bireysel iletişimi ele alması"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık iletişimi iletişimin farklı düzey ve kanallarını sosyal kapsamın geniş bir aralığında konu edindiği için oldukça geniş bir araştırma alanını kapsar.",
+      "onemli": ["3.9"]
+    }
+  ]
+}

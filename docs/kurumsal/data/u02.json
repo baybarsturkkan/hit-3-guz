@@ -1,0 +1,526 @@
+{
+  "unite": 2,
+  "kartlar": [
+    { "on": "\"Kültür\" sözcüğünün kökeni", "arka": "Latince colere (toprağı işlemek) fiilinden türeyen cultura (tarım). Aydınlanma ile \"medenileşme\" anlamını kazandı." },
+    { "on": "Herder'in katkısı", "arka": "Kültür kavramını çoğullaştırdı: tek evrensel medeniyet yerine farklı toplumların özgün kültürleri." },
+    { "on": "Williams'a göre kültür", "arka": "\"Bütün bir yaşam biçimi\". \"Kültür sıradandır\" diyerek kültürü demokratikleştirdi." },
+    { "on": "Kültürel Çalışmaların üç ayağı", "arka": "Göstergebilimsel çözümleme, kitle toplumunun sosyolojik incelenmesi, tahakkümün alımlama üzerinden antropolojik incelenmesi." },
+    { "on": "Hall'un üç okuma biçimi", "arka": "Egemen (olduğu gibi kabul), karşıtlıkçı (kodları reddetme), uzlaşımcı (kısmen kabul; melez okuma)." },
+    { "on": "Kültür şoku", "arka": "Tamamen yabancı bir norm sistemine girince yaşanan yönsüzlük ve şaşkınlık." },
+    { "on": "Asimilasyon ve bütünleşme", "arka": "Asimilasyon: egemen kültürde eriyip kimliği kaybetmek.\nBütünleşme: kimliği koruyarak ortak çatıda uyumla yaşamak." },
+    { "on": "Etnosantrizm", "arka": "Kendi kültürünü merkeze alıp diğer kültürleri kendi normlarıyla yargılama, eksik görme eğilimi." },
+    { "on": "Küre-yerelleşme (glocalization)", "arka": "Küresel pratiklerin yerel değer süzgecinden geçerek melezleşmesi." },
+    { "on": "Schein'ın üç kültür katmanı", "arka": "Gözlemlenebilir göstergeler (mimari, logo, jargon), benimsenen değerler (misyon, vizyon), temel sayıltılar (bilinçdışı, en zor değişen)." },
+    { "on": "Onboarding", "arka": "Kurumsal sosyalleşme ve uyum: yeni çalışanın yazılı olmayan kuralları, değerleri, jargonu öğrenmesi." },
+    { "on": "Kurum kültürünü etkileyen unsurlar (Sağır/Mondy)", "arka": "İletişim, motivasyon, liderlik, yönetim süreci, organizasyon yapısı, yönetim tarzı." },
+    { "on": "Hofstede'in boyutları", "arka": "Güç mesafesi, bireycilik–kolektivizm, belirsizlikten kaçınma, erillik–dişillik, uzun dönem yönelimi, hazcılık–kısıtlılık." },
+    { "on": "Örgütsel sessizlik", "arka": "Çalışanların ceza, dışlanma ya da tepki korkusuyla bilerek susması; güç mesafesi yüksek kurumlarda görülür." },
+    { "on": "Handy'nin rol kültürü", "arka": "Kural, unvan ve prosedürlerin hâkim olduğu; iletişimin resmî, yazılı ve dikey olduğu kültür." }
+  ],
+  "sorular": [
+    {
+      "id": "kurumsal-02-01",
+      "soru": "\"Kültür\" sözcüğünün etimolojik kökeni ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yunanca \"kosmos\" sözcüğünden gelir ve evren düzenini anlatır.",
+        "Arapça \"medeniyet\" sözcüğünün çevirisidir.",
+        "Latince \"colere\" fiilinden türeyen \"cultura\" sözcüğüne dayanır ve ilk anlamı tarımdır.",
+        "Almanca \"Bildung\" sözcüğünden gelir ve eğitim anlamı taşır.",
+        "Fransızca \"civilisation\" sözcüğünün kısaltılmış hâlidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kültür, Latince colere (toprağı işlemek, bakmak) fiilinden türeyen cultura (tarım) sözcüğüne dayanır; antik dönemde tarım terimiydi.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "kurumsal-02-02",
+      "soru": "Kültür kavramı hangi dönemle birlikte \"insanın doğayı ve kendini eğitmesi, medenileşme süreci\" anlamını kazanmıştır?",
+      "secenekler": [
+        "18. yüzyıl Aydınlanma düşüncesi",
+        "Antik Roma dönemi",
+        "Orta Çağ skolastik düşüncesi",
+        "20. yüzyıl postmodernizmi",
+        "Sanayi Devrimi sonrası Fordizm"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kavram Fransızca ve Almanca üzerinden modern dillere geçmiş ve 18. yüzyıl Aydınlanma ile medenileşme anlamını kazanmıştır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "kurumsal-02-03",
+      "soru": "Kültür kavramını çoğullaştırarak tek bir evrensel medeniyet yerine farklı toplumların özgün \"kültürleri\" olduğunu savunan Alman düşünür kimdir?",
+      "secenekler": [
+        "Geert Hofstede",
+        "Raymond Williams",
+        "Edgar Schein",
+        "Johann Gottfried von Herder",
+        "Stuart Hall"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Herder kültür kavramını çoğullaştırmıştır. Hofstede Hollandalı, Williams ve Hall İngiliz Kültürel Çalışmalar geleneğindendir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "kurumsal-02-04",
+      "soru": "Raymond Williams'ın \"Kültür sıradandır\" çıkışının temel amacı ve kuramsal sonucu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kültürü yüksek estetik ve elit sanatla sınırlamak",
+        "Popüler kitle iletişim araçlarını tamamen reddetmek",
+        "İşçi sınıfının egemen kültüre özenmesini sağlamak",
+        "Sıradan insanın gündelik deneyimini ve yaratıcılığını kapsayarak kültürü demokratikleştirmek",
+        "Kültürü yalnızca teknik ve sanatsal formlarla tanımlamak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Williams yaratıcılığı seçkinlerin tekelinden alıp herkesin hayatının parçası yapar ve kültürü radikal biçimde demokratikleştirir. C seçeneği tam tersidir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "kurumsal-02-05",
+      "soru": "Raymond Williams'ın kültür tanımı ve bağlı olduğu okul hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "\"Bütün bir yaşam biçimi\" – İngiliz (Birmingham) Kültürel Çalışmalar Okulu",
+        "\"Zihnin yazılımı\" – Frankfurt Okulu",
+        "\"Burada işlerin nasıl yürüdüğü\" – Chicago Okulu",
+        "\"Yüksek sanat birikimi\" – Viyana Çevresi",
+        "\"Toplumsal oyunun kuralları\" – Yeni Kurumsalcılık"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Williams, merkezi Birmingham'da olan İngiliz Kültürel Çalışmalar Okulu'ndandır ve kültürü \"bütün bir yaşam biçimi\" olarak tanımlar.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "kurumsal-02-06",
+      "soru": "Williams'ın kültür anlayışıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kültür yalnızca tüketilen değil, üretilen ve dönüştürülen bir alandır.",
+        "Emekçi kesimler kendi gelenek ve üretim biçimlerine sahip çıkmalıdır.",
+        "Kültür, mücadele ve uzlaşmalarla şekillenen dinamik bir gerçekliktir.",
+        "Hiçbir deneyim kültür dışı sayılamaz.",
+        "Kültür, değişmeyen ve yukarıdan aşağıya aktarılan sabit bir mirastır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Williams'a göre kültür sabit değil, dinamiktir; yukarıdan dayatılan reçete anlayışına da karşı çıkar.",
+      "onemli": ["2.3", "2.4"]
+    },
+    {
+      "id": "kurumsal-02-07",
+      "soru": "Bourse ve Yücel'e (2023) göre aşağıdakilerden hangisi Kültürel Çalışmaların dayandığı üç ayaktan biri **değildir**?",
+      "secenekler": [
+        "Kültürel ürünlerin göstergebilimsel çözümlemesi",
+        "Kitle toplumlarının sosyolojik incelenmesi",
+        "Tahakküm mekanizmalarının alımlama üzerinden antropolojik incelenmesi",
+        "Piyasa fiyatlarının ekonometrik modellenmesi",
+        "Bu üçünün birlikte kültürü anlamlı bir pratik olarak yeniden değerlendirmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Üç ayak göstergebilimsel çözümleme, sosyolojik inceleme ve alımlama üzerinden antropolojik incelemedir. Ekonometrik modelleme bunlardan biri değildir.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "kurumsal-02-08",
+      "soru": "Medya iletilerinin egemen ideolojiye uygun kodlansa bile izleyicilerce her zaman aynı biçimde alımlanmadığını gösteren \"Kodlama ve Kodaçımlama\" (1973) metninin yazarı kimdir?",
+      "secenekler": [
+        "Raymond Williams",
+        "James Lull",
+        "Stuart Hall",
+        "Edgar Schein",
+        "Charles Handy"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kodlama ve Kodaçımlama Stuart Hall'un kurucu metnidir.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "kurumsal-02-09",
+      "soru": "Stuart Hall'a göre izleyicinin egemen anlatıyı kabul edip belirli noktalarda ona karşı çıktığı, melez bir okuma yaptığı okuma biçimi hangisidir?",
+      "secenekler": [
+        "Egemen okuma",
+        "Karşıtlıkçı okuma",
+        "Tercihli okuma",
+        "Uzlaşımcı okuma",
+        "Pasif okuma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Uzlaşımcı okumada izleyici anlatıyı kısmen kabul eder, kısmen reddeder. Karşıtlıkçı okumada iletinin kodları tamamen reddedilir.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "kurumsal-02-10",
+      "soru": "Etkileşim içindeki birey ve grupların yeni kültürel bileşimler peşine düşmesi, geleneğe yenilik katması ve toplumun kendini yenileme kapasitesi hangi kavramla ifade edilir?",
+      "secenekler": [
+        "Kültürsüzleşme",
+        "Kültürlenme",
+        "Kültürel asimilasyon",
+        "Etnosantrizm",
+        "Kültür şoku"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu, kültürlenmenin (culturation) tanımıdır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "kurumsal-02-11",
+      "soru": "Tamamen yabancı bir norm sistemine girildiğinde yaşanan yönsüzlük ve şaşkınlık duygusuna ne ad verilir?",
+      "secenekler": [
+        "Kültür şoku",
+        "Kültürsüzleşme",
+        "Kültürel görelilik",
+        "Yeniden kültürleme",
+        "Kültürel bütünleşme"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kültür şoku yönsüzlük ve şaşkınlıktır. Kültürsüzleşme ise bir grubun başka kültürle temasta kendi değerlerini yitirmesidir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "kurumsal-02-12",
+      "soru": "Azınlıktaki bir kültür grubunun egemen kültürde eriyerek dilini, geleneklerini ve kimliğini tamamen kaybetmesi hangi kavramla; farklı grupların kimliklerini koruyarak ortak bir çatı altında uyumla yaşaması hangi kavramla açıklanır?",
+      "secenekler": [
+        "Kültürlenme – kültür şoku",
+        "Kültürel bütünleşme – kültürel asimilasyon",
+        "Etnosantrizm – kültürel görelilik",
+        "Kültürel asimilasyon – kültürel bütünleşme",
+        "Yeniden kültürleme – kültürsüzleşme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kimliği tamamen kaybetmek asimilasyon, kimliği koruyarak uyumla yaşamak bütünleşmedir. B seçeneği sırayı tersine çevirir.",
+      "onemli": ["3.3", "3.4"]
+    },
+    {
+      "id": "kurumsal-02-13",
+      "soru": "Radikal bir rol, ortam ya da kurum değişikliğinden sonra bireyin eski değer ve alışkanlıklarını bırakıp tamamen yeni bir değerler sistemi öğrenmek zorunda kalması sürecine ne denir?",
+      "secenekler": [
+        "Kültürel uyarlanma",
+        "Kültürlenme",
+        "Yeniden kültürleme",
+        "Kültürel görelilik",
+        "Kültürsüzleşme"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu, yeniden kültürlemenin tanımıdır. Kültürel uyarlanma ise yeni ortama işlevsel uyum sağlama kapasitesidir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "kurumsal-02-14",
+      "soru": "Bireylerin ya da grupların kendi kültürlerini merkeze alıp diğer kültürleri kendi normlarıyla yargılaması ve eksik görmesi eğilimine ne ad verilir; bunun karşıtı olan yaklaşım hangisidir?",
+      "secenekler": [
+        "Kültürel görelilik – etnosantrizm",
+        "Etnosantrizm – kültürel görelilik",
+        "Kültür şoku – kültürlenme",
+        "Asimilasyon – bütünleşme",
+        "Kültürsüzleşme – kültürel uyum"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kendi kültürünü merkeze alıp diğerlerini yargılamak etnosantrizmdir (bencil kültürcülük). Kültürel görelilik ise hiçbir kültürün üstün ya da aşağı sayılamayacağını savunur.",
+      "onemli": ["3.6", "3.7"]
+    },
+    {
+      "id": "kurumsal-02-15",
+      "soru": "Küresel kültürün yerel değer süzgecinden geçerek yeniden biçimlenmesi hangi kavramla ifade edilir?",
+      "secenekler": [
+        "Kültürel asimilasyon",
+        "Etnosantrizm",
+        "Kültürsüzleşme",
+        "Örgütsel sessizlik",
+        "Melezleşme / küre-yerelleşme (glocalization)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yerel kültürler pasif alıcı değildir; küresel pratikler melezleşme ya da küre-yerelleşme ile yeniden biçimlenir.",
+      "onemli": ["3.8"]
+    },
+    {
+      "id": "kurumsal-02-16",
+      "soru": "Bir organizasyonun üyelerince paylaşılan, zamanla öğrenilen ve yeni çalışanlara aktarılan ortak değerler, inançlar, normlar, semboller ve davranış kalıplarının bütününe ne ad verilir?",
+      "secenekler": [
+        "Kurumsal iklim",
+        "Kurumsal imaj",
+        "Kurum kültürü",
+        "Kurumsal itibar",
+        "Kurumsal tasarım"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kurum kültürü sıklıkla \"burada işlerin nasıl yürüdüğü\" diye özetlenir.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "kurumsal-02-17",
+      "soru": "Kurumsal iletişim perspektifinden kurum kültürünün en kritik işlevi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Ürün fiyatlarını belirlemek",
+        "Örgütsel kimliğe anlam kazandırmak ve paydaş iletişimine meşruiyet zemini hazırlamak",
+        "Rakiplerin reklam stratejilerini taklit etmek",
+        "Çalışanların maaşlarını standartlaştırmak",
+        "Yasal yükümlülükleri ortadan kaldırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kurum kültürü kimliğe anlam kazandırır ve iç/dış paydaşlarla kurulan iletişime meşruiyet zemini hazırlar.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "kurumsal-02-18",
+      "soru": "Edgar Schein'ın kurum kültürü modeline göre şirket binasının mimarisi, kıyafet kodları, kullanılan jargon, törenler ve kurumsal logo hangi katmanda yer alır?",
+      "secenekler": [
+        "Temel sayıltılar",
+        "Benimsenen değerler",
+        "Kurumsal iklim",
+        "Kültürel görelilik",
+        "Gözlemlenebilir göstergeler (artifacts)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: En üstteki, en görünür ve somut katman gözlemlenebilir göstergelerdir; kurumsal iletişimin en doğrudan çalışabildiği alandır.",
+      "onemli": ["4.3", "4.4"]
+    },
+    {
+      "id": "kurumsal-02-19",
+      "soru": "Schein'ın modelinde kurumun misyonu, vizyonu, etik ilkeleri ve stratejik hedefleri hangi katmanda değerlendirilir?",
+      "secenekler": [
+        "Benimsenen değerler",
+        "Temel sayıltılar",
+        "Gözlemlenebilir göstergeler",
+        "Örgütsel iklim",
+        "Kültürel normlar"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Misyon, vizyon, etik ilkeler ve hedefler kurumun resmî olarak beyan ettiği benimsenen değerlerdir. Beyan ile davranış arasındaki tutarsızlık güven ve itibar kaybı doğurur.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "kurumsal-02-20",
+      "soru": "Schein'a göre kültürün en derinindeki, çoğu zaman bilinçdışı, sorgulanmadan doğru kabul edilen ve değişmesi en zor katmanı hangisidir?",
+      "secenekler": [
+        "Gözlemlenebilir göstergeler",
+        "Benimsenen değerler",
+        "Temel sayıltılar",
+        "Kurumsal semboller",
+        "Kurumsal ritüeller"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Temel sayıltılar en derin ve en zor değişen katmandır; kurumsal iletişim kriz ve dönüşüm süreçlerinde onu hesaba katmalıdır.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "kurumsal-02-21",
+      "soru": "İşe yeni giren birinin kurumdaki yazısız kuralları, ortak değerleri, jargonu ve iş görme tarzını öğrenip kuruma ayak uydurması hangi kavramla anlatılır?",
+      "secenekler": [
+        "Kültür şoku",
+        "Etnosantrizm",
+        "Örgütsel sessizlik",
+        "Kurumsal sosyalleşme ve uyum (onboarding)",
+        "Kültürsüzleşme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kurumsal sosyalleşme ve uyum (onboarding) yalnızca iş tanımını öğrenmek değil, hangi davranışların ödüllendirildiğini ve hangi hikâyelerin anlatıldığını keşfetmektir.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "kurumsal-02-22",
+      "soru": "Kurumsal sosyalleşme ve uyum süreci için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Çalışanın yalnızca görev ve sorumluluklarını öğrenmesidir.",
+        "Çalışanın kurumdan ayrılma sürecidir.",
+        "Kurumun dış paydaşlarla ilişkilerini düzenlemesidir.",
+        "Çalışanın yalnızca teknik becerilerini geliştirmesidir.",
+        "Çalışanın kurumun yazılı olmayan kurallarını, değerlerini ve iş yapış biçimlerini öğrenmesidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap bu süreci yalnızca iş tanımını öğrenmek olarak görmenin yanlış olduğunu vurgular.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "kurumsal-02-23",
+      "soru": "Çalışanların kurum hedeflerini içtenlikle benimsemesi, kendilerini kurum kimliğiyle güçlü biçimde özdeşleştirmesi ve gönüllü katkı sağlaması hangi kavramla açıklanır?",
+      "secenekler": [
+        "Kurumsal aidiyet ve bağlılık",
+        "Örgütsel sessizlik",
+        "Kültürel görelilik",
+        "Kültür şoku",
+        "Kültürsüzleşme"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Aidiyeti yüksek çalışan kurumu maaş kaynağından öte görür; kurumsal iletişim onu gönüllü marka savunucusu yapacak duygusal bir bağ kurmalıdır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "kurumsal-02-24",
+      "soru": "Kurumsal iletişimin örgütsel anlatı ve hikâye anlatıcılığından yararlanmasının temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumdaki her sorunu eski başarıların arkasına saklamak",
+        "Çalışanların kurumun ortak değerleri ve geçmişiyle bağ kurmasını sağlamak",
+        "Yalnızca dış paydaşlara yönelik reklamları artırmak",
+        "Çalışanların bireysel farklılıklarını ortadan kaldırmak",
+        "Kurum içindeki resmî iletişim kanallarını azaltmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kurucu hikâyeleri ve başarı öyküleri aidiyeti artırır ve yeni çalışanları ortak hafızaya bağlar. Not: Kitabın ünite sonu cevap anahtarı bu soruda \"bireysel farklılıkları ortadan kaldırmak\" der; bu, kitabın metniyle çelişir. Metin esas alınmıştır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "kurumsal-02-25",
+      "soru": "Sağır'ın (2011) Mondy'ye atıfla saydığı, kurum kültürünü etkileyen başlıca unsurlar arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "İletişim",
+        "Motivasyon",
+        "Liderlik",
+        "Rakiplerin reklam stratejileri",
+        "Organizasyon yapısı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Unsurlar iletişim, motivasyon, liderlik, yönetim süreci, organizasyon yapısı ve yönetim tarzıdır. Rakiplerin reklamları bunlar arasında yer almaz.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "kurumsal-02-26",
+      "soru": "Kozlu'ya göre iletişim tarzları açık, samimi ve resmiyetten uzak olan; yöneticilere de çalışanlara da isimle hitap edilen kurumlara hangi şirketler örnek verilir?",
+      "secenekler": [
+        "Ford ve General Motors",
+        "Walt Disney ve IBM",
+        "Doğu Hindistan Şirketi ve Shell",
+        "Apple ve Samsung",
+        "Coca-Cola ve Pepsi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitapta Kozlu'ya atıfla Walt Disney ve IBM örnek verilir; bu şirketlerde yöneticilerin kapıları herkese açıktır.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "kurumsal-02-27",
+      "soru": "Yatay ve esnek bir organizasyon yapısının kurum kültürüne olası etkisi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Hiyerarşiyi sertleştirip katı bir kültür yaratması",
+        "Merkeziyetçiliği ve riskten kaçınmayı güçlendirmesi",
+        "Çalışanları karar süreçlerinden uzaklaştırması",
+        "İletişimi yalnızca dikey kanallarla sınırlaması",
+        "İşbirlikçi ve yenilikçi bir kültürü teşvik etmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yatay ve esnek yapı işbirlikçi ve yenilikçi kültürü; dikey ve katı hiyerarşi ise riskten kaçınan, kuralcı kültürü getirir.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "kurumsal-02-28",
+      "soru": "Aşağıdakilerden hangisi kurum kültürünü şekillendiren ve kurum kimliği ile imajının oluşumunda da belirleyici olan unsurlardandır?",
+      "secenekler": [
+        "Ürün fiyatlarının belirlenmesi",
+        "Rakip kurumların reklam stratejileri",
+        "Liderlik ve yönetim tarzı",
+        "Binanın metrekaresi",
+        "Müşterilerin kişisel zevkleri"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Otokratik ya da demokratik yönetim tarzı kültürün yanında kurum kimliğini ve imajını da şekillendirir; liderlik de temel faktörlerdendir.",
+      "onemli": ["6.4"]
+    },
+    {
+      "id": "kurumsal-02-29",
+      "soru": "Kurum kültürünün, çalışanların paylaştığı deneyimler ve kurdukları iletişimle durmadan yeniden üretildiğini ileri süren görüş aşağıdakilerden hangisini vurgular?",
+      "secenekler": [
+        "Kültürün yalnızca üst yönetimce belirlendiğini",
+        "Kültürün değişmeyen, sabit bir yapı olduğunu",
+        "Kültürün çalışanların etkileşimleri ve değişen koşullar içinde sürekli şekillendiğini",
+        "Kültürün yalnızca yazılı kurallardan oluştuğunu",
+        "Kültürün yalnızca fiziksel sembollerle aktarıldığını"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre kültür, değişen koşullarda sürekli yeniden üretilen canlı bir anlam dünyasıdır. Not: Kitabın ünite sonu cevap anahtarı burada \"değişmeyen ve sabit yapı\" der; bu, metinle çelişir. Metin esas alınmıştır.",
+      "onemli": ["6.5"]
+    },
+    {
+      "id": "kurumsal-02-30",
+      "soru": "Charles Handy'nin kurum kültürü tipolojisinde kural, unvan ve prosedürlerin hâkim olduğu, iletişimin resmî, yazılı ve dikey kanallardan aktığı kültür türü hangisidir?",
+      "secenekler": [
+        "Güç kültürü",
+        "Görev kültürü",
+        "Birey kültürü",
+        "Klan kültürü",
+        "Rol kültürü"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kural, unvan ve prosedüre dayanan, resmî ve dikey iletişimli kültür Handy'nin rol kültürüdür.",
+      "onemli": ["6.6"]
+    },
+    {
+      "id": "kurumsal-02-31",
+      "soru": "Hofstede'in Kültürel Boyutlar Kuramı ile ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Farklı ülkelerdeki IBM çalışanları üzerindeki araştırmalara dayanır.",
+        "Güç mesafesi bir boyuttur.",
+        "Belirsizlikten kaçınma bir boyuttur.",
+        "Kurum kültürünü gözlemlenebilir göstergeler, benimsenen değerler ve temel sayıltılar olarak üç katmana ayırır.",
+        "Hazcılık–kısıtlılık ve uzun dönem yönelimi de boyutlar arasındadır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Üç katmanlı kültür modeli Edgar Schein'a aittir. Hofstede ulusal kültürleri boyutlarla karşılaştırır.",
+      "onemli": ["7.1", "7.2"]
+    },
+    {
+      "id": "kurumsal-02-32",
+      "soru": "Hofstede'e göre güç mesafesinin yüksek olduğu kültürlerde örgütsel iletişim nasıldır?",
+      "secenekler": [
+        "Katılımcı yönetim ve yatay iletişim öne çıkar.",
+        "Hiyerarşiktir; kararlar üst yönetimde toplanır ve çalışanların yöneticilere itiraz etme eğilimi düşüktür.",
+        "Geri bildirim ve şeffaflık en üst düzeydedir.",
+        "Gayriresmî iletişim ve esneklik yaygındır.",
+        "Herkes kararlara eşit biçimde katılır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yüksek güç mesafesinde iletişim hiyerarşiktir. A ve C seçenekleri düşük güç mesafesine aittir.",
+      "onemli": ["7.3"]
+    },
+    {
+      "id": "kurumsal-02-33",
+      "soru": "Grup uyumu, dayanışma, ortak hedefler ve \"biz\" odaklı iletişimin belirgin olduğu kültürler Hofstede'in hangi boyutunda nasıl adlandırılır?",
+      "secenekler": [
+        "Kolektivist kültürler",
+        "Bireyci kültürler",
+        "Belirsizlikten kaçınması düşük kültürler",
+        "Güç mesafesi yüksek kültürler",
+        "Hazcı kültürler"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kolektivist kültürlerde \"biz\" odaklı iletişim; bireyci kültürlerde ise kişisel başarı ve doğrudan iletişim öne çıkar.",
+      "onemli": ["7.4"]
+    },
+    {
+      "id": "kurumsal-02-34",
+      "soru": "Ayrıntılı prosedürlere, yazılı kurallara, standart süreçlere ve resmî iletişim kanallarına daha fazla önem veren kurumlar hangi kültürlerde görülür?",
+      "secenekler": [
+        "Belirsizlikten kaçınma düzeyi düşük kültürlerde",
+        "Bireyci kültürlerde",
+        "Belirsizlikten kaçınma düzeyi yüksek kültürlerde",
+        "Güç mesafesi düşük kültürlerde",
+        "Hazcı kültürlerde"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Belirsizlikten kaçınması yüksek kültürler riski azaltmak için kural ve prosedüre yaslanır; düşük olanlarda esneklik ve gayriresmî iletişim yaygındır.",
+      "onemli": ["7.5"]
+    },
+    {
+      "id": "kurumsal-02-35",
+      "soru": "Çalışanların kurum içi aksaklıklar, fikirler ya da eleştiriler karşısında ceza, dışlanma ya da tepki korkusuyla bilerek susması nasıl adlandırılır?",
+      "secenekler": [
+        "Kültürel hizalanma",
+        "Kültürlenme",
+        "İşveren markası elçiliği",
+        "Örgütsel sessizlik",
+        "Yeniden kültürleme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Örgütsel sessizlik özellikle güç mesafesi yüksek, hiyerarşik kurumlarda görülür ve kriz yönetimi ile yenilikçiliği zayıflatır.",
+      "onemli": ["7.6"]
+    },
+    {
+      "id": "kurumsal-02-36",
+      "soru": "Bölüm özetine göre kurumsal iletişim iç iletişimi nasıl konumlandırmalıdır?",
+      "secenekler": [
+        "Yalnızca yukarıdan aşağıya bilgi aktaran operasyonel bir kanal olarak",
+        "Yalnızca dış paydaşlara yönelik bir reklam aracı olarak",
+        "Çalışanların susmasını sağlayan bir denetim aracı olarak",
+        "Kültürel hizalanma, çalışan bağlılığı ve işveren markası elçiliği yaratan stratejik bir unsur olarak",
+        "Yalnızca insan kaynakları biriminin teknik bir görevi olarak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kurumsal iletişim iç iletişimi kültürel hizalanma, çalışan bağlılığı (employee engagement), işveren markası elçiliği ve diyalojik iklim kuran stratejik bir unsur olarak görmelidir.",
+      "onemli": ["7.7"]
+    }
+  ]
+}

@@ -1,0 +1,362 @@
+{
+  "unite": 1,
+  "kartlar": [
+    { "on": "Oskay'a göre iletişim", "arka": "İnsanın varlık sürdürme biçiminin ürünü; bu biçim değiştikçe değişen, insana özgü bir olgu." },
+    { "on": "Dersin merkezî kavramı", "arka": "\"Hayat tarzı\" — Ünsal Oskay'ın da iletişim açıklamalarında merkeze aldığı deyim." },
+    { "on": "İletişim yeteneklerinin üç kaynağı", "arka": "Doğuştan (genetik), kişisel çabayla ve toplumsal bağlamda edinilenler. Değiştirilmesi en güç olan: toplumsal bağlamla edinilenler." },
+    { "on": "Gökçe'ye göre toplumun iki evrensel özelliği", "arka": "Belirli bir iç düzeni (yapısı) vardır ve bu yapı durağan değil, değişime açıktır." },
+    { "on": "Ozankaya'ya göre toplumsal yapıyı tanımak", "arka": "Tek tek ögeler yetmez; bütünü ve bütündeki neden–sonuç ilişkilerini kavramak gerekir." },
+    { "on": "Kıray: tampon mekanizmalar (ara formlar)", "arka": "Değişim sırasında eskiyi ve yeniyi bir araya getiren, ama ikisine de ait olmayan bütünleştirici kurum ve işlevler." },
+    { "on": "Marshall: uyma ve uyum", "arka": "Uyma: normları olduğu gibi benimseyen konformist yaklaşım.\nUyum: eylem ve inançları egemen normlara uydurmak." },
+    { "on": "İnsanlar neden uyar? (Freedman ve ark.)", "arka": "Başkalarından bilgi aldıkları, onlara güvendikleri, ayrı düşmekten ya da karşı çıkmaktan korktukları için." },
+    { "on": "WHO'ya göre sağlık", "arka": "Yalnızca hastalık ve mikroplardan korunma değil; bir bütün olarak fiziki, ruhi ve sosyal açıdan iyi olma hâli." },
+    { "on": "\"Sağlık alanı\" kavramı", "arka": "İlk kez 1973'te Kanada Bakanı Marc Lalonde'un vekili Lafromboise tarafından dile getirildi." },
+    { "on": "Lalonde Raporu", "arka": "1974, \"Kanadalıların Sağlığı Üzerine Yeni Bir Perspektif\". Sağlığı geliştirmeyi öneren ilk ulusal hükümet politikası belgesi." },
+    { "on": "Ottawa Sözleşmesi", "arka": "1986, Birinci Uluslararası Sağlığı Geliştirme Konferansı'nda yayımlandı. Ön koşullar, iyilik hâli ve beş anahtar strateji." },
+    { "on": "Ottawa'nın beş anahtar stratejisi", "arka": "Sağlıklı kamu politikaları, destekleyici çevreler, toplum eylemini güçlendirme, kişisel beceriler, sağlık hizmetlerini yeniden düzenleme." }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-01-01",
+      "soru": "Ünsal Oskay'ın iletişim tanımına göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İletişim, yalnızca kitle iletişim araçlarıyla gerçekleşen bir süreçtir.",
+        "İletişim, tüm canlılarda aynı biçimde görülen değişmez bir olgudur.",
+        "İletişim, insanın varlık sürdürme biçiminin ürünüdür ve bu biçim değiştikçe değişir.",
+        "İletişim, belirli bir kalıp içinde kesin olarak tanımlanabilir.",
+        "İletişim, toplumsal yapıdan bağımsız, bireysel bir yetenektir."
+      ],
+      "cevap": 2,
+      "aciklama": "Oskay'a göre iletişim insanın varlık sürdürme biçiminin ürünüdür ve bu biçimdeki gelişmelere göre değişen insana özgü bir olgudur. Bu yüzden onu tek bir kalıpla tanımlamak imkânsızdır.",
+      "onemli": ["1.1", "1.2"]
+    },
+    {
+      "id": "saglik-01-02",
+      "soru": "Ünitedeki cep telefonu örneği aşağıdaki düşüncelerden hangisini açıklamak için kullanılmıştır?",
+      "secenekler": [
+        "Hayat tarzlarımız, onlar için üretilmiş iletişim araç ve gereçlerinden bağımsız olamaz.",
+        "Teknoloji insan ilişkilerini her zaman güçlendirir.",
+        "Klasik telefonlar grup iletişiminde cep telefonlarından üstündür.",
+        "İletişim araçları yalnızca iş hayatında önemlidir.",
+        "Dışlanma duygusu iletişim araçlarıyla ilgili değildir."
+      ],
+      "cevap": 0,
+      "aciklama": "Cep telefonu kullanmayan kişinin anlık buluşmalardan habersiz kalıp gruptan dışlanması, hayat tarzının iletişim araçlarından bağımsız olmadığını gösterir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "saglik-01-03",
+      "soru": "Üniteye göre \"sağlık alanı\" terimi hayatımıza ne zaman girmiş ve sağlık iletişimi Türkiye açısından nasıl nitelendirilmiştir?",
+      "secenekler": [
+        "1920'lerde; Türkiye'de köklü bir gelenektir.",
+        "1950'lerde; yalnızca tıp fakültelerinin konusudur.",
+        "1990'larda; Türkiye'de henüz hiç ele alınmamıştır.",
+        "1960'larda; Türkiye'den dünyaya yayılmıştır.",
+        "1970'lerde; Türkiye için yeni bir alandır ve ülkenin değişim sürecinin sonucudur."
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlık alanı terimi 1970'lerde ortaya çıkmıştır. Sağlık iletişimi özellikle Türkiye için yeni bir alandır ve ülkenin içinde bulunduğu değişim sürecinin bir sonucudur.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "saglik-01-04",
+      "soru": "Ünsal Oskay'ın iletişim açıklamalarında merkezî yere koyduğu ve sağlık iletişimi dersi boyunca da merkezde tutulan kavram aşağıdakilerden hangisidir?",
+      "secenekler": ["Kamuoyu", "Hayat tarzı", "Propaganda", "Kitle kültürü", "Gündem belirleme"],
+      "cevap": 1,
+      "aciklama": "\"Hayat tarzı\" deyimi Oskay'ın açıklamalarında merkezîdir ve ders boyunca da merkezde ele alınır.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "saglik-01-05",
+      "soru": "Üniteye göre insanın yalnızlık ve dışlanmışlık duygusunun \"panzehiri\" aşağıdakilerden hangisidir?",
+      "secenekler": ["Ekonomik refah", "Teknolojik üretim", "Bireysel başarı", "İletişim edimi", "Toplumsal hiyerarşi"],
+      "cevap": 3,
+      "aciklama": "Kitaba göre iletişim edimi, yalnızlık ve dışlanmışlık duygusunun panzehiridir; iletişim bunları yenmek için vardır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "saglik-01-06",
+      "soru": "Çevresine uymayan bir yaşamı doğru bulan kişi için ünitede önerilen en akılcı yol aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Her koşulda dışlanmayı göze almak",
+        "Düşüncesinden vazgeçip her zaman gruba uymak",
+        "Dışlanma ile uyma arasında, iletişim yetenekleriyle bir denge kurmak",
+        "Toplumla iletişimi tamamen kesmek",
+        "Kararı iletişim araçları üreticilerine bırakmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Sürekli dışlanmak da sürekli uymak da travmatiktir. Akılcı olan iki uç arasında denge kurmaktır ve bu yetenek iletişim yeteneklerimizle doğrudan ilgilidir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "saglik-01-07",
+      "soru": "\"İletişim yeteneklerimiz\" ifadesi aşağıdakilerden hangilerini kapsar?\nI. Doğuştan getirdiğimiz iletişim becerileri\nII. Bağlı olduğumuz toplumda edindiğimiz iletişim becerileri\nIII. Kişisel çabamızla edindiğimiz iletişim becerileri",
+      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "İletişim yetenekleri; doğuştan gelen, kişisel çabayla edinilen ve toplumsal bağlamda kazanılan becerilerin hepsini kapsar.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "saglik-01-08",
+      "soru": "Üniteye göre \"ne çok fazla sınırlı ne de çok fazla özgür\" olduğumuz ve bu yüzden değiştirilmesi en güç olan iletişim becerileri hangileridir?",
+      "secenekler": [
+        "Toplumsal bağlama dayalı olarak edinilen beceriler",
+        "Genetik olarak geçen beceriler",
+        "Kişisel çabayla edinilen beceriler",
+        "Okulda öğretilen yazı becerileri",
+        "Teknolojik araç kullanma becerileri"
+      ],
+      "cevap": 0,
+      "aciklama": "Genetik becerilerde sınırlı, kişisel çabayla edinilenlerde daha özgürüzdür. Toplumsal bağlamla edinilenlerde ise ne çok sınırlı ne çok özgürüzdür; değiştirilmesi en güç kısım budur.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "saglik-01-09",
+      "soru": "Belirli bir toplumsal bağlamdaki kişilerin ortak iletişim özellikleri en çok hangi alanda kendini gösterir?",
+      "secenekler": ["Yazılı basın dili", "Sessiz dil (beden dili)", "Bilimsel terminoloji", "Resmî yazışmalar", "Reklam dili"],
+      "cevap": 1,
+      "aciklama": "Kitaba göre toplumsal bağlamda kazanılan ortak iletişim biçimleri özellikle sessiz dil denen beden davranışlarında görülür.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "saglik-01-10",
+      "soru": "Toplumu \"toplumsal ilişkilerden oluşan bir yumak\" ve \"farklılaşmış kişiler arasında eşgüdümlü eylemlerin yer aldığı bir örgüt biçimi\" olarak tanımlayan isim aşağıdakilerden hangisidir?",
+      "secenekler": ["Özer Ozankaya", "Mübeccel Kıray", "Marshall", "Birsen Gökçe", "Ünsal Oskay"],
+      "cevap": 3,
+      "aciklama": "Bu tanım Birsen Gökçe'nin \"Türkiye'nin Toplumsal Yapısı ve Toplumsal Kurumlar\" (1996) adlı eserine aittir.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "saglik-01-11",
+      "soru": "Toplumsal yapı ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Toplumsal yapı durağandır ve değişime kapalıdır.",
+        "Her toplum belirli bir iç düzene sahiptir.",
+        "Toplum, toplumsal ilişkilerden oluşan bir yumaktır.",
+        "Her toplumsal yapının göreli bir sürekliliği vardır.",
+        "Toplumlarda eski dengelerin yerini yenilerinin alması kaçınılmazdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Gökçe'ye göre her toplumun iki evrensel özelliği vardır: belirli bir yapıya sahip olması ve bu yapının durağan olmayıp değişime açık olması.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "saglik-01-12",
+      "soru": "Gökçe'ye göre \"yapı\" dediğimiz bütünlük aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Parçaların rastgele bir araya gelmesi",
+        "Tek bir kurumun diğerlerine egemen olması",
+        "Parçalar arasında anlamlı ilişkiler kurulması",
+        "Ögelerin yalnızca yan yana getirilmesi",
+        "Değişimin tamamen durduğu bir düzen"
+      ],
+      "cevap": 2,
+      "aciklama": "Yapı, parçaların yan yana getirilmesi değil, parçalar arasında anlamlı ilişkiler kurulmasıdır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "saglik-01-13",
+      "soru": "Özer Ozankaya'nın toplumsal yapı görüşüyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Toplumsal yapıyı tanımak için tek tek ögeleri incelemek yeterlidir.",
+        "Toplumsal yapı yalnızca insanların doğayla kurduğu ilişkilere dayanır.",
+        "Toplumsal ilişkilerin tabanında yalnızca ekonomik çıkarlar vardır.",
+        "Kültür ögeleri toplumsal yapıyı etkilemez.",
+        "Ögelerin oluşturduğu bütün ve bu bütündeki neden–sonuç ilişkileri kavranmalıdır; ilişkilerin tabanı maddi ve manevi kültür ögeleridir."
+      ],
+      "cevap": 4,
+      "aciklama": "Ozankaya'ya göre tek tek ögeler yetmez, bütün ve neden–sonuç ilişkileri kavranmalıdır. İnsanların doğayla ve kendi aralarındaki ilişkilerinin tabanı maddi ve manevi kültür ögeleridir.",
+      "onemli": ["3.4", "3.5"]
+    },
+    {
+      "id": "saglik-01-14",
+      "soru": "Toplumu dönüştüren gücün maddi değişim mekanizmalarından geldiğini ve bu mekanizmaların statükoyu sürekli bozduğunu ileri sürenler kimlerdir?",
+      "secenekler": ["İsen ve Batmaz", "Welton ve Piccoli", "Freedman ve Sears", "Poland ve Green", "Gökçe ve Kıray"],
+      "cevap": 1,
+      "aciklama": "Welton ve Piccoli'ye (2003) göre dönüşümün gücü maddi mekanizmalara bağlıdır; bu mekanizmalar güç kaynaklarını ve bölüşüm mekanizmalarını yeniden kurar.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "saglik-01-15",
+      "soru": "Mübeccel Kıray'a göre değişim sırasında eskiyi ve yeniyi bir araya getiren, fakat ikisine de tam olarak ait olmayan bütünleştirici kurum ve işlevlere ne ad verilir?",
+      "secenekler": ["Konformist yapılar", "Statüko mekanizmaları", "Kitle kurumları", "Tampon mekanizmalar (ara formlar)", "Holistik yapılar"],
+      "cevap": 3,
+      "aciklama": "Kıray, değişim sırasında yapının parçaları arasındaki bağı koruyan bu bütünleştirici kurum ve işlevleri tampon mekanizmalar ya da ara formlar olarak adlandırır.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "saglik-01-16",
+      "soru": "Marshall'a göre norm ve davranışları olduğu gibi benimseyen konformist yaklaşım aşağıdakilerden hangisidir?",
+      "secenekler": ["Uyma", "Uyum", "Dışlanma", "Farklılaşma", "Bütünleşme"],
+      "cevap": 0,
+      "aciklama": "Marshall'a göre normları olduğu gibi benimseyen konformist yaklaşım uymadır; eylem ve inançları egemen normlarla uyumlu hâle getirmek ise uyumdur.",
+      "onemli": ["3.8"]
+    },
+    {
+      "id": "saglik-01-17",
+      "soru": "Freedman, Sears ve Carlsmith'e göre aşağıdakilerden hangisi insanların uyma davranışı göstermesinin nedenlerinden biri **değildir**?",
+      "secenekler": [
+        "Başkalarından bilgi almaları",
+        "Başkalarına güvenmeleri",
+        "Kendi görüşlerini her koşulda dayatmak istemeleri",
+        "Ayrı düşmekten korkmaları",
+        "Karşı çıkmaktan korkmaları"
+      ],
+      "cevap": 2,
+      "aciklama": "İnsanlar bilgi aldıkları, güvendikleri, ayrı düşmekten ya da karşı çıkmaktan korktukları için uyar. Görüşünü dayatma isteği uymanın değil, uymamanın göstergesidir.",
+      "onemli": ["3.9"]
+    },
+    {
+      "id": "saglik-01-18",
+      "soru": "Üniteye göre kapitalizmin, bir toplumun kendine özgü yapısından doğan direnç noktalarını aşmak için ürettiği slogan aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Az olsun, öz olsun",
+        "Yerelden evrensele",
+        "Herkes için sağlık",
+        "Önce insan",
+        "Global düşün, yerel davran"
+      ],
+      "cevap": 4,
+      "aciklama": "Direnç noktalarını aşmak için \"Global düşün, yerel davran!\" sloganı üretilmiştir. Kitaba göre yeni iletişim teknolojileri yerelliği silerek bu slogana bile gerek bırakmamıştır.",
+      "onemli": ["3.10"]
+    },
+    {
+      "id": "saglik-01-19",
+      "soru": "Üniteye göre sağlık aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yalnızca hastalık ve sakatlığın olmaması",
+        "Bedensel, ruhsal ve sosyal yönden tam bir iyilik hâli ve organizmanın denge durumu",
+        "Yalnızca ruhsal olarak iyi olma hâli",
+        "Yalnızca mikroplardan korunma",
+        "Yalnızca sosyal ilişkilerde başarılı olma"
+      ],
+      "cevap": 1,
+      "aciklama": "Sağlık yalnızca hastalığın yokluğu değil; bedensel, ruhsal ve sosyal bakımdan bir bütün olarak iyilik hâlidir. Organizmanın dengede olduğu durum olarak da tanımlanır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "saglik-01-20",
+      "soru": "\"Sağlık alanı\" kavramını ilk kez dile getiren kişi aşağıdakilerden hangisidir?",
+      "secenekler": ["Marc Lalonde", "Rootman", "Ünsal Oskay", "Lafromboise", "Poland"],
+      "cevap": 3,
+      "aciklama": "Kavramı ilk kez 1973'te Kanada Sağlık ve Gönenç Bakanı Marc Lalonde'un vekili Lafromboise dile getirmiştir. Lalonde ise raporu yayımlayan bakandır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "saglik-01-21",
+      "soru": "1974'te yayımlanan \"Kanadalıların Sağlığı Üzerine Yeni Bir Perspektif\" (Lalonde Raporu) için aşağıdakilerden hangisi söylenebilir?",
+      "secenekler": [
+        "Sağlığı geliştirme yaklaşımını öneren dünyadaki ilk ulusal hükümet politikası belgesidir.",
+        "Dünya Sağlık Örgütü'nün kuruluş belgesidir.",
+        "Yalnızca bulaşıcı hastalıklarla ilgili bir rapordur.",
+        "Uluslararası ilgi görmemiştir.",
+        "Ottawa Sözleşmesi'nden sonra yazılmıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "Lalonde Raporu, sağlığı geliştirmeyi anahtar strateji olarak öneren küresel ölçekte ilk ulusal hükümet politikası belgesidir; uluslararası ilgi uyandırarak 1986 konferansına yol açmıştır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "saglik-01-22",
+      "soru": "Sağlığı Geliştirme İçin Ottawa Sözleşmesi hangi yıl ve hangi toplantıda yayımlanmıştır?",
+      "secenekler": [
+        "1974, Kanada Sağlık Bakanlığı toplantısı",
+        "1978, Alma-Ata Konferansı",
+        "1986, Birinci Uluslararası Sağlığı Geliştirme Konferansı",
+        "1973, Dünya Sağlık Asamblesi",
+        "1990, Avrupa Sağlık Zirvesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Ottawa Sözleşmesi 1986'da Birinci Uluslararası Sağlığı Geliştirme Konferansı'nda yayımlanmıştır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "saglik-01-23",
+      "soru": "Ottawa Sözleşmesi'nde sayılan sağlığın temel ön koşulları arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": ["Gıda", "Barınma", "Barış", "Toplumsal adalet ve hakkaniyet", "Yüksek teknolojili hastaneler"],
+      "cevap": 4,
+      "aciklama": "Ön koşullar gıda, barınma, barış, gelir, stabil ekosistem, sürekli kaynak kullanımı ile toplumsal adalet ve hakkaniyettir. Yüksek teknolojili hastaneler bu listede yer almaz.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "saglik-01-24",
+      "soru": "1986 Ottawa Sözleşmesi'nin kapsamında aşağıdakilerden hangileri vardır?\nI. Sağlığın bir dizi ön koşulu\nII. Daha gelişmiş tanımlanmış bir \"iyilik hâli\"\nIII. Sağlık bakımı ve sağlıklı yaşam biçimlerinin sağlıkta öncelikli olduğu görüşü",
+      "secenekler": ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"],
+      "cevap": 1,
+      "aciklama": "Sözleşme ön koşulları belirler ve gelişmiş iyilik hâline odaklanır. Ancak sağlığı geliştirmeyi sağlık bakımı ve sağlıklı yaşam biçimlerinden farklı bir dayanağa oturttuğu için III yanlıştır.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "saglik-01-25",
+      "soru": "Aşağıdakilerden hangisi Ottawa Sözleşmesi'nin sağlığı geliştirmeye yönelik beş anahtar stratejisinden biri **değildir**?",
+      "secenekler": [
+        "Sağlıklı kamu politikaları oluşturmak",
+        "Destekleyici çevreler yaratmak",
+        "Toplum eylemini güçlendirmek",
+        "Sağlık hizmetlerini tamamen özel sektöre devretmek",
+        "Sağlık hizmetlerini yeniden düzenlemek"
+      ],
+      "cevap": 3,
+      "aciklama": "Beş strateji: sağlıklı kamu politikaları, destekleyici çevreler, toplum eylemini güçlendirme, kişisel becerileri geliştirme ve sağlık hizmetlerini yeniden düzenleme. Özelleştirme bunlardan biri değildir.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "saglik-01-26",
+      "soru": "Üniteye göre Ottawa Sözleşmesi'nin çizdiği kurumsal çerçeve en çok hangi devlet anlayışında işlerlik kazanır?",
+      "secenekler": ["Sosyal devlet", "Jandarma devlet", "Minimal devlet", "Teokratik devlet", "Feodal düzen"],
+      "cevap": 0,
+      "aciklama": "Sağlığa yönelik kamu politikaları ve güçlü bir toplum eylemi sosyal devletin vazgeçilmez koşullarıdır; bu yüzden çerçeve sosyal devlette işler.",
+      "onemli": ["4.8"]
+    },
+    {
+      "id": "saglik-01-27",
+      "soru": "Üniteye göre sağlık iletişimi alanının ileri kapitalist ülkelerden (özellikle ABD) olduğu gibi aktarılması neden sorunludur?",
+      "secenekler": [
+        "Çünkü bu ülkelerde sağlık iletişimi hiç gelişmemiştir.",
+        "Çünkü Türkiye'de iletişim teknolojileri yoktur.",
+        "Çünkü bu ülkeler alanın gerekliliğine kendi sosyoekonomik yapılarıyla ulaşmıştır; Türkiye'nin sosyoekonomik bağlamı farklıdır.",
+        "Çünkü sağlık iletişimi yalnızca tıp alanını ilgilendirir.",
+        "Çünkü uluslararası anlaşmalar bunu yasaklar."
+      ],
+      "cevap": 2,
+      "aciklama": "İleri kapitalist ekonomiler sağlık iletişimine kendi sosyoekonomik yapılarının sonucu olarak ulaşmıştır. Kapitalizm Türkiye'ye aktarılırken ülkeye özgü bağlam göz ardı edildiği için birebir aktarım sorunludur.",
+      "onemli": ["4.9"]
+    },
+    {
+      "id": "saglik-01-28",
+      "soru": "Poland, Green ve Rootman'a göre sağlığı geliştirmeye artan ilgiyi besleyen ögelerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İlgi yalnızca yukarıdan aşağıya belirlenen önceliklerle oluşmuştur.",
+        "Geleneksel öğretici bakım stratejilerinin çok etkili olması ilgiyi artırmıştır.",
+        "Sağlık sorunlarının bireysel yaşam biçimleriyle ilgisi olmadığı anlaşılmıştır.",
+        "Sağlık bakımına yapılan yatırımların getirisi sürekli artmaktadır.",
+        "Artmış yaşam kalitesine vurgu ve sağlık politikasında \"tüketici\" kavramının doğuşu bu ögeler arasındadır."
+      ],
+      "cevap": 4,
+      "aciklama": "Ögeler arasında pozitif sağlık ve artmış yaşam kalitesi vurgusu ile \"tüketici\" kavramının doğuşu vardır. Kitap ilginin yukarıdan aşağıya önceliklerin aksine toplum hareketlerinden doğduğunu, öğretici stratejilerin etkisinin kısıtlı olduğunu söyler.",
+      "onemli": ["4.10"]
+    },
+    {
+      "id": "saglik-01-29",
+      "soru": "Epidemiyolojik araştırmaların belgelediği, sağlık üzerindeki çevresel/dışsal belirleyicilerden biri aşağıdakilerden hangisi **değildir**?",
+      "secenekler": ["Sosyoekonomik koşullar", "Cinsiyet", "Kültür ve eğitim", "Eşitlik ve ulaşılabilirlik", "Toplumsal destek"],
+      "cevap": 1,
+      "aciklama": "Sayılan geniş belirleyiciler sosyoekonomik koşullar, kültür, eğitim, eşitlik ve ulaşılabilirlik, ulusal gönenç ve toplumsal destektir. Cinsiyet çevresel/dışsal bir etken olarak sayılmaz.",
+      "onemli": ["4.11"]
+    },
+    {
+      "id": "saglik-01-30",
+      "soru": "Ottawa Sözleşmesi'nin beş anahtar stratejisi bakımından aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kişisel beceriler geliştirilmelidir.",
+        "Toplum eylemi güçlendirilmelidir.",
+        "Sağlıklı kamu politikaları oluşturulmalıdır.",
+        "Çevrenin sağlığı destekleyici potansiyeli arka planda bırakılmalıdır.",
+        "Sağlık hizmetleri yeniden düzenlenmelidir."
+      ],
+      "cevap": 3,
+      "aciklama": "Stratejilerden biri tam tersine destekleyici çevreler yaratmaktır; çevrenin destekleyici rolü arka plana atılmaz, öne çıkarılır.",
+      "onemli": ["4.7"]
+    }
+  ]
+}

@@ -1,0 +1,146 @@
+{
+  "unite": 5,
+  "kartlar": [
+    { "on": "Dil nedir?", "arka": "Çevreyi algılayıp simgelerle tanımlama ve sözcük/simgelerden dizgeler kurmayla oluşan kültürel araç." },
+    { "on": "Dil ile kültür", "arka": "Dil kültürün bir parçasıdır; anlambilimcilere göre dil olmadan düşünmek bile olanaksızdır." },
+    { "on": "Dilin iletişimdeki yeri", "arka": "İletişimin en temel aracıdır; düzgün kullanılmazsa söylenen, söylenmek istenen olmaz." },
+    { "on": "Haber dili öğrenilir mi?", "arka": "Evet; konuşma dili gibi öğrenilen bir dildir ve benzer bir süreçten geçer." },
+    { "on": "Yazılı basında dil seçimi", "arka": "Yazı dili kullanılır; aracın niteliğine ve hedef kitlenin sosyo-ekonomik özelliklerine göre seçilir." },
+    { "on": "Türkçe Kirliliği", "arka": "Basın yoluyla yaygınlaşıp toplum diline yerleşen yanlış kullanımlar." },
+    { "on": "Bachelard'ın anlama ölçütü", "arka": "\"Anlamış olmak, yeniden yapmayı bilmektir.\"" },
+    { "on": "Haberin tek dili", "arka": "Konuşulan ve yazılan güncel Türkçe. Haberci yeni sözcük icat etmekle yükümlü değildir." },
+    { "on": "Yazı dilinin üç aşaması", "arka": "Doğru yazı, iyi yazı, güzel yazı." },
+    { "on": "Doğru yazı", "arka": "Düşünce yanlış olsa bile anlatmak istediğini dil kurallarına uygun anlatan yazı; ilk basamak." },
+    { "on": "İyi yazı", "arka": "Doğru biçimlerin en uygunu; okuyan \"bundan daha iyi anlatılamaz\" der." },
+    { "on": "Güzel yazı", "arka": "Edebiyat ustalarının özgün buluş ve imgelerle süslü sanat ürünü; habercileri ilgilendirmez." }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-05-01",
+      "soru": "Kişinin çevresini algılaması, onu belirli biçim ve içeriklerde simgelerle tanımlaması ve sözcük ya da simgelerden dizgeler oluşturmasıyla ortaya çıkan kültürel araca ne denir?",
+      "secenekler": ["Hayal gücü", "Yetenek", "Dil", "Matematik", "Sanat"],
+      "cevap": 2,
+      "aciklama": "Bu tanım dile aittir; dil, kültürün bir parçası olan kültürel bir araçtır.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "yazim-05-02",
+      "soru": "I. Dil kültürün bir parçasıdır.\nII. Anlambilimcilere göre dil olmadan düşünmek olanaksızdır.\nIII. Dil iletişimin ikincil bir ögesidir.\nYukarıdaki yargılardan hangileri ünitedeki bilgilerle uyumludur?",
+      "secenekler": ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"],
+      "cevap": 1,
+      "aciklama": "Dil kültürün parçasıdır ve onsuz düşünmek olanaksızdır. Ancak dil iletişimin ikincil değil, en temel aracıdır.",
+      "onemli": ["1.2", "1.3"]
+    },
+    {
+      "id": "yazim-05-03",
+      "soru": "Ünitede dilin iletişimdeki yeri nasıl tanımlanır?",
+      "secenekler": ["İletişimin en temel aracıdır.", "İletişimde önemsiz bir ayrıntıdır.", "Yalnızca yazılı iletişimde gereklidir.", "Yalnızca sözlü iletişimde gereklidir.", "İletişimin ikincil ögesidir."],
+      "cevap": 0,
+      "aciklama": "Dil iletişimin en temel aracıdır; düzgün kullanılmazsa söylenen, söylenmek istenen olmaz.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "yazim-05-04",
+      "soru": "Haber diliyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": ["Doğuştan gelen bir yetenektir, öğrenilemez.", "Yalnızca edebiyatçılar tarafından kullanılabilir.", "Konuşma dili gibi öğrenilen bir dildir ve benzer bir süreçten geçer.", "Dilbilgisi kurallarından bağımsızdır.", "Yalnızca sözlü basında kullanılır."],
+      "cevap": 2,
+      "aciklama": "Haber dili de konuşma dili gibi öğrenilen bir dildir ve benzer aşamalardan geçer.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "yazim-05-05",
+      "soru": "Ünitede dili yalnızca nesneleri adlandırmak için değil, başka insanlara ve dünyaya karşı nasıl davranacağımızı bulmak için kullandığımızı söyleyen isim kimdir?",
+      "secenekler": ["Bachelard", "John Hartley", "Harold D. Lasswell", "George Orwell", "Konfüçyüs"],
+      "cevap": 1,
+      "aciklama": "Bu saptama John Hartley'e aittir; birey küçük yaşta öğrendiği davranış kalıplarını anlamlandırır ve kavramlarla bağlar."
+    },
+    {
+      "id": "yazim-05-06",
+      "soru": "Ünitede yazılı kitle iletişim araçlarında dilin neye göre seçilmesi gerektiği belirtilir?",
+      "secenekler": ["Yazarın kişisel zevkine göre", "Yalnızca yöneticinin tercihine göre", "Reklam verenlerin isteğine göre", "Aracın niteliğine ve hedef kitlenin sosyo-ekonomik özelliklerine göre", "Rakip yayınların diline göre"],
+      "cevap": 3,
+      "aciklama": "Yazılı basında yazı dili kullanılır; dil aracın niteliğine ve hedef kitlenin sosyo-ekonomik özelliklerine göre seçilir, dilbilgisi ve yazım kuralları egemendir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "yazim-05-07",
+      "soru": "Basının etkisiyle yaygınlaşıp toplum diline yerleşen ve dildeki bozulmayı yoğunlaştıran yanlış kullanımlara ne ad verilir?",
+      "secenekler": ["Argo", "Jargon", "Türkçe Kirliliği", "Yazı dili", "Lehçe"],
+      "cevap": 2,
+      "aciklama": "Basın yoluyla yaygınlaşıp toplum diline yerleşen yanlış kullanımlara \"Türkçe Kirliliği\" denir.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "yazim-05-08",
+      "soru": "\"Anlamış olmak, yeniden yapmayı bilmektir.\" sözüyle gerçek anlamanın tek ölçütünü veren düşünür kimdir?",
+      "secenekler": ["Aristo", "Mevlana", "Norbert Wiener", "Konfüçyüs", "Bachelard"],
+      "cevap": 4,
+      "aciklama": "Bu söz düşünür Bachelard'a aittir. Benzer bir fikri İngiliz atasözü de dile getirir: Yaparsam anlarım.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "yazim-05-09",
+      "soru": "\"İyi bir haberci olabilmek için iyi bir gözlemci olmaya gerek yoktur.\" yargısı ünite açısından nasıl değerlendirilir?",
+      "secenekler": ["Doğrudur; gözlem yalnızca fotoğrafçıların işidir.", "Yanlıştır; haber yazmak dış görünüşü aşmayı, yani iyi bir gözlem ve ciddi araştırmayı gerektirir.", "Doğrudur; haberciye ajans bültenleri yeter.", "Yanlıştır; çünkü haberci yalnızca yorum yapar.", "Doğrudur; gözlem yalnızca röportajda gerekir."],
+      "cevap": 1,
+      "aciklama": "Haber yazmak varlıkların dış görünüşünü aşmayı, iyi gözlemi, araştırmayı, doğrulamayı ve belgelemeyi gerektirir.",
+      "onemli": ["1.8"]
+    },
+    {
+      "id": "yazim-05-10",
+      "soru": "Ünitede haberin tek dili olarak ne gösterilir?",
+      "secenekler": ["Osmanlıca", "Konuşulan ve yazılan güncel Türkçe", "Edebi dil", "Teknik terimlerle zenginleştirilmiş dil", "Yeni türetilen sözcüklerden oluşan dil"],
+      "cevap": 1,
+      "aciklama": "Haberin tek dili konuşulan ve yazılan güncel Türkçedir; haberci yeni sözcük icat etmek ya da eskileri diriltmekle yükümlü değildir.",
+      "onemli": ["1.9"]
+    },
+    {
+      "id": "yazim-05-11",
+      "soru": "Yazı dili, anlatımın özelliğine göre kaç aşama gösterir?",
+      "secenekler": ["2", "4", "5", "3", "6"],
+      "cevap": 3,
+      "aciklama": "Yazı dili üç aşama gösterir: doğru yazı, iyi yazı, güzel yazı.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "yazim-05-12",
+      "soru": "İçindeki düşünce yanlış olsa bile anlatmak istediğini dil kurallarına uygun olarak anlatan yazı hangisidir?",
+      "secenekler": ["İyi yazı", "Güzel yazı", "Düz yazı", "Doğru yazı", "Serbest yazı"],
+      "cevap": 3,
+      "aciklama": "Bu tanım doğru yazıya aittir. Doğru olmak yazı dilinin ilk koşulu ve ilk basamağıdır.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "yazim-05-13",
+      "soru": "Okuyana \"Bu konu bundan daha iyi anlatılamazdı\" dedirten yazı türü hangisidir?",
+      "secenekler": ["İyi yazı", "Güzel yazı", "Doğru yazı", "Düz yazı", "Resmî yazı"],
+      "cevap": 0,
+      "aciklama": "İyi yazı, bir konunun doğru yazılabileceği biçimlerin en uygunudur; uzun ve dolambaçlı cümle içermez.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "yazim-05-14",
+      "soru": "Ünitede iyi yazı ile doğru yazı arasındaki çaba ilişkisi nasıl belirtilir?",
+      "secenekler": ["İkisi aynı çabayı gerektirir.", "Doğru yazı daha çok çaba gerektirir.", "İyi yazmak, doğru yazmaktan çok daha fazla çaba gerektirir.", "İyi yazı hiç hazırlık gerektirmez.", "Doğru yazı özel yetenek ister."],
+      "cevap": 2,
+      "aciklama": "İyi yazı için araştırma ve zihinsel olgunlaşma gerekir; iyi yazmak doğru yazmaktan çok daha fazla çaba ister.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "yazim-05-15",
+      "soru": "Edebiyat ustalarının, özgün buluş ve imgelerle süslü sanat ürünü olan ve habercileri ilgilendirmeyen yazı türü hangisidir?",
+      "secenekler": ["İyi yazı", "Doğru yazı", "Haber yazısı", "Düz yazı", "Güzel yazı"],
+      "cevap": 4,
+      "aciklama": "Güzel yazı özel yetenek gerektiren sanat ürünüdür; habercileri ilgilendirmez.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "yazim-05-16",
+      "soru": "Ünitenin vardığı sonuca göre haberci yazı konusunda nasıl bir yol izlemelidir?",
+      "secenekler": ["Önce güzel yazmayı öğrenmeli, sonra doğru yazmalıdır.", "Önce doğru yazmayı öğrenmeli, ömür boyu iyi yazmalıdır.", "Yalnızca güzel yazmayı hedeflemelidir.", "Doğru yazmaya gerek yoktur, iyi yazmak yeterlidir.", "Edebi imgelerle süslü yazmalıdır."],
+      "cevap": 1,
+      "aciklama": "Haberci önce doğru yazmayı öğrenir, ömrü boyunca da iyi yazar; güzel yazı habercinin alanı değildir.",
+      "onemli": ["2.5"]
+    }
+  ]
+}

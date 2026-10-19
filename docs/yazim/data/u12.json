@@ -1,0 +1,385 @@
+{
+  "unite": 12,
+  "kartlar": [
+    {
+      "on": "Akbaba mı, Ak baba mı?",
+      "arka": "Akbaba (bitişik)."
+    },
+    {
+      "on": "Başörtüsü mü, Başıörtüsü mü?",
+      "arka": "Başörtüsü."
+    },
+    {
+      "on": "Çöpçatan mı, Çöp çatan mı?",
+      "arka": "Çöpçatan (bitişik)."
+    },
+    {
+      "on": "Gardırop mu, Gardrop mu?",
+      "arka": "Gardırop."
+    },
+    {
+      "on": "Direkt / Eksantrik",
+      "arka": "Doğrusu Direkt ve Eksantrik; \"Drekt\" ve \"Egsantrik\" yanlış."
+    },
+    {
+      "on": "Her şey / Herkes",
+      "arka": "Her şey ayrı, Herkes bitişik. Herhangi bitişik, Herhangi bir ayrı."
+    },
+    {
+      "on": "Birçok / Pek çok",
+      "arka": "Birçok, Birkaç, Birtakım bitişik; Pek çok ayrı."
+    },
+    {
+      "on": "Ülkü",
+      "arka": "İdeal."
+    },
+    {
+      "on": "Umar",
+      "arka": "Çare (deva, derman). Umut değildir."
+    },
+    {
+      "on": "Yaratı / Yapısal",
+      "arka": "Yaratı: kreasyon.\\nYapısal: strüktürel."
+    },
+    {
+      "on": "Üstlenici / Üsterme",
+      "arka": "Üstlenici: müteahhit.\\nÜsterme: ihale."
+    },
+    {
+      "on": "Bildirmen / Demeç",
+      "arka": "Bildirmen: muhabir.\\nDemeç: beyanat."
+    },
+    {
+      "on": "Yalanlama / Özdenetim",
+      "arka": "Yalanlama: tekzip.\\nÖzdenetim: otosansür."
+    },
+    {
+      "on": "J ile başlayan fiil",
+      "arka": "Kitaba göre Türkçede j harfiyle başlayan fiil yoktur."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-12-01",
+      "soru": "Kitaptaki doğru yazımlara göre aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Açıkgöz",
+        "Adale",
+        "Ak baba",
+        "Aforoz",
+        "Agrandisman"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre doğru yazım bitişik \"Akbaba\"dır; diğerleri listedeki doğru yazımlardır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "yazim-12-02",
+      "soru": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Başıörtüsü",
+        "Balıksırtı",
+        "Ballıbaba",
+        "Balmumu",
+        "Basımevi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Doğrusu \"Başörtüsü\"dür; diğerleri kitaptaki doğru yazımlardır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "yazim-12-03",
+      "soru": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Çaçaron",
+        "Çalakalem",
+        "Çalıkuşu",
+        "Çöp çatan",
+        "Çekidüzen"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitaba göre \"Çöpçatan\" bitişik yazılır.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "yazim-12-04",
+      "soru": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Deveboynu",
+        "Drekt",
+        "Devedişi",
+        "Devetabanı",
+        "Dinozor"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Doğru yazım \"Direkt\"tir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "yazim-12-05",
+      "soru": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Ebegümeci",
+        "Elektrik",
+        "Eli açık",
+        "Eloğlu",
+        "Egsantrik"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Doğru yazım \"Eksantrik\"tir. \"Eli açık\" kitapta ayrı yazılır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "yazim-12-06",
+      "soru": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Gazyağı",
+        "Gardrop",
+        "Gelgit",
+        "Genelkurmay",
+        "Gözdağı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitaba göre doğru yazım \"Gardırop\"tur.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "yazim-12-07",
+      "soru": "Aşağıdakilerden hangisi yanlış yazılmıştır?",
+      "secenekler": [
+        "Herhangi bir",
+        "Herhangi",
+        "Herkes",
+        "Herşey",
+        "Herkesçe"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Her şey\" ayrı yazılır. Herkes, Herkesçe ve Herhangi bitişik; Herhangi bir ayrıdır.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "yazim-12-08",
+      "soru": "Kitaptaki doğru yazımlara göre aşağıdaki gruplardan hangisinde bütün kelimeler doğru yazılmıştır?",
+      "secenekler": [
+        "Birçok, Birkaç, Pek çok, Yanı sıra",
+        "Bir çok, Birkaç, Pekçok, Yanısıra",
+        "Birçok, Bir kaç, Pek çok, Yanısıra",
+        "Bir çok, Bir kaç, Pekçok, Yanı sıra",
+        "Birçok, Birkaç, Pekçok, Yanısıra"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Birçok ve Birkaç bitişik; Pek çok ve Yanı sıra ayrı yazılır.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "yazim-12-09",
+      "soru": "Aşağıdakilerden hangisinde kitaptaki doğru yazıma uymayan bir kelime vardır?",
+      "secenekler": [
+        "Hiç kimse",
+        "Art arda",
+        "Bir şey",
+        "Hiçbiri",
+        "Hiç bir şey"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitapta \"Hiçbir şey\" biçimi verilir: hiçbir bitişik, şey ayrıdır.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "yazim-12-10",
+      "soru": "Kitaptaki doğru yazımlara göre aşağıdakilerden hangisi doğru yazılmıştır?",
+      "secenekler": [
+        "Laboratuar",
+        "Konservatuar",
+        "Laboratuvar",
+        "Müteahit",
+        "Zatürre"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitapta Laboratuvar, Konservatuvar, Müteahhit ve Zatürree biçimleri doğru olarak verilir.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "yazim-12-11",
+      "soru": "\"Unutulan sözcükler\" bölümü kimin, dilin de yabancı dillerin boyunduruğundan kurtarılacağını söyleyen sözüyle açılır?",
+      "secenekler": [
+        "Feyza Hepçilingirler",
+        "Melih Cevdet Anday",
+        "Atatürk",
+        "Nurullah Ataç",
+        "Nezih Demirkent"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bölüm, bağımsızlığını kazanan Türk ulusunun dilini de yabancı dillerin boyunduruğundan kurtaracağını söyleyen Atatürk'ün sözüyle başlar.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "yazim-12-12",
+      "soru": "Aşağıdaki eşleştirmelerden hangisinde anlam yanlış verilmiştir?",
+      "secenekler": [
+        "Yaratı – strüktürel",
+        "Yapılmış – mamul",
+        "Yarar – fayda",
+        "Yargılama – muhakeme",
+        "Yaratım – kreasyon"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yaratı \"kreasyon\" demektir; \"strüktürel\" yapısal kelimesinin karşılığıdır.",
+      "onemli": [
+        "2.2",
+        "2.5"
+      ]
+    },
+    {
+      "id": "yazim-12-13",
+      "soru": "Aşağıdaki eşleştirmelerden hangisinde anlam doğru verilmiştir?",
+      "secenekler": [
+        "Üşengeç – müteahhit",
+        "Ürkünç – panik",
+        "Üzgü – nam",
+        "Ülkü – ideal",
+        "Ünlü – ihale"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ülkü ideal demektir. Üşengeç tembel, ürkünç dehşetengiz, üzgü eza/cefa, ünlü şanlı/şöhretli anlamındadır.",
+      "onemli": [
+        "2.3",
+        "2.6"
+      ]
+    },
+    {
+      "id": "yazim-12-14",
+      "soru": "Aşağıdakilerden hangisi \"umar\" kelimesinin anlamıdır?",
+      "secenekler": [
+        "Umut",
+        "Çare",
+        "Ümit",
+        "Zafer",
+        "Yengi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Umar çare, deva, derman demektir; utku ise zaferdir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "yazim-12-15",
+      "soru": "Aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Üstlenici – müteahhit",
+        "Ün – şöhret",
+        "Ürkü – panik",
+        "Üzgü – eza",
+        "Üsterme – müteahhit"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Üsterme ihale demektir; müteahhidin Türkçe karşılığı ise \"üstlenici\"dir.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "yazim-12-16",
+      "soru": "Aşağıdaki Türkçe kelime – yabancı karşılık eşleştirmelerinden hangisi kitaptaki listeye uygundur?",
+      "secenekler": [
+        "Bildirmen – redaktör",
+        "Yalanlama – tekzip",
+        "Demeç – mecmua",
+        "Özdenetim – propaganda",
+        "Yaymaca – otosansür"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yalanlama tekzip demektir. Bildirmen muhabir, demeç beyanat, özdenetim otosansür, yaymaca propagandadır.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "yazim-12-17",
+      "soru": "Kitaptaki listeye göre \"muhabir\" ve \"beyanat\" kelimelerinin Türkçe karşılıkları sırasıyla hangisidir?",
+      "secenekler": [
+        "Konuşucu – duyuru",
+        "Yazanak – ileti",
+        "Yayındüzen – izlence",
+        "Bildirmen – demeç",
+        "Görüşüm – yalanlama"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bildirmen muhabir, demeç beyanat karşılığıdır. Konuşucu spiker, yazanak rapor, görüşüm röportajdır.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "yazim-12-18",
+      "soru": "Kitaptaki haber yazımında kullanılan fiiller listesinde hangi harfle ilgili özel bir not düşülür?",
+      "secenekler": [
+        "Türkçede j harfiyle başlayan fiil bulunmadığı",
+        "Türkçede ğ harfiyle başlayan fiil bulunmadığı",
+        "Türkçede f harfiyle başlayan fiil bulunmadığı",
+        "Türkçede ı harfiyle başlayan fiil bulunmadığı",
+        "Türkçede z harfiyle başlayan fiil bulunmadığı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap, j harfi başlığında Türkçede j ile başlayan fiil bulunmadığını belirtir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "yazim-12-19",
+      "soru": "Ünitedeki \"haber yazımında kullanılan fiiller\" listesinin amacı nedir?",
+      "secenekler": [
+        "Yabancı kökenli fiillerin yasaklandığını göstermek",
+        "Fiillerin çekim tablolarını vermek",
+        "Yalnızca deyim olan fiilleri sıralamak",
+        "Haberde fiil kullanılmaması gerektiğini anlatmak",
+        "Haberciye sık kullanılan fiilleri harf sırasıyla sunan bir başvuru listesi olmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Liste, haber yazımında sık kullanılan fiilleri harf sırasıyla veren bir başvuru kaynağıdır.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "yazim-12-20",
+      "soru": "Kitaptaki doğru yazımlar listesine göre aşağıdaki kelime gruplarından hangisi bitişik yazılır?",
+      "secenekler": [
+        "Her gün, Her yıl, Her zaman",
+        "Ara sıra, Er geç, Yan yana",
+        "Kamuoyu, Sağduyu, Hoşgörü",
+        "Boş vermek, Söz etmek, Yol açmak",
+        "Kol bağı, Uzun hava, Koşar adım"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kamuoyu, Sağduyu ve Hoşgörü bitişik; diğer gruplardaki kelimeler kitapta ayrı yazılır.",
+      "onemli": [
+        "1.7"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,740 @@
+{
+  "unite": 10,
+  "kartlar": [
+    {
+      "on": "Holmestik felsefenin mihenk taşı",
+      "arka": "Sherlock Holmes'un Dr. Watson'a sitemi: \"Görüyorsunuz ama incelemiyorsunuz.\""
+    },
+    {
+      "on": "Sözsüz iletişim ile beden dili",
+      "arka": "Beden dili, sözsüz iletişim denizinin dalgalarından yalnızca biridir (alt dalı)."
+    },
+    {
+      "on": "Birdwhistell oranı",
+      "arka": "Mesajların %35'i sözel, %65'i sözsüz."
+    },
+    {
+      "on": "Mehrabian oranı",
+      "arka": "%7 sözel, %38 vokal, %55 sözsüz."
+    },
+    {
+      "on": "Ken Cooper oranı",
+      "arka": "Beden %60, ses %30, sözcükler %10. \"Tavırların iletişimi sessizdir.\""
+    },
+    {
+      "on": "Aristo'nun etos boyutu",
+      "arka": "Konuşmacının özgüveni ve dinleyicide yarattığı güven. Logos mantık, patos duygu."
+    },
+    {
+      "on": "Kironomi / kiroloji",
+      "arka": "Kironomi: el hareketleriyle konuşmaya etki katma sanatı.\nKiroloji: elden kişilik analizi (el bilimi)."
+    },
+    {
+      "on": "John Bulwer",
+      "arka": "Chirologia: or the Natural Language of the Hand (1644); kironomi, kiroloji, İngiliz işaret dili."
+    },
+    {
+      "on": "Fizyonomi",
+      "arka": "Yüz okuma sanatı; physis (doğa) + gnomon (yorum). Avrupa'da Lavater, Fizyonomik Fragmanlar (1778)."
+    },
+    {
+      "on": "Frenoloji",
+      "arka": "Kafatasının şekli ve yumrularından kişilik okuma; Franz Joseph Gall (ilk adı cranioscopy), yayan Spurzheim."
+    },
+    {
+      "on": "Cesare Lombroso",
+      "arka": "Fizyonomi + frenoloji; Suçlu İnsan (1876); doğuştan suçlu, atavik stigmata; \"idamlık fizyonomi\" eleştirisi."
+    },
+    {
+      "on": "Duchenne gülüşü",
+      "arka": "Gözlerin çevresindeki kasları da harekete geçiren içten gülümseme. Duchenne: Yüz İfadelerinin Mekanizması (1862)."
+    },
+    {
+      "on": "Darwin'in eseri",
+      "arka": "İnsan ve Hayvanlarda Duyguların İfadesi (1872); mimiklerin evrenselliği."
+    },
+    {
+      "on": "Andrea De Jorio",
+      "arka": "1832; jestler konusunda ilk akademik ve popüler çalışma (Eski Roma freskleri)."
+    },
+    {
+      "on": "Wundt",
+      "arka": "1879, Leipzig: ilk psikoloji laboratuvarı; 10 ciltlik Sosyal Psikoloji'de sözsüz iletişim (renkler)."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-10-01",
+      "soru": "Holmestik felsefenin mihenk taşı kabul edilen \"Görüyorsunuz ama incelemiyorsunuz\" sözü Sherlock Holmes tarafından kime söylenmiştir?",
+      "secenekler": [
+        "Profesör Moriarty'ye",
+        "Dr. Watson'a",
+        "Müfettiş Lestrade'e",
+        "Arthur Conan Doyle'a",
+        "Bayan Hudson'a"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Holmes bu sitemi sadık ortağı Dr. Watson'a yöneltir; söz Holmestik felsefenin mihenk taşıdır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-10-02",
+      "soru": "Sherlock Holmes karakterini yaratan yazar kimdir?",
+      "secenekler": [
+        "Edgar Allan Poe",
+        "Charles Dickens",
+        "Sir Arthur Conan Doyle",
+        "Oscar Wilde",
+        "Thomas Hardy"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sherlock Holmes İngiliz yazar Sir Arthur Conan Doyle'un roman kahramanıdır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-10-03",
+      "soru": "Sözsüz iletişim ile beden dili arasındaki ilişki için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "İkisi tamamen aynı anlama gelir",
+        "Beden dili sözlü iletişimin bir türüdür",
+        "Sözsüz iletişim, beden dilinin bir alt dalıdır",
+        "Beden dili, sözsüz iletişimin alt dallarından yalnızca biridir",
+        "İkisinin arasında hiçbir ilişki yoktur"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ülkemizde sıkça eş anlamlı kullanılsa da beden dili, sözsüz iletişim denizinin dalgalarından yalnızca biridir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-10-04",
+      "soru": "Sözsüz iletişim konusundaki ilk verileri ortaya çıkaranlar kimlerdir?",
+      "secenekler": [
+        "Dilbilimciler ve edebiyatçılar",
+        "Hukukçular ve hâkimler",
+        "Ressamlar ve heykeltıraşlar",
+        "Reklamcılar ve pazarlamacılar",
+        "Antropologlar ve psikologlar"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlk verileri antropologlar ve psikologlar ortaya koymuştur; antropologlar insanın kelimelerden önce bedenle iletişim kurduğunu kanıtlamıştır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-10-05",
+      "soru": "Karşımızdaki kişiden \"olumlu ya da olumsuz elektrik almak\" ifadesi ünitede neyle açıklanır?",
+      "secenekler": [
+        "Kişinin beş duyu aracılığıyla bilinçaltında sezgisel olarak değerlendirilmesiyle",
+        "Yalnızca kişinin söylediği kelimelerle",
+        "Kişinin özgeçmişinin incelenmesiyle",
+        "Yalnızca kıyafetin rengiyle",
+        "Kişinin yaşı ve cinsiyetiyle"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sözsüz mesajlar görme, dokunma, koku, işitme ve tat duyularıyla sezgisel olarak değerlendirilir; kişi bu puanlamayla iletişime uygun ya da uygun değil diye algılanır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-10-06",
+      "soru": "Duygu ve düşüncelerini kırıcı ya da yıkıcı olmadan, saklamadan dışa vuran; saldırgan ve pasif davranmaktan kaçınan kişinin iletişim tarzı nasıl adlandırılır?",
+      "secenekler": [
+        "Pasif-agresif",
+        "Güvenli/atılgan",
+        "Çekingen",
+        "Manipülatif",
+        "Saldırgan"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kendini ve başkalarını önemseyen kişi güvenli/atılgan iletişim tarzıyla kendini doğru ifade eder.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-10-07",
+      "soru": "Sözsüz iletişim alanındaki bilimsel çalışmaların geç başlamasının temel nedeni ünitede nasıl açıklanır?",
+      "secenekler": [
+        "Teknolojik araçların yetersizliği",
+        "Sözsüz iletişimin yalnızca hayvanlarda görülmesi",
+        "Sözel ve yazılı becerilerin iletişimin temeli sayılması ve söz–yazı sanatının yüceltilmesi",
+        "Kilisenin bu çalışmaları yasaklaması",
+        "Sözsüz iletişimin kültürden bağımsız olması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Konuşma–dinleme ve okuma–yazma becerileri iletişimin temel türleri sayılıp yüceltildiği için sözsüz iletişime geç ilgi gösterilmiştir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-10-08",
+      "soru": "Sosyal psikologlar sözsüz iletişimi nasıl ele almaktadır?",
+      "secenekler": [
+        "Yazılı iletişimin bir türü olarak",
+        "Yalnızca el hareketleri olarak",
+        "Kitle iletişiminin bir aracı olarak",
+        "Sözel olmayan davranışın iletişimi olarak",
+        "Bilinçli konuşma eylemi olarak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Sosyal psikologlar sözsüz iletişimi \"sözel olmayan davranışın iletişimi\" olarak ele alır; en kısa etkileşimde bile bu kanal anlık ve kendiliğinden kullanılır.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-10-09",
+      "soru": "Uzmanlara göre insanların gündelik bir sohbette üretebileceği farklı yüz ifadesi sayısı ve toplam beden dili ipucu sayısı sırasıyla nedir?",
+      "secenekler": [
+        "1.000 – 20.000",
+        "20.000 – 1.000",
+        "700.000 – 1.000",
+        "100 – 7.000",
+        "20.000 – 700.000"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İnsanlar 20.000 farklı yüz ifadesi ve 1.000 sözsüz dil ögesi üretebilir; toplamda 700.000 beden dili ipucundan söz edilir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-10-10",
+      "soru": "Mesajların %35'inin sözel, %65'inin sözsüz yollarla aktarıldığını ortaya koyan araştırmacı kimdir?",
+      "secenekler": [
+        "Ray L. Birdwhistell",
+        "Ken Cooper",
+        "Albert Mehrabian",
+        "Charles Darwin",
+        "Wilhelm Wundt"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: %35–%65 oranı Ray L. Birdwhistell'e aittir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-10-11",
+      "soru": "Albert Mehrabian'ın formülüne göre mesajların sözel, vokal ve sözsüz yollarla iletilme oranları hangisidir?",
+      "secenekler": [
+        "%10 – %30 – %60",
+        "%35 – %0 – %65",
+        "%7 – %38 – %55",
+        "%55 – %38 – %7",
+        "%20 – %20 – %60"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Mehrabian'a göre %7 sözel, %38 vokal, %55 sözsüz. A şıkkındaki oranlar Cooper'a aittir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-10-12",
+      "soru": "Mesajın %60'ının beden, %30'unun ses, %10'unun sözcüklerle iletildiğini belirleyen ve \"fikirlerin dili sözel, tavırların iletişimi sessizdir\" diyen kişi kimdir?",
+      "secenekler": [
+        "Albert Mehrabian",
+        "Ray L. Birdwhistell",
+        "Ken Cooper",
+        "John Bulwer",
+        "Charlotte Wolff"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu oranlar ve söz Ken Cooper'a aittir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-10-13",
+      "soru": "Bazı iletişimcilerin sözsüz iletişimi matematiksel olarak tanımlama biçimi hangisidir?",
+      "secenekler": [
+        "Sözsüz iletişim = beden dili + ses",
+        "Sözsüz iletişim = yazı − konuşma",
+        "Sözsüz iletişim = jest × mimik",
+        "Sözsüz iletişim = iletişim − sözel beceriler",
+        "Sözsüz iletişim = duygu + düşünce"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu iletişimciler sözsüz iletişimi \"iletişim − sözel beceriler\" olarak, insan ilişkilerinin merkezindeki iletişim biçimi şeklinde tanımlar.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-10-14",
+      "soru": "Sözsüz iletişimi beden, zaman ve mekân kullanımına dair, kültürden yüksek düzeyde etkilenen ve kültürlerarası iletişimde olası en güçlü sistem olarak tanımlayan kimdir?",
+      "secenekler": [
+        "Jandt",
+        "Lambert",
+        "Schober",
+        "Buck",
+        "Dodd"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu tanım Dodd'a aittir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-10-15",
+      "soru": "\"Sözsüz iletişim bir dil sistemi gibi incelenmelidir; ancak her sözsüz davranış iletişim değildir, istemli kontrol edilip başkasına anlam taşıdığında iletişim gerçekleşir.\" görüşü kime aittir?",
+      "secenekler": [
+        "Jandt",
+        "Richmond ve McCroskey",
+        "Mehrabian",
+        "Imber ve Toffler",
+        "Burgoon"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu tanım Jandt'a aittir; jestler sözel dildeki semboller gibi işlevleriyle ele alınmalıdır.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-10-16",
+      "soru": "Sözsüz iletişimin pazarlama araştırmalarında, odak grup üyelerinin beden dili ve göz teması gözlenerek tüketicilerin tutum ve inançlarını belirlemede kilit değişken olduğunu vurgulayanlar kimlerdir?",
+      "secenekler": [
+        "Trefil, Kett ve Hirsh",
+        "Imber ve Toffler",
+        "Zıllıoğlu ve Yüksel",
+        "Hogg ve Vaughan",
+        "Burgoon, Boller ve Woodall"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Pazarlama araştırmalarına vurgu yapan tanım Imber ve Toffler'a aittir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-10-17",
+      "soru": "Sözsüz iletişimi \"bir kişinin iletişim kurduğu kişinin zihninde kendi istediği yönde anlam yaratmak için sözsüz mesajlara başvurduğu süreç\" olarak tanımlayanlar kimlerdir?",
+      "secenekler": [
+        "Zıllıoğlu ve Yüksel",
+        "Imber ve Toffler",
+        "Richmond ve McCroskey",
+        "Gardner ve Martinko",
+        "Lambert vd."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu süreç odaklı tanım Richmond ve McCroskey'e aittir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-10-18",
+      "soru": "Sözsüz iletişim tanımında beden dili, mekân ve zaman özelliklerinin yanında renk ve giyim kuşam kodlarına da yer veren, bu iletişimin ilişkilerin belirlenmesinde ve duyguların dile getirilmesinde rol aldığını belirten yazarlar kimlerdir?",
+      "secenekler": [
+        "Hogg ve Vaughan",
+        "Trefil, Kett ve Hirsh",
+        "Baltaş ve Baltaş",
+        "Zıllıoğlu ve Yüksel",
+        "Richmond ve McCroskey"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Renk ve giyim kuşam kodlarını içeren tanım Zıllıoğlu ve Yüksel'e aittir.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-10-19",
+      "soru": "Aristo'ya göre konuşmacının özgüveni ve dinleyicide yarattığı güven, yani dinleyiciyi etkilemek için yapılan hareketlerin toplamı konuşmanın hangi boyutunu oluşturur?",
+      "secenekler": [
+        "Logos",
+        "Patos",
+        "Mimesis",
+        "Kironomi",
+        "Etos"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu boyut etostur. Logos mantıksal kanıt, patos duygusal temadır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-10-20",
+      "soru": "1644 yılında yayımlanan \"Chirologia: or the Natural Language of the Hand\" (Elin Doğal Dili) adlı eserin yazarı kimdir?",
+      "secenekler": [
+        "John Bulwer",
+        "William Benham",
+        "Charlotte Wolff",
+        "Johann Caspar Lavater",
+        "Andrea De Jorio"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Eser İngiliz fizikçi ve filozof John Bulwer'a aittir; kironomiye odaklanır ve İngiliz işaret dilinin oluşumuna katkı sağlamıştır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-10-21",
+      "soru": "Geleneksel retoriğin etkisini artırmak için el hareketleriyle konuşmaya etki katma sanatına ne ad verilir?",
+      "secenekler": [
+        "Kiroloji",
+        "Kironomi",
+        "Frenoloji",
+        "Fizyonomi",
+        "Proksemi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kironomi el hareketleriyle konuşmaya etki katma sanatıdır. Kiroloji ise elden kişilik analizi yapar.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-10-22",
+      "soru": "Elin sıcaklığı, kuru ya da nemli oluşu, derinin rengi ve kalınlığı ile avuç içi çizgilerinden kişilik analizi yapan çalışma alanı hangisidir?",
+      "secenekler": [
+        "Kironomi",
+        "Frenoloji",
+        "Kiroloji",
+        "Dermatoglifi",
+        "Biyo-psikoloji"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kiroloji (el bilimi) ellerin incelenmesiyle kişilik analizi yapar.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-10-23",
+      "soru": "Kiroloji, Arap âlimleri tarafından hangi adla incelenmiş; Avrupa ve ABD'de hangi adla popülerleşmiştir?",
+      "secenekler": [
+        "İlm-i sima – physiognomy",
+        "İlm-i nücum – astrology",
+        "Marifetname – cranioscopy",
+        "İlm-i Kıfaye – palmistry",
+        "İlm-i Kıfaye – phrenology"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kiroloji Araplarca İlm-i Kıfaye adıyla incelenmiş, Batı'da palmistry (el falcılığı) adıyla popülerleşmiştir. İlm-i sima fizyonominin adıdır.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-10-24",
+      "soru": "1942'de \"İnsan Eli\", 1945'te \"Jestlerin Psikolojisi\" eserlerini yayımlayan ve ruh sağlığı ile el hareketleri arasında bağ kurmaya çalışan psikolog kimdir?",
+      "secenekler": [
+        "William Benham",
+        "Cesare Lombroso",
+        "Duchenne de Boulogne",
+        "Wilhelm Wundt",
+        "Charlotte Wolff"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu eserler Charlotte Wolff'a aittir; çalışması klinik temellere dayandığı için bilimsel kabul edilmiştir.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "imaj-10-25",
+      "soru": "Çin el okumasına göre doğuştan gelen karakter özellikleri hangi elde okunur?",
+      "secenekler": [
+        "Kadında sol, erkekte sağ elde",
+        "Kadın ve erkekte sol elde",
+        "Kadın ve erkekte sağ elde",
+        "Kadında sağ, erkekte sol elde",
+        "Her iki elde de aynı biçimde"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Çin el okumasında kadının sol, erkeğin sağ eli doğuştan gelen karakteri; diğer el umutları ve yapabilecekleri gösterir.",
+      "onemli": [
+        "5.7"
+      ]
+    },
+    {
+      "id": "imaj-10-26",
+      "soru": "Yunanca \"physis\" ve \"gnomon\" kelimelerinden türeyen ve yüz okuma sanatı olarak bilinen alan hangisidir?",
+      "secenekler": [
+        "Frenoloji",
+        "Fizyonomi",
+        "Kiroloji",
+        "Kronemi",
+        "Haptik"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Fizyonomi physis (doğa) ve gnomon (yorum) kelimelerinden gelir; Della Porta'ya göre \"doğa yasası\" anlamındadır.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-10-27",
+      "soru": "Fizyonomi alanında Avrupa'daki gelişmeyi sağlayan ve 1778'de \"Fizyonomik Fragmanlar\" eserini yayımlayan kişi kimdir?",
+      "secenekler": [
+        "Franz Joseph Gall",
+        "Giovanni Battista Della Porta",
+        "Johann Caspar Lavater",
+        "Thomas Browne",
+        "Leonardo da Vinci"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İsviçreli ilahiyatçı Johann Caspar Lavater bu eserle döneme damga vurmuştur; Goethe'nin onun fikirlerini kullanması onu popüler yapmıştır.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-10-28",
+      "soru": "İslam âlimlerince \"ilm-i sima\" adıyla incelenen fizyonomiye 1766'da \"Marifetname\" adlı eserinde değinen kişi kimdir?",
+      "secenekler": [
+        "Kâtip Çelebi",
+        "İbn-i Sina",
+        "Evliya Çelebi",
+        "Erzurumlu İbrahim Hakkı Efendi",
+        "Farabi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Erzurum Hasankaleli İbrahim Hakkı Efendi Marifetname'de fizyonomiye değinmiştir.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-10-29",
+      "soru": "Eski Yunan'da fizyonomiyi hastalara teşhis koymak için kullanmayı tercih eden düşünür kimdir?",
+      "secenekler": [
+        "Aristo",
+        "Platon",
+        "Sokrates",
+        "Pliny",
+        "Hipokrat"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Hipokrat fizyonomiyle teşhis koymayı, Aristo ise kişilerin ruh hâlini öğrenmeyi amaçlamıştır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-10-30",
+      "soru": "1936–1945 döneminde Japon İmparatorluk Ordusunda kamikaze olabilecek pilotları %80 doğrulukla tahmin eden fizyonomist kimdir?",
+      "secenekler": [
+        "Yoshito Mizuna",
+        "Peter Kürten",
+        "Hans Stausberg",
+        "Andrea De Jorio",
+        "Thomas Browne"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Fizyonomist Yoshito Mizuna, 20. yüzyılda fizyonominin iş odaklı kullanımına örnektir.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-10-31",
+      "soru": "Kişilik, zihinsel gelişim ve etik davranışın kafatasının şekli ve üzerindeki yumrulardan anlaşılabileceğini savunan, ilk adı \"cranioscopy\" olan yöntem ve geliştiricisi hangisidir?",
+      "secenekler": [
+        "Fizyonomi – Lavater",
+        "Frenoloji – Franz Joseph Gall",
+        "Kiroloji – Bulwer",
+        "Biyo-psikoloji – Lombroso",
+        "Kironomi – Wolff"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Frenolojiyi Franz Joseph Gall geliştirmiştir; ilk adı cranioscopy'dir.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-10-32",
+      "soru": "Gall'in frenoloji çalışmalarını 1820–1830'larda Avrupa ve ABD'de turlara çıkarak İngilizce konuşan ülkelere yayan asistanı kimdir?",
+      "secenekler": [
+        "Thomas Browne",
+        "William Benham",
+        "Johann Gaspar Spurzheim",
+        "Cesare Lombroso",
+        "Johann Caspar Lavater"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Gall'in çalışmalarını günümüze taşıyan asistanı Spurzheim'dır.",
+      "onemli": [
+        "6.7"
+      ]
+    },
+    {
+      "id": "imaj-10-33",
+      "soru": "Fizyonomi ve frenolojiyi birleştirerek bazı insanların doğuştan suça eğilimli olduğunu ve bunun fizyonomilerinden okunabileceğini ileri süren kriminolog kimdir?",
+      "secenekler": [
+        "Franz Joseph Gall",
+        "Duchenne de Boulogne",
+        "Johann Caspar Lavater",
+        "Cesare Lombroso",
+        "Charles Darwin"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Cesare Lombroso bu görüşü 1876 tarihli \"Suçlu İnsan\" eserinde ortaya koymuştur.",
+      "onemli": [
+        "6.8"
+      ]
+    },
+    {
+      "id": "imaj-10-34",
+      "soru": "Lombroso'nun suçluları tanıttığını öne sürdüğü doğuştan fiziksel özelliklere ne ad verilir ve yaklaşımı antropolog ve psikologlarca nasıl nitelendirilmiştir?",
+      "secenekler": [
+        "Dermatoglifi – bilimsel kriminoloji",
+        "Palmistry – el falcılığı",
+        "Cranioscopy – doğa yasası",
+        "Duchenne izi – sahte gülüş",
+        "Atavik stigmata – idamlık fizyonomi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Lombroso'ya göre suçlular atavik stigmatalarla tanınır; yaklaşımı masumları damgalayabileceği için \"idamlık fizyonomi\" olarak eleştirilmiştir.",
+      "onemli": [
+        "6.9"
+      ]
+    },
+    {
+      "id": "imaj-10-35",
+      "soru": "1929 Düsseldorf cinayetlerinde, iyi niyetli ve zararsız yüzüyle hiç şüphe uyandırmadığı için fizyonomistleri şoke eden gerçek katil kimdir?",
+      "secenekler": [
+        "Peter Kürten",
+        "Hans Stausberg",
+        "Yoshito Mizuna",
+        "Franz Joseph Gall",
+        "Johann Gaspar Spurzheim"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Polis önce suçlu imajına uyan Hans Stausberg'i yakalamış, ancak gerçek katil zararsız yüzlü Peter Kürten çıkmıştır.",
+      "onemli": [
+        "6.10"
+      ]
+    },
+    {
+      "id": "imaj-10-36",
+      "soru": "Fizyonomi yerine önerilen ve kişinin önce fizyolojik açıdan gözlenip ardından onunla görüşme yapılmasını öngören kavram hangisidir?",
+      "secenekler": [
+        "Frenoloji",
+        "Biyo-psikoloji",
+        "Kiroloji",
+        "Atavizm",
+        "Kronemi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Biyo-psikolojide önce fizyolojik gözlem, sonra görüşme yapılır; böylece doğruya yakın tespit oranı artar.",
+      "onemli": [
+        "6.11"
+      ]
+    },
+    {
+      "id": "imaj-10-37",
+      "soru": "Napoli yakınlarındaki Eski Roma fresklerini inceleyerek jestler konusunda ilk akademik ve popüler çalışmayı 1832'de yayımlayan kişi kimdir?",
+      "secenekler": [
+        "Duchenne de Boulogne",
+        "Giovanni Battista Della Porta",
+        "Andrea De Jorio",
+        "Cesare Lombroso",
+        "Leonardo da Vinci"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İtalyan etnograf Andrea De Jorio'nun 1832 tarihli eseri jestler üzerine ilk akademik ve popüler çalışmadır.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-10-38",
+      "soru": "Yüz kaslarına elektrik uygulayarak ifadeleri fotoğraflayan ve \"Yüz İfadelerinin Mekanizması\" (1862) eserini yazan Fransız nörolog kimdir?",
+      "secenekler": [
+        "Wilhelm Wundt",
+        "Charles Darwin",
+        "Franz Joseph Gall",
+        "Duchenne de Boulogne",
+        "Charlotte Wolff"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Duchenne de Boulogne, \"Yaşlı Adam\" üzerinde elektrofizyolojiyle yüz kaslarını incelemiştir; kas distrofisini de ilk o teşhis etmiştir.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-10-39",
+      "soru": "\"Duchenne gülüşü\" ile ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca ağız kaslarını hareket ettiren sahte gülüştür",
+        "Dudakları kapalı tutarak yapılan gülümsemedir",
+        "Yüz felcinde görülen gülümsemedir",
+        "Yalnızca hayvanlarda görülür",
+        "Gözlerin çevresindeki kasları da harekete geçiren içten gülümsemedir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Sahte gülüş ağız kaslarıyla sınırlıdır; gözlere uzanan içten gülüş Duchenne gülüşü olarak adlandırılır.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-10-40",
+      "soru": "Sözsüz iletişimin beden dili alt dalında en çok atıf alan, tüm memelilerin duygularını yüzleriyle gösterebileceğini ve mimiklerin evrenselliğini vurgulayan eser hangisidir?",
+      "secenekler": [
+        "İnsan ve Hayvanlarda Duyguların İfadesi – Darwin",
+        "Fizyonomik Fragmanlar – Lavater",
+        "Suçlu İnsan – Lombroso",
+        "Jestlerin Psikolojisi – Wolff",
+        "Sosyal Psikoloji – Wundt"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Darwin'in 1872 tarihli eseri bu alanda en çok atıf alan çalışmadır.",
+      "onemli": [
+        "7.4",
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-10-41",
+      "soru": "Sanatçının yüz mimikleri ve beden hareketleriyle temayı anlattığı, evrensel bir tiyatro dili sayılan ve sessiz film döneminde geniş kitlelere ulaşan sanat hangisidir?",
+      "secenekler": [
+        "Opera",
+        "Pandomim",
+        "Bale",
+        "Stand-up",
+        "Kukla tiyatrosu"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Pandomim (mim) sözsüz tiyatrodur; Chaplin, Laurel ve Hardy, Harold Lloyd bu sanatın efsaneleri olmuştur.",
+      "onemli": [
+        "7.6"
+      ]
+    },
+    {
+      "id": "imaj-10-42",
+      "soru": "1879'da Leipzig Üniversitesi'nde dünyanın ilk psikoloji laboratuvarını kuran ve 10 ciltlik \"Sosyal Psikoloji\" eserinde sözsüz iletişime (özellikle renklere) yer veren kişi kimdir?",
+      "secenekler": [
+        "Sigmund Freud",
+        "Charles Darwin",
+        "Wilhelm Wundt",
+        "Franz Joseph Gall",
+        "William James"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Deneysel psikolojinin babası sayılan Wilhelm Wundt'tur.",
+      "onemli": [
+        "7.7"
+      ]
+    }
+  ]
+}

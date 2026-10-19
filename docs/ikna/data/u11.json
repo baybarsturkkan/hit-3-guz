@@ -1,0 +1,725 @@
+{
+  "unite": 11,
+  "kartlar": [
+    {
+      "on": "Transaksiyonel Analiz (TA)",
+      "arka": "Eric Berne'ün kuramı; hem kişilik hem iletişim kuramı hem psikoterapi yöntemi. Freudyen kuramın çağdaşlaştırılmış, basitleştirilmiş hâli."
+    },
+    {
+      "on": "Transaksiyon / oyun",
+      "arka": "Transaksiyon: kişiler arası etkileşim (uyarıcı + tepki).\nOyun: günlük yaşamda sürekli yinelenen transaksiyonlar."
+    },
+    {
+      "on": "Berne neden psikanalizden koptu?",
+      "arka": "İd-ego-süperegoyu soyut buldu; 1949'da San Francisco Psikanaliz Enstitüsü başvurusu reddedildi."
+    },
+    {
+      "on": "Berne'ün üç ego durumu",
+      "arka": "Ebeveyn (anne-baba), yetişkin, çocuk."
+    },
+    {
+      "on": "Ebeveyn ego durumu",
+      "arka": "Ebeveyn ve otorite figürlerine ait kayıtlar. İki türü: koruyucu ve eleştirel ebeveyn."
+    },
+    {
+      "on": "Yetişkin ego durumu",
+      "arka": "Rasyonel, \"şimdi ve burada\"; yarını düşünür. Çocuk ile ebeveyn arasında arabulucu."
+    },
+    {
+      "on": "Çocuk ego durumu",
+      "arka": "0–7 yaş kayıtları; id'e denk gelir. Doğal çocuk ve uyarlanmış çocuk (asi / uslu)."
+    },
+    {
+      "on": "Sağlıklı yaşam pozisyonu",
+      "arka": "Ben iyiyim, sen de iyisin (Ben Okey – Sen Okey)."
+    },
+    {
+      "on": "Okşama",
+      "arka": "Berne'e göre başkalarına varlıkları ve yaptıkları için verilen kabul iletisi."
+    },
+    {
+      "on": "Horney'e göre temel güdü",
+      "arka": "Korku ve kaygıdan uzaklaşmak; bunun için taktikler geliştirilir."
+    },
+    {
+      "on": "Horney'in Freud eleştirisi",
+      "arka": "Freud mekanik ve biyolojik; penis özentisine karşı; Oedipus kusurlu ebeveyn-çocuk yaşantılarından doğar; saldırganlık doğuştan değil."
+    },
+    {
+      "on": "Temel anksiyete",
+      "arka": "Güvensizlikten doğan, çocuğun düşmanca dünyada duyduğu yalnızlık ve çaresizlik."
+    },
+    {
+      "on": "Horney'in üç davranış kalıbı",
+      "arka": "Sempatik-dışa dönük (insanlara doğru), antipatik-içe dönük (insanlardan uzağa), saldırgan-öfkeli (insanlara karşı)."
+    },
+    {
+      "on": "Gerçek benlik / ideal benlik",
+      "arka": "Normal kişide örtüşür; nevrotik kişide örtüşmez."
+    },
+    {
+      "on": "Self analiz",
+      "arka": "Kişinin kendi kişilik özelliklerini kendi kendine görebilmesi; Horney'e göre öğretilebilir."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-11-01",
+      "soru": "İnsanların düşünce, duygu ve davranışlarını anlamada kullanılan Transaksiyonel Analiz'i ortaya koyan kuramcı kimdir?",
+      "secenekler": [
+        "Karen Horney",
+        "Abraham Maslow",
+        "Sigmund Freud",
+        "Eric Berne",
+        "Alfred Adler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Transaksiyonel Analiz (TA) Eric Berne'ün kuramıdır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "ikna-11-02",
+      "soru": "Eric Berne'ün psikanalizdeki id, ego ve süperego kavramlarına yönelik eleştirisi neydi?",
+      "secenekler": [
+        "Bu kavramların fazla somut olduğunu düşünüyordu.",
+        "Bu kavramların biyolojik olduğunu kanıtladı.",
+        "Bu kavramların yalnızca çocuklar için geçerli olduğunu söyledi.",
+        "Bu kavramları kolektif bilinç dışıyla değiştirdi.",
+        "Bu kavramların soyut olduğunu düşünüp somut, gözlemlenebilir bir yaklaşım kurmaya çalıştı."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Berne id, ego, süperego kavramlarını soyut bulmuş ve günlük yaşamda gözlemlenebilir ego durumlarına dayanan bir model kurmuştur.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "ikna-11-03",
+      "soru": "Eric Berne'ün psikanalitik kuramdan kopuşunu gerçekleştiren olay hangisidir?",
+      "secenekler": [
+        "1949'da San Francisco Psikanaliz Enstitüsü'ne üyelik başvurusunun olumsuz sonuçlanması",
+        "1911'de Freud'la yaşadığı tartışma",
+        "1938'de Nazi işgali",
+        "1964'te Uluslararası TA Derneği'nin kurulması",
+        "1932'de Chicago'ya taşınması"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Berne'ün 1949'da San Francisco Psikanaliz Enstitüsü'ne başvurusu reddedilince psikanalitik kuramdan kopuşu gerçekleşmiştir. 1911 Adler'in, 1932 Horney'in hayatına aittir.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "ikna-11-04",
+      "soru": "Transaksiyonel Analiz'e ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Sosyal psikoloji ve bireye odaklanır.",
+        "Freudyen kuramın çağdaşlaştırılmış, basitleştirilmiş hâlidir.",
+        "Yalnızca iletişim yöntemleriyle sınırlıdır.",
+        "Bir iletişim kuramıdır.",
+        "Temeli psikanalitik kurama dayanır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: TA yalnızca iletişimle sınırlı değildir; hem iletişim hem kişilik hem de psikoterapi yöntemlerini içerir.",
+      "onemli": [
+        "1.3",
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-11-05",
+      "soru": "Transaksiyonel Analiz'in bir iletişim kuramı sayılmasının gerekçesi nedir?",
+      "secenekler": [
+        "Yalnızca kitle iletişim araçlarını incelemesi",
+        "Sözsüz iletişimi dışarıda bırakması",
+        "Reklamcılıkta kullanılması",
+        "Freud'un iletişim kuramını aynen benimsemesi",
+        "İletişimin transaksiyonların bütünü olması ve kuramın transaksiyonları incelemesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İletişim transaksiyonlardan oluşur ve TA bu transaksiyonları inceler; bu yüzden aynı zamanda bir iletişim kuramıdır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "ikna-11-06",
+      "soru": "İki kişi bir araya geldiğinde birinin diğerini tanıdığını gösteren bir davranışta bulunmasına ya da konuşmasına ne ad verilir?",
+      "secenekler": [
+        "Transaksiyonel tepki",
+        "Oyun",
+        "Okşama",
+        "Transaksiyonel uyarıcı",
+        "Yaşam pozisyonu"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu davranış transaksiyonel uyarıcıdır (uyaran); diğer kişinin buna bağlı karşılığı transaksiyonel tepki (yanıt) olarak adlandırılır.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "ikna-11-07",
+      "soru": "Günlük yaşamda sürekli ortaya çıkan ve yinelenen belirli transaksiyonlara ne ad verilir?",
+      "secenekler": [
+        "Transaksiyonel uyarıcı",
+        "Transaksiyonel tepki",
+        "Ego durumu",
+        "Transaksiyonel yanıt",
+        "Oyun"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Berne kişiler arası etkileşime transaksiyon, sürekli yinelenen belirli transaksiyonlara ise oyun adını vermiştir.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "ikna-11-08",
+      "soru": "Uluslararası Transaksiyonel Analiz Derneği'nin ve Türkiye'deki derneğin kuruluş yılları hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "1957 – 1990",
+        "1964 – 2004",
+        "1949 – 2000",
+        "1970 – 2010",
+        "1945 – 1964"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Uluslararası TA Derneği 1964'te, Türkiye'deki dernek 2004'te İstanbul'da kurulmuştur.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "ikna-11-09",
+      "soru": "Transaksiyonel Analiz'in \"İnsanlar Okey'dir\" ilkesi neyi ifade eder?",
+      "secenekler": [
+        "Herkese tamamen aynı biçimde davranılması gerektiğini",
+        "Bazı insanların doğuştan diğerlerinden üstün olduğunu",
+        "Ruhsal sorunların hiçbir zaman çözülemeyeceğini",
+        "İnsanların seçim yapamadığını",
+        "Herkesin değerli, anlamlı ve önemli olduğunu; insan olarak eşit olup varlığının kabul edilmesi gerektiğini"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu ilke herkesin değerli olduğunu ve insan olarak eşit sayıldığını anlatır; bu, herkese aynı davranmak değil, herkesin varlığını kabul etmektir.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "ikna-11-10",
+      "soru": "Transaksiyonel Analiz'e göre mutlu ve sağlıklı bir bireyde ego durumları nasıl olmalıdır?",
+      "secenekler": [
+        "Yalnızca yetişkin ego durumu bulunmalıdır.",
+        "Çocuk ego durumu tamamen bastırılmalıdır.",
+        "Ego durumları kişinin denetimi dışında kalmalıdır.",
+        "Ebeveyn ego durumu her zaman baskın olmalıdır.",
+        "Üç ego durumu eşit biçimde bulunmalı ve kişi bunları bilinçli olarak kontrol edebilmelidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: TA'ya göre sağlıklı bireyde üç ego durumu eşit biçimde bulunur; kişi bunları bilinçli yönetip istediğinde susturabilirse mutlu olur.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "ikna-11-11",
+      "soru": "Eric Berne'e göre kişiliğin altyapısını oluşturan ego durumları hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "İd – ego – süperego",
+        "Ebeveyn – yetişkin – çocuk",
+        "Persona – gölge – özben",
+        "Bilinç – bilinç öncesi – bilinçaltı",
+        "Sempatik – antipatik – saldırgan"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Berne'e göre üç ego durumu ebeveyn (anne-baba), yetişkin ve çocuk ego durumlarıdır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "ikna-11-12",
+      "soru": "Berne'ün ego durumları ile Freud'un kişilik yapıları karşılaştırıldığında hangisi doğrudur?",
+      "secenekler": [
+        "Freud'un kavramları daha kuramsal, Berne'ün ego durumları günlük yaşamda daha gözlemlenebilirdir.",
+        "Freud'un kavramları daha gözlemlenebilir, Berne'ünkiler daha kuramsaldır.",
+        "İki kuram arasında hiçbir benzerlik yoktur.",
+        "Berne'e göre ego durumları birer roldür, gerçeklik değildir.",
+        "Berne Freud'dan hiç etkilenmemiştir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ego durumları Freud'un katmanlarına bir ölçüde benzer; ama Berne'ünkiler günlük yaşamda gözlemlenebilir ve rol değil psikolojik gerçekliktir.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "ikna-11-13",
+      "soru": "Ebeveynlere ve otorite figürlerine ait kayıtlar olarak düşünülen, koruyucu ve eleştirel olmak üzere iki türü bulunan ego durumu hangisidir?",
+      "secenekler": [
+        "Çocuk ego durumu",
+        "Yetişkin ego durumu",
+        "Uyarlanmış çocuk",
+        "Doğal çocuk",
+        "Ebeveyn ego durumu"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ebeveyn (anne-baba) ego durumu, küçük yaşta zihne kaydedilen otorite figürlerinin davranışlarıdır; koruyucu ve eleştirel türleri vardır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ikna-11-14",
+      "soru": "Toplumsal kurallar adına uyarı ve eleştiri yönelten, kendini kültürün taşıyıcısı olarak gören ebeveyn profili hangisidir?",
+      "secenekler": [
+        "Koruyucu ebeveyn",
+        "Eleştirel ebeveyn",
+        "Uslu çocuk",
+        "Asi çocuk",
+        "Yetişkin"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Eleştirel ebeveyn yeni kuşakları kendi düşüncesine göre kurtarma görevini üstlenir. Koruyucu ebeveyn ise başkalarının iyiliği için çabalar ve onları korur.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "ikna-11-15",
+      "soru": "Borç alarak araba almak yerine önce birikim yapıp sonra araba almaya karar veren kişi hangi ego durumuyla hareket etmektedir?",
+      "secenekler": [
+        "Çocuk ego durumu",
+        "Ebeveyn ego durumu",
+        "Doğal çocuk",
+        "Yetişkin ego durumu",
+        "Asi çocuk"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yetişkin ego durumu rasyonel, \"şimdi ve burada\" verilere dayanan ve yarını düşünen yandır. Borca giren kişide çocuk ego baskındır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "ikna-11-16",
+      "soru": "Berne'e göre çocuk ego durumuyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "18 yaş sonrası kayıtları kapsar.",
+        "Doğal çocuk ve uyarlanmış çocuk olmak üzere iki bölümden oluşur.",
+        "Kişiliğin her zaman sorunlu olduğunu gösterir.",
+        "Rasyonel ve mantıklı yanımızdır.",
+        "Otorite figürlerinden alınan kayıtlardır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Çocuk ego durumu 0–7 yaş kayıtlarından oluşur ve doğal çocuk ile uyarlanmış çocuk (asi ya da uslu) olarak ikiye ayrılır; kişiliğin sorunlu olduğu anlamına gelmez.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "ikna-11-17",
+      "soru": "Berne'e göre uyarlanmış çocukta \"az eğitilmiş\" ve \"çok eğitilmiş\" olanlara ne ad verilir?",
+      "secenekler": [
+        "Doğal çocuk – asi çocuk",
+        "Asi çocuk – uslu çocuk",
+        "Uslu çocuk – asi çocuk",
+        "Eleştirel – koruyucu",
+        "Yetişkin – ebeveyn"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Az eğitilen asi çocuk kurallara karşı çıkar, çok eğitilen uslu çocuk kurallara uyar.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "ikna-11-18",
+      "soru": "\"…… yön id'e denk gelir ve olgunlaşmamış kişiliği ifade eder.\"\nBoşluğa hangisi gelmelidir?",
+      "secenekler": [
+        "Yetişkin",
+        "Ebeveyn",
+        "Dışa dönük",
+        "Çocuk",
+        "Self analiz"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Berne'e göre çocuk ego durumu id'e denk gelir; ama aynı zamanda yaratıcılık ve hayat enerjisi kaynağıdır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "ikna-11-19",
+      "soru": "Berne'e göre çocuk ve ebeveyn ego durumları arasında arabuluculuk görevi üstlenen ego durumu hangisidir?",
+      "secenekler": [
+        "Yetişkin",
+        "Doğal çocuk",
+        "Eleştirel ebeveyn",
+        "Koruyucu ebeveyn",
+        "Uslu çocuk"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ruhsal açıdan sağlıklı insanlar üç ego durumunu da kullanır; yetişkin ego durumu çocuk ile ebeveyn arasında ortayı bulur.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "ikna-11-20",
+      "soru": "Berne'e göre ilişkilerin ve iletişimin sağlıklı temellerde başlayıp sürmesi için gereken yaşam pozisyonu hangisidir?",
+      "secenekler": [
+        "Ben iyiyim, sen iyi değilsin.",
+        "Ben iyi değilim, sen de iyi değilsin.",
+        "Ben iyi değilim, sen iyisin.",
+        "Ben iyiyim, sen de iyisin.",
+        "Hiçbir pozisyon sağlıklı değildir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Berne'e göre sağlıklı iletişim \"Ben iyiyim, sen de iyisin\" (Ben Okey – Sen Okey) pozisyonuyla, eş düzeyli kurulur.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "ikna-11-21",
+      "soru": "Berne'e göre insanın üç temel ihtiyacından biri nedir ve bu ihtiyaca yönelik kabul iletilerine ne ad verilir?",
+      "secenekler": [
+        "Güçlü olmak – oyun",
+        "Haz almak – katarsis",
+        "Bağımsız olmak – transaksiyon",
+        "Fark edilmek ve kabul görmek – okşama",
+        "Kusursuz olmak – self analiz"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Berne'e göre insan fark edilmek ve kabul görmek ister; olumlu davranışla bunu alamazsa olumsuz davranışla dikkat çeker. Kabul iletilerine okşama denir.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "ikna-11-22",
+      "soru": "Aile içi ilişkilerdeki problemlerin davranış bozukluğuna yol açabileceğini ve sosyokültürel unsurların öğrenme süreci üzerinde etkili olduğunu öne süren kuramcı kimdir?",
+      "secenekler": [
+        "Alfred Adler",
+        "Sigmund Freud",
+        "Karen Horney",
+        "Eric Berne",
+        "Carl Gustav Jung"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu görüş Karen Horney'e aittir; Horney kişilik çözümlemesinde sosyalizasyon sürecine önem verir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "ikna-11-23",
+      "soru": "Karen Horney'e göre insanların bütün davranışlarının altında yatan temel güdü hangisidir?",
+      "secenekler": [
+        "Korku ve kaygıdan uzaklaşma",
+        "Üstünlük sağlama",
+        "Haz elde etme",
+        "Kendini gerçekleştirme",
+        "Cinsel enerjiyi boşaltma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Horney'e göre temel güdü korku ve kaygıdan uzaklaşmaktır; insanlar bunun için taktikler geliştirir. Üstünlük sağlama Adler'le ilişkilidir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "ikna-11-24",
+      "soru": "Karen Horney'in Freudcu görüşe karşı çıkıp kendi görüşlerini kesin biçimde ortaya koyduğu 1939 tarihli eseri hangisidir?",
+      "secenekler": [
+        "Çağımızın Nevrotik İnsanı",
+        "Düşlerin Yorumu",
+        "Psikanalizde Yeni Yollar",
+        "Totem ve Tabu",
+        "İnsanların Oynadığı Oyunlar"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Psikanalizde Yeni Yollar\" 1939'da yayımlanmıştır. \"Çağımızın Nevrotik İnsanı\" (1937) Horney'in ilk önemli eseridir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "ikna-11-25",
+      "soru": "Karen Horney'in kişilik çözümlemesine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Endişe ve korkuyu temel alır.",
+        "Freud'un kuramını mekanik ve biyolojik bulur.",
+        "Kadının anatomisi nedeniyle kendini eksik hissetmesini ve penise imrenmesini savunur.",
+        "Kusurlu ortamda büyüyen çocukta bunun anksiyete olarak geri döndüğünü söyler.",
+        "Narsisizme karşı çıkar."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Horney penis özentisi görüşüne tamamen karşı çıkar; kadın psikolojisinin temeline güven ve sevgiyi koyar.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "ikna-11-26",
+      "soru": "Horney'e göre Oedipus karmaşasının kaynağı nedir?",
+      "secenekler": [
+        "Çocuk ile ebeveyn arasındaki doğuştan cinsel çatışma",
+        "Kolektif bilinç dışındaki arketipler",
+        "Doğum sırası",
+        "Anne-baba ile çocuk arasındaki reddetme, aşırı koruma, cezalandırma gibi kusurlu yaşantılar",
+        "Tiroit bezinin çalışması"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Freud bu karmaşayı yapısal bir nedene, Horney ise insan ilişkilerine, yani kusurlu ebeveyn-çocuk yaşantılarına bağlar.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "ikna-11-27",
+      "soru": "\"Saldırganlık doğuştan gelmez; insanların güven duygusunu koruyabilme çabasıdır.\" Bu görüş kime aittir?",
+      "secenekler": [
+        "Sigmund Freud",
+        "Karen Horney",
+        "Alfred Adler",
+        "Eric Berne",
+        "Carl Gustav Jung"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Horney'e göre çevresini düşman algılayan kişi güvenini korumak için saldırganlaşabilir.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "ikna-11-28",
+      "soru": "Horney narsisizmi nasıl açıklar?",
+      "secenekler": [
+        "Bireyin kendini gerçekten ve sağlıklı biçimde sevmesi",
+        "Güvensizlik duygusuna karşı geliştirilen kendini aşırı önemli görme çabası",
+        "Doğuştan gelen bir içgüdü",
+        "Oral döneme takılmanın sonucu",
+        "Kolektif bilinç dışından gelen bir arketip"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Horney narsisizme karşı çıkar; ona göre bu, gerçek bir kendini sevme değil, güvensizliğe karşı kendini aşırı önemli görme çabasıdır.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "ikna-11-29",
+      "soru": "Horney'in Freud'un penis özentisi kavramına karşılık erkekler için öne sürdüğü kavram hangisidir?",
+      "secenekler": [
+        "Kastrasyon kaygısı",
+        "Uterus kıskançlığı",
+        "Aşağılık kompleksi",
+        "Animus",
+        "Oidipus kompleksi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Horney'e göre kadının en önemli üstünlüğü doğurganlığıdır; erkekler buna karşı uterus kıskançlığı duyar.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "ikna-11-30",
+      "soru": "Horney'e göre çocuğun düşmanca bir dünyada duyduğu, insanlar arası ilişkilerdeki güvensizlikten kaynaklanan yalnızlık ve çaresizlik duygusuna ne ad verilir?",
+      "secenekler": [
+        "Temel anksiyete",
+        "Aşağılık kompleksi",
+        "Katarsis",
+        "Fiksasyon",
+        "Narsisizm"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Temel anksiyete, anne-babayla ilişkideki güven sarsıcı tutumlardan doğar.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "ikna-11-31",
+      "soru": "Horney'e göre aşağıdakilerden hangisi çocuğun güvensizlik duygusunu artıran karşıt etmenlerden biri **değildir**?",
+      "secenekler": [
+        "Doğrudan ya da dolaylı baskı",
+        "Çelişen tutumlar",
+        "Çocuğa rehber olmama",
+        "İlgi gösterme",
+        "Çocuğu kendi çıkarları için kullanma"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Güvensizliği artıran etmenlerden biri ilgisizliktir; ilgi göstermek bu etmenler arasında yer almaz.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "ikna-11-32",
+      "soru": "Horney her bireyde bulunabilecek kaç nevrotik ihtiyaçtan söz eder ve bu ihtiyaçlar kaç temel davranış kalıbında toplanır?",
+      "secenekler": [
+        "5 – 2",
+        "8 – 4",
+        "10 – 3",
+        "12 – 5",
+        "7 – 3"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Horney on nevrotik ihtiyaçtan söz eder; bunlardan doğan taktikleri üç temel davranış kalıbında toplar.",
+      "onemli": [
+        "4.3",
+        "4.7"
+      ]
+    },
+    {
+      "id": "ikna-11-33",
+      "soru": "Reddedilmeye ve eleştiriye son derece duyarlı olan, başkalarını memnun etmeye ve beklentilerini karşılamaya çalışan kişide baskın olan nevrotik ihtiyaç hangisidir?",
+      "secenekler": [
+        "Başkalarını sömürme",
+        "Sevgi ve onay için abartılmış gereksinme",
+        "Bağımsızlık ve kendine yeterli olma",
+        "Ne olursa olsun güçlü olma",
+        "Saygınlık kazanma"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sevgi ve onay ihtiyacı yüksek kişiler başkalarının öfkesinden ve dışlamasından endişe duyar ve kolay duygusal bağ kuramaz.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "ikna-11-34",
+      "soru": "Terk edilme endişesini yoğun yaşayan ve terk edilmemek için aşırı itaatkâr olan kişide baskın nevrotik ihtiyaç hangisidir?",
+      "secenekler": [
+        "Güçlü bir eş gereksinimi",
+        "Başarı kazanma",
+        "Yaşamını dar sınırda tutma",
+        "Kusursuz olma",
+        "Hayranlık kazanma"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Güçlü bir eş (yaşamı yönetecek ortak) gereksinimi yüksek kişiler, güçlü bir eşle bütün zorlukları aşacaklarını düşünür.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "ikna-11-35",
+      "soru": "Başkalarına hesap vermekten nefret eden, otonomi özellikleri çok gelişmiş ve başkalarına ihtiyaç duymadan yaşamaya çalışan kişide baskın nevrotik ihtiyaç hangisidir?",
+      "secenekler": [
+        "Sevgi ve onay",
+        "Güçlü bir eş",
+        "Bağımsızlık ve kendine yeterli olma",
+        "Başkalarını sömürme",
+        "Hayranlık kazanma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu özellikler bağımsızlık ve kendine yeterli olmaya yönelik nevrotik ihtiyacı anlatır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "ikna-11-36",
+      "soru": "Mükemmeliyetçi bir yapıya sahip olan, hata yaptığını kabul etmek istemeyen ve eleştirilmekten hiç hoşlanmayan kişide baskın nevrotik ihtiyaç hangisidir?",
+      "secenekler": [
+        "Başarı kazanma",
+        "Saygınlık kazanma",
+        "Yaşamını dar sınırda tutma",
+        "Ne olursa olsun güçlü olma",
+        "Kusursuz olma ve eleştiriye karşı savunma"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kusursuz olma ve eleştiriye karşı savunma ihtiyacı baskın kişiler mükemmeliyetçidir.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "ikna-11-37",
+      "soru": "Horney'e göre üç temel davranış kalıbı hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Sempatik-dışa dönük, antipatik-içe dönük, saldırgan-öfkeli",
+        "İçe dönük düşünen, dışa dönük duygusal, sezgili",
+        "Ebeveyn, yetişkin, çocuk",
+        "Oral, anal, fallik",
+        "Asi, uslu, doğal"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Horney on taktiği sempatik-dışa dönük, antipatik-içe dönük ve saldırgan-öfkeli olmak üzere üç kalıpta toplar.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "ikna-11-38",
+      "soru": "\"Bu kişilik tipinde olanlar yalnız kaldıklarında kendilerini daha rahat hisseder, yalnız kalarak korku ve kaygıdan uzak durmaya çalışırlar.\" Sözü edilen tip hangisidir?",
+      "secenekler": [
+        "Sempatik – dışa dönük",
+        "Saldırgan – öfkeli",
+        "Sempatik – içe dönük",
+        "Saldırgan – içe dönük",
+        "Antipatik – içe dönük"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Antipatik-içe dönük kişi insanlardan uzak durarak ve kendini soyutlayarak korkusunu yok etmeye çalışır.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "ikna-11-39",
+      "soru": "Horney'in davranış kalıplarına göre insanlarla mücadele edip güçlü olduğunu kabul ettirerek korku ve endişesini yok etmeye çalışan kişi hangi tiptedir?",
+      "secenekler": [
+        "Sempatik – dışa dönük",
+        "Antipatik – içe dönük",
+        "Saldırgan – öfkeli",
+        "Uslu çocuk",
+        "Koruyucu ebeveyn"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Saldırgan-öfkeli kişi insanlara karşı çıkar, benliğini tehdit edenlere karşı kendini korur ve güçlü olma savaşı başlatır. Sempatik-dışa dönük kişi ise insanlara yaklaşarak korkusunu yok eder.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "ikna-11-40",
+      "soru": "Horney'e göre gerçek benlik ile ideal benlik ilişkisiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Normal insanlarda iki benlik hiç örtüşmez.",
+        "Nevrotik insanlarda iki benlik tamamen aynıdır.",
+        "Normal insanlarda iki benlik birbirine benzer; nevrotik insanlarda örtüşmez.",
+        "İki benlik arasındaki boşluk arttıkça kişi gerçek benliğine yaklaşır.",
+        "İdeal benlik yalnızca çocuklarda bulunur."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Normal kişide gerçek ve ideal benlik örtüşür; nevrotik kişide örtüşmez ve aradaki boşluk büyüdükçe kişi gerçek benliğinden uzaklaşır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "ikna-11-41",
+      "soru": "Kişinin kendi kişilik özelliklerini kendi kendine görebilmesi hangi kavramla ifade edilir?",
+      "secenekler": [
+        "Self analiz",
+        "Transaksiyon",
+        "Psikanaliz",
+        "Bireysel psikoloji",
+        "Ben"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Horney bu yeteneğe self analiz der ve insanlara öğretilebileceğini söyler.",
+      "onemli": [
+        "5.2"
+      ]
+    }
+  ]
+}

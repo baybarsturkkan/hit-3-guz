@@ -1,0 +1,594 @@
+{
+  "unite": 12,
+  "kartlar": [
+    {
+      "on": "Medyada savunuculuk (Pertschuk)",
+      "arka": "Medyanın bir sosyal ya da kamu politikası girişimini ilerletmek için kullanılması."
+    },
+    {
+      "on": "Medyada savunuculuğun odağı",
+      "arka": "Yalnızca bireysel davranış değil, kamu sağlığı/toplumun genel sağlık durumu; sorun odaklı; kamu sağlığı amaçları agresif teşvik edilir."
+    },
+    {
+      "on": "Kademeli yaklaşım",
+      "arka": "Sağlık sorunları kamu politikasıyla ilgili olaylardır; bireyler kendilerinden başlayıp toplumun bütününü etkileyen çabalara katılır; çevrenin önemi vurgulanır."
+    },
+    {
+      "on": "Yaklaşımın eleştirisi",
+      "arka": "Küresel kurumların karar verici konumu ve sağlığın belirsizliği nedeniyle biraz ütopik; istenen değişim çok az sağlanır."
+    },
+    {
+      "on": "Gündem oluşturma kuramı",
+      "arka": "Medya, bireylerin ne düşüneceği ve nasıl karar vereceği konusunda etkili olabilir."
+    },
+    {
+      "on": "Çerçevelendirme",
+      "arka": "Habere nelerin dâhil edilip nelerin dışarıda bırakılacağı kararıyla olayların yeniden şekillendirilmesi; Iyengar: sorumlunun kim olduğunu belirler."
+    },
+    {
+      "on": "Sağlıkta bireyselleştirici çerçeve",
+      "arka": "Egzersiz, beslenme, sigara, alkol gibi bireysel yaşam tarzı odağı; sağlık sorunlarının toplumsal olduğunu gözlerden uzak tutan politikaları güçlendirir."
+    },
+    {
+      "on": "Bergama örneği",
+      "arka": "Siyanürle altın arama; firma köylüleri saf/cahil diye tanımlayıp Avustralya örneğiyle çerçevelendirdi; halk izin vermeme kazanımını elde etti."
+    },
+    {
+      "on": "Epizodik çerçevelendirme",
+      "arka": "Sorunu bireyselleştirir, politikacı ve kamu kurumlarının sorumluluğunu kaldırır; medyada baskındır."
+    },
+    {
+      "on": "Tematik çerçevelendirme",
+      "arka": "Sorunu toplumsal sorumluluğa taşır; politikacı ve kamu kurumlarınca ele alınmasını sağlar; sorun odaklı, genel ve soyut."
+    },
+    {
+      "on": "Medyada savunuculuğun üç öğesi",
+      "arka": "Gündem belirleme, şekillendirme, politikayı ilerletme."
+    },
+    {
+      "on": "Gündem belirleme (erişim için çerçevelendirme)",
+      "arka": "Haberin ilgi çekici düzenlenmesi: son dakika haberleri, küçük araştırmalar, alışılmadık insan hikâyeleri."
+    },
+    {
+      "on": "Şekillendirme (içerik için çerçevelendirme)",
+      "arka": "Gerçek nedenlerle kaynağa yakın koşulları vurgulayan hikâye; savunucu sorunu bireyselleştirme engelini aşmalı."
+    },
+    {
+      "on": "Yaklaşımın sınırları",
+      "arka": "Net ilke dizisi yok; savunucu medya kültürünü bilmeli; çevresel yaklaşımla bağ zayıf; güçlü çıkarlarla karşı karşıya, tartışma yaratır."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-12-01",
+      "soru": "Sağlık iletişiminde, kamu sağlığı politikalarını oluşturmak ve halkın desteğini alarak yönetmek için savunma stratejilerinin medya üzerinden kullanılmasına ne ad verilir?",
+      "secenekler": [
+        "Medyada savunuculuk yaklaşımı",
+        "Sosyal pazarlama",
+        "Risk iletişimi",
+        "Yeniliklerin yayılımı",
+        "Sağlık inancı modeli"
+      ],
+      "cevap": 0,
+      "aciklama": "Savunma stratejilerinin kitleye iletişim yapılan medya üzerinden kamu sağlığı politikaları oluşturmak ve halkın desteğiyle yönetmek için kullanılması medyada savunuculuk yaklaşımı olarak anılır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "saglik-12-02",
+      "soru": "Pertschuk'a göre medyada savunuculuk nedir?",
+      "secenekler": [
+        "Medyanın bir sosyal ya da kamu politikası girişimini ilerletmek için kullanılması",
+        "Medyanın tamamen bağımsız habercilik yapması",
+        "Medyada reklam yayınlanması",
+        "Sağlık haberlerinin sansürlenmesi",
+        "Hastaların medyada tanıtılması"
+      ],
+      "cevap": 0,
+      "aciklama": "Pertschuk'a göre medyada savunuculuk, medyanın bir sosyal ya da kamu politikası girişimini ilerletmek için kullanılmasıdır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "saglik-12-03",
+      "soru": "Medyada savunuculukta, sorunun boyutunun ortaya konması ve harekete geçirilmesi için kamusal tartışmaya nasıl yaklaşılır?",
+      "secenekler": [
+        "Tartışmayı sonlandırarak",
+        "Tartışmayı bireysel düzeye indirgeyerek",
+        "Tartışmayı yasaklayarak",
+        "Tartışmayı yeniden çerçevelendirip şekillendirerek",
+        "Tartışmayı yalnızca hekimlere bırakarak"
+      ],
+      "cevap": 3,
+      "aciklama": "Medyada savunuculuk kamu sağlığı politikalarına desteği artırmak için kamu tartışmasını yeniden çerçevelendirmek ve şekillendirmek üzere medya ve savunma stratejilerini kullanır.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "saglik-12-04",
+      "soru": "Medyada savunuculuk yaklaşımına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kamu sağlığı/toplumun genel sağlık durumuna odaklanır.",
+        "Kamu sağlığı amaçları agresif biçimde teşvik edilir.",
+        "Politikaları halkı işin içine katarak oluşturma çabası taşır.",
+        "Yalnızca bireysel sağlık davranışları üzerine odaklanır.",
+        "Yaklaşım sorun odaklıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Medyada savunuculuk yalnızca bireysel sağlık davranışlarına değil, daha geniş biçimde kamu sağlığına ilişkin sorunlara odaklanır.",
+      "onemli": [
+        "1.4",
+        "1.5",
+        "1.6"
+      ]
+    },
+    {
+      "id": "saglik-12-05",
+      "soru": "Medyada savunuculuk yaklaşımı sağlık sorunlarının nasıl olduğunu vurgular?",
+      "secenekler": [
+        "Yalnızca bireysel ve basit",
+        "Yalnızca tıbbi ve teknik",
+        "Yalnızca genetik",
+        "Yalnızca ekonomik",
+        "Sosyal ve/veya politik ve karmaşık"
+      ],
+      "cevap": 4,
+      "aciklama": "Yaklaşım, sağlık sorunlarının bireysel odaklı ve basite indirgenmiş açıklamaları yerine sorunun sosyal ve/veya politik ve aynı zamanda karmaşık olduğunu vurgular; sorun odaklıdır.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "saglik-12-06",
+      "soru": "Medyada savunuculukta benimsenen \"kademeli yaklaşım\" ne anlatır?",
+      "secenekler": [
+        "Sağlık hizmetlerinin basamak basamak özelleştirilmesini",
+        "Hekimlerin kademeli maaş artışını",
+        "Bireylerin kendi sağlık davranışlarından başlayıp toplumun genel sağlık durumuna katkıda bulunan sosyal ve politik çabalara müdahil olabilmesini",
+        "Haberlerin sırayla yayınlanmasını",
+        "Hastaların tedavi basamaklarını"
+      ],
+      "cevap": 2,
+      "aciklama": "Kademeli yaklaşımda sağlık sorunları kamu politikasıyla ilgili olaylar olarak tanımlanır; bireyler bilgi ve becerileriyle toplumun genel sağlık durumuna katkıda bulunan sosyal ve politik çabalara dâhil olabilir; çevrenin önemi vurgulanır.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "saglik-12-07",
+      "soru": "Medyada savunuculuk yaklaşımının hangi varsayımdan hareketle bireylere yetki verilmesini gerekli gördüğü söylenebilir?",
+      "secenekler": [
+        "Bireylerin sağlık sorunlarının sosyal ve politik bağlamını kavrayıp çözüm için harekete geçebileceği varsayımından",
+        "Bireylerin sağlık sorunlarını anlayamayacağı varsayımından",
+        "Bireylerin yalnızca tüketici olduğu varsayımından",
+        "Hekimlerin yetersiz olduğu varsayımından",
+        "Devletin sağlıktan çekileceği varsayımından"
+      ],
+      "cevap": 0,
+      "aciklama": "Yaklaşım, bireylerin sağlık sorunlarının sosyal ve politik bağlamını kavrayabileceğini ve harekete geçebileceğini varsaydığı için bireylere yetki verilmesini (yetkilendirmeyi) gerekli görür.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "saglik-12-08",
+      "soru": "Kitaba göre medyada savunuculuk yaklaşımı hangi nedenlerle biraz ütopik kalır ve istenen değişim ne ölçüde sağlanır?",
+      "secenekler": [
+        "Çok sayıda hekimin karşı çıkması nedeniyle; hiç sağlanamaz.",
+        "Halkın ilgisizliği nedeniyle; tamamen sağlanır.",
+        "Medyanın bağımsızlığı nedeniyle; kolayca sağlanır.",
+        "Sağlık alanında küresel kurumların karar verici konumu ve sağlığın belirsizliği nedeniyle; istenen değişim çok az sağlanabilir.",
+        "Hukuki engeller nedeniyle; yalnızca yerelde sağlanır."
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlıkta küresel kurumlar karar vericidir, sağlık doğası gereği belirsizdir ve işletme mantığına alınarak öz yapısıyla uyuşmaz bir belirsizliğe sürülmüştür; bu yüzden yaklaşım biraz ütopik kalır, istenen değişim çok az sağlanabilir.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "saglik-12-09",
+      "soru": "Gündem oluşturma kuramına göre medya neyi etkileyebilir?",
+      "secenekler": [
+        "Yalnızca haberin uzunluğunu",
+        "Bireylerin ne düşüneceği ve nasıl karar vereceği",
+        "Yalnızca reklam gelirlerini",
+        "Yalnızca hekimlerin kararlarını",
+        "Yalnızca hava durumunu"
+      ],
+      "cevap": 1,
+      "aciklama": "Gündem oluşturma kuramına göre medya, insanların neyi düşüneceğini ve kararlarını nasıl alacağını etkileyebilir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "saglik-12-10",
+      "soru": "Haberde nelerin dâhil edileceği ve nelerin dışarıda bırakılacağına ilişkin kararla habere konu gerçeklerin yeniden şekillendirilmesine ne ad verilir?",
+      "secenekler": [
+        "Metalaşma",
+        "Şeyleşme",
+        "Yetkilendirme",
+        "Segmentasyon",
+        "Çerçevelendirme"
+      ],
+      "cevap": 4,
+      "aciklama": "Haberin belirli bir çerçeveye alınması çerçevelendirme olarak adlandırılır; yansızlık ilkesine karşın haberin sunumu öznel yapılır ve gerçekler yeniden şekillendirilmiş olur.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "saglik-12-11",
+      "soru": "Iyengar'a göre haberi okuyan kişilerin sorunun çözümünde kimi sorumlu göreceği neyle belirlenir?",
+      "secenekler": [
+        "Haberin uzunluğuyla",
+        "Haberin yayınlandığı saatle",
+        "Haberin çerçevelendirilmesiyle",
+        "Haberin yazarının cinsiyetiyle",
+        "Haberin yayınlandığı kanalın rengiyle"
+      ],
+      "cevap": 2,
+      "aciklama": "Iyengar'a göre haberi/kamu sorunlarını okuyan kişilerin sorunun çözümünde kimi sorumlu göreceği çerçeveyle belirlenir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "saglik-12-12",
+      "soru": "Gündem oluşturma kuramıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kuramın geçerliliği ve güvenilirliği konusunda eleştiriler vardır; çerçevelendirmenin önemi kuramın geçerli kabul edilmesi koşuluna bağlıdır.",
+        "Kuramın geçerliliği ve güvenilirliği konusunda hiçbir eleştiri yoktur.",
+        "Kuram yalnızca sağlık haberleri için geliştirilmiştir.",
+        "Kuram haberlerin tamamen nesnel olduğunu savunur.",
+        "Kuram yalnızca televizyonu kapsar."
+      ],
+      "cevap": 0,
+      "aciklama": "Kuramla ilgili çok sayıda çalışma vardır ve bir kısmı geçerlilik ve güvenilirlik eleştirilerinden oluşur; kitaba göre çerçevelendirmenin önemi kuramın geçerli ve güvenilir olduğu kabul edilirse geçerlidir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "saglik-12-13",
+      "soru": "Medyada sağlıkla ilgili haberler çoğunlukla neye odaklanır?",
+      "secenekler": [
+        "Toplumsal eşitsizliklere",
+        "Kamu politikalarına",
+        "Sağlık sendikalarına",
+        "Bireysel yaşam tarzına; egzersiz, beslenme, sigara ve alkol gereklilikleri",
+        "Hastane bütçelerine"
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık haberleri daha çok bireysel yaşam tarzına odaklıdır ve egzersiz, beslenme, sigara ve alkol üzerine gerekliliklerle verilir; bu, sağlığın kişisel davranışlara bağlı olduğu izlenimi yaratır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "saglik-12-14",
+      "soru": "Medyanın çerçevelendirme işleviyle sağlık sorunlarını bireysel algılatmasının sonucu nedir?",
+      "secenekler": [
+        "Sağlık sorunlarının kamu sorunu olduğunun açığa çıkması",
+        "Kamusal politikaların güçlenmesi",
+        "Medya okuryazarlığının artması",
+        "Sağlık harcamalarının azalması",
+        "Sağlık sorunlarının toplumsal olduğunu gözlerden uzak tutan politikaların güçlenmesi ve kişilerin sorunlara kamusal politikalarla yaklaşmasının önünün alınması"
+      ],
+      "cevap": 4,
+      "aciklama": "Bu çerçevelendirme, sağlık sorunlarının kamu/toplumsal sorun olduğunu gözlerden uzak tutan politikaları güçlendirir ve kişilerin sorunlara kamusal politikalar eşliğinde yaklaşmasının önünü alır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "saglik-12-15",
+      "soru": "Sezgin'in çerçevelendirme örneği olarak verdiği Bergama'da hangi faaliyet ve olay söz konusudur?",
+      "secenekler": [
+        "Termik santral; köylülerin göçü",
+        "Baraj yapımı; kamulaştırma",
+        "Siyanürle altın arama; köylülerin sağlık riskleri nedeniyle karşı çıkması ve firmanın çerçevelendirmesi",
+        "Gıda üretimi; sağlık taraması",
+        "Orman yangını; yeniden ağaçlandırma"
+      ],
+      "cevap": 2,
+      "aciklama": "Bergama'da köylüler, 1990'ların başından beri siyanürle altın aramaya sağlık riski gerekçesiyle direnmiş; firma köylüleri saf ve cahil diye tanımlayıp Avustralya örneğiyle çerçevelendirme yapmış; halk siyanürle aramaya izin vermeme kazanımını elde etmiştir.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "saglik-12-16",
+      "soru": "Iyengar'ın çerçevelendirme türlerinden hangisi sosyal sorunları bireyselleştirerek politikacıların ve kamu kurumlarının sorumluluğunu ortadan kaldırmaya yönelir ve medyada baskındır?",
+      "secenekler": [
+        "Epizodik çerçevelendirme",
+        "Tematik çerçevelendirme",
+        "Kademeli çerçevelendirme",
+        "Eleştirel çerçevelendirme",
+        "Politik çerçevelendirme"
+      ],
+      "cevap": 0,
+      "aciklama": "Epizodik çerçevelendirme konuyu bireyselleştirir ve politikacıların ve kamu kurumlarının sorumluluğunu ortadan kaldırmaya yöneliktir; medyada baskın olan budur.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "saglik-12-17",
+      "soru": "Tematik çerçevelendirme için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Sorunu bireyselleştirir.",
+        "Politikacıların sorumluluğunu kaldırır.",
+        "Sorunu kişisel sorumluluk alanından çekip sosyal sorumluluk nitelikleriyle öne çıkarır; sorun odaklı, genel ve soyuttur; epizodiğin karşıtıdır.",
+        "Yalnızca magazin haberlerinde kullanılır.",
+        "Medyada baskın olan çerçevelendirmedir."
+      ],
+      "cevap": 2,
+      "aciklama": "Tematik çerçevelendirme sorunu kişisel sorumluluk alanından çekerek sosyal sorumluluk nitelikleriyle öne çıkarır; böylece politikacılar ve kamu kurumlarınca ele alınmasını ve çözüm geliştirilmesini sağlar; epizodik çerçevelendirmenin karşıtıdır.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "saglik-12-18",
+      "soru": "Medyada savunuculuk yaklaşımı hangi çerçevelendirmeyi aşmaya çalışır?",
+      "secenekler": [
+        "Tematik çerçevelendirmeyi",
+        "Medyada baskın olan epizodik çerçevelendirmeyi",
+        "Hiçbirini",
+        "Yalnızca kamusal çerçevelendirmeyi",
+        "Yalnızca uluslararası çerçevelendirmeyi"
+      ],
+      "cevap": 1,
+      "aciklama": "Medyada savunuculuk baskın olan epizodik çerçevelendirmeyi aşmaya, sağlık ve yoksulluk gibi yalnızca bireyin sorumluluğunda olmayan toplumsal konularda farklı bakış açılarına yer vererek bilinç yaratmaya çalışır.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "saglik-12-19",
+      "soru": "Aşağıdakilerden hangisi medyada savunuculuğun öğelerinden biri **değildir**?",
+      "secenekler": [
+        "Gündem belirleme",
+        "Şekillendirme",
+        "Politikayı ilerletme",
+        "Bireyselleştirme",
+        "Gündem belirleme ve şekillendirme birlikte sayılır."
+      ],
+      "cevap": 3,
+      "aciklama": "Üç öğe gündem belirleme, şekillendirme ve politikayı ilerletmedir; bireyselleştirme bunlardan biri değildir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "saglik-12-20",
+      "soru": "Medyada savunuculuğun \"gündem belirleme ya da erişim için çerçevelendirme\" öğesi nedir?",
+      "secenekler": [
+        "Gerçek nedenlerle kaynağa yakın koşulları vurgulayarak hikâye anlatma",
+        "Habere erişimi sağlamak üzere haberin ilgi çekecek biçimde düzenlenmesi",
+        "Medyanın ilgilendiği yön savunucunun istediği yön olmadığında tartışmayı yönlendirme",
+        "Hekimlerin görüşlerini aktarma",
+        "Reklam yayınlama"
+      ],
+      "cevap": 1,
+      "aciklama": "Gündem belirleme ya da erişim için çerçevelendirme, habere erişimi sağlamak için haberin ilgi çekecek biçimde düzenlenmesidir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "saglik-12-21",
+      "soru": "Medyada savunuculukta haber oluşturmak için aşağıdakilerden hangisi **kullanılmaz**?",
+      "secenekler": [
+        "Son dakika haberleri",
+        "Yerel veya ulusal ilgiye hitap eden küçük araştırmalar",
+        "Zor şartların üstesinden gelen ya da başkalarına yardım eden insanların alışılmadık, ilgi çekici hikâyeleri",
+        "Yeni bir şeyler yapan insanların hikâyeleri",
+        "Hedef kitleyi sıkacak uzun bilimsel raporlar"
+      ],
+      "cevap": 4,
+      "aciklama": "Haber oluşturmak için son dakika haberleri, küçük araştırmalar ve ilgi çekici insan hikâyeleri kullanılır; amaç ilgi çekmektir, bu nedenle uzun bilimsel raporlar sayılan araçlardan değildir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "saglik-12-22",
+      "soru": "Medyanın kendisinin ilgi göstermediği sağlık konuları gündemde nasıl yer alır?",
+      "secenekler": [
+        "Her zaman ön plana çıkar.",
+        "Gündem dışında bırakılabilir; üzerinde durulması gereken bir sağlık sorunu olarak kodlanmayabilir.",
+        "Otomatik olarak yasalaşır.",
+        "Yalnızca internette yer alır.",
+        "Hekimlerce gündeme getirilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Medya ilgi göstermediği sağlık konularını gündem dışında bırakabilir ve üzerinde durulması gerekli sağlık sorunu olarak kodlamayabilir.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "saglik-12-23",
+      "soru": "Gerçek nedenlerle kaynağa yakın koşulları vurgulayarak hikâyenin anlatılması, geliştirilmesi ve istenen şekilde sunulması medyada savunuculuğun hangi öğesidir?",
+      "secenekler": [
+        "Gündem belirleme",
+        "Politikayı ilerletme",
+        "Şekillendirme (içerik için çerçevelendirme)",
+        "Epizodik çerçevelendirme",
+        "Yetkilendirme"
+      ],
+      "cevap": 2,
+      "aciklama": "Şekillendirme (içerik için çerçevelendirme), hikâyenin sorunun gerçek nedenlerine ve kaynağına yakın koşullar öne çıkarılarak kurulup sunulmasıdır; gündem belirleme ise erişim içindir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "saglik-12-24",
+      "soru": "Şekillendirme öğesinde medya savunucusunun aşması gereken engel nedir ve basitleştirme eğilimi hangi sonucu doğurur?",
+      "secenekler": [
+        "Sağlık sorunlarının medyada temel düzeyde bireysel sorunlar olarak tanımlanması engeli; bireyselleştirilmiş sağlıklı yaşam önerilerinin gündemi oluşturup asıl sağlık sorunlarının arkaya atılması",
+        "Sağlık sorunlarının kamusal tanımlanması engeli; sağlık gündeminin kamu sorunlarıyla dolması",
+        "Hekimlerin karşı çıkması engeli; sağlık haberlerinin artması",
+        "Reklam gelirlerinin düşmesi engeli; haberlerin kısalması",
+        "Yasal denetim engeli; haberlerin sansürlenmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Medyaya erişimden sonra savunucu, sağlık sorunlarının bireysel sorun olarak tanımlanması engelini aşmalıdır; ama yönelim sorunu kolay yönetilen temel ögelere indirgeyip basitleştirmek olunca bireyselleştirilmiş sağlıklı yaşam önerileri gündemi doldurur, asıl sorunlar arkaya atılır.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "saglik-12-25",
+      "soru": "Medyanın sağlık sorunuyla ilgilendiği yön medya savunucusunun vurgulamak istediği yön olmadığında hangi öğe işlevsel hâle gelir?",
+      "secenekler": [
+        "Gündem belirleme",
+        "Şekillendirme",
+        "Epizodik çerçevelendirme",
+        "Politikayı ilerletme",
+        "Yetkilendirme"
+      ],
+      "cevap": 3,
+      "aciklama": "Medyanın ilgilendiği yön savunucunun vurgulamak istediği yön olmadığında, hem gündemi belirlemek hem de tartışmayı şekillendirmek için politikayı ilerletme öğesi işlevsel hâle getirilir.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "saglik-12-26",
+      "soru": "Medyada savunuculuğun öğelerine ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Şekillendirme öğesi, gerçek nedenlerle kaynağa yakın koşulların vurgulanarak hikâye anlatılmasını ifade eder.",
+        "Gündem belirleme öğesi, gerçek nedenlerle kaynağa yakın koşulların vurgulanarak hikâye anlatılmasını ifade eder.",
+        "Öğelerden biri gündem belirlemedir.",
+        "Öğelerden biri şekillendirmedir.",
+        "Öğelerden biri politikayı ilerletmedir."
+      ],
+      "cevap": 1,
+      "aciklama": "Gerçek nedenlerle kaynağa yakın koşulları vurgulayan hikâye anlatma şekillendirme öğesidir; gündem belirleme erişim için ilgi çekici düzenlemedir.",
+      "onemli": [
+        "3.2",
+        "3.5"
+      ]
+    },
+    {
+      "id": "saglik-12-27",
+      "soru": "Medyada savunuculuk yaklaşımının sınırlılıklarından biri olarak aşağıdakilerden hangisi gösterilir?",
+      "secenekler": [
+        "Çok net ve kapsamlı bir ilkeler dizisine sahip olması",
+        "Çok kolay uygulanabilmesi",
+        "Sağlığın toplumsal yönünü ihmal etmesi",
+        "Bireysel davranışları hiç dikkate almaması",
+        "Yaklaşımın henüz doğru ve yeterli tanımlanmadığı için açık ve net bir ilkeler dizisinin geliştirilememiş olması"
+      ],
+      "cevap": 4,
+      "aciklama": "Yaklaşım henüz doğru ve yeterli biçimde tanımlanmadığı için üzerine açık ve net bir prensip dizisi geliştirilememiştir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "saglik-12-28",
+      "soru": "Medyada savunuculuk için yapılması gereken çabalar karmaşık olduğundan medya savunucusunun neleri bilmesi gerekir?",
+      "secenekler": [
+        "Yalnızca hukuku",
+        "Neyin haber olduğunu, medya ilgisi ve vatandaş desteği kazanmak için bunun nasıl çerçevelendirilebileceğini ve medya kültürünü",
+        "Yalnızca tıp bilgisini",
+        "Yalnızca ekonomiyi",
+        "Yalnızca reklamcılığı"
+      ],
+      "cevap": 1,
+      "aciklama": "Medya savunucusu neyin haber olduğunu, medya ilgisi ve vatandaş desteği kazanmak için bunun nasıl çerçevelendirilebileceğini ve medya kültürünü de bilmelidir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "saglik-12-29",
+      "soru": "Medyada savunuculuğun, davranış değişimiyle doğrudan ilgilenen çevresel yaklaşımla daha az bağlantılı olmasının sonucu nedir?",
+      "secenekler": [
+        "Medya ilgisinin artması",
+        "Sağlık haberlerinin çoğalması",
+        "Medyanın dikkatini çekme ve medyada yer alma olanaklarının sınırlı hâle gelmesi (medya zaten sağlık sorunlarını bireyselleştirmeye eğilimlidir)",
+        "Yaklaşımın yaygınlaşması",
+        "Hekimlerin desteğinin artması"
+      ],
+      "cevap": 2,
+      "aciklama": "Yaklaşım sağlığın sosyal ve politik yönlerine odaklanıp doğrudan davranış değişimiyle ilgili çevresel yaklaşımla daha az bağlantılı olduğundan, zaten bireyselleştirmeye eğilimli medyanın dikkatini çekme ve medyada yer alma olanaklarını sınırlar.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "saglik-12-30",
+      "soru": "Medyada savunuculuğun tartışma yaratma potansiyeli taşımasının nedeni nedir?",
+      "secenekler": [
+        "Güçlü ve kazanılmış çıkarları doğrudan karşısına alması",
+        "Medyanın dikkatini çekememesi",
+        "Bireysel davranışlara odaklanması",
+        "Reklam gelirlerini artırması",
+        "Hekimleri hedef alması"
+      ],
+      "cevap": 0,
+      "aciklama": "Medyada savunuculuk, yerleşik güçlü çıkarlarla doğrudan karşı karşıya geldiğinden tartışma doğurmaya yatkındır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "saglik-12-31",
+      "soru": "Bölüm özetine göre medyada savunuculuk yaklaşımının eksik yanı nedir?",
+      "secenekler": [
+        "Kamu sağlığını göz ardı etmesi",
+        "Gündem oluşturma kuramını kullanmaması",
+        "Halkı işin içine katmaması",
+        "Temel stratejik basamak olarak çevrenin topluma ulaşmadaki rolünü göz ardı etmesi",
+        "Medya kullanmaması"
+      ],
+      "cevap": 3,
+      "aciklama": "Yaklaşım geniş bir bakış açısı taşımakla birlikte pek çok sınırlılık içerir ve temel stratejik bir basamak olarak çevrenin topluma ulaşmadaki rolünü göz ardı eder.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "saglik-12-32",
+      "soru": "Medyada savunuculuk ile ilgili aşağıdakilerden hangileri doğrudur?\nI. Çerçevelendirme\nII. Gündem belirleme\nIII. Şekillendirme\nIV. Politikayı ilerletme",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "I, II ve III",
+        "I, II, III ve IV"
+      ],
+      "cevap": 4,
+      "aciklama": "Çerçevelendirme, gündem oluşturma kuramının temel kavramı olarak yaklaşımın dayanağıdır; gündem belirleme, şekillendirme ve politikayı ilerletme ise yaklaşımın üç öğesidir. Hepsi medyada savunuculukla ilişkilidir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "saglik-12-33",
+      "soru": "Aşağıdakilerden hangisi medyada savunuculuk yaklaşımının sınırları ile ilgili **yanlış** bir ifadedir?",
+      "secenekler": [
+        "Yaklaşımın açık ve net bir ilkeler dizisi yoktur.",
+        "Yaklaşım doğru ve yeterli tanımlandığı için net bir ilkeler dizisi geliştirilmiştir.",
+        "Savunucunun medya kültürünü bilmesi gerekir.",
+        "Çevresel yaklaşımla bağlantısı zayıftır.",
+        "Güçlü çıkarlarla karşı karşıya geldiği için tartışma yaratır."
+      ],
+      "cevap": 1,
+      "aciklama": "Yaklaşım henüz doğru ve yeterli tanımlanmadığı için net bir ilkeler dizisi geliştirilememiştir; D şıkkı bunun tersini söyler.",
+      "onemli": [
+        "4.1"
+      ]
+    }
+  ]
+}

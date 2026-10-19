@@ -1,0 +1,1059 @@
+{
+  "unite": 3,
+  "kartlar": [
+    {
+      "on": "Saniyenin onda biri",
+      "arka": "Judi James ve James Moore'a (İnsanları Çözümleme Sanatı) göre büyük yargılara varmak için yeterli süre."
+    },
+    {
+      "on": "İlk izlenim ne kadar sürede oluşur?",
+      "arka": "Saniyeler içinde; 30 saniye ile 4 dakika arasında oluşan ilk izlenim sonrakileri kendini doğrulayacak biçimde yönlendirir."
+    },
+    {
+      "on": "Mehrabian'a göre ilk izlenim",
+      "arka": "%55 görüntü ve beden dili, %38 konuşma ve ses tonu, %7 söylenenler."
+    },
+    {
+      "on": "Mesajın algılanmasında duyular",
+      "arka": "Görme %75, duyma %13, dokunma %6, koklama %3, tat alma %3."
+    },
+    {
+      "on": "Ön yargıç",
+      "arka": "İlk izlenimin, sonraki izlenimleri kendini doğrulayacak biçimde biçimlendirme işlevi."
+    },
+    {
+      "on": "Görüşmenin anahtarı",
+      "arka": "İlk söz ve davranışlar. Görüşmeyi hangi anahtarda bitirmek istiyorsan o anahtarla başla."
+    },
+    {
+      "on": "Çekici kişiliğin gizi",
+      "arka": "İnsanlara açlığını duydukları besini sunmak: kabul, onay, değer bilme."
+    },
+    {
+      "on": "Düşünce ayrılığında altı kural",
+      "arka": "Görüşünü söylet, yanıtlamadan önce bekle, %100 galibiyette ısrar etme, ılımlı ve açık anlat, üçüncü kişiler aracılığıyla konuş, onurunu kurtarmasına izin ver."
+    },
+    {
+      "on": "Sözsüz iletişimin üç türü",
+      "arka": "Sesli (ton, vurgu, tizlik-peslik), sessiz (beden dili), nesnel (kıyafet, aksesuar, tarz)."
+    },
+    {
+      "on": "İdeal imaja yolculuk nereden başlar?",
+      "arka": "Psikologlara göre içten, imaj danışmanlarına göre dıştan."
+    },
+    {
+      "on": "Tanınırlıkta etkenlerin payı",
+      "arka": "İşini iyi yapmak %10, imaj ve kişisel tarz %30, göze çarparlık %60."
+    },
+    {
+      "on": "Satışta bilgi ve davranış",
+      "arka": "Ürün bilgisinin rolü %12,5, satış sırasındaki davranış biçiminin rolü %87,5."
+    },
+    {
+      "on": "Göze çarparlığı düşüren etmenler",
+      "arka": "Denetlenemez ego, hesapta olmayan popülerlik kayıpları, ayrılma, yaş, düşük/tutarsız performans, öz-yıkım, skandal."
+    },
+    {
+      "on": "İmaj değiştirmenin iki adımı",
+      "arka": "Önce zihinsel adım (neyi değiştireceğine karar vermek), sonra uygulama. Bir seferde tek bir şey değiştirilir."
+    },
+    {
+      "on": "Ali Saydam",
+      "arka": "Algılama Yönetimi; algılamanın 11 temel kuralı. Altısı kişisel imaja da uyar."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-03-01",
+      "soru": "Judi James ve James Moore'un aktardığı araştırmaya göre insanların bir kişi hakkında büyük yargılara varması için ne kadar süre yeterlidir?",
+      "secenekler": [
+        "Yedi saniye",
+        "Saniyenin onda biri",
+        "Bir dakika",
+        "Dört dakika",
+        "On dakika"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: James ve Moore, İnsanları Çözümleme Sanatı'nda büyük yargılar için saniyenin onda birinin yettiğini aktarır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-03-02",
+      "soru": "Kitaba göre ilk izlenimle ilgili \"kötü haber\" ve \"iyi haber\" hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "İlk izlenim zamanla silinir; ikinci izlenim daha güçlüdür.",
+        "İlk izlenim doğuştan belirlenir; giyimle değiştirilebilir.",
+        "İlk izlenim yalnızca sözlerle oluşur; sözler kolay değiştirilir.",
+        "İlk izlenimi tekrarlamak için ikinci şans yoktur; ilk izlenim büyük ölçüde bize bağlıdır.",
+        "İlk izlenim hiçbir zaman doğru değildir; insanlar bunu bilir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kötü haber ikinci bir şansın olmaması, iyi haber ise ilk izlenimin büyük ölçüde bize bağlı olmasıdır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-03-03",
+      "soru": "Kitaba göre karşılıklı ilişkiyi oluşturan ilk adım hangisidir?",
+      "secenekler": [
+        "Tokalaşma",
+        "Selamlaşma",
+        "Kartvizit verme",
+        "Göz teması",
+        "Gülümseme"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitap karşılıklı ilişkiyi kuran ilk adımın göz teması olduğunu belirtir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-03-04",
+      "soru": "Kitaba göre bir kişi hakkında hangi süre aralığında oluşan ilk izlenimler, sonraki izlenimleri kendini doğrulayacak biçimde yönlendirir?",
+      "secenekler": [
+        "1 ile 3 saniye",
+        "30 saniye ile 4 dakika",
+        "10 ile 15 dakika",
+        "1 ile 2 saat",
+        "Bir gün ile bir hafta"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Araştırmalara göre 30 saniye ile 4 dakika gibi kısa bir sürede oluşan ilk izlenim, sonrakileri kendini doğrulayacak biçimde yönlendirir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-03-05",
+      "soru": "Sosyal psikolog Albert Mehrabian'ın araştırmasına göre ilk izlenimin en büyük bölümünü hangisi belirler?",
+      "secenekler": [
+        "Konuşma ve ses tonu",
+        "Ne söylendiği",
+        "Kişinin unvanı",
+        "Kişinin yaşı",
+        "Görüntü ve beden dili"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Mehrabian'a göre ilk izlenimin %55'ini görüntü ve beden dili, %38'ini konuşma ve ses tonu, %7'sini söylenenler belirler.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "imaj-03-06",
+      "soru": "Araştırmalara göre yeni bir mesajın algılanmasında duyuların etkisiyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Görme %75, duyma %13, dokunma %6",
+        "Görme %55, duyma %38, dokunma %7",
+        "Duyma %75, görme %13, dokunma %6",
+        "Görme %50, duyma %30, koklama %20",
+        "Görme %13, duyma %75, tat %6"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Görme %75, duyma %13, dokunma %6, koklama %3 ve tat alma %3 oranında etkilidir. %55-%38-%7 dizisi Mehrabian'ın ilk izlenim bulgusudur.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "imaj-03-07",
+      "soru": "Bir kişi hakkındaki ilk izlenimlerin, sonraki izlenimleri kendini doğrulayacak biçimde biçimlendirmesi kitapta hangi kavramla anlatılır?",
+      "secenekler": [
+        "Başarı sarmalı",
+        "Isınma tekniği",
+        "Ön yargıç işlevi",
+        "Star niteliği",
+        "Göze çarparlık"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İlk izlenimler \"ön yargı(ç)\" işlevi görerek sonraki izlenimleri biçimlendirir.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "imaj-03-08",
+      "soru": "Kitaba göre algılanan imaj, öz imaj ve istenilen imaj birbirine ne kadar yakınsa ne artar?",
+      "secenekler": [
+        "Kişinin kendine güveni",
+        "Kişinin göze çarparlığı",
+        "Kişinin geliri",
+        "Kişinin yaşı",
+        "Kişinin rakip sayısı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Üç imaj birbirine ne kadar yakınsa kişinin kendine güveni o kadar fazla olur.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "imaj-03-09",
+      "soru": "Kitaba göre başkalarının hakkımızdaki duygu, düşünce ve kararlarını en fazla belirleyen imaj hangisidir?",
+      "secenekler": [
+        "Geçmişteki hâlimize ilişkin imaj",
+        "Gelecekteki hâlimize ilişkin imaj",
+        "Ailemizin imajı",
+        "Şu anki hâlimize ilişkin imaj",
+        "Çocukluk imajımız"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İnsanlar geçmişte ne olduğumuzdan ya da gelecekte ne olabileceğimizden çok şu an nerede olduğumuzla ilgilenir. Geleceğe yönelik imaj ise potansiyel kredileri belirler.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "imaj-03-10",
+      "soru": "Patronlar, beyin avcıları ve yatırımcılar gibi uzun vadeli düşünenlerin bize tanıyacağı potansiyel kredileri hangi imajımız belirler?",
+      "secenekler": [
+        "Geçmişe yönelik imajımız",
+        "Öz imajımız",
+        "Başkalarının kafasındaki geleceğe yönelik imajımız",
+        "Sesli imajımız",
+        "Kurumumuzun imajı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Geleceğe yönelik imaj, insanların bize tanıyacağı potansiyel kredileri belirler; bu kişiler ne olduğumuzdan çok ne olabileceğimizle ilgilenir. İmajı iyi olanlara \"geleceği parlak\" denir.",
+      "onemli": [
+        "1.9"
+      ]
+    },
+    {
+      "id": "imaj-03-11",
+      "soru": "Kitaba göre bir görüşmeyi istediğimiz biçimde yönetmek için nasıl başlamalıyız?",
+      "secenekler": [
+        "Her zaman şakayla başlamalıyız.",
+        "Karşıdakinin ilk hamlesini beklemeliyiz.",
+        "Önce kendi başarılarımızı anlatmalıyız.",
+        "Görüşmenin tonunu sonradan belirlemeliyiz.",
+        "Görüşmeyi hangi anahtarda bitirmek istiyorsak o anahtarla başlamalıyız."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlk sözcük ve davranışlar görüşmenin anahtarı işlevi görür; ciddiyetsiz başlayan görüşmeyi başka anahtara taşımak zordur.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-03-12",
+      "soru": "Kitaba göre iyi bir izlenim bırakmanın temel etkenleri hangileridir?",
+      "secenekler": [
+        "Pahalı giyinmek ve çok konuşmak",
+        "Kendimize hak ettiğimiz değeri vermek ve kötü izlenim vermemeye özen göstermek",
+        "Rakipleri eleştirmek ve iddialı olmak",
+        "Karşıdakini bekletmek ve mesafeli durmak",
+        "Yalnızca resmî dil kullanmak ve gülümsememek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap iyi izlenimin temel etkenlerini kendimize hak ettiğimiz değeri vermek ve kötü izlenim vermemeye özen göstermek olarak sayar.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-03-13",
+      "soru": "\"Dünya, bizimle ilgili kanısını büyük ölçüde bizim kendi kanımıza bakarak oluşturur.\" Kitap bu kuralı neye benzetir?",
+      "secenekler": [
+        "Bir kumar oyununa",
+        "Bir tiyatro sahnesine",
+        "Bir pazarlık sürecine",
+        "Bir harita ile araziye",
+        "Yerçekimi yasası kadar kesin bir psikoloji kuralına"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap bunun yerçekimi yasası kadar kesin bir psikoloji kuralına dayandığını söyler; kişi nasıl kabul gördüğünden en çok kendisi sorumludur.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-03-14",
+      "soru": "Kitaba göre aşağıdakilerden hangisi istemeden kötü izlenim bırakmaya yol açar?",
+      "secenekler": [
+        "Başı olumlu biçimde sallamak",
+        "Karşıdakine teşekkür etmek",
+        "Rakipleri ve karşıdakini olumsuz biçimde eleştirmek",
+        "Karşıdakini kendisi hakkında konuşmaya teşvik etmek",
+        "Gülümsemek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Olumsuz konuşmak ve yargılamak kötü izlenim bırakır; her yargılamada başkalarına bizi yargılamaları için ipucu veririz.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-03-15",
+      "soru": "Kitaba göre karşımızdakine \"evet\" dedirtebilmenin en iyi yolu hangisidir?",
+      "secenekler": [
+        "Ona yapıp yapmayacağını açıkça sormak",
+        "Onu \"evet\" diyebileceği olumlu bir havaya sokmak",
+        "Israrla tekrar etmek",
+        "Rakiplerini eleştirmek",
+        "Kesin yargılar kullanmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"Evet\" dedirtmenin en iyi yolu kişiyi olumlu, yapıcı bir havaya sokmaktır; konuşurken başı olumlu sallamak da yardımcı olur. İnsanlara bir şeyi yapıp yapmayacakları sorulmamalıdır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-03-16",
+      "soru": "Kitaba göre çekici bir kişiliğin gerçek gizi nedir?",
+      "secenekler": [
+        "İnsanlara açlığını duydukları kabul, onay ve değer bilmeyi sunmak",
+        "Her konuda en bilgili kişi olmak",
+        "Pahalı aksesuarlar kullanmak",
+        "Sürekli espri yapmak",
+        "İnsanları değiştirmeye çalışmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İnsanlar arıların bala açlığı gibi kabul, onay ve değer bilmeye açtır; çekici kişiliğin gizi bunları sunmaktır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "imaj-03-17",
+      "soru": "\"Şunu değiştirirsen seni kabul ederim\" demek kitaba göre hangi öneriye aykırıdır?",
+      "secenekler": [
+        "Isınma tekniğini kullanmak",
+        "Üçüncü kişiler aracılığıyla konuşmak",
+        "Yanıtlamadan önce beklemek",
+        "Kabul konusunda pazarlığa girmemek",
+        "Görselliği doğru yönetmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitap insanları oldukları gibi kabul etmeyi ve kabul konusunda asla pazarlığa girmemeyi öğütler.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "imaj-03-18",
+      "soru": "Kitaba göre insan ilişkilerinde karşı tarafla nasıl davranılmalıdır?",
+      "secenekler": [
+        "Karşıdakinden mutlaka ilk işareti bekleyerek",
+        "Kendini beğendirmek için her şeyi yaparak",
+        "Karşıdakinin dostça olacağını varsayarak, ama aşırı istekli olmadan",
+        "Gereğinden fazla şirin olarak",
+        "Mesafeli ve kuşkucu davranarak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İşaret beklemeden karşıdakinin dostça olacağını varsaymak gerekir (her kayba karşı 99 kazanç); ama aşırı istekli olmamak, kendini paralamamak önerilir.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "imaj-03-19",
+      "soru": "Yalın sorular sorarak ya da açık, doğrudan gözlemlerde bulunarak konuşmaya başlamaya kitapta ne ad verilir?",
+      "secenekler": [
+        "Isınma tekniği",
+        "\"Ben de\" tekniği",
+        "Anahtar tekniği",
+        "Ön yargıç tekniği",
+        "Başlangıç gongu tekniği"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu, ısınma tekniğidir. \"Ben de\" tekniği ise karşıdakiyle ortak yönleri belirtmeye yarar.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "imaj-03-20",
+      "soru": "Kitaba göre bir konuşmada kişi kendinden ne zaman söz etmelidir?",
+      "secenekler": [
+        "Konuşmanın hemen başında",
+        "Her fırsatta",
+        "Karşıdaki sustuğunda",
+        "Hiçbir zaman",
+        "Ancak karşısındaki kişi tarafından davet edildiğinde"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kişi kendinden ancak karşısındaki davet ettiğinde söz etmelidir; karşıdaki bilgi isterse soracaktır. Yersiz şaka, takılma ve alaycılıktan da kaçınılmalıdır.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "imaj-03-21",
+      "soru": "Kitaba göre birisiyle düşünce ayrılığına düşüldüğünde hedef ne olmalıdır?",
+      "secenekler": [
+        "Tartışmadan mutlaka galip çıkmak",
+        "Karşıdakinin kendi düşüncesini değiştirmesini ve olaylara bizim gözümüzle bakmasını sağlamak",
+        "Karşıdakinin egosunu tartışmaya katmak",
+        "Konuyu hemen kapatmak",
+        "Karşıdakini haksız çıkarmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hedef tartışmadan galip çıkmak değil, karşıdakinin kendi düşüncesini değiştirmesidir; bunun için egosu işe karıştırılmamalı ve altı kurala uyulmalıdır.",
+      "onemli": [
+        "2.11"
+      ]
+    },
+    {
+      "id": "imaj-03-22",
+      "soru": "Kitapta düşünce ayrılığında önerilen altı kural arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Kendi görüşünü dile getirmesine olanak tanımak",
+        "Yanıtlamadan önce beklemek",
+        "Üçüncü kişiler aracılığıyla konuşmak",
+        "Karşıdakinin sözünü keserek hızlı yanıt vermek",
+        "Onurunu kurtarmasına olanak tanımak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kurallardan biri tam tersine yanıtlamadan önce beklemektir; diğer şıklar altı kural arasındadır.",
+      "onemli": [
+        "2.12"
+      ]
+    },
+    {
+      "id": "imaj-03-23",
+      "soru": "\"Altı ayda bir diş hekimine gitmek gerektiğini başka birinin deneyimiyle anlatmak\" örneği, düşünce ayrılığındaki hangi kurala aittir?",
+      "secenekler": [
+        "Yanıtlamadan önce beklemek",
+        "Yüzde 100 galibiyette ısrar etmemek",
+        "Karşıdakinin onurunu kurtarmasına olanak tanımak",
+        "Üçüncü kişi(ler) aracılığıyla konuşmak",
+        "Kendi görüşünü dile getirmesine olanak tanımak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Olayları anlatırken üçüncü kişilere başvurmak etkiyi artırır; diş hekimi örneği bu kurala aittir.",
+      "onemli": [
+        "2.12"
+      ]
+    },
+    {
+      "id": "imaj-03-24",
+      "soru": "Kitaba göre düşünce ayrılığında yüzde 100 galibiyette ısrar etmek ve \"kesinlikle\", \"zorunlusunuz\" gibi kesin yargılar kullanmak neye yol açar?",
+      "secenekler": [
+        "Karşı tarafı hemen ikna eder",
+        "Karşı taraftaki direnci artırır ve başarıyı zorlaştırır",
+        "Ortak çözüm arayışını kolaylaştırır",
+        "Karşıdakinin onurunu korur",
+        "Görüşmenin doğallığını artırır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Aşırı ısrar karşı taraftaki direnci artırır; kesin yargılar başarıya giden yolu zorlaştırır. Görüşler yalın ve sorgulayıcı sunulunca ortak çözüm doğar.",
+      "onemli": [
+        "2.13"
+      ]
+    },
+    {
+      "id": "imaj-03-25",
+      "soru": "Kitaba göre aşağıdakilerden hangisi üzerinde kontrolümüz **olmayan** yaratılış özelliklerimizden biri değildir?",
+      "secenekler": [
+        "Irk",
+        "Cinsiyet",
+        "Yaş",
+        "Cüsse",
+        "Giyim kuşam"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Irk, cinsiyet, yaş ve cüsse kontrolümüz dışındadır; giyim kuşam ise kontrolümüzdedir ve bu yüzden önem kazanır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-03-26",
+      "soru": "Kitaba göre karşımızdaki insanları algılama süreci hangi sırayla ilerler?",
+      "secenekler": [
+        "Fark etme – yargıya varma – karar verme",
+        "Karar verme – fark etme – yargıya varma",
+        "Yargıya varma – karar verme – fark etme",
+        "Fark etme – karar verme – yargıya varma",
+        "Karar verme – yargıya varma – fark etme"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Önce ırk, yaş, giysi gibi özelliklerle fark eder, sonra eğitim, terbiye, mali durum hakkında yargıya varır, en son güven, hoşlanma ve iş yapma kararı veririz.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-03-27",
+      "soru": "Kitaba göre iş ilanlarında en çok istenen niteliklerin başında gelen özellik hangisidir?",
+      "secenekler": [
+        "Yabancı dil bilmek",
+        "Ehliyet sahibi olmak",
+        "Prezentabl olmak",
+        "Askerliğini yapmış olmak",
+        "Bilgisayar kullanabilmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitap \"prezentabl olmak\"ın iş ilanlarında en çok istenen niteliklerin başında geldiğini, etkili prezentasyonun temelinin kişisel imaj bilgisi olduğunu belirtir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-03-28",
+      "soru": "Kitaba göre kişisel imajımız neyi belirler?",
+      "secenekler": [
+        "Yokluğumuzda (gıyabımızda) hakkımızda nasıl düşünülüp hissedileceğini",
+        "Yalnızca maaşımızı",
+        "Yalnızca ailemizin bize bakışını",
+        "Yalnızca kendi öz saygımızı",
+        "Doğuştan gelen yeteneklerimizi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kişisel imaj, oluştuğu kişi ya da kitlenin kafasında yokluğumuzda hakkımızda nasıl düşünüleceğini ve hissedileceğini belirler.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-03-29",
+      "soru": "İdeal imaja ulaşma yolculuğuna nereden başlanması gerektiği konusunda psikologlar ve imaj danışmanlarının önerisi hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Psikologlar dıştan, imaj danışmanları içten",
+        "Her ikisi de içten",
+        "Her ikisi de dıştan",
+        "Psikologlar içten, imaj danışmanları dıştan",
+        "Psikologlar aileden, imaj danışmanları işyerinden"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Psikologlar yolculuğa içten, imaj danışmanları dıştan başlamayı önerir; dıştaki değişiklik de kendimizi görüşümüzü etkiler.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-03-30",
+      "soru": "Kitaba göre sözsüz iletişim hangi üç tür iletişimin birlikte kullanılmasıyla ortaya çıkar?",
+      "secenekler": [
+        "Yazılı, sözlü ve görsel",
+        "Resmî, gayriresmî ve yarı resmî",
+        "Nesnel, sesli ve sessiz",
+        "Dikey, yatay ve çapraz",
+        "Kişisel, kurumsal ve kitlesel"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sözsüz iletişim nesnel, sesli ve sessiz olmak üzere üç türlü iletişimin ortak kullanımıyla oluşur.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-03-31",
+      "soru": "Kıyafetler, kullanılan aksesuarlar ve sahip olunan tarz, sözsüz iletişimin hangi türüne girer?",
+      "secenekler": [
+        "Sesli iletişim",
+        "Sessiz iletişim",
+        "Sözlü iletişim",
+        "Yazılı iletişim",
+        "Nesnel iletişim"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Nesnel iletişim kıyafet, aksesuar ve tarzı kapsar. Sesli iletişim ton ve vurguyu, sessiz iletişim beden dilini kapsar.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-03-32",
+      "soru": "Konuşmadaki vurgu, ton, sesin tizliği ve pesliği sözsüz iletişimin hangi türüdür?",
+      "secenekler": [
+        "Nesnel iletişim",
+        "Sesli iletişim",
+        "Sessiz iletişim",
+        "Yazılı iletişim",
+        "Görsel iletişim"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Vurgu, ton, tizlik ve peslik sesli iletişimin unsurlarıdır; mimik, jest ve duruş ise sessiz iletişimdir (beden dili).",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-03-33",
+      "soru": "Kitaba göre kişisel imaj çalışmalarında iletişim tarzı üzerinde durmak ne sağlar?",
+      "secenekler": [
+        "Kişinin sesini değiştirmesini",
+        "Kişinin yazılı iletişimden kurtulmasını",
+        "Kişinin göze çarparlığını azaltmasını",
+        "Kişinin giyim bütçesini düşürmesini",
+        "Kişinin kendi tarzını fark etmesini ve başkalarıyla daha etkili iletişim kurmasını"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İletişim tarzı üzerinde durmak kişinin kendi tarzını fark etmesini ve başkalarıyla daha etkili iletişim kurmasını sağlar.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-03-34",
+      "soru": "Kitaba göre günümüzde terfi ve liderliğe uygunluk kararlarında hangi unsurlar da belirleyici olmaktadır?",
+      "secenekler": [
+        "Kişinin memleketi",
+        "Kişinin medeni durumu",
+        "Kişinin imajı ve görünürlüğü",
+        "Kişinin hobileri",
+        "Kişinin çocuk sayısı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitap terfi ve liderlik kararlarında kişilerin imajı ve görünürlüğünün de belirleyici olduğunu söyler.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-03-35",
+      "soru": "Kitaba göre aşağıdakilerden hangisi kişisel tarzı oluşturan unsurlar arasında **sayılmaz**?",
+      "secenekler": [
+        "İşleri yapma yöntemi",
+        "Doğum yeri",
+        "Giyiniş biçimi",
+        "Başkalarına davranış şekli",
+        "Sorumlulukların üstesinden gelme biçimi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kişisel tarzı işleri yapma yöntemi, giyiniş biçimi, başkalarına davranış, arkadaşlara tutum ve sorumlulukların üstesinden gelme biçimi oluşturur.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-03-36",
+      "soru": "\"Gördüğümüze inanırız\" başlığı altında kitap neyin yetenekler kadar önemli olduğunu vurgular?",
+      "secenekler": [
+        "Görünürlüğün",
+        "Diplomaların",
+        "Kıdemin",
+        "Mesai süresinin",
+        "Sessizliğin"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Görünürlük yetenekler kadar önemlidir; bunun için kişilerarası iletişim, takım çalışması ve etkileme gibi sosyal beceriler geliştirilmelidir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-03-37",
+      "soru": "\"Herkes satış işinde\" başlığına göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Yalnızca satış elemanları kurumun imajını oluşturur.",
+        "Üst düzey yöneticilerin giyimi önemsizdir.",
+        "Giyimi kötü olan kişiler daha samimi bulunur.",
+        "Her çalışan kurumunun elçisidir ve doğru giyinmek en önemli yöneticilik becerilerindendir.",
+        "Kurum imajını yalnızca reklamlar belirler."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Her kurumun imajını çalışanları oluşturur; doğru giyinmek önemli bir yöneticilik becerisidir ve giyimi kötü olanın başka olumsuz nitelikleri olduğu varsayılır.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-03-38",
+      "soru": "Kitaba göre eşitlerle dolu bir dünyada bir \"yıldızı\" diğerlerinden ayıran nitelik nedir?",
+      "secenekler": [
+        "Kıdem",
+        "Ün",
+        "Star niteliği",
+        "Maaş",
+        "Diploma"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yıldızı eşitler arasından star niteliği ayırır; özgüven, beden dili, duruş ve giyim tarzı bunun düzeyini gösterir.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-03-39",
+      "soru": "\"İyi görünmek, yukarı doğru tırmanan bir başarı sarmalını harekete geçirir\" sözü kitapta kime atfedilir?",
+      "secenekler": [
+        "Joyce Brothers",
+        "John C. Maxwell",
+        "John D. Rockefeller",
+        "Ali Saydam",
+        "Judi James"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu söz Joyce Brothers'a aittir.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "imaj-03-40",
+      "soru": "Kitaba göre aşağıdakilerden hangisi kişisel imajın kariyerdeki önemi kuralının istisnaları arasında sayılır?",
+      "secenekler": [
+        "Yeni mezunlar",
+        "Orta düzey yöneticiler",
+        "Kamu çalışanları",
+        "Satış personeli",
+        "Bağlantıları sayesinde işe alınanlar"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kişisel imaj yetenek kadar önemlidir; istisnalar bağlantıları için işe alınanlar ile olağanüstü beceri ve bilgisine ihtiyaç duyulanlardır.",
+      "onemli": [
+        "5.7"
+      ]
+    },
+    {
+      "id": "imaj-03-41",
+      "soru": "Kitapta aktarılan araştırmalara göre bakımlı ve güzel görünen kişilerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Daha az terfi alırlar.",
+        "Daha fazla ücret alırlar.",
+        "Daha az güvenilir bulunurlar.",
+        "Daha kötü davranışlar sergilerler.",
+        "Daha az göze çarparlar."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Araştırmalar bakımlı ve güzel görünen kişilere daha fazla ücret ödendiğini ve bu kişilerin daha iyi davranışlar sergilediğini gösterir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-03-42",
+      "soru": "Kitapta, bir kişinin başkalarına nasıl davrandığının onun hayata bakışının aynası olduğunu söyleyen isim kimdir?",
+      "secenekler": [
+        "John D. Rockefeller",
+        "Joyce Brothers",
+        "Ali Saydam",
+        "John C. Maxwell",
+        "Albert Mehrabian"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu görüş John C. Maxwell'e aittir. Rockefeller ise insanlarla iyi ilişki kurma yeteneğine en fazla ücreti ödeyeceğini söyler.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-03-43",
+      "soru": "\"İnsanlarla iyi ilişki kurma yeteneğine, diğer bütün yeteneklerden fazla ücret öderim.\" sözü kime aittir?",
+      "secenekler": [
+        "John C. Maxwell",
+        "Bill Clinton",
+        "Jupp Derwall",
+        "John D. Rockefeller",
+        "James Moore"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Söz John D. Rockefeller'a aittir.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-03-44",
+      "soru": "Araştırmalara göre bir malın satışı sırasında satış davranış biçiminin rolü yüzde kaçtır?",
+      "secenekler": [
+        "%12,5",
+        "%87,5",
+        "%55",
+        "%60",
+        "%75"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Satışta ürün bilgisinin rolü %12,5, satış sırasındaki davranış biçiminin rolü %87,5'tir.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-03-45",
+      "soru": "Çok sayıda kuruluşta yapılan araştırmalara göre insanların tanınmasında en etkili unsur ve oranı hangisidir?",
+      "secenekler": [
+        "İşini iyi yapmak – %60",
+        "İmaj ve kişisel tarz – %60",
+        "Göze çarparlık – %30",
+        "İşini iyi yapmak – %30",
+        "Göze çarparlık – %60"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Tanınırlıkta işini iyi yapmanın payı %10, imaj ve kişisel tarzın %30, göze çarparlığın %60'tır.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-03-46",
+      "soru": "Aşağıdakilerden hangisi kitapta göze çarparlık düzeyini düşüren etmenler arasında **yer almaz**?",
+      "secenekler": [
+        "Sunum becerilerini geliştirmek",
+        "Denetlenemez ego",
+        "Skandal",
+        "Öz-yıkım",
+        "Düşük ya da tutarsız performans"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sunum becerilerini geliştirmek göze çarparlığı artıran önerilerdendir. Diğerleri düşüren etmenlerdir.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-03-47",
+      "soru": "Kitaba göre kendimize duyduğumuz inancın kibre dönüşmesi, göze çarparlığı düşüren hangi etmendir?",
+      "secenekler": [
+        "Öz-yıkım",
+        "Ayrılma",
+        "Denetlenemez ego",
+        "Hesapta olmayan popülerlik kaybı",
+        "Skandal"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Denetlenemez ego, özgüvenin kibre dönüşmesidir. Öz-yıkım ise düşüşü garantiye alacak bir iş yapmaktır.",
+      "onemli": [
+        "6.7"
+      ]
+    },
+    {
+      "id": "imaj-03-48",
+      "soru": "Kişisel imajı geliştirirken \"farkın bulunması\" aşamasında ne yapılır?",
+      "secenekler": [
+        "Şu an olunduğu düşünülen kişi ile olmak istenen kişinin nitelik listeleri karşılaştırılır.",
+        "Rakiplerin özellikleri listelenir.",
+        "Kişilikte hemen köklü değişikliklere gidilir.",
+        "Bir imaj danışmanı tüm kararları verir.",
+        "Yalnızca giyim dolabı yenilenir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İki liste yapılıp karşılaştırılır; fark yoksa kişi imajından memnundur, varsa farkın yeri, nedeni ve değişim yolu düşünülür.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-03-49",
+      "soru": "Kitaba göre kişinin ideal imajına ulaşabilmesi için hangi fark kapatılmalıdır?",
+      "secenekler": [
+        "Öz imaj ile geçmiş imaj arasındaki fark",
+        "Kurumsal imaj ile marka imajı arasındaki fark",
+        "Sesli ve sessiz iletişim arasındaki fark",
+        "İdeal imaj ile algılanan imaj arasındaki fark",
+        "Maddi ve manevi kültür arasındaki fark"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Uçurumu kapatmak\" başlığına göre ideal imaja ulaşmak için algılanan imaj ile arasındaki fark kapatılmalıdır.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-03-50",
+      "soru": "Kitaba göre var olan olumsuz bir imajı değiştirmeye nasıl başlanmalıdır?",
+      "secenekler": [
+        "Kişilikte köklü değişikliklerle",
+        "Tüm çevreyi değiştirerek",
+        "Görsel ve iletişim temelli küçük düzeltmelerle",
+        "İşten ayrılarak",
+        "Bütün davranışları aynı anda değiştirerek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Önce köklü kişilik değişikliği yerine görsel ve iletişim temelli küçük düzeltmeler yapılır; böylece kişi daha büyük değişikliklere hazır hâle gelir.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-03-51",
+      "soru": "Kitaba göre imajı değiştirme stratejisinin ilk ve ikinci adımları hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Uygulama – zihinsel adım",
+        "Giyim – konuşma",
+        "Danışman seçimi – bütçe",
+        "Listeleme – yayınlama",
+        "Zihinsel adım – uygulama"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlk adım zihinseldir (neyi değiştireceğine karar vermek, duyguları anlamak); ikinci adım uygulamadır.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-03-52",
+      "soru": "Edinilen deneyimlere göre insanlar davranış değişikliğinde ne zaman daha başarılı olur?",
+      "secenekler": [
+        "Her şeyi aynı anda değiştirdiklerinde",
+        "Bir seferde yalnızca tek bir şeyi değiştirdiklerinde",
+        "Değişimi ertelediklerinde",
+        "Değişimi başkalarına bıraktıklarında",
+        "Değişimi gizli tuttuklarında"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kişiler bir seferde tek bir şeyi değiştirdiklerinde daha başarılıdır (ör. önce yalnızca daha çok gülümsemek).",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-03-53",
+      "soru": "Kitaba göre dış görünüşle oluşturulan imajın sürdürülebilmesi için ne gerekir?",
+      "secenekler": [
+        "Sürekli yeni kıyafet alınması",
+        "Yalnızca sözlerle anlatılması",
+        "Hiç değiştirilmemesi",
+        "Sosyal medyada paylaşılması",
+        "Kişilik özellikleriyle desteklenmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İlk izlenim dış görünüşle oluşur ama sürdürülmesi için kişilik özellikleriyle desteklenmelidir; davranışlar sözlerden daha etkilidir.",
+      "onemli": [
+        "7.6"
+      ]
+    },
+    {
+      "id": "imaj-03-54",
+      "soru": "\"Algılamanın 11 Temel Kuralı\"nı \"Algılama Yönetimi\" adlı eserinde açıklayan kimdir?",
+      "secenekler": [
+        "Nüket Güz",
+        "Jupp Derwall",
+        "Ali Saydam",
+        "John C. Maxwell",
+        "Joyce Brothers"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Algılamanın 11 temel kuralı Ali Saydam'ın Algılama Yönetimi adlı eserinde yer alır.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-03-55",
+      "soru": "Ali Saydam'ın algılama yönetimine yaklaşımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Konuyu yalnızca bireysel düzeyde ele alır.",
+        "Algılamayı imajın tam karşıtı olarak sunar ve konuyu daha çok kurumsal temelde ele alır.",
+        "On bir kuralın hiçbirinin kişisel imaja uymadığını söyler.",
+        "Algılama ile imajı eş anlamlı sayar.",
+        "Kuralları yalnızca reklamcılık için yazmıştır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Saydam algılamayı imajın tam karşıtı olarak sunar ve kurumsal temelde ele alır; yine de altı kural kişisel imaj için de geçerlidir.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-03-56",
+      "soru": "Ali Saydam'a göre değerler sisteminin kilit taşı hangisidir?",
+      "secenekler": [
+        "Din",
+        "Dil",
+        "Ekonomi",
+        "Eğitim",
+        "Hukuk"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Değerler sisteminin kilit taşı dindir; iletişimci dindar olmak zorunda değildir ama inançlara saygı göstermek zorundadır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-03-57",
+      "soru": "Kültürün boyutlarıyla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "secenekler": [
+        "Maddi kültür – örfler ve âdetler",
+        "Manevi kültür – yollar ve yapılar",
+        "Maddi kültür – kolektif davranışlar",
+        "Manevi kültür – örfler, âdetler, kolektif davranışlar",
+        "Manevi kültür – ulaşım araçları"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Maddi kültür yapılar, yollar, ulaşım araçları gibi gözle görülür ögelerdir; manevi kültür örf, âdet ve kolektif davranışlardır.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-03-58",
+      "soru": "Ali Saydam'a göre profesyoneli amatörden ayıran temel tutum nedir?",
+      "secenekler": [
+        "Daha pahalı giyinmesi",
+        "Daha çok konuşması",
+        "Seçilmiş davranışlar sergilemesi",
+        "Daha uzun çalışması",
+        "Daha çok diploma sahibi olması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Profesyoneli amatörden ayıran seçilmiş davranışlardır; bunun rafinesi beklentilerin üzerinde yaklaşımı refleks hâline getirmektir. Zor durumda gösterilen beklenmedik olumlu davranışın etkisi iki katına çıkar.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "imaj-03-59",
+      "soru": "Algı yönetiminde \"fazla olan yanlıştır\" ve \"az olan fazladır\" ilkeleri hangi kurala aittir?",
+      "secenekler": [
+        "Kafaları karıştırma",
+        "Beklentilerin üzerinde yaklaşım sergile",
+        "Görselliği doğru yönet",
+        "Hedef kitlenin kültürüne özen göster",
+        "Tekrar et"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"Kafaları karıştırma\" kuralında kolay algılamayı sağlayan öge yalınlıktır; bu iki ilke akıldan çıkarılmamalıdır.",
+      "onemli": [
+        "8.6"
+      ]
+    },
+    {
+      "id": "imaj-03-60",
+      "soru": "Kitapta \"Görselliği doğru yönet\" kuralı anlatılırken insanların gazetedeki bir ilana ne kadar süre ayırdığı belirtilir?",
+      "secenekler": [
+        "10–15 saniye",
+        "30 saniye",
+        "1 dakika",
+        "3 dakika",
+        "2–3 saniye"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İnsanlar gazete ilanına yalnızca 2–3 saniye ayırır. \"Üç dakikanız var\" sözü ise Bill Clinton'a atfedilir.",
+      "onemli": [
+        "8.7"
+      ]
+    },
+    {
+      "id": "imaj-03-61",
+      "soru": "Ali Saydam'a göre algılama yönetiminde hedef kitleyle bağ kurmanın temel kuralı nedir?",
+      "secenekler": [
+        "Korkutmak",
+        "Sevmek",
+        "Şaşırtmak",
+        "Tartışmak",
+        "Susmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Algılama yönetiminde düşüncelerden çok duygulara hitap edilmeli; bağ kurmanın temel kuralı sevmektir.",
+      "onemli": [
+        "8.8"
+      ]
+    },
+    {
+      "id": "imaj-03-62",
+      "soru": "I. Hedef kitlenin değerlerine saygılı ol\nII. Ölçmüyorsan yapma\nIII. Düşüncelerden çok duygulara hitap et\n\nYukarıdakilerden hangileri Ali Saydam'ın algılamanın 11 temel kuralı arasında yer alır?",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız III",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Üçü de 11 kural arasındadır; \"ölçmüyorsan yapma\" kişisel imaja uyarlanan altı kural arasında olmasa da 11 kuralın parçasıdır.",
+      "onemli": [
+        "8.1"
+      ]
+    }
+  ]
+}

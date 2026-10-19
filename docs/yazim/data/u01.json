@@ -1,0 +1,294 @@
+{
+  "unite": 1,
+  "kartlar": [
+    { "on": "News sözcüğünün kökeni", "arka": "North, East, West ve South sözcüklerinin baş harfleri. Haber \"her yönden gelen olaylar\" diye de tanımlanır." },
+    { "on": "Avvisi ve zeytungen", "arka": "Elle yazılmış haber mektuplarının (Nouvelles a La Main) Venedik'teki ve Hollandalılardaki adları." },
+    { "on": "Olay nedir?", "arka": "Çeşitli olguların belirli bir yer ve zamanda geçmesi süreci; eylem, söylem ya da ikisi birden olabilir." },
+    { "on": "Haber üretimini etkileyen üç etken", "arka": "Habercinin kişiliği, içinde yaşanan toplum ve haberi üreten kurumun yapısı." },
+    { "on": "Haberin 5 temel ögesi", "arka": "Gerçeklik (doğruluk), yenilik (güncellik), ilginçlik, önemlilik, anlaşılırlık." },
+    { "on": "\"Haberi önce al; fakat ondan önce doğru al.\"", "arka": "Gerçeklik ögesiyle ilgili gazetecilik formülü: hız önemlidir ama doğruluk önce gelir." },
+    { "on": "Eylem, söylem, eylem–söylem haberi", "arka": "Eylem: kaza, cinayet.\nSöylem: basın toplantısı, konferans.\nEylem–söylem: tören." },
+    { "on": "Araştırmacı gazeteciliğin ürünü olan haber", "arka": "Eski olduğu hâlde yeni fark edilmiş, unutulmuş bilginin gün ışığına çıkarıldığı haber." },
+    { "on": "\"İnsan köpeği ısırırsa haberdir.\"", "arka": "John Bogart, New York Sun, 1880. İlginçlik ögesini anlatır." },
+    { "on": "Coğrafi ve psikolojik yakınlık", "arka": "Coğrafi: olay fiziksel olarak yakında.\nPsikolojik: olay uzakta ama hedef kitlenin oradakilerle duygusal bağı var." },
+    { "on": "Hard news", "arka": "Toplumsal, siyasal, ekonomik ya da kültürel yaşamı doğrudan etkileyen önemli (ciddi) haberler." },
+    { "on": "Önemliliğin iki alt başlığı", "arka": "Olayın ölçüsü ve olayın sonuçları." },
+    { "on": "Üç Anlaşılırlık Kategorisi (Alman dilbilimcileri)", "arka": "1–13 kelime: çok kolay.\n14–18: kolay.\n19–25: anlaşılan cümle. (ABD kuralı: 25–30 sözcük.)" },
+    { "on": "Kitle İletişimi Eğrisi", "arka": "18 aşamalı model; iletinin kaynaktan alıcıya giderken eksildiğini, anlam değiştirdiğini, kısmen unutulduğunu gösterir." },
+    { "on": "Emir tekrarının üç amacı", "arka": "İleti yerine ulaştı mı? Anlaşıldı mı? Doğru anlaşıldı mı?" }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-01-01",
+      "soru": "Elle yazılmış metinlerin yanında basılı haber bültenleri ilk olarak hangi dönemde ortaya çıkmıştır?",
+      "secenekler": ["14. yüzyılda", "14. ve 15. yüzyıllarda", "15. ve 16. yüzyıllarda", "16. ve 17. yüzyıllarda", "19. yüzyılın ortalarında"],
+      "cevap": 2,
+      "aciklama": "Keşif ve icatların merakı artırdığı 15. ve 16. yüzyıllarda basılı haber bültenleri çıkmıştır. 14. yüzyıl sonu elle yazılıp satılan bilgilere, 19. yüzyıl ortası ise uluslararası yayılmaya karşılık gelir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "yazim-01-02",
+      "soru": "Bilgi ve düşüncelerin elle yazılarak satılmasına ilk kez nerede ve ne zaman rastlanmıştır?",
+      "secenekler": ["MÖ 1750'de Mısır'da", "14. yüzyıl sonunda Venedik'te", "16. yüzyılda Hollanda'da", "17. yüzyılda Almanya'da", "19. yüzyılda Londra'da"],
+      "cevap": 1,
+      "aciklama": "Bilgilerin elle yazılıp satılmasına ilk kez 14. yüzyıl sonunda Venedik'te rastlanır. Mısır'daki MÖ 1750 tarihli örnek ise resmî bir gazetedir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "yazim-01-03",
+      "soru": "Elle yazılmış haber mektuplarına Venedik'te ve Hollandalılar tarafından verilen adlar sırasıyla aşağıdakilerden hangisidir?",
+      "secenekler": ["Gazetta – avvisi", "Zeytungen – avvisi", "Nouvelles – courant", "Avvisi – zeytungen", "Bulletin – zeitung"],
+      "cevap": 3,
+      "aciklama": "Nouvelles a La Main denen elle yazılmış haber mektuplarına Venedik'te \"avvisi\", Hollandalılarda \"zeytungen\" denmiştir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "yazim-01-04",
+      "soru": "Ünitede yapılan açıklamalara göre bir olayın haber olmaya aday sayılması için öncelikle hangi koşul gerekir?",
+      "secenekler": ["Olayın bir söylem içermesi", "Olayın çok sayıda kişiyi etkilemesi", "Olayın resmî bir kurumca duyurulması", "Olayın yorumlanmış olması", "Olayı gözlemleyen birinin bulunması"],
+      "cevap": 4,
+      "aciklama": "Olay (eylem, söylem ya da ikisi), gözlemleyen biri varsa haber olmaya adaydır. Haber üretmek, yorum değil gözlem ve duyumları aktarmaktır.",
+      "onemli": ["1.4", "1.5"]
+    },
+    {
+      "id": "yazim-01-05",
+      "soru": "Birey seçim yaparken harekete geçirdiği değerler arasında aşağıdakilerden hangisi sayılmaz?",
+      "secenekler": ["Estetik", "Mantıki", "Ahlaki", "Hukuki", "Sosyokültürel"],
+      "cevap": 3,
+      "aciklama": "Ünitede sayılan beş değer estetik, mesleki, mantıki, sosyokültürel ve ahlakidir. Hukuki değer listede yer almaz.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "yazim-01-06",
+      "soru": "I. Habercinin kişiliği\nII. İçinde yaşanılan toplum\nIII. Haberi üreten kurumun yapısı\nYukarıdakilerden hangileri ünitede haber üretimini genel olarak etkileyen etkenler arasında sayılır?",
+      "secenekler": ["Yalnız I", "I ve II", "I ve III", "II ve III", "I, II ve III"],
+      "cevap": 4,
+      "aciklama": "Haber üretimini habercinin kişiliği, içinde yaşanan toplum ve haberi üreten kurumun yapısı birlikte etkiler.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "yazim-01-07",
+      "soru": "Aşağıdakilerden hangisi habere değer konular arasında **sayılmaz**?",
+      "secenekler": ["Yenilgi, başarısızlık, gerilim", "Sıradan gündelik olaylar", "Olağan dışılık, duygusal ilgi çekicilik", "Başarı ve toplum üzerine etki", "Kültüre ve coğrafyaya yakınlık"],
+      "cevap": 1,
+      "aciklama": "Habere değer konular sıradanlığın dışındaki durumlardır. Sıradan gündelik olaylar bu listede yer almaz.",
+      "onemli": ["1.8"]
+    },
+    {
+      "id": "yazim-01-08",
+      "soru": "İngilizce \"News\" sözcüğünü oluşturan baş harfler arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": ["North (Kuzey)", "East (Doğu)", "Newswriting (haber yazma)", "West (Batı)", "South (Güney)"],
+      "cevap": 2,
+      "aciklama": "News sözcüğü North, East, West ve South sözcüklerinin baş harflerinden oluşur. \"Newswriting\" bunlardan biri değildir.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "yazim-01-09",
+      "soru": "Haberi \"gerçek sanılan eylem ya da söylemlerin bazı ögelerinin neden–sonuç ilişkisi içinde öyküleştirilmesi\" olarak gören tanım, haberi nasıl nitelendirir?",
+      "secenekler": ["Simgesel bir kurgulama metni", "Katıksız bir gerçeklik kaydı", "Resmî bir duyuru", "Bir yorum yazısı", "Bir reklam metni"],
+      "cevap": 0,
+      "aciklama": "Kitaptaki en kapsamlı tanıma göre haber, simgesel bir kurgulama metnidir; ögeler neden–sonuç ilişkisiyle bir araya getirilip öyküleştirilir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "yazim-01-10",
+      "soru": "Ünitede haberin açık, kesin ve tek bir biçimde tanımlanamamasının nedeni olarak ne gösterilir?",
+      "secenekler": ["Gazetecilerin eğitim eksikliği", "İşlevinin çeşitliliği ve etkisinin yoğunluğu", "Kitle iletişim araçlarının sayısının azlığı", "Haberin yalnızca görsel olması", "Yasal düzenlemelerin farklılığı"],
+      "cevap": 1,
+      "aciklama": "Haberin tek bir tanımının yapılamaması, işlevinin çeşitliliğinden ve etkisinin yoğunluğundan kaynaklanır; kitapta bu yüzden 100 ayrı tanım sıralanır.",
+      "onemli": ["2.2", "3.1"]
+    },
+    {
+      "id": "yazim-01-11",
+      "soru": "Aşağıdakilerden hangisi haberin temel ögelerinden biri **değildir**?",
+      "secenekler": ["Gerçeklik (doğruluk)", "Yenilik (güncellik)", "İlginçlik", "Geçmişe aidiyet", "Anlaşılırlık"],
+      "cevap": 3,
+      "aciklama": "Beş temel öge gerçeklik, yenilik, ilginçlik, önemlilik ve anlaşılırlıktır. \"Geçmişe aidiyet\" yeniliğin tam tersidir.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "yazim-01-12",
+      "soru": "Haberin \"olmazsa olmaz\" temel ilkesi olarak nitelendirilen öge hangisidir?",
+      "secenekler": ["İlginçlik", "Önemlilik", "Yenilik", "Anlaşılırlık", "Gerçeklik"],
+      "cevap": 4,
+      "aciklama": "Gerçeklik (doğruluk), haberin olmazsa olmaz ilkesidir. Kaynağından şüphe edilen haber farklı kaynaklardan doğrulatılmalıdır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "yazim-01-13",
+      "soru": "Gazeteciler arasında kabul görmüş \"Haberi önce al; fakat ondan önce doğru al.\" formülü neyi vurgular?",
+      "secenekler": ["Hızın tek başına yeterli olduğunu", "Doğruluk için atlatılma riskinin göze alınması gerektiğini", "Haberi önce almanın önemli olduğunu, ama doğruluğun daha önce geldiğini", "Haberin yalnızca resmî kaynaktan alınması gerektiğini", "Haberin yorumlanarak verilmesi gerektiğini"],
+      "cevap": 2,
+      "aciklama": "Herkesten önce almaya çalışmak hata payını artırır, zamanı bol kullanmak da atlatılma tehlikesi getirir. Bu yüzden haber hem önce hem doğru alınmalıdır.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "yazim-01-14",
+      "soru": "İçinde neredeyse eşit ölçüde eylem ve söylem bulunan tören haberleri hangi haber türüne örnektir?",
+      "secenekler": ["Eylem–söylem haberleri", "Eylem haberleri", "Söylem haberleri", "Araştırma haberleri", "Yorum haberleri"],
+      "cevap": 0,
+      "aciklama": "Tören haberleri eylem–söylem haberidir. Kaza ve cinayet eylem, basın toplantısı ve konferans ise söylem haberine örnektir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "yazim-01-15",
+      "soru": "Unutulmuş ya da ihmal edilmiş bir bilginin gün ışığına çıkarılmasıyla yenilik kazanan haberler genelde neyin ürünüdür?",
+      "secenekler": ["Rutin haberciliğin", "Spontane haberlerin", "Ajans bültenlerinin", "Araştırmacı gazeteciliğin", "Basın bildirilerinin"],
+      "cevap": 3,
+      "aciklama": "Eski ama yeni ortaya çıkarılan bilgiye dayanan haberler araştırmacı gazeteciliğin ürünüdür. Yeni gerçekleşen olay haberleri ise genelde rutin ya da spontane haberlerdir.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "yazim-01-16",
+      "soru": "\"Köpek insanı ısırırsa haber değil, insan köpeği ısırırsa haberdir.\" sözü haberin hangi ögesini vurgular ve kime aittir?",
+      "secenekler": ["Önemlilik – Ryszard Kapuscinski", "Yenilik – Donna Skattum", "İlginçlik – John Bogart", "Gerçeklik – Vaclav Havel", "Anlaşılırlık – Norbert Wiener"],
+      "cevap": 2,
+      "aciklama": "Söz, New York Sun gazetecisi John Bogart'ın 1880'de yaptığı ilginçlik tanımıdır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "yazim-01-17",
+      "soru": "Haberin ögelerinden \"ilginçlik\" ile anlatılmak istenen aşağıdakilerden hangisidir?",
+      "secenekler": ["Haberin gerçeklere ve doğru verilere dayanması", "Olayın yakın zamanda olmuş ya da yeni öğrenilmiş olması", "Olayın toplumsal ve ekonomik yaşamı doğrudan etkilemesi", "Metnin yalın ve girift olmayan cümlelerden oluşması", "Sıradanlıktan kurtulma, olağan dışı eylem ya da söylem arayışı"],
+      "cevap": 4,
+      "aciklama": "İlginçliğin amacı sıradanlıktan kurtulmak, olağan dışını aramaktır. Diğer şıklar sırasıyla gerçeklik, yenilik, önemlilik ve anlaşılırlığı tanımlar.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "yazim-01-18",
+      "soru": "Eskiden haberin temel değerinin doğruluk olduğunu, bugün ise yöneticilerin haberin ilginç oluşuna önem verdiğini söyleyen isim kimdir?",
+      "secenekler": ["Ryszard Kapuscinski", "John Bogart", "Aristo", "Mevlana", "Turhan Doğannur"],
+      "cevap": 0,
+      "aciklama": "Bu eleştiri Ryszard Kapuscinski'ye aittir; ona göre bu, etik açıdan çok büyük bir değişimdir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "yazim-01-19",
+      "soru": "Fiziksel olarak çok uzakta gerçekleşen bir olayın, hedef kitlenin oradaki insanlarla duygusal bağı nedeniyle ilgi çekmesi hangi kavramla açıklanır?",
+      "secenekler": ["Coğrafi yakınlık", "Psikolojik yakınlık", "Olayın ölçüsü", "Güncellik", "Olayın sonuçları"],
+      "cevap": 1,
+      "aciklama": "Uzaktaki bir yerle kurulan duygusal bağ psikolojik yakınlıktır. Coğrafi yakınlıkta ise olay bireye fiziksel olarak yakındır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "yazim-01-20",
+      "soru": "\"Bir ülkede devalüasyon yapılması ilginç değil, …………..\" Bu örnekte boşluğa gelmesi gereken ve toplumsal yaşamı doğrudan etkileyen \"hard news\" türü haberleri anlatan öge hangisidir?",
+      "secenekler": ["yenidir", "anlaşılırdır", "gerçektir", "önemlidir", "güncel değildir"],
+      "cevap": 3,
+      "aciklama": "Kitaptaki örnek önemliliği anlatır: Toplumsal, siyasal, ekonomik ya da kültürel yaşamı doğrudan etkileyen olaylar önemlidir ve bunlara hard news denir.",
+      "onemli": ["4.5", "4.6"]
+    },
+    {
+      "id": "yazim-01-21",
+      "soru": "Önemlilik ögesinin iki alt başlığı aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": ["Olayın yeri ve zamanı", "Olayın ölçüsü ve olayın sonuçları", "Coğrafi ve psikolojik yakınlık", "Eylem ve söylem", "Kaynak ve hedef kitle"],
+      "cevap": 1,
+      "aciklama": "Önemliliğin alt başlıkları olayın ölçüsü (ör. çok sayıda ölü ve yaralı) ve olayın sonuçlarıdır (ör. yeni bir yasanın etkileri). Başlıca göstergesi etkilenen kitlenin sayısal çokluğudur.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "yazim-01-22",
+      "soru": "Ünitede ilginçlik ve önemlilik ögeleri arasındaki ilişkiyle ilgili hangi temel kural verilir?",
+      "secenekler": ["Her önemli haber aynı zamanda ilginç olmalıdır.", "İlginç haberlerde önemlilik mutlaka aranır.", "İki öge birbirinin yerine kullanılabilir.", "İki öge her haberde birlikte bulunmalıdır.", "İki öge aynı haberde bulunmayabilir; önemli olay ilginç, ilginç olay önemli olmak zorunda değildir."],
+      "cevap": 4,
+      "aciklama": "Kurala göre bazı haberlerde ilginçlik ve önemlilik aynı anda bulunmayabilir. Önemli bir olayın ilginç olması, ilginç bir olayın da önemli olması gerekmez.",
+      "onemli": ["4.8"]
+    },
+    {
+      "id": "yazim-01-23",
+      "soru": "Haberin ögelerinden \"anlaşılırlık\" ile anlatılmak istenen aşağıdakilerden hangisidir?",
+      "secenekler": ["Haber metninin yalın, bilinen, anlaşılır sözcüklerle ve girift olmayan cümlelerle yazılması", "Olayın toplumsal yaşamı doğrudan etkilemesi", "Haberin farklı kaynaklardan doğrulatılması", "Olayın yeni ortaya çıkarılmış olması", "Olağan dışı eylem ya da söylem arayışı"],
+      "cevap": 0,
+      "aciklama": "Anlaşılırlık, metnin yalın ve bilinen sözcüklerle, çapraşık olmayan cümlelerle yazılmasıdır. Haber okunduktan sonra soru kalmamalıdır.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "yazim-01-24",
+      "soru": "Ünitede haberin anlaşılırlığının önündeki en büyük engellerden biri olarak gösterilen ve asla kullanılmaması gereken öge hangisidir?",
+      "secenekler": ["Kısa cümle", "Yüklemi sonda olan cümle", "Devrik cümle", "Basit haber dili", "Bilinen sözcük"],
+      "cevap": 2,
+      "aciklama": "Devrik cümle anlaşılırlığın en büyük engellerindendir ve haberde asla kullanılmaz. Terim de kullanılmamalı, zorunluysa açıklanmalıdır.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "yazim-01-25",
+      "soru": "Ünitede gazetecilikte uzun cümle kullanımı nasıl değerlendirilir?",
+      "secenekler": ["Konuya hâkim gazetecinin ustalık göstergesi", "Konuya hâkim olmayan, araştırma yapmamış gazetecinin kaçış yöntemi", "Haberi daha nesnel yapan bir yöntem", "Röportajda zorunlu bir kural", "ABD basınında yasaklanmış bir uygulama"],
+      "cevap": 1,
+      "aciklama": "Uzun cümle, konuya hâkim olamamış gazeteciler için bir kaçış yöntemi sayılır; cümlede kelime sayısı arttıkça anlaşılırlık azalır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "yazim-01-26",
+      "soru": "Alman dilbilimcilerinin \"Üç Anlaşılırlık Kategorisi\"ne göre 14–18 kelimeden oluşan bir cümle hangi gruba girer?",
+      "secenekler": ["Çok kolay anlaşılan cümle", "Anlaşılan cümle", "Zor anlaşılan cümle", "Kolay anlaşılan cümle", "Anlaşılmayan cümle"],
+      "cevap": 3,
+      "aciklama": "1–13 kelime çok kolay, 14–18 kelime kolay, 19–25 kelime anlaşılan cümledir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "yazim-01-27",
+      "soru": "ABD kitle iletişim araçlarında bir cümlenin içermesi gereken sözcük sayısı kuralı nedir?",
+      "secenekler": ["10–15 sözcük", "14–18 sözcük", "19–25 sözcük", "35–40 sözcük", "25–30 sözcük"],
+      "cevap": 4,
+      "aciklama": "ABD'de geçerli kural cümlelerin 25–30 sözcük içermesidir. 19–25 aralığı Alman dilbilimcilerinin \"anlaşılan cümle\" kategorisidir.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "yazim-01-28",
+      "soru": "Kitle iletişimi kuramcılarının üzerinde ısrarla durdukları en önemli konu, iletinin ………… tarafından istenen biçimde anlaşılıp anlaşılmadığıdır. Boşluğa hangisi gelmelidir?",
+      "secenekler": ["Hedef kitle", "Yayın yönetmeni", "Haber kaynağı", "Muhabir", "Devlet yetkilileri"],
+      "cevap": 0,
+      "aciklama": "Kuramcıların temel kaygısı, iletinin hedef kitle tarafından istenen biçimde anlaşılıp anlaşılmadığıdır.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "yazim-01-29",
+      "soru": "Aşağıdakilerden hangisi Kitle İletişimi Eğrisi'nin aşamalarından biri **değildir**?",
+      "secenekler": ["Düşünmek istediğimiz", "Söylediğimizi sandığımız", "Duymadığımız", "Anladığını sandığı", "Akılda tuttuğu"],
+      "cevap": 2,
+      "aciklama": "Eğri; düşünme, söyleme, duyma, anlama, akılda tutma ve aktarma basamaklarında \"istenen–sanılan–gerçekleşen\" aşamalarından oluşur. \"Duymadığımız\" diye bir aşama yoktur.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "yazim-01-30",
+      "soru": "Kitle İletişimi Eğrisi neyi ortaya koyar?",
+      "secenekler": ["İletide verilecek bilgilerin öncelik sırasını", "İletinin hedef kitleye göre biçimlendirilme yolunu", "Kullanılacak dilin seviyesini", "İletinin yolda eksildiğini, zayıfladığını, anlam değiştirdiğini, yanlış algılanıp kısmen unutulduğunu", "İletinin her zaman beklendiği gibi anlaşıldığını"],
+      "cevap": 3,
+      "aciklama": "Eğri, ilk aşamadan sonuncuya kadar iletinin çeşitli nedenlerle aşındığını gösterir. Bu yüzden haberci öncelikli bilgileri belirleyip açık aktarmalıdır.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "yazim-01-31",
+      "soru": "Bir iletinin beklendiği biçimde anlaşılması için ünitede en önemli öge olarak ne gösterilir?",
+      "secenekler": ["İletinin olabildiğince uzun olması", "Kaynak ile hedef kitlenin ortak dil, bilgi, değer, kavram, deneyim ve inançlara sahip olması", "İletinin teknik terimlerle zenginleştirilmesi", "İletinin yalnızca yazılı olarak verilmesi", "Kaynağın ünlü bir kişi olması"],
+      "cevap": 1,
+      "aciklama": "En önemli öge, kaynakla hedef kitlenin ortak dil, bilgi, değer, kavram, deneyim ve inançları paylaşmasıdır; ayrıca ileti uygun yer ve zamanda ulaşmalıdır.",
+      "onemli": ["5.8"]
+    },
+    {
+      "id": "yazim-01-32",
+      "soru": "Askerlikteki \"emir tekrarı\" uygulamasının amaçları arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": ["İletinin yerine ulaşıp ulaşmadığını görmek", "İletinin anlaşılıp anlaşılmadığını görmek", "İletinin doğru anlaşılıp anlaşılmadığını görmek", "Haberin içeriği kadar biçim ve diline de özen gösterilmesini hatırlatmak", "Astın komutana itaatini ölçmek"],
+      "cevap": 4,
+      "aciklama": "Emir tekrarının amacı iletinin ulaşıp ulaşmadığını, anlaşılıp anlaşılmadığını ve doğru anlaşılıp anlaşılmadığını sınamaktır; haberci de bu kaygıyla içerik, biçim ve dile özen gösterir.",
+      "onemli": ["5.9"]
+    },
+    {
+      "id": "yazim-01-33",
+      "soru": "Ünitedeki genel tanıma göre bir eylem ya da söylemin haber niteliği taşıması için ne gerekir?",
+      "secenekler": ["Yalnızca ilginç olması", "Yalnızca önemli olması", "Beş temel ögenin (gerçeklik, yenilik, ilginçlik, önemlilik, anlaşılırlık) hepsini içermesi", "Resmî bir kaynaktan gelmesi", "Görüntüyle desteklenmesi"],
+      "cevap": 2,
+      "aciklama": "Bir olayın haber olabilmesi için beş ögenin tamamını taşıması gerekir.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "yazim-01-34",
+      "soru": "Haberin genel tanımında aşağıdakilerden hangisi yer **almaz**?",
+      "secenekler": ["Gazeteciliği meslek edinmiş kişilerce toplanması", "Kurallarına göre biçimlendirilmesi", "Kitle iletişim araçlarının sorumlularınca seçilmesi", "Habercinin kişisel yorumunu içermesi", "Yazılı, sesli ya da görüntülü iletiyle hedef kitleye ulaştırılması"],
+      "cevap": 3,
+      "aciklama": "Genel tanımda haber, meslekten gazetecilerin toplayıp kurallarına göre biçimlendirdiği, araç sorumlularınca seçilip iletilen bilgilerdir. Kişisel yorum tanımda yer almaz; haber üretmek yorumu değil gözlemi aktarmaktır.",
+      "onemli": ["6.2"]
+    }
+  ]
+}

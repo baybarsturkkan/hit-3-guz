@@ -1,0 +1,674 @@
+{
+  "unite": 1,
+  "kartlar": [
+    {
+      "on": "Etkileme sürecinin ilk basamağı",
+      "arka": "İlk etki. Uzmanlara göre karşılıklı iletişimin ilk dört dakikasında oluşur."
+    },
+    {
+      "on": "Mahrebian'ın (1971) bulgusu",
+      "arka": "Karşımızdakini etkileyen: sözler %7, ses tonu %38, görüntü %55."
+    },
+    {
+      "on": "İtici ve çekici etkileme",
+      "arka": "İtici: kendi değerlerimizle hareket edip görüşü zorla benimsetmek.\nÇekici: karşıdakini kendi düşünce ve değerleriyle ikna etmek."
+    },
+    {
+      "on": "Sampson'un \"yol kesiciler\"i",
+      "arka": "İletişimi karıştıran zihinsel engeller: geçmiş deneyim, yaş, önyargı, toplumsal etmenler, ekinsel farklılıklar."
+    },
+    {
+      "on": "Kişisel imajın üç bileşeni",
+      "arka": "Öz-imaj, algılanan imaj ve istenilen imaj; bunları belirleyen iç ve dış etkenlerin karışımı."
+    },
+    {
+      "on": "Öz-imaj",
+      "arka": "Kendimizi nasıl gördüğümüz; geçmiş deneyimlerden etkilenir, öz-saygı düzeyimizin yansımasıdır."
+    },
+    {
+      "on": "Etkin pazarlamanın üç adımı",
+      "arka": "Ne istediğini bilmek, kendi ürününü tanımak, ürünü nasıl pazarlayacağını öğrenmek."
+    },
+    {
+      "on": "İmajın en yaygın tanımı",
+      "arka": "Kişi, kurum ve hizmetle ilgili olarak hedef kitlenin belleğine alınan, geri çağrılabilen düşünsel ve duygusal izlenimler bütünü."
+    },
+    {
+      "on": "Lougovoy ve Huisman",
+      "arka": "Traité de Relations Publiques; uygarlığımız bir görüntü uygarlığıdır, görüntü metne üstündür."
+    },
+    {
+      "on": "Kişiyi değerlendirmenin beş ölçütü (sırayla)",
+      "arka": "Dış görünüş, sözler, davranış ve tutumlar, görüş ve düşünceler, işler."
+    },
+    {
+      "on": "Zaman sınırları",
+      "arka": "İlk etki: ilk 4 dakika. Karara başlama: ilk 7 saniye. Dış görünüş değerlendirmesi: ilk 90 saniye (%90). Kalıcı izlenimin %90'ı: ilk 10–30 saniye."
+    },
+    {
+      "on": "Çizelgedeki beş imaj ögesi",
+      "arka": "Görünüş, beden dili, ün, iletişim biçemi, duruş."
+    },
+    {
+      "on": "Başarı sarmalı",
+      "arka": "İyi görünmek → özgüven → olumlu öz-imaj → gelişen ilişkiler → yükselen performans → özgüven → iyi görünme isteği."
+    },
+    {
+      "on": "Nüket Güz'e göre tutumlar",
+      "arka": "Başkalarının tutumları bizim tutumlarımızla denetlenir; tutumlar ayna gibi geri yansır."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-01-01",
+      "soru": "Aşağıdakilerden hangisi kitapta kişisel imajı oluşturan ögeler arasında **sayılmaz**?",
+      "secenekler": [
+        "Beden dili",
+        "Özgüven",
+        "Sunum ve yazım tarzı",
+        "Gelir düzeyi",
+        "Yaşam tarzı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitap beden dili, görüntü, sunum ve yazım tarzı, karizma, özsaygı, özgüven, yaşam tarzı ve birikimleri sayar; gelir düzeyi bu listede yoktur.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-01-02",
+      "soru": "Kitaba göre olumlu bir kişisel imaj geliştirmek nasıl bir süreçtir?",
+      "secenekler": [
+        "İçten dışa, sürekli çalışma isteyen uzun bir yolculuk",
+        "Doğru giysilerle bir günde tamamlanan bir değişim",
+        "Yalnızca imaj danışmanının yönettiği dıştan içe bir süreç",
+        "Doğuştan gelen ve değiştirilemeyen bir özellik",
+        "Yalnızca iş yaşamında önem taşıyan geçici bir uğraş"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap, imajı kazandıran bir duruma getirmek için sürekli çalışmak gerektiğini ve bunun içten dışa uzun bir yolculuk olduğunu vurgular.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-01-03",
+      "soru": "Uzmanlara göre etkileme sürecinin ilk basamağı olan ilk etki, karşılıklı iletişimin ne kadarlık bölümünde oluşur?",
+      "secenekler": [
+        "İlk 30 saniyesinde",
+        "İlk dakikasında",
+        "İlk dört dakikasında",
+        "İlk on dakikasında",
+        "İlk yarım saatinde"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Etkileme sürecinin ilk basamağı ilk etkidir ve uzmanlara göre iletişimin ilk dört dakikasında oluşur.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-01-04",
+      "soru": "Kitaba göre günümüzde sözel olmayan iletişimin en belirgin özelliği aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Ses tonu",
+        "İlk etki ve izlenim",
+        "Mekân kullanımı",
+        "Dokunma",
+        "Kılık kıyafet"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap, ilk etki ve izlenimi günümüzde sözel olmayan iletişimin en belirgin özelliği olarak niteler.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-01-05",
+      "soru": "Karşımızdaki kişiyi onun değerlerine göre değil kendi değerlerimize göre etkilemeye çalışmak genellikle hangi sonuca yol açar?",
+      "secenekler": [
+        "Çekici etkileme",
+        "Empatik iletişim",
+        "Olumlu görselleştirme",
+        "Başarı sarmalı",
+        "İtici etkileme"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kendi değerlerimize göre davranmak, görüşleri zorla benimsetme ve saldırgan tutuma, yani itici etkilemeye yol açar. Çekici etkilemede karşıdaki kendi değerleriyle ikna edilir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-01-06",
+      "soru": "Albert Mahrebian'ın 1971'de saptadığı bulgulara göre karşımızdaki kişiyi etkileyen unsurlar ve oranları hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Sözler %55, ses tonu %38, görüntü %7",
+        "Sözler %38, ses tonu %7, görüntü %55",
+        "Sözler %7, ses tonu %55, görüntü %38",
+        "Sözler %7, ses tonu %38, görüntü %55",
+        "Sözler %20, ses tonu %30, görüntü %50"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Mahrebian'a göre sözler %7, ses tonu %38, görüntü %55 oranında etkiler; sözcükler son sıradadır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-01-07",
+      "soru": "Söylediklerimizle beden dilimiz uyum içinde değilse ne olur?",
+      "secenekler": [
+        "Görsel ileti doğru kabul edilir ve daha uzun hatırlanır",
+        "Sözel ileti doğru kabul edilir ve daha uzun hatırlanır",
+        "İki ileti birbirini nötrler ve hiçbiri hatırlanmaz",
+        "Karşıdaki kişi ses tonuna göre karar verir",
+        "Yalnızca ilk söylenen söz akılda kalır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sözlerle beden dili uyumsuz olduğunda görsel ileti doğru olarak benimsenir ve daha uzun süre hatırlanır.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "imaj-01-08",
+      "soru": "Kitaba göre diğer insanlar hakkında karar vermeye onlarla karşılaştığımız andan itibaren ne zaman başlarız?",
+      "secenekler": [
+        "İlk yedi saniye içinde",
+        "İlk dört dakika içinde",
+        "İlk 90 saniye içinde",
+        "İlk tokalaşmadan sonra",
+        "İlk konuşmanın sonunda"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Başkaları hakkında karar vermeye ilk yedi saniye içinde başlarız ve bu ilk saniyelerdeki iletişim sözel değildir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-01-09",
+      "soru": "Geçmiş deneyim, yaş, önyargı, toplumsal etmenler ve ekinsel farklılıklar gibi iletişimi karıştıran zihinsel engelleri \"yol kesiciler\" olarak nitelendiren kimdir?",
+      "secenekler": [
+        "Roger Ailes",
+        "Albert Mahrebian",
+        "Nüket Güz",
+        "Eleri Sampson",
+        "Denis Huisman"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Yol kesiciler\" kavramı Eleri Sampson'a aittir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-01-10",
+      "soru": "Aşağıdakilerden hangisi Sampson'un \"yol kesiciler\" arasında saydığı zihinsel engellerden biri **değildir**?",
+      "secenekler": [
+        "Önyargı",
+        "Yaş",
+        "Fiziksel uzaklık",
+        "Ekinsel farklılıklar",
+        "Geçmiş deneyim"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yol kesiciler zihinsel engellerdir: geçmiş deneyim, yaş, önyargı, toplumsal etmenler ve ekinsel farklılıklar. Fiziksel uzaklık bu listede yer almaz.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-01-11",
+      "soru": "Kitaba göre etkileme sürecinin her aşamasında geçerli olan ilke aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Herkesi memnun edemezsiniz",
+        "Anlamadığınız kişiyi etkileyemezsiniz",
+        "İlk izlenim asla değişmez",
+        "Söz uçar, yazı kalır",
+        "Kendiniz olun, gerisi önemsizdir"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap, etkileme sürecinin her aşamasında geçerli ilkeyi \"Anlamadığınız kişiyi etkileyemezsiniz\" diye koyar.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-01-12",
+      "soru": "Kitapta aktarılan tanıma göre aşağıdakilerden hangisi kişisel izlenimi (imajı) oluşturan ögelerden biri **değildir**?",
+      "secenekler": [
+        "Görünüş (kılık-kıyafet)",
+        "Duruş",
+        "İletişim tarzı",
+        "Kişi hakkındaki duyum ve söylentiler",
+        "Kişinin eğitim aldığı okul"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Tanıma göre ögeler görünüş, duruş, iletişim tarzı, beden dili ve kişi hakkındaki bilgi, duyum ve yaygın söylentilerdir; eğitim alınan okul sayılmaz.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-01-13",
+      "soru": "İmaj bir pazarlama aracı olarak düşünüldüğünde, etkin pazarlama için aşılması gereken üç temel adım hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Ne istediğini bilmek, kendi ürününü tanımak, ürünü nasıl pazarlayacağını öğrenmek",
+        "Rakibi tanımak, fiyat belirlemek, reklam vermek",
+        "Hedef kitleyi seçmek, slogan bulmak, logo tasarlamak",
+        "Giyimi düzeltmek, ses tonunu ayarlamak, gülümsemek",
+        "Öz-imajı unutmak, algılanan imajı değiştirmek, istenilen imajı taklit etmek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitaba göre etkin pazarlamanın üç adımı ne istediğini bilmek, kendi ürününü tanımak ve ürünü nasıl pazarlayacağını öğrenmektir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-01-14",
+      "soru": "Kitapta aktarılan tanıma göre kişisel imaj, iç ve dış etkenlerin karışımıdır. Bu etkenlerin biçimlendirdiği üç imaj hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Kurumsal imaj, marka imajı, ürün imajı",
+        "Öz-imaj, algılanan imaj, istenilen imaj",
+        "İlk imaj, son imaj, kalıcı imaj",
+        "Görsel imaj, işitsel imaj, dokunsal imaj",
+        "Olumlu imaj, olumsuz imaj, nötr imaj"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kişisel imaj; öz-imaj, algılanan imaj ve istenilen imajı biçimlendiren iç ve dış etkenlerin sofistike bir karışımı olarak tanımlanır.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-01-15",
+      "soru": "Geçmiş deneyimlerden etkilenen ve var olan öz-saygı düzeyimizin yansıması olan imaj türü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Algılanan imaj",
+        "İstenilen imaj",
+        "Kurumsal imaj",
+        "Öz-imaj",
+        "Ayna imaj"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Öz-imaj, kendimizi nasıl gördüğümüzdür; geçmiş deneyimlerden etkilenir ve öz-saygı düzeyimizi yansıtır.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-01-16",
+      "soru": "Bir polis memurunun ya da posta görevlisinin, görevinin kolayca anlaşılması için üniforma giymesi hangi imaj türüne örnektir?",
+      "secenekler": [
+        "Öz-imaj",
+        "İstenilen imaj",
+        "Algılanan imaj",
+        "Olumsuz imaj",
+        "Kurumsal kimlik"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İstenilen imaj, dışımızdaki insanların bizden beklediği imajdır; bazı işler onu yapanlara belli imajlar dayatır. Algılanan imaj ise geri bildirimle öğrenilen izlenimdir.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-01-17",
+      "soru": "Kitaba göre aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Fiziksel özellikler – genlerden geçer",
+        "Yürüyüş ve duruş biçimi – eğitim, yaratılış ve koşullanmanın sonucu",
+        "Giyiniş biçimi – kişisel seçimin sonucu",
+        "Algılanan imaj – eleştiri ve övgü biçimindeki geri yansımayla öğrenilir",
+        "Giyiniş biçimi – genlerin sonucu, değiştirilemez"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Giyiniş biçimi kişisel seçimin sonucudur. Genlerden gelen ve belli ölçüde değiştirilemeyen fiziksel özellikler ve yaratılıştır.",
+      "onemli": [
+        "4.5",
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-01-18",
+      "soru": "Kitaba göre insanların yüzde 90'ı karşılaştıkları kişinin dış görünüşünü ne kadar sürede değerlendirir?",
+      "secenekler": [
+        "İlk 7 saniyede",
+        "İlk 90 saniyede",
+        "İlk 4 dakikada",
+        "İlk 10 dakikada",
+        "İlk 30 dakikada"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İnsanların %90'ı karşılaştığı kişinin dış görünüşünü ilk 90 saniyede değerlendirir ve ona göre yaklaşır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-01-19",
+      "soru": "Karşımızdakilerde yarattığımız görsel etkinin başlıca alanları aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Ses tonu, vurgu, konuşma hızı, sessizlik",
+        "Yazı stili, imza, kartvizit, e-posta",
+        "Unvan, makam, ofis, araç",
+        "Eğitim, deneyim, referans, ün",
+        "Yüz ifadesi, beden dili, giyim, şıklık"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap görsel etkinin belli başlı alanlarını yüz ifadesi, beden dili, giyim ve şıklık olarak sayar.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "imaj-01-20",
+      "soru": "Uzmanlara göre özgüveni geliştirmenin en iyi yolu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sürekli özeleştiri yapmak",
+        "Kendimize daha nesnel, masanın karşı tarafından bakmak",
+        "Mutluluğumuzu çevremizdekilerin onayına bağlamak",
+        "Olası kötü senaryoları önceden ayrıntılı düşünmek",
+        "Yetersizliklerimizi şakayla dile getirmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Uzmanlar kendimize nesnel, masanın karşı tarafından bakmayı önerir. Özeleştiri, yetersizlikleri şakayla dışa vurmak ve \"ya şöyle olursa\" senaryoları kaçınılması gerekenlerdir.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "imaj-01-21",
+      "soru": "\"İmaj\" sözcüğüyle ilgili aşağıdaki bilgilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Türkçeye Fransızcadan geçmiştir.",
+        "Türkçede [ima:j] diye okunur.",
+        "Türkçe karşılığı olarak \"imge\" kullanılır.",
+        "\"İmagologie\" karşılığı olarak \"imgebilim\" denir.",
+        "Türkçeye Almancadan geçmiş ve \"suret\" olarak karşılanmıştır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İmaj sözcüğü Fransızcadan geçmiştir; karşılığı imge, imagologie'nin karşılığı imgebilimdir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-01-22",
+      "soru": "\"Traité de Relations Publiques\" adlı eserde uygarlığımızın bir görüntü uygarlığı olduğunu ve görüntünün metne üstün geldiğini savunan yazarlar kimlerdir?",
+      "secenekler": [
+        "Roger Ailes ve Eleri Sampson",
+        "Marshall McLuhan ve Johannes Gutenberg",
+        "Constantin Lougovoy ve Denis Huisman",
+        "Albert Mahrebian ve Nüket Güz",
+        "Erving Goffman ve Edward Hall"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu görüş Lougovoy ve Huisman'a aittir. McLuhan ve Gutenberg alıntıda eğilimin uzandığı isimler olarak anılır, eserin yazarları değildir.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-01-23",
+      "soru": "Kitaptaki en yaygın tanıma göre, hedef kitlenin bir kişi, kurum ya da hizmetle ilgili olarak belleğinde tuttuğu ve yeniden hatırlayabildiği düşünsel ve duygusal izlenimlerin bütününe ne ad verilir?",
+      "secenekler": [
+        "Kimlik",
+        "Kişilik",
+        "Tutum",
+        "İmaj",
+        "Öz-saygı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu, kitaptaki imajın en yaygın tanımıdır.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-01-24",
+      "soru": "Kitapta aktarılan tanımlara göre imajla ilgili aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "İmaj yalnızca nesnel yargılardan oluşur.",
+        "İmaj yalnızca öznel duygulardan oluşur ve davranışı etkilemez.",
+        "İmaj yalnızca kurumlar için geçerli bir kavramdır.",
+        "İmaj bilgilenme sürecinden bağımsız, doğuştan gelen bir algıdır.",
+        "İmaj nesnel ve öznel yargıları içerir, bireyin tutum ve davranışları üzerinde belirleyicidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İmaj, bir dizi bilgilenme süreci sonunda oluşan bir imgedir; nesnel ve öznel yargıları içerir, tutum ve davranışlarda belirleyicidir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-01-25",
+      "soru": "Olumlu görselleştirme ile ilgili kitapta yer alan uzman önerisi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kendimize sürekli neyi yapmamamız gerektiğini hatırlatmak",
+        "En kötü senaryoya göre hazırlanmak",
+        "Kendimize doğru yapmayı öğütlemek ve kendimizi işi başarırken hayal etmek",
+        "Korkulara odaklanıp onları büyütmek",
+        "Başkalarının başarısızlıklarını gözlemlemek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Beyin \"yapma\" iletilerine tepki gösterir, olumlu iletileri daha kolay benimser; bu yüzden doğru yapmayı öğütlemek ve başarıyı hayal etmek önerilir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-01-26",
+      "soru": "\"Sözel olmayan işaretleri her durumda karşılıklı anlamlandırmaya çalışmak gerekir; tek bir işaret yanıltıcı olabilir\" uyarısını yapan kimdir?",
+      "secenekler": [
+        "Roger Ailes",
+        "Eleri Sampson",
+        "Albert Mahrebian",
+        "Denis Huisman",
+        "Nüket Güz"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu vurgu Roger Ailes'a aittir; kişiye bütün olarak bakmayı ve dinlemeyi öğütler.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-01-27",
+      "soru": "Kişilerarası iletişimde karşılaştığımız insanları değerlendirmede kullanılan görünüm ve izlenim ölçütleri sırasıyla hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Sözler, dış görünüş, işler, davranış ve tutumlar, görüş ve düşünceler",
+        "İşler, görüş ve düşünceler, sözler, dış görünüş, davranış ve tutumlar",
+        "Dış görünüş, davranış ve tutumlar, sözler, işler, görüş ve düşünceler",
+        "Görüş ve düşünceler, sözler, dış görünüş, işler, davranış ve tutumlar",
+        "Dış görünüş, sözler, davranış ve tutumlar, görüş ve düşünceler, işler"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ölçütler sırasıyla dış görünüş, sözler, davranış ve tutumlar, görüş ve düşünceler ve işlerdir; ilk ölçüt dış görünüştür.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-01-28",
+      "soru": "Kitaba göre kalıcı izlenim ve değerlendirmelerimizin yüzde 90'ını ne kadar sürede ediniriz?",
+      "secenekler": [
+        "İlk 1–3 saniyede",
+        "İlk 10–30 saniyede",
+        "İlk 2–3 dakikada",
+        "İlk 4 dakikada",
+        "İlk görüşmenin sonunda"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kalıcı izlenim ve değerlendirmelerimizin %90'ı ilk 10–30 saniyede edinilir.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-01-29",
+      "soru": "Kitaba göre karşılaşacağımız kişiyi tepeden tırnağa süzüp hakkında yargıda bulunmaya o kişi bizden ne kadar uzaktayken başlarız?",
+      "secenekler": [
+        "1 metre",
+        "3 metre",
+        "6–7 metre",
+        "15 metre",
+        "Tokalaşma anında"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kişi daha 6–7 metre uzaktayken onu süzer, giyimine, yürüyüşüne ve duruşuna göre yargıda bulunuruz. Tokalaşma ise kişiyle ilk tensel ilişkimizdir.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-01-30",
+      "soru": "Kitaptaki çizelgede kişisel imajın ögeleri olarak gösterilen beş başlık aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Görünüş, beden dili, ün, iletişim biçemi, duruş",
+        "Ses, söz, koku, dokunma, tat",
+        "Giyim, aksesuar, saç, makyaj, ayakkabı",
+        "Öz-imaj, algılanan imaj, istenilen imaj, ilk izlenim, son izlenim",
+        "Eğitim, deneyim, unvan, gelir, çevre"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Çizelgede kişisel imaj görünüş, beden dili, ün, iletişim biçemi ve duruş başlıklarında toplanır.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-01-31",
+      "soru": "Kitaba göre toplumsal, örgütsel ve iş yaşamında imaj ve göze çarparlık kaç kat daha fazla iş görür?",
+      "secenekler": [
+        "İki",
+        "Beş",
+        "Yedi",
+        "Dokuz",
+        "On iki"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitaba göre imaj ve göze çarparlık dokuz kat daha fazla iş görür.",
+      "onemli": [
+        "6.7"
+      ]
+    },
+    {
+      "id": "imaj-01-32",
+      "soru": "Kitaba göre ilişkinin hangi aşamasında olumlu bir beden dili oluşturmak birinci derecede önem taşır?",
+      "secenekler": [
+        "Son aşamasında",
+        "Orta aşamasında",
+        "Anlaşmazlık çıktığında",
+        "İlk aşamasında",
+        "Hiçbir aşamada özel önem taşımaz"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Beden dilinin etkileme gücü nedeniyle kurulacak ilişkinin ilk aşamasında olumlu beden dili oluşturmak birincil önemdedir.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-01-33",
+      "soru": "Olumsuz beden dili kullanımları ve algılanma biçimleriyle ilgili aşağıdaki eşleştirmelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kolları ve bacakları çapraz tutmak – savunma",
+        "Kambur durmak – ilgisizlik",
+        "Gözleri dikip bakmak – taciz",
+        "Alçak sesle konuşmak – egemenlik eğilimi",
+        "Başı eğik tutmak – utanma ve sinir belirtisi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Alçak sesle konuşmak güvensizlik olarak algılanabilir. Egemenlik eğilimi sırıtmanın olası anlamıdır.",
+      "onemli": [
+        "7.2",
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-01-34",
+      "soru": "Kitaba göre sırıtmak hangi anlama gelebilir?",
+      "secenekler": [
+        "Güvensizlik",
+        "Egemenlik eğilimi",
+        "İlgisizlik",
+        "Savunma",
+        "Zayıflık"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sırıtmak egemenlik eğilimi anlamına gelebilir; kaşları çatmak ise saldırgan tutum olarak algılanabilir.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-01-35",
+      "soru": "Kitaba göre dostluklar ve düşmanlıklar neden kaynaklanır?",
+      "secenekler": [
+        "Dostluklar ortak düşüncelerden, düşmanlıklar karşıt düşüncelerden",
+        "Dostluklar benzer giyimden, düşmanlıklar farklı giyimden",
+        "Dostluklar ortak işlerden, düşmanlıklar rekabetten",
+        "Dostluklar ilk izlenimden, düşmanlıklar son izlenimden",
+        "Dostluklar yaş benzerliğinden, düşmanlıklar kuşak farkından"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitap dostlukların ortak düşüncelerden, düşmanlıkların karşıt düşüncelerden kaynaklandığını belirtir; bu yüzden karşıdakinin görüşlerini bilmeden konuşmak ilişkiyi bitirebilir.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-01-36",
+      "soru": "\"Başkalarının davranış ve tutumları kişisel davranış ve tutumlarla denetlenir; tutumlar karşıdakinden bireye adeta bir aynadan geri yansır\" görüşü kime aittir?",
+      "secenekler": [
+        "Eleri Sampson",
+        "Roger Ailes",
+        "Nüket Güz",
+        "Constantin Lougovoy",
+        "Albert Mahrebian"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu görüş, Nüket Güz'ün \"Ulusal Savunma ve Ulusal Güvenlik Yapılanmasında İletişim Stratejileri\" adlı eserinde yer alır.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-01-37",
+      "soru": "Kitaptaki başarı sarmalı aşağıdakilerden hangisiyle başlar?",
+      "secenekler": [
+        "Performansı yükseltmek",
+        "İlişkileri geliştirmek",
+        "İyi görünmek",
+        "Olumlu öz-imaj yaratmak",
+        "Terfi almak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sarmal iyi görünmekle başlar; özgüven artar, olumlu öz-imaj oluşur, ilişkiler gelişir, performans yükselir.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-01-38",
+      "soru": "I. İmaj yönetiminde yalnızca ilk izlenim önemlidir.\nII. Son izlenim; görünüş, söz, düşünce, davranış ve işlerin bütünüdür.\nIII. Başarı sarmalında iyi görünmek özgüveni artırır.\n\nYukarıdaki ifadelerden hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve III",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kitaba göre ilk izlenim kadar son izlenim de önemlidir, bu yüzden I yanlıştır; II ve III doğrudur.",
+      "onemli": [
+        "8.1",
+        "8.2"
+      ]
+    }
+  ]
+}

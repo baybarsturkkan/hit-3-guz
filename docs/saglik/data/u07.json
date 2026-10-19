@@ -1,0 +1,459 @@
+{
+  "unite": 7,
+  "kartlar": [
+    {
+      "on": "Sağlık iletişimi ilk nerede gelişti?",
+      "arka": "1970'lerde ABD'de; hızla Avrupa'ya yayıldı (Sezgin). Doğuşuna kapitalist gerekçeler öncülük etti."
+    },
+    {
+      "on": "Merkez ülkelerde sağlık iletişiminin kavramsal yönü",
+      "arka": "\"Sağlığın iletişimi\"; çünkü kapitalist alt yapı orada gerçek olarak kurulu."
+    },
+    {
+      "on": "Çevre ülkelerde temel sorun",
+      "arka": "Gerçek kapitalizm yokken Batılı kurumsal yapıların aktarılması ve yerleşecek zemin bulamaması."
+    },
+    {
+      "on": "Türkiye'de iletişim alanının kırılganlığı",
+      "arka": "Her krizde mali açıdan ilk gözden çıkarılan alandır; sağlık iletişimi de sekteye uğrayabilir."
+    },
+    {
+      "on": "Sağlık iletişiminin interdisipliner olması",
+      "arka": "Değişme ve genişleme potansiyeli: kendine özgü olumlu yapılanma için fırsat, ama olumsuz yapılanma riski de var."
+    },
+    {
+      "on": "Mortan ve Tokgöz'ün 8 yönü",
+      "arka": "Talebin yapısı, doktorun davranışı, hizmetin belirsizliği, arz koşulları, irrasyonel tutumlar, ahlaki sorunlar, dışsal yapı, fiyat yapısı."
+    },
+    {
+      "on": "Talebin yapısı",
+      "arka": "Talep ancak hastalık hâlinde ortaya çıkar; hastalık maliyetli bir risktir."
+    },
+    {
+      "on": "Doktorun davranışı",
+      "arka": "Sağlık hizmeti farklıdır; yararı sınanamaz; doktor kendi çıkarından öte topluma dönük çaba içindedir."
+    },
+    {
+      "on": "Hizmetin belirsizliği",
+      "arka": "Hasta tedavinin gerçek maliyetini hesaplayamaz ve niteliğini bilmez; ahlaki sorunlar."
+    },
+    {
+      "on": "Arz koşulları",
+      "arka": "Diploma dışında kamu onayı ve tıp eğitiminin maliyeti net getiriyi etkiler."
+    },
+    {
+      "on": "Ahlaki sorunlar",
+      "arka": "Fiyatlandırma dışında kalan, Hipokrat yemini çerçevesindeki sorunlar."
+    },
+    {
+      "on": "Dışsal etki / hizmetin dışsal yapısı",
+      "arka": "Ekonomideki bir etkiye fiyat oluşmaması. Hastalık önceden belirlenemediği için sağlık arzı fiyatlandırılamaz."
+    },
+    {
+      "on": "Fiyat yapısı",
+      "arka": "Tam sigortalama; riskin bireyce tek başına taşınması (sigorta yükü artar); bireyin ödeyeceği prim."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "saglik-07-01",
+      "soru": "Üniteye göre kamusal nitelikli sağlık hizmetlerinin piyasa mantığıyla sunulmaya çalışılması en çok hangi ülkelerde kamu sağlığına ilişkin sorunlar doğurmuştur?",
+      "secenekler": [
+        "Sosyal devlet anlayışının gelişmediği çevre kapitalist ülkelerde",
+        "Sosyal devletin en gelişmiş olduğu ülkelerde",
+        "Yalnızca ABD'de",
+        "Yalnızca Avrupa ülkelerinde",
+        "Kapitalizmin hiç olmadığı ülkelerde"
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlık hizmetleri kamusal nitelikli olduğu için klasik piyasadan farklıdır; piyasa mantığıyla sunulmaları özellikle sosyal devletin gelişmediği çevre kapitalist ülkelerde sorun yaratmıştır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "saglik-07-02",
+      "soru": "Kitaba göre sağlık iletişimi alanının doğuşuna öncülük eden etken ve buna bağlı olarak alanın niteliği nedir?",
+      "secenekler": [
+        "Dinî gerekçeler; hayır odaklı bir alandır.",
+        "Kapitalist (kapital) gerekçeler; piyasa odaklı bir alandır.",
+        "Askerî gerekçeler; savunma odaklı bir alandır.",
+        "Tamamen bilimsel gerekçeler; ideolojiden bağımsız bir alandır.",
+        "Sendikal gerekçeler; emek odaklı bir alandır."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre arka plandaki kapital gerekçeler sağlık iletişimi alanının doğmasına öncülük etmiştir; bu yüzden sağlık iletişimi kapitalizmin gereklerine göre biçimlenen, piyasa odaklı bir alandır.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "saglik-07-03",
+      "soru": "Sezgin'e göre sağlık iletişimi alanında ilk gelişmeler hangi ülkede başlamıştır?",
+      "secenekler": [
+        "İngiltere",
+        "Türkiye",
+        "ABD",
+        "Kanada",
+        "İtalya"
+      ],
+      "cevap": 2,
+      "aciklama": "Sezgin'e (2011) göre sağlık iletişimi alanında 1970'lerde ABD'de bir gelişme olmuş ve hızla Avrupa'ya yayılmıştır.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "saglik-07-04",
+      "soru": "Kitaba göre Türkiye'de yeni yeni ilgi alanı oluşturan sağlık iletişimi hangi iki sonucu beraberinde getirmektedir?",
+      "secenekler": [
+        "Ekonomik büyüme ve istihdam artışı",
+        "Tıp fakültelerinin kapanması ve hekim açığı",
+        "Uluslararası yardımların artması ve borçların silinmesi",
+        "İdeolojik bağlamda etik kaygılar ve iletişim alanının kuramsal çerçevesinin yeniden gözden geçirilmesi gereği",
+        "Medya kuruluşlarının kapanması ve reklamların yasaklanması"
+      ],
+      "cevap": 3,
+      "aciklama": "Türkiye'de sağlık iletişimi bir yandan ideolojik bağlamda etik kaygılar doğurmakta, öte yandan iletişim alanının ne olduğuna dair kuramsal çerçevenin yeniden gözden geçirilmesini gerektirmektedir.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "saglik-07-05",
+      "soru": "Kitaba göre merkez kapitalist ülkelerde sağlık iletişimindeki mevcut kavramsal yön nedir ve bunun nedeni nedir?",
+      "secenekler": [
+        "Sağlıklı iletişim; çünkü bu ülkelerde sosyal devlet yoktur.",
+        "Toplumsal dönüşüm; çünkü bu ülkelerde kapitalizm zayıftır.",
+        "Halk sağlığı; çünkü bu ülkelerde hıfzısıhha okulları yoktur.",
+        "Kültürel iletişim; çünkü bu ülkelerde kültürel çeşitlilik azdır.",
+        "Sağlığın iletişimi; çünkü bu ülkelerde kapitalist alt yapı gerçek olarak kuruludur."
+      ],
+      "cevap": 4,
+      "aciklama": "Merkez ülkelerde kavramsal yön \"sağlığın iletişimi\" üzerine odaklıdır; çünkü kapitalist alt yapı orada gerçek (real) olarak kuruludur ve kurumsallaşma buna uygun gelişir.",
+      "onemli": [
+        "1.5"
+      ]
+    },
+    {
+      "id": "saglik-07-06",
+      "soru": "Kitaba göre Türkiye gibi çevre kapitalist ülkelerde sağlıkta yaşanan sorunların çıkış noktası nedir?",
+      "secenekler": [
+        "Batılı anlamda gerçek kapitalizm yokken bu sisteme bağlı kurumsal yapıların Batı'dan aktarılması ve yerleşecek zemin bulamaması",
+        "Batılı yapılardan hiç etkilenilmemesi",
+        "Kapitalist alt yapının merkez ülkelerden daha güçlü olması",
+        "Sağlık alanında hiç kurum bulunmaması",
+        "Kültürel çeşitliliğin hiç olmaması"
+      ],
+      "cevap": 0,
+      "aciklama": "Sorunun çıkış noktası, Batılı anlamda gerçek kapitalizm olmadan bu sisteme bağlı yapıların aktarılması, ancak bunların rahatça yerleşebileceği bir zemin bulamamasıdır.",
+      "onemli": [
+        "1.6"
+      ]
+    },
+    {
+      "id": "saglik-07-07",
+      "soru": "Kitaba göre Türkiye'de sağlık iletişimi dahil her konudaki iletişim alanının sekteye uğrama potansiyeli taşımasının nedeni nedir?",
+      "secenekler": [
+        "İletişim alanının devlet tarafından yasaklanması",
+        "İletişim alanının her kriz ortamında mali açıdan ilk gözden çıkarılan alan olması",
+        "İletişim uzmanı yetiştirilmemesi",
+        "İletişimin yalnızca özel sektörde yapılması",
+        "İletişim alanına çok fazla kaynak ayrılması"
+      ],
+      "cevap": 1,
+      "aciklama": "Türkiye'de iletişim alanı zaten sorunludur ve her krizde mali açıdan ilk gözden çıkarılan alandır; bu yüzden çekinceli çabalar gösterilir ve kapsayıcı sonuç almak zorlaşır.",
+      "onemli": [
+        "1.7"
+      ]
+    },
+    {
+      "id": "saglik-07-08",
+      "soru": "Kitaba göre sağlık iletişiminin interdisipliner bir alan olması Türkiye açısından neyi ifade eder?",
+      "secenekler": [
+        "Alanın kesin ve değişmez sınırları olduğunu",
+        "Alanın Türkiye'de hiçbir biçimde gelişemeyeceğini",
+        "Değişme ve genişleme potansiyelinin kendine özgü olumlu bir yapılanma için fırsat olduğunu, ama olumsuz yapılanmaya da yol açabileceğini",
+        "Alanın yalnızca tıp fakültelerinde öğretilebileceğini",
+        "Alanın merkez Batılı biçimde aynen kurulabileceğini"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık iletişimi interdisipliner olduğu için belli sınırlarda kalamaz; bu potansiyel Türkiye'de kendine özgü olumlu bir yapılanma fırsatıdır, ancak kendine özgü olumsuz bir yapılanmaya da yol açabilir.",
+      "onemli": [
+        "1.8"
+      ]
+    },
+    {
+      "id": "saglik-07-09",
+      "soru": "Mortan ve Tokgöz'e göre aşağıdakilerden hangisi sağlık hizmetlerinin klasik piyasa yapısından farklı olan sekiz yönünden biri **değildir**?",
+      "secenekler": [
+        "Talebin yapısı",
+        "Hizmetin belirsizliği",
+        "Hastaların talepte irrasyonel tutumları",
+        "Reklamın etkisi",
+        "Hizmetin dışsal yapısı"
+      ],
+      "cevap": 3,
+      "aciklama": "Sekiz yön: talebin yapısı, doktorun davranışı, hizmetin belirsizliği, arz koşulları, irrasyonel tutumlar, ahlaki sorunlar, hizmetin dışsal yapısı ve fiyat yapısı. Reklamın etkisi bunlardan biri değildir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "saglik-07-10",
+      "soru": "\"Ancak hastalık hâlinde ortaya çıkar\" açıklaması sağlık hizmetlerinin klasik piyasa yapısından farklı hangi yönünü anlatır?",
+      "secenekler": [
+        "Hizmetin belirsizliği",
+        "Hastaların talepte irrasyonel tutumları",
+        "Hizmetin dışsal yapısı",
+        "Fiyat yapısı",
+        "Sağlık hizmetlerinde talebin yapısı"
+      ],
+      "cevap": 4,
+      "aciklama": "Talep ancak hastalık hâlinde ortaya çıkar; bu, talebin yapısıyla ilgilidir. Hastalık hem riskli hem de maliyetli bir risktir.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "saglik-07-11",
+      "soru": "Kitaba göre koruyucu hekimlik ile piyasalaşma arasındaki ilişki nasıldır?",
+      "secenekler": [
+        "Koruyucu hekimlik toplum sağlığı ve maliyet açısından avantajlıdır; ama piyasalaşma özünde tedavi edici hekimliğe odaklıdır.",
+        "Piyasalaşma özünde koruyucu hekimliğe odaklıdır.",
+        "Koruyucu hekimlik maliyet açısından dezavantajlıdır.",
+        "Koruyucu hekimlik ile tedavi edici hekimlik arasında fark yoktur.",
+        "Koruyucu hekimlik yalnızca özel sektörde uygulanabilir."
+      ],
+      "cevap": 0,
+      "aciklama": "Koruyucu hekimlik hem toplum sağlığı hem maliyet açısından daha avantajlıdır; ancak piyasalaşma özünde koruyucu değil tedavi edici hekimliğe odaklıdır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "saglik-07-12",
+      "soru": "Hekimin kişisel kazancından çok toplumun yararını gözeten bir çaba içinde olması, Mortan ve Tokgöz'ün saydığı yönlerden hangisine örnektir?",
+      "secenekler": [
+        "Hastaların talepte irrasyonel tutumları",
+        "Doktorun davranışı",
+        "Hizmetin dışsal yapısı",
+        "Fiyat yapısı",
+        "Hizmetin belirsizliği"
+      ],
+      "cevap": 1,
+      "aciklama": "Bu açıklama doktorun davranışıyla ilgilidir; ayrıca sağlık hizmetinin diğerlerinden farklı olduğu ve yararının sınanamadığı da bu başlıkta yer alır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "saglik-07-13",
+      "soru": "Kitaba göre sağlık hizmetinde talep odaklı piyasalaşmanın özünde sorunlu olmasının nedeni nedir?",
+      "secenekler": [
+        "Doktor sayısının çok fazla olması",
+        "Hastaların sağlık hizmetine hiç ihtiyaç duymaması",
+        "Sağlık sıradan insanın bilgisi dışında özel bir alan olduğu için hastanın doktor seçimini ve tanı–tedaviyi akılcı biçimde değerlendirememesi",
+        "Sağlık hizmetlerinin çok ucuz olması",
+        "Devletin sağlık alanında hiç yer almaması"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık özel (spesifik) bir bilim ve hizmet alanıdır; (artık müşteri olan) hasta, hangi doktora başvuracağını ve tanı–tedaviyi gerçekçi ve akılcı biçimde değerlendiremez. Bu yüzden talep odaklı piyasalaşma özünde sorunludur.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "saglik-07-14",
+      "soru": "Hastanın kendisine uygulanan tedavinin niteliğini bilmemesi, sağlık hizmetinin piyasadan farklı yönlerinden hangisiyle ilgilidir?",
+      "secenekler": [
+        "Talebin yapısı",
+        "Hastaların talepte irrasyonel tutumları",
+        "Hizmetin dışsal yapısı",
+        "Hizmetin belirsizliği",
+        "Fiyat yapısı"
+      ],
+      "cevap": 3,
+      "aciklama": "Hastaların tedavinin gerçek maliyetini hesaplayamaması ve niteliğini bilmemesi hizmetin belirsizliğiyle ilgilidir; bu belirsizlik hizmeti alıcıların denetiminden çıkarır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "saglik-07-15",
+      "soru": "Mortan ve Tokgöz'e göre tedavi hizmetlerinde \"arz koşulları\"nı rekabetçi piyasadan ayıran unsurlar hangileridir?",
+      "secenekler": [
+        "Reklam harcamaları ve marka değeri",
+        "Hastanın ödediği prim ve sigorta türü",
+        "Hastalığın önceden belirlenememesi",
+        "Hipokrat yemini",
+        "Mesleği yapmak için lisans diploması dışında kamu onayının gerekmesi ve tıp eğitiminin maliyeti"
+      ],
+      "cevap": 4,
+      "aciklama": "Rekabetçi piyasada arz getirilerin kıyaslanmasıyla ölçülür; tedavi hizmetlerinde ise kamu onayı ve tıp eğitiminin maliyeti gibi net getiriyi etkileyen unsurlar vardır.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "saglik-07-16",
+      "soru": "\"Sinirsel hastalıklarda irrasyonel davranışlar olasıdır\" açıklaması sağlık hizmetlerinin klasik piyasa yapısından farklı hangi yönünü anlatır?",
+      "secenekler": [
+        "Hastaların talepte irrasyonel tutumları",
+        "Ahlaki sorunlar",
+        "Doktorun davranışı",
+        "Fiyat yapısı",
+        "Hizmetin dışsal yapısı"
+      ],
+      "cevap": 0,
+      "aciklama": "Hastanın hastalığını veya tedaviyi reddedebilmesi ve sinirsel hastalıklarda irrasyonel davranışların olası olması, hastaların talepteki irrasyonel tutumlarıdır.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "saglik-07-17",
+      "soru": "Mortan ve Tokgöz'e göre hastanın hastalığına ilişkin davranışlarının üç grubundan irrasyonel olmayan üçüncüsü hangisidir?",
+      "secenekler": [
+        "Hastanın doktorunu sık sık değiştirmesi",
+        "Mali yetersizlik nedeniyle acil tedavi gerektiren hastalıkta tedaviyi alamaması/talep etmemesi",
+        "Hastanın tedaviyi reddetmesi",
+        "Sinirsel hastalıklarda irrasyonel davranış",
+        "Hastanın kozmetik ürünler talep etmesi"
+      ],
+      "cevap": 1,
+      "aciklama": "İki grup irrasyonel tutumlardır (tedaviyi reddetme, sinirsel hastalıklarda irrasyonellik); üçüncüsü mali yetersizlik nedeniyle acil tedavinin alınamamasıdır.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "saglik-07-18",
+      "soru": "\"Fiyatlandırma dışında kalan ve Hipokrat yemini çerçevesinde ele alınan sorunlar\" sağlık hizmetlerinin klasik piyasa yapısından farklı hangi yönüdür?",
+      "secenekler": [
+        "Hizmetin dışsal yapısı",
+        "Doktorun davranışı",
+        "Ahlaki sorunlar",
+        "Fiyat yapısı",
+        "Hastaların irrasyonel tutumları"
+      ],
+      "cevap": 2,
+      "aciklama": "Bu tanım ahlaki sorunlara aittir; kitaba göre ahlaki sorunlar bir bakıma arz koşulları grubunda da tartışılabilir.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "saglik-07-19",
+      "soru": "Mortan ve Tokgöz'ün sekiz yönünden hangisi fiyat konusu hiç hesaba katılmadan tartışılır?",
+      "secenekler": [
+        "Fiyat yapısı",
+        "Hizmetin dışsal yapısı",
+        "Talebin yapısı",
+        "Ahlaki sorunlar",
+        "Hizmetin belirsizliği"
+      ],
+      "cevap": 3,
+      "aciklama": "Ahlaki sorunlar, fiyatlandırma dışında kalan ve Hipokrat yemini çerçevesinde ele alınan sorunlardır.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "saglik-07-20",
+      "soru": "Mortan ve Tokgöz'e göre ekonomide \"dışsal etki\" nasıl tanımlanır?",
+      "secenekler": [
+        "Bir hizmetin fiyatının devletçe belirlenmesi",
+        "Bir ürünün yurt dışına satılması",
+        "Bir hizmetin yalnızca bir kişiye yarar sağlaması",
+        "Talep arttıkça fiyatın yükselmesi",
+        "Ekonomide yaratılan bir etkiye piyasada herhangi bir fiyatın oluşmaması"
+      ],
+      "cevap": 4,
+      "aciklama": "Dışsal etki, ekonomide yaratılan bir etkiye piyasada fiyat oluşmamasıdır; dışsallıkta birinin yararlandığından herkesin yararlanması sorun oluşturmaz.",
+      "onemli": [
+        "2.11"
+      ]
+    },
+    {
+      "id": "saglik-07-21",
+      "soru": "\"Hastalıklar önceden belirlenemediğinden sağlık hizmetlerinin arzına yönelik bir fiyatlandırma yapılamamaktadır\" açıklaması hangi yönü anlatır?",
+      "secenekler": [
+        "Hizmetin dışsal yapısı",
+        "Hizmetin belirsizliği",
+        "Talebin yapısı",
+        "Hastaların irrasyonel tutumları",
+        "Doktorun davranışı"
+      ],
+      "cevap": 0,
+      "aciklama": "Hastalığı önceden haber vermenin zorluğu nedeniyle hizmetin dışsal halkasını kavrayan yapı kurulamaz ve arz fiyatlandırılamaz; bu hizmetin dışsal yapısıdır.",
+      "onemli": [
+        "2.12"
+      ]
+    },
+    {
+      "id": "saglik-07-22",
+      "soru": "Kitaba göre sağlık hizmetinde fiyat oluşumu baştan belirlenemediği için piyasa bu sorunu nasıl çözmeye çalışır?",
+      "secenekler": [
+        "Sağlık hizmetini tamamen ücretsiz yaparak",
+        "Hizmetin kendisi yerine ona bağlı yan ürün ve hizmetlerin talebini yaratarak; talebi kozmetik ürünler üzerinden bile oluşturarak",
+        "Koruyucu hekimliği güçlendirerek",
+        "Sağlık hizmetini kamuya devrederek",
+        "Fiyatları devlet eliyle sabitleyerek"
+      ],
+      "cevap": 1,
+      "aciklama": "Fiyat baştan belirlenemediği için ana hizmet değil, ona bağlı yan ürün ve hizmetlerin talebi yaratılmaya çalışılır; sağlık hizmeti talebi kozmetik amaçlı ürünler üzerinden bile oluşturulur.",
+      "onemli": [
+        "2.13"
+      ]
+    },
+    {
+      "id": "saglik-07-23",
+      "soru": "\"Hastalık riskinin ya da hastalığın birey tarafından tek başına taşınması hâlinde sigorta yükü artar\" açıklaması hangi yönü anlatır?",
+      "secenekler": [
+        "Hastaların irrasyonel tutumları",
+        "Hizmetin dışsal yapısı",
+        "Fiyat yapısı",
+        "Ahlaki sorunlar",
+        "Doktorun davranışı"
+      ],
+      "cevap": 2,
+      "aciklama": "Fiyat yapısı üç noktada toplanır: tam sigortalama, riskin bireyce tek başına taşınması (sigorta yükü artar) ve bireyin ödeyeceği prim.",
+      "onemli": [
+        "2.14"
+      ]
+    },
+    {
+      "id": "saglik-07-24",
+      "soru": "Mortan ve Tokgöz'e göre sağlık hizmetlerinde fiyat yapısına bağlı maliyet sorunlarının nedenleri arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Tedavi almayan bireyin dışsal maliyeti",
+        "Sosyal konumu nedeniyle kişinin pahalı tedaviye erişip diğerleriyle eşitlenmesinin maliyeti",
+        "Bugün talebi olmayan ama potansiyel talep oluşturanların hizmet maliyeti",
+        "Doktorların reklam harcamaları",
+        "Üçü de sayılan nedenler arasındadır."
+      ],
+      "cevap": 3,
+      "aciklama": "Maliyet sorunlarının nedenleri tedavi almayanın dışsal maliyeti, sosyal konum nedeniyle eşitlenme maliyeti ve potansiyel talebin maliyetidir. Doktorların reklam harcamaları sayılmaz.",
+      "onemli": [
+        "2.15"
+      ]
+    },
+    {
+      "id": "saglik-07-25",
+      "soru": "Aşağıdakilerden hangileri sağlık hizmetini az ya da çok, doğrudan ya da dolaylı olarak alıcıları tarafından denetlenebilir olmaktan çıkaran yönlerdendir?\nI. Ahlaki sorunlar\nII. Fiyat yapısı (maliyet sorunları)\nIII. Hizmetin belirsizliği",
+      "secenekler": [
+        "Yalnız I",
+        "Yalnız II",
+        "I ve II",
+        "II ve III",
+        "I, II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Ahlaki sorunlar, fiyat yapısına bağlı maliyet sorunları ve hizmetin belirsizliği; üçü de sağlık hizmetini alıcının denetiminden çıkaran yönlerdir.",
+      "onemli": [
+        "2.16"
+      ]
+    }
+  ]
+}

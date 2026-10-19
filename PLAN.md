@@ -105,9 +105,13 @@ GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparı
 - **Sorular birebir kopyalanmadı.** Site herkese açık; aynı bilgi sınanıyor ama kök ve şıklar yeniden yazıldı, şıklar karıştırıldı. Kullanıcı 2026-10-18'de çıkmış soruların şık yerleri dahil birebir kopyalanmasını istedi; telif durumu doğrulanamadığı için bu yapılmadı (bkz. sıradaki adımlar).
 - Sidebar dosya sisteminden üretilir; oturumlar paylaşılan dosyalara dokunmadan paralel çalışabilir.
 
+## İçerik oturumları (2026-10-19)
+- Kullanıcı pilot formatını değişiklik istemeden onayladı. 8 oturum (İkna 1–7/8–14, İmaj 1–7/8–14, Yazım 1–7/8–14, Kurumsal 1–14, Sağlık 1–14) tamamlandı → 6 ders, 84 ünite.
+- Ünite soruları: İkna 532, İmaj 736, Kurumsal 362, Sağlık 503, Yazım 491, TV 365.
+- Entegrasyon: tam `npm run kontrol` ve build hatasız; 84 ünitede kaynaktaki 713 alt başlık özetle karşılaştırıldı (eksik yok); `dist/` ve git'te kaynak izi yok.
+- Sağlık'taki "kaynakla birebir aynı ifade" uyarıları 78'den 4'e indirildi (düz cümleler yeniden yazıldı). Kalan ~61 uyarı çoğunlukla terim listeleri.
+
 ## Sıradaki adımlar
-1. **Pilot değişiklikleri bekleniyor:** kullanıcı "pilotta şu değişiklikleri istiyorum" yazdı ama liste boş geldi; ne istendiği sorulacak.
-2. Çıkmış soruların birebir hâli konusunda kullanıcıyla karar netleşecek (yeniden yazılmış hâller şu an yayında olacak hâl).
-3. Pilot onayından sonra 8 içerik oturumu: İkna 1–7, İkna 8–14, İmaj 1–7, İmaj 8–14, Yazım 1–7, Yazım 8–14, Kurumsal 1–14, Sağlık 1–14. Kurumsal oturumu güncel (2025-26) metni esas alır.
-4. Son entegrasyon: oturum çıktılarının kontrolü, örnek ünitelerin kaynakla karşılaştırılması, tam `npm run kontrol` + build, commit.
-5. **Push yapılmadı.** GitHub'da public repo açılınca remote ekleme ve push kullanıcının onayıyla yapılacak; Pages kaynağı "GitHub Actions" seçilecek.
+1. Çıkmış soruların birebir hâli konusunda kullanıcıyla karar netleşecek (yeniden yazılmış hâller şu an yayında olacak hâl).
+2. İsteğe bağlı: yerel önizlemede yeni derslerin tarayıcıda gözden geçirilmesi.
+3. **Push yapılmadı.** GitHub'da public repo açılınca remote ekleme ve push kullanıcının onayıyla yapılacak; Pages kaynağı "GitHub Actions" seçilecek.

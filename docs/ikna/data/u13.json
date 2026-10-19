@@ -1,0 +1,428 @@
+{
+  "unite": 13,
+  "kartlar": [
+    { "on": "Herzberg'in kuramının diğer adı", "arka": "Çift Faktör Kuramı = Güdüleme-Hijyen Kuramı (1959, Mausner ve Snyderman ile; yaklaşık 200 muhasebeci ve mühendis)." },
+    { "on": "Hijyen faktörleri", "arka": "Ücret, çalışma koşulları, yönetim ve politikalar, alt-üst ilişkileri. Yalnızca tatminsizliği giderir; yokluğu motivasyonu düşürür." },
+    { "on": "Motivasyonel faktörler", "arka": "Başarı, tanınma, takdir, sorumluluk, terfi, işin kendisi. Çalışanı mutlu kılar, iş yerine bağlar." },
+    { "on": "Herzberg: tatminin karşıtı", "arka": "Tatminsizlik değil, tatminin ortadan kalkmasıdır." },
+    { "on": "Murray'ın kuramı", "arka": "İhtiyaçlar Gösterisi Kuramı (1938); 30 başlıkta ihtiyaç; ihtiyaçlar davranışın yönünü ve şiddetini belirler." },
+    { "on": "Personology", "arka": "Murray'ın 1938'de geliştirdiği kişilik sistemi; evrensel ihtiyaçlar, bireysel farklılıklar kişiliği benzersiz kılar." },
+    { "on": "Baskı / baskı algısı", "arka": "Baskı: bireyi olumlu ya da olumsuz etkileyebilecek uyarıcı.\nBaskı algısı: bu uyaranın kişice yorumlanması." },
+    { "on": "İhtiyaçların sübvansiyonu / birleşmesi", "arka": "Sübvansiyon: güçlü ihtiyaç için birkaç ihtiyacın birleştirilmesi.\nBirleşme: tek eylemin birden çok ihtiyacı karşılaması." },
+    { "on": "Murray'ın ikili kategorileri", "arka": "Açık-gizli, bilinçli-bilinçsiz, birincil (viserojenik)-ikincil (psikojenik)." },
+    { "on": "Birincil ihtiyaçlar", "arka": "Biyolojik: 6 pozitif (hava, su, yemek, duyarlılık, cinsellik, emzirme) ve 7 negatif ihtiyaç." },
+    { "on": "İkincil ihtiyaçlar", "arka": "Birincillerden doğar; 8 alanda 17 ihtiyaç (hırs, materyalizm, durum, güç, sadomazoşizm, sosyal uygunluk, sevgi, bilgi)." },
+    { "on": "Murray'a yönelik eleştiri", "arka": "İhtiyaç sistemi çok geniş, öznel; objektif ölçütten yoksun." },
+    { "on": "McClelland'ın üç güdüsü", "arka": "Başarı, bağlanma, güç. Gereksinimlerin öğrenmeyle kazanıldığını savunur." },
+    { "on": "Başarı ihtiyacı yüksek kişi", "arka": "Sorumluluk alır, şansa değil kendi gücüne güvenir, somut geri bildirim ister, orta güçlükte amaçlarla ölçülü risk alır." },
+    { "on": "Bağlanma güdüsü / güç ihtiyacı", "arka": "Bağlanma: gruba katılma, sevilme, otoriteye uyma.\nGüç: başkaları üzerinde hâkimiyet ve etki; bağlanmanın tersidir." }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-13-01",
+      "soru": "Herzberg'in Çift Faktör Kuramı'nın diğer adı ve dayandığı araştırma hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Başarı Güdüsü Kuramı – 1938, Murray",
+        "İhtiyaçlar Gösterisi Kuramı – 1943, Hull",
+        "VİG Kuramı – 1969, Alderfer",
+        "Güdüleme-Hijyen Kuramı – 1959, Mausner ve Snyderman ile yapılan araştırma",
+        "İhtiyaçlar Hiyerarşisi – 1954, Maslow"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Çift Faktör Kuramı, Güdüleme-Hijyen Kuramı olarak da bilinir ve 1959'da Mausner ve Snyderman ile yapılan araştırmaların sonucudur.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "ikna-13-02",
+      "soru": "Herzberg'in araştırmasında kimlere ve ne tür sorular yöneltilmiştir?",
+      "secenekler": [
+        "Yaklaşık 200 muhasebeci ve mühendise işlerinde kendilerini çok iyi ya da çok kötü hissettikleri durumları anlatmaları için iki soru",
+        "Yaklaşık 30 yöneticiye ücret beklentileri hakkında bir anket",
+        "Yaklaşık 1000 öğrenciye başarı güdüleri üzerine test",
+        "Yaklaşık 50 hekime rüya yorumları üzerine görüşme",
+        "Yaklaşık 200 işçiye grev eğilimleri üzerine sorular"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Araştırmacılar yaklaşık 200 muhasebeci ve mühendisten işlerinde kendilerini iyi ya da kötü hissettikleri durumları ayrıntılı tanımlamalarını istemiştir.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "ikna-13-03",
+      "soru": "Herzberg'in temel tezine göre iş yerindeki doyum ve doyumsuzluk faktörleri nasıl konumlanır?",
+      "secenekler": [
+        "Aynı çizginin iki ucunda yer alır.",
+        "Birbirinden bağımsız olup hiçbiri güdülemeyi etkilemez.",
+        "Yalnızca ücretle belirlenir.",
+        "İki ayrı çizgi üzerinde yer alır; bazı faktörler doyumla, bazıları doyumsuzlukla ilgilidir.",
+        "Maslow'un piramidindeki basamaklarla birebir örtüşür."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Herzberg'e göre ihtiyaçlar iki ayrı çizgi üzerinde yer alır; bazı faktörler doyumla, bazıları doyumsuzlukla ilgilidir.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "ikna-13-04",
+      "soru": "Aşağıdakilerden hangisi Herzberg'e göre motivasyonel (içsel) faktörler arasında **sayılmaz**?",
+      "secenekler": ["Başarı", "Takdir edilme", "Sorumluluk üstlenme", "Terfi olanakları", "Ücret düzeyi"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ücret düzeyi bir hijyen (dışsal) faktördür. Başarı, takdir, sorumluluk ve terfi motivasyonel faktörlerdir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "ikna-13-05",
+      "soru": "\"…… faktörler tanınma, yetki ve sorumluluk üstlenme, takdir edilme, başarı kazanma, ilerleme olanakları gibi etmenlerdir ve çalışanların istek ve hırslarını artırır.\" Boşluğa hangisi gelmelidir?",
+      "secenekler": ["Fizyolojik", "Birincil", "Üçüncül", "Psikolojik", "Motivasyonel"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu etmenler motivasyonel (güdüleyici) faktörlerdir; bireyi mutlu kılar, iş yerine bağlar ve doyum sağlar.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "ikna-13-06",
+      "soru": "Herzberg'in hijyen faktörleri için aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Varlıkları çalışanı sürekli ekstra motive eder.",
+        "Varlıkları yalnızca tatminsizliği ortadan kaldırır; yokluğu ise motivasyonu çok olumsuz etkiler ve işten ayrılmaya yol açabilir.",
+        "Yalnızca işin kendisinden kaynaklanır.",
+        "Çalışanın kendine güvenini artırır.",
+        "Performans üzerinde en kalıcı etkiyi yaratır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hijyen etmenler (ücret, koşullar, yönetim, ilişkiler) yalnızca tatminsizliği giderir; motive edici özellikleri azdır, yokluğu ise işten ayrılmaya yol açabilir.",
+      "onemli": ["1.5", "1.6"]
+    },
+    {
+      "id": "ikna-13-07",
+      "soru": "Aşağıdakilerden hangisi Herzberg'in hijyen faktörlerinden biridir?",
+      "secenekler": ["Çalışma koşulları", "Başarıyla tanınma", "Karar özerkliği", "Ödüllendirilme", "Yeteneğe uygun iş"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Çalışma koşulları, ücret, işletme politikaları, yönetim biçimi ve alt-üst ilişkileri hijyen faktörlerdir; diğerleri motivasyonel faktörlerdir.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "ikna-13-08",
+      "soru": "Herzberg'e göre tatminin karşıtı nedir?",
+      "secenekler": [
+        "Tatminsizlik",
+        "İşten ayrılma",
+        "Tatminin ortadan kalkması",
+        "Ücretin düşmesi",
+        "Yetki ve sorumluluğun artması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Herzberg'e göre tatminin karşıtı tatminsizlik değil, tatminin ortadan kalkmasıdır; tatminsizliğin karşıtı da tatminsizliğin ortadan kalkmasıdır.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "ikna-13-09",
+      "soru": "Herzberg'in Çift Faktör Kuramı'na ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "İş yerinde bazı faktörler doyumla, bazıları doyumsuzlukla ilgilidir.",
+        "Motivasyonel faktörler bireyi mutlu kılar ve iş yerine bağlar.",
+        "İhtiyaçlar iki ayrı çizgi üzerinde yer alır.",
+        "Hijyen faktörlerin motive edici özelliği nispeten daha fazladır.",
+        "Kuramda insanların amaçları ve kaçındıkları şeyler incelenmiştir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Hijyen faktörlerin motive edici özelliği nispeten daha azdır; bulunmaları daha fazla çalışmaya sevk etmek için yeterli olmayabilir.",
+      "onemli": ["1.8"]
+    },
+    {
+      "id": "ikna-13-10",
+      "soru": "Motivasyonel faktörlerin hijyen faktörlerden farkı ile ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Motivasyonel faktörler performansta daha kalıcı olumlu etki yaratır ve kişinin kendine güvenini artırır.",
+        "Motivasyonel faktörlerin yokluğu işten ayrılmanın tek nedenidir.",
+        "Motivasyonel faktörler yalnızca ücret düzeyini kapsar.",
+        "Motivasyonel faktörler iş çevresinden gelir, işin kendisinden değil.",
+        "İki faktör grubunun etkisi aynıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Motivasyonel faktörler işin kendisinden kaynaklanır; performans ve motivasyonu daha kalıcı biçimde artırır, bireyin becerisini ve kendine güvenini olumlu etkiler.",
+      "onemli": ["1.8"]
+    },
+    {
+      "id": "ikna-13-11",
+      "soru": "İhtiyaçlar Gösterisi Kuramı'nı 1938'de geliştiren bilim insanı kimdir?",
+      "secenekler": ["Herzberg", "Murray", "McClelland", "Alderfer", "Maslow"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İhtiyaçlar Gösterisi Kuramı Henry E. Murray tarafından 1938'de geliştirilmiştir.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "ikna-13-12",
+      "soru": "Murray'e göre değişik yoğunluktaki ihtiyaçların birey üzerindeki etkisi nedir?",
+      "secenekler": [
+        "Yalnızca geçmiş davranışı açıklarlar.",
+        "Bireyin bir sonraki davranışının yönünü ve şiddetini belirlerler.",
+        "Yalnızca fizyolojik süreçleri etkilerler.",
+        "Davranışı değil yalnızca düşünceyi etkilerler.",
+        "Hiçbir etkileri yoktur."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Murray'e göre ihtiyaçlar bireyin bir sonraki davranışının yönünü ve şiddetini tayin eder.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "ikna-13-13",
+      "soru": "Murray ihtiyaçları kaç başlık altında toplar?",
+      "secenekler": ["3", "5", "10", "30", "100"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Murray ihtiyaçları 30 başlıkta toplar; bu ihtiyaçlar herkes için geçerlidir, ama önemseme ve cevap verme biçimleri kişilik örüntülerinde gizlidir. Üç ana başlık McClelland'a aittir.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "ikna-13-14",
+      "soru": "Murray'e göre ihtiyaçların kökenleriyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Tüm ihtiyaçlar yalnızca çevresel kökenlidir.",
+        "Duygusal ve zihinsel kökenli ihtiyaçlar, fizyolojik olanlardan daha çok çevresel koşullardan etkilenir.",
+        "Duygusal ihtiyaçlar herkeste birebir aynıdır.",
+        "Çevre hiçbir ihtiyacın hissedilme eşiğini etkilemez.",
+        "Fizyolojik ihtiyaçlar tamamen öğrenilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Fizyolojik-biyolojik ihtiyaçlar herkeste benzerdir; duygusal ve zihinsel ihtiyaçlar ise çevreden daha fazla etkilenir. Çevre bazı ihtiyaçların hissedilme eşiğini tetikleyebilir.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "ikna-13-15",
+      "soru": "Murray ihtiyacı nasıl tanımlar?",
+      "secenekler": [
+        "Yalnızca fiziksel bir susuzluk hâli",
+        "Memnuniyeti artırma ya da memnun edici olmayan durumu değiştirme amacıyla algı ve davranışları organize eden güç",
+        "Toplumun bireye yüklediği görevler",
+        "Doğuştan gelen bir kişilik bozukluğu",
+        "Bir grubun ortak hedefi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Murray ihtiyacı algılarımızı ve davranışlarımızı organize eden güç, biyolojik ya da psikolojik olabilen giderilmesi gereken bir gerginlik durumu olarak ele alır.",
+      "onemli": ["2.5"]
+    },
+    {
+      "id": "ikna-13-16",
+      "soru": "Murray'ın 1938'de kişilik teorisinin parçası olarak geliştirdiği ve herkesin evrensel ihtiyaçlara sahip olduğunu, bireysel farklılıkların kişiliği benzersiz kıldığını savunan sistemin adı nedir?",
+      "secenekler": ["Personology", "Psikanaliz", "Transaksiyonel analiz", "Bireysel psikoloji", "Homeostaz"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Murray bu sisteme personology adını vermiştir. İhtiyaçlar ve baskı birlikte içsel bir dengesizlik yaratır ve birey gerginliği azaltmak için davranışa yönelir.",
+      "onemli": ["2.6"]
+    },
+    {
+      "id": "ikna-13-17",
+      "soru": "Murray'e göre insan ihtiyaçlarının kaynağı nedir ve hangi düzeyde işler?",
+      "secenekler": [
+        "Sosyolojiktir; bilinçli düzeyde işler.",
+        "Psikojeniktir; bilinçsiz düzeyde işler.",
+        "Yalnızca ekonomiktir; bilinç dışı işler.",
+        "Kültüreldir; hiç işlemez.",
+        "Hormonaldir; bilinçli düzeyde işler."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Murray'e göre ihtiyaçların kaynağı psikojeniktir, bilinçsiz düzeyde işler ve kişiliği tanımlamada önemli rol oynayabilir.",
+      "onemli": ["2.7"]
+    },
+    {
+      "id": "ikna-13-18",
+      "soru": "Daha güçlü bir ihtiyacı karşılamak için iki ya da daha fazla ihtiyacın birleştirilmesini ve tek bir eylemin birden fazla ihtiyacı karşılamasını Murray sırasıyla nasıl adlandırır?",
+      "secenekler": [
+        "İhtiyaçların birleşmesi – ihtiyaçların sübvansiyonu",
+        "Baskı – baskı algısı",
+        "İhtiyaçların sübvansiyonu – ihtiyaçların birleşmesi",
+        "Açık ihtiyaç – gizli ihtiyaç",
+        "Birincil ihtiyaç – ikincil ihtiyaç"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Birkaç ihtiyacın güçlü bir ihtiyaç için birleştirilmesi sübvansiyon; tek eylemin birden çok ihtiyacı karşılaması ise birleşmedir.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "ikna-13-19",
+      "soru": "Murray'a göre bireyi olumlu ya da olumsuz etkileme potansiyeli olan herhangi bir uyarıcı hangi adı alır?",
+      "secenekler": ["Baskı algısı", "Güdü", "Dürtü", "Baskı", "Hijyen"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bireyi olumlu ya da olumsuz etkileyebilecek her uyarıcı baskıdır; öznenin bunu olumlu ya da olumsuz yorumlaması ise baskı algısıdır.",
+      "onemli": ["2.8"]
+    },
+    {
+      "id": "ikna-13-20",
+      "soru": "Murray'in ihtiyaçları ayırdığı ikili kategorilerden biri aşağıdakilerden hangisidir?",
+      "secenekler": ["İyi – kötü", "Soyut – somut", "Açık – gizli", "Duygusal – gerçekçi", "Psikolojik – sosyolojik"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Murray ihtiyaçları açık-gizli, bilinçli-bilinçsiz ve birincil (viserojenik)-ikincil (psikojenik) olarak ikili kategorilere ayırır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "ikna-13-21",
+      "soru": "Murray'in sınıflamalarından en yaygın olarak atıfta bulunulanı hangisidir?",
+      "secenekler": [
+        "Açık – gizli",
+        "Bilinçli – bilinçsiz",
+        "Birincil (viserojenik) – ikincil (psikojenik)",
+        "Pozitif – negatif",
+        "Bireysel – toplumsal"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: En yaygın atıf yapılan sınıflama birincil (viserojenik) ve ikincil (psikojenik) ihtiyaç ayrımıdır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "ikna-13-22",
+      "soru": "Bir kişinin farkında olmadığı bir ihtiyacı doğrudan ifade edebilmesi ya da farkında olduğu bir ihtiyacı ifade edememesi, Murray'in hangi iki ayrımının birbirinden farklı olduğunu gösterir?",
+      "secenekler": [
+        "Birincil–ikincil ile pozitif–negatif",
+        "Açık–gizli ile bilinçli–bilinçsiz",
+        "Viserojenik ile psikojenik",
+        "Baskı ile baskı algısı",
+        "Sübvansiyon ile birleşme"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Açık-gizli ayrımı ifade edilip edilmemesiyle, bilinçli-bilinçsiz ayrımı kişinin farkında olup olmamasıyla ilgilidir; bu yüzden ikisi aynı şey değildir.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "ikna-13-23",
+      "soru": "Murray'e göre biyolojik süreçleri içeren ve bedeni belli bir sonuca yönelten ihtiyaçlara ne ad verilir? Bunlardan pozitif olanlar hangileridir?",
+      "secenekler": [
+        "İkincil ihtiyaçlar – hırs ve güç",
+        "Birincil (viserojenik) ihtiyaçlar – hava, su, yemek, duyarlılık, cinsellik, emzirme",
+        "Gizli ihtiyaçlar – dışkılama ve idrara çıkma",
+        "Psikojenik ihtiyaçlar – bilgi ve sevgi",
+        "Bilinçsiz ihtiyaçlar – hava ve su"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Birincil ihtiyaçlar biyolojiktir; ilk altısı (hava, su, yemek, duyarlılık, cinsellik, emzirme) pozitif, kalan yedisi (dışarı verme, idrara çıkma, dışkılama ve dört kaçınma) negatif ihtiyaçlardır.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "ikna-13-24",
+      "soru": "Murray'in kitapta verilen sınıflamasına göre ikincil (psikojenik) ihtiyaçlarla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Birincil ihtiyaçlardan doğar ya da onlardan etkilenir; sekiz alanda 17 ihtiyaç tanımlanmıştır.",
+        "Yalnızca fizyolojik ihtiyaçlardır.",
+        "Üç alanda toplanır: başarı, bağlanma, güç.",
+        "Hiçbir zaman çevreden etkilenmez.",
+        "Sayısı yalnızca altıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İkincil ihtiyaçlar birincillerden ortaya çıkar; Murray sekiz alana ait 17 ikincil ihtiyaç belirlemiştir. Üç alan McClelland'ın modelidir.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "ikna-13-25",
+      "soru": "Aşağıdakilerden hangisi Murray'in ikincil ihtiyaç alanlarından biri **değildir**?",
+      "secenekler": ["Hırs", "Sosyal uygunluk", "Sevgi", "Bilgi", "Hijyen"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Hijyen Herzberg'in kavramıdır. Murray'in alanları hırs, materyalizm, durum (statü), güç, sadomazoşizm, sosyal uygunluk, sevgi ve bilgidir.",
+      "onemli": ["3.5", "3.6"]
+    },
+    {
+      "id": "ikna-13-26",
+      "soru": "Murray'in ikincil ihtiyaçlarından hangi alan başarı ve tanınmayla ilgili ihtiyaçları (üstünlük, kazanım, tanınma, sergileme) içerir?",
+      "secenekler": ["Hırs alanı", "Bilgi alanı", "Sevgi alanı", "Materyalist alan", "Sosyal uygunluk alanı"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Hırs alanındaki ihtiyaçlar başarı ve tanınma temasını paylaşır.",
+      "onemli": ["3.6"]
+    },
+    {
+      "id": "ikna-13-27",
+      "soru": "Murray'in kuramına yöneltilen eleştiriler hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "İhtiyaç sistemi çok dar ve nesneldir.",
+        "İhtiyaç sistemi çok geniş ve oldukça öznel olup ihtiyaçlar için objektif ölçüt yoktur.",
+        "Kişilik testleri üzerinde hiçbir etkisi olmamıştır.",
+        "Yalnızca fizyolojik ihtiyaçları açıklar.",
+        "Hiç ihtiyaç sınıflaması yapmamıştır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Murray'in kuramı kişilik test ve araştırmalarını çok etkilemiştir; ama sistemi çok geniş, öznel ve objektif ölçütten yoksun bulunarak eleştirilmiştir.",
+      "onemli": ["3.7"]
+    },
+    {
+      "id": "ikna-13-28",
+      "soru": "Başarı güdüsü kavramını 1930'ların sonlarında ilk kez ortaya atan ve daha sonra ayrıntılı biçimde ele alınmasına zemin hazırlayan isim kimdir?",
+      "secenekler": ["Herzberg", "Maslow", "Alderfer", "McClelland", "Murray"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Başarı güdüsünü ilk kez Henry Murray ortaya atmış, McClelland ise ayrıntılı biçimde ele almıştır.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "ikna-13-29",
+      "soru": "Diğer kuramcılardan farklı olarak gereksinimlerin öğrenmeyle kazanıldığını belirten ve modelini başarı, bağlanma ve güç güdüleri üzerine kuran bilim insanı kimdir?",
+      "secenekler": ["McClelland", "Herzberg", "Maslow", "Murray", "Freud"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: McClelland üç temel güdünün oluşmasında insan davranışları ile çevresel etmenlerin nasıl birleşebileceğini inceler.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "ikna-13-30",
+      "soru": "McClelland'ın ihtiyaçlarla ilgili vurguladığı hangisidir?",
+      "secenekler": [
+        "İhtiyaçlar yalnızca bireysel ölçekte önemlidir.",
+        "Başarı, bağlanma ve güç ihtiyaçları yalnızca yöneticiler için geçerlidir.",
+        "Bu ihtiyaçlar grup, toplum ve ulus ölçeğinde de önem taşır.",
+        "İhtiyaçlar tamamen doğuştandır, öğrenilemez.",
+        "Yalnızca güç ihtiyacı toplumsal ölçekte gözlenir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: McClelland ihtiyaçların bireysel olduğu kadar grup, toplum ve uluslar ölçeğinde de önemli olduğunu vurgular; millî takım başarısının kutlanması buna örnektir.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "ikna-13-31",
+      "soru": "McClelland'ın \"iyi iş yapmanın ya da bir kusursuzluk standardıyla yarışmanın önemli olduğu eylemlere yönelme\" diye tanımladığı güdü hangisidir?",
+      "secenekler": ["Başarı", "Bağlanma", "Güç", "Aidiyet", "Özerklik"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu tanım başarı güdüsüne aittir; zor iş üstlenme, belirsizlikle yüzleşme ve kişisel sorumluluk alma ile ortaya çıkar. McClelland başarı güdüsünün bütün yöneticilerde bulunması gerektiğine inanmıştır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "ikna-13-32",
+      "soru": "Başarı ihtiyacı yüksek kişilerin özellikleriyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Sorumluluk almak isterler.",
+        "İşleri şansla değil kendi güçleriyle sonuçlandırmak isterler.",
+        "Sonuçlar hakkında somut bilgi almak isterler.",
+        "Orta güçlükte, gerçekçi amaçlarla ölçülü risk alırlar.",
+        "Çok kolay ya da imkânsız amaçlar seçmeyi tercih ederler."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Başarı ihtiyacı yüksek kişiler orta güçlükte, gerçekçi ve ulaşılabilir amaçlar koyar. Başarı hazzı için ödülsüz bilgi yarışmasına katılmak da buna örnektir.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "ikna-13-33",
+      "soru": "McClelland'a göre bir gruba dahil olma, sevilme, kabul görme ve otorite figürlerine uyma eğilimi hangi güdüyle ilgilidir?",
+      "secenekler": ["Başarı güdüsü", "Güç ihtiyacı", "Hijyen faktörü", "Bağlanma güdüsü", "Sergileme ihtiyacı"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bağlanma güdüsü yüksek kişiler arkadaşlık ve duygusal ilişki ister, sevilmeyi önemser, parti-kokteyl gibi etkinlikleri sever, grupla özdeşleşerek kimlik kazanır ve otorite figürlerine daha çok itaat eder.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "ikna-13-34",
+      "soru": "McClelland'ın güç ihtiyacıyla ilgili aşağıdakilerden hangisi **doğru değildir**?",
+      "secenekler": [
+        "Bireyin başkaları üzerinde hâkimiyet kurma ve etki etme isteğidir.",
+        "Güç ihtiyacı yüksek kişiler güç sağlayacak durumlarda yarışmayı sever.",
+        "Etki alanının genişliğine ve statüye önem verirler.",
+        "Güç ihtiyacı, bağlanma ihtiyacıyla aynı doğrultudadır.",
+        "Güç ve otorite kaynaklarını genişletmek, gücünü korumak isterler."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Güç ihtiyacı bağlanma ihtiyacının tersi olarak düşünülebilir. Diğer şıklar güç ihtiyacının özellikleridir.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "ikna-13-35",
+      "soru": "İknada kaynak, McClelland'ın kuramından yararlanarak hangi hedefe hangi mesajı vermelidir?",
+      "secenekler": [
+        "Başarı ihtiyacı yüksek kişiye nasıl kabul göreceğini göstermelidir.",
+        "Bağlanma ihtiyacı yüksek kişiye nasıl güçlü ve imtiyaz sahibi olacağını göstermelidir.",
+        "Güç ihtiyacı yüksek kişiye nasıl başarıya ulaşacağını göstermelidir.",
+        "Başarı ihtiyacı yüksek kişiye yaptığı tercihlerle nasıl başarıya ulaşacağını, bağlanma ihtiyacı yüksek kişiye nasıl kabul göreceğini, güç ihtiyacı yüksek kişiye nasıl güçlü ve imtiyaz sahibi olacağını göstermelidir.",
+        "Hiçbir mesaj ayrımı yapmamalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Mesaj, hedefte baskın olan ihtiyaca göre kurulmalıdır: başarıya giden yol, kabul görme, güç ve imtiyaz.",
+      "onemli": ["4.8"]
+    }
+  ]
+}

@@ -1,0 +1,999 @@
+{
+  "unite": 7,
+  "kartlar": [
+    {
+      "on": "Türk dilinin yazımının üç ilkesi",
+      "arka": "Ses (fonetik) yazım, köken (etimolojik) yazım, geleneksel yazım."
+    },
+    {
+      "on": "Ünitedeki haber yazma kuralı sayısı",
+      "arka": "27 kural."
+    },
+    {
+      "on": "Tüzel kişi kuralı",
+      "arka": "Kurum eylem yapamaz: \"Bakanlığın yaptığı açıklama\" değil, \"Bakanlıktan / Bakanlıkça yapılan açıklama\"."
+    },
+    {
+      "on": "Bilgiyi ve açıklamayı kim verir?",
+      "arka": "Daima yetkililer; \"ilgililer\" değil. \"Edinilen bilgi\" değil, \"alınan bilgi\"."
+    },
+    {
+      "on": "Açıklama ve demeç",
+      "arka": "Açıklama: bilgi verme işlemi, yapılır.\nDemeç: yetkilinin yayın organlarına açıklaması, verilir."
+    },
+    {
+      "on": "Röportaj ve söyleşi",
+      "arka": "Röportaj: konusu soruşturma/araştırma olan söyleşi.\nSöyleşi: karşılıklı konuşarak hoş vakit geçirme."
+    },
+    {
+      "on": "\"Eski\"nin yeri",
+      "arka": "Eski Maliye Bakanı (doğru). İstanbul Eski Belediye Başkanı da doğru, çünkü \"İstanbul Belediye Başkanı\" bir unvandır."
+    },
+    {
+      "on": "Unvan kısaltmaları",
+      "arka": "Haber dilinde noktasız yapılır; istisnası akademik unvanlar (Prof. Dr., Doç. Dr.)."
+    },
+    {
+      "on": "Sayı yazımı özeti",
+      "arka": "0 ve 1 tek başına yazıyla; 2–999 rakamla; yüzde 25; canlı yaşı rakamla; eşya eskiliği yazıyla; sıra sayısı 3."
+    },
+    {
+      "on": "1965'li yıllar mı, 1960'lı yıllar mı?",
+      "arka": "1960'lı yıllar doğru; tek bir 1965 yılı vardır."
+    },
+    {
+      "on": "Saat yazımı",
+      "arka": "Nokta ile: 13.00'te. \"Sularında\" değil \"sıralarında\". Kesin saat zorunlu: deprem haberi."
+    },
+    {
+      "on": "De bağlacı ve -de eki",
+      "arka": "\"Dahi\" anlamındaki de ayrı, ünsüzü değişmez.\nBulunma eki -de bitişik, ünsüzü uyar (sokakta)."
+    },
+    {
+      "on": "Organ adı özne olursa",
+      "arka": "Yüklem kesinlikle tekil olur: \"Dizlerim ağrıyor.\""
+    },
+    {
+      "on": "Bağımlı sıralı cümlede çoğul özne",
+      "arka": "Yalnızca son yüklem çoğul olur."
+    },
+    {
+      "on": "Van Gölü / Van kedisi",
+      "arka": "Yer adı: iki sözcük büyük harfle.\nTür adı: ikinci sözcük küçük harfle."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-07-01",
+      "soru": "Ünitede Türkçe doğru haber yazımı için kaç kurala yer verilmiştir?",
+      "secenekler": [
+        "24",
+        "25",
+        "26",
+        "27",
+        "30"
+      ],
+      "cevap": 3,
+      "aciklama": "Ünite, Türkçe doğru haber yazımı için 27 kural verir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "yazim-07-02",
+      "soru": "Bir dilin seslerini gösteren ve belli bir sırayla dizilmiş harflerin tümüne ne ad verilir?",
+      "secenekler": [
+        "Abece (alfabe)",
+        "Yazım",
+        "İmla",
+        "Sözlük",
+        "Dizge"
+      ],
+      "cevap": 0,
+      "aciklama": "Bir dilin seslerini gösteren, sıralı harflerin tümü o dilin abecesidir (alfabesidir).",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "yazim-07-03",
+      "soru": "Türk dilinin yazımının dayandığı üç ilke aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Fonetik yazım – etimolojik yazım – italik yazım",
+        "Fonetik yazım – italik yazım – kalın yazım",
+        "Fonetik yazım – geleneksel yazım – italik yazım",
+        "Geleneksel yazım – etimolojik yazım – italik yazım",
+        "Fonetik yazım – etimolojik yazım – geleneksel yazım"
+      ],
+      "cevap": 4,
+      "aciklama": "Türk dilinin yazımı ses (fonetik), köken (etimolojik) ve geleneksel yazım ilkelerine dayanır. İtalik yazım bir ilke değildir.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "yazim-07-04",
+      "soru": "Dildeki her sesin yazıda genel olarak ayrı bir harfle gösterildiği, ortak söyleyişi temel alan yazılışa ne denir?",
+      "secenekler": [
+        "Ses (fonetik) yazımı",
+        "Köken (etimolojik) yazımı",
+        "Geleneksel yazım",
+        "Hece yazımı",
+        "Resim yazısı"
+      ],
+      "cevap": 0,
+      "aciklama": "Her sesin ayrı harfle gösterilmesi ses yazımıdır. Kök ve eklerin gösterilmesi ise köken (etimolojik) yazımdır.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "yazim-07-05",
+      "soru": "Ünitede haberlerde kaynak belirtmenin işlevi nasıl tanımlanır?",
+      "secenekler": [
+        "Haberin süsüdür.",
+        "Yalnızca ajans haberlerinde kullanılır.",
+        "Yalnızca uzun haberlerde gereklidir.",
+        "Haberin başlığının yerini tutar.",
+        "Haberin doğruluğunun ve güvenilirliğinin vazgeçilmez ögesidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Kaynak belirtmek haberin doğruluğunun ve güvenilirliğinin vazgeçilmez ögesidir; ama belirli kurallara uyularak yapılmalıdır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "yazim-07-06",
+      "soru": "Aşağıdakilerden hangisinde haber kaynağı kurala **uygun olmayan** biçimde verilmiştir?",
+      "secenekler": [
+        "Maliye Bakanlığı'ndan yapılan açıklamaya göre",
+        "Maliye Bakanlığı'nca yapılan açıklamada",
+        "Maliye Bakanlığı'nın yaptığı açıklamaya göre",
+        "Maliye Bakanlığı yetkililerinin yaptıkları açıklamaya göre",
+        "Maliye Bakanlığı yetkilileri tarafından yapılan açıklamaya göre"
+      ],
+      "cevap": 2,
+      "aciklama": "Tüzel kişiler eylem yapamaz; \"Bakanlığın yaptığı açıklama\" yanlıştır. Doğrusu \"Bakanlıktan / Bakanlıkça yapılan açıklama\"dır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "yazim-07-07",
+      "soru": "Aşağıdakilerden hangisinde kaynak belirtme kuralına aykırı bir ifade vardır?",
+      "secenekler": [
+        "Cumhurbaşkanlığı yetkililerinden alınan bilgiye göre",
+        "Afyon Valiliği'nden yapılan açıklamada",
+        "Cumhurbaşkanlığı yetkililerinin verdikleri bilgiye göre",
+        "Cumhurbaşkanlığı yetkililerinden edinilen bilgiye göre",
+        "Adının açıklanmasını istemeyen bir yetkili"
+      ],
+      "cevap": 3,
+      "aciklama": "\"Yetkililerden edinilen bilgi\" denmez; \"alınan bilgi\" ya da \"yetkililerin verdikleri bilgi\" kullanılır.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "yazim-07-08",
+      "soru": "Ünitedeki kurala göre haberlerde bilgiyi veren ve açıklamayı yapan kimdir?",
+      "secenekler": [
+        "Kurumlar",
+        "İlgililer",
+        "Bakanlıklar",
+        "Yetkililer",
+        "Muhabirler"
+      ],
+      "cevap": 3,
+      "aciklama": "Bilgiyi daima yetkililer verir, açıklamayı daima yetkililer yapar; \"ilgililer\" değil.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "yazim-07-09",
+      "soru": "Giriş cümlesinde haberin çarpıcılığını artırmak için anonim bir ifade kullanılmışsa, kaynak genellikle nerede verilmelidir?",
+      "secenekler": [
+        "Başlıkta",
+        "Haberin en sonunda",
+        "Hemen ikinci paragrafta",
+        "Hiç verilmemelidir",
+        "Fotoğraf altında"
+      ],
+      "cevap": 2,
+      "aciklama": "Anonim girişin gerçekliğini ve önemini vurgulamak için kaynak hemen ikinci paragrafta verilir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "yazim-07-10",
+      "soru": "Çok yönlü bir kaza ya da yangın haberinde kaynağı hemen ikinci paragrafta vermenin sakıncası nedir?",
+      "secenekler": [
+        "Haberin bilgilerinin tek kaynaktan derlendiği, yeterli araştırma yapılmadığı izlenimini yaratması",
+        "Haberi çok uzatması",
+        "Okuru yasal sorumluluk altına sokması",
+        "Başlığı anlamsız kılması",
+        "Haberin yayımlanmasını geciktirmesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Bu uygulama habercinin tek kaynağa dayandığı izlenimini yaratır; bu tür haberlerde kaynak 2.'den sonraki bir paragrafın başında, bilgi ekleme ya da doğrulama biçiminde verilir.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "yazim-07-11",
+      "soru": "Kaynaktan haber sağlama yöntemlerinden \"açıklama\" nedir?",
+      "secenekler": [
+        "Bir sorunla ilgili gerekli bilgileri verme işlemi",
+        "Yetkili bir kimsenin yayın organlarına yaptığı açıklama",
+        "Bir iş ya da konu üzerinde bilinen şey",
+        "Dinleyicilere bilgi vermek için yapılan konuşma",
+        "Karşılıklı konuşarak hoş vakit geçirme"
+      ],
+      "cevap": 0,
+      "aciklama": "Açıklama, bir sorunla ilgili gerekli bilgileri verme işlemidir ve \"yapılır\". Yetkilinin yayın organlarına yaptığı açıklama ise demeçtir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "yazim-07-12",
+      "soru": "Yetkili bir kimsenin bir konuda yayın organlarına yaptığı açıklama hangisidir ve haberde nasıl bir fiille kullanılır?",
+      "secenekler": [
+        "Bildiri – yayımlanır",
+        "Konuşma – yapılır",
+        "Demeç – verilir",
+        "Bilgi – alınır",
+        "Söyleşi – yapılır"
+      ],
+      "cevap": 2,
+      "aciklama": "Yetkilinin yayın organlarına açıklaması demeçtir ve \"demeç verilir\" denir.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "yazim-07-13",
+      "soru": "Resmî bir makam ya da kurumun halka bildirmek için yazdığı metne ne ad verilir?",
+      "secenekler": [
+        "Demeç",
+        "Röportaj",
+        "Konferans",
+        "Görüşme",
+        "Bildiri"
+      ],
+      "cevap": 4,
+      "aciklama": "Bu tanım bildiriye aittir; haberde \"bildiri yayımlanır\" denir.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "yazim-07-14",
+      "soru": "Ünitedeki tanımlara göre \"konferans\" nedir?",
+      "secenekler": [
+        "Bir kişinin dinleyicilere belli bir konuda söylediği sözler",
+        "Yetkili bir kişinin açıklama yapmak için gazetecilerle yaptığı toplantı",
+        "Karşılıklı konuşarak hoş vakit geçirme",
+        "Bir konuda dinleyicileri bilgilendirmek amacıyla yapılan konuşma",
+        "Yetkili bir kimsenin yayın organlarına yaptığı açıklama"
+      ],
+      "cevap": 3,
+      "aciklama": "Konferans, dinleyicilere bir konu hakkında bilgi vermek için yapılan konuşmadır ve \"verilir\". Dinleyicilere söylenen sözler konuşmanın, gazetecilerle yapılan toplantı basın toplantısının tanımıdır.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "yazim-07-15",
+      "soru": "Konusu bir soruşturma ya da araştırma olan söyleşiye ne denir?",
+      "secenekler": [
+        "Röportaj",
+        "Görüşme",
+        "Demeç",
+        "Bildiri",
+        "Konuşma"
+      ],
+      "cevap": 0,
+      "aciklama": "Röportaj, konusu soruşturma ya da araştırma olan söyleşidir. Söyleşi ise karşılıklı konuşarak hoş vakit geçirmektir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "yazim-07-16",
+      "soru": "Aşağıdakilerden hangisinde \"eski\" sözcüğü kurala uygun kullanılmıştır?",
+      "secenekler": [
+        "Maliye Eski Bakanı",
+        "Coğrafya eski öğretmeni",
+        "Eski Maliye Bakanı",
+        "Genelkurmay Eski Başkanı",
+        "Paris Eski Büyükelçisi"
+      ],
+      "cevap": 2,
+      "aciklama": "Sıfat isim tamlamasının önüne gelir; doğrusu \"Eski Maliye Bakanı\"dır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "yazim-07-17",
+      "soru": "\"İstanbul Eski Belediye Başkanı\" yazılışının doğru kabul edilmesinin nedeni nedir?",
+      "secenekler": [
+        "\"İstanbul Belediye Başkanı\" bir isim tamlaması değil, unvandır.",
+        "Kent adları her zaman başa gelir.",
+        "\"Eski\" sözcüğü her yerde kullanılabilir.",
+        "Belediye başkanları için özel bir yasa vardır.",
+        "Bu yazılış yanlıştır."
+      ],
+      "cevap": 0,
+      "aciklama": "\"İstanbul Belediye Başkanı\" ve \"Ankara Sıkıyönetim Komutanı\" birer unvandır; isim tamlaması olanlar \"Belediye Başkanı\" ve \"Sıkıyönetim Komutanı\"dır.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "yazim-07-18",
+      "soru": "Haber dilinde ad ve unvanlarla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Adların önüne \"Sayın\", \"Bay\", \"Bayan\" gibi sözcükler getirilmez.",
+        "Kişinin adı tek başına kullanılmaz.",
+        "Ad, soyad ve unvan yalnızca ilk kullanımda tam yazılır.",
+        "Uzun unvanlara sonradan yeniden dönülmez.",
+        "Ad ve unvanın önüne saygı için \"Muhterem\" eklenmelidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Haber dilinde \"Sayın, Saygıdeğer, Muhterem, Bay, Bayan\" gibi sözcükler ad ve unvanların önüne getirilmez.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "yazim-07-19",
+      "soru": "Aşağıdakilerden hangisi haberde bir kişinin unvanının ilk yazımına örnektir?",
+      "secenekler": [
+        "Cumhurbaşkanı Gül",
+        "İstanbul Büyükşehir Belediye Başkanı Dr. Topbaş",
+        "Başbakan Recep Tayyip Erdoğan",
+        "İÜ İletişim Fakültesi Dekanı Prof. Okay",
+        "Recep Tayyip"
+      ],
+      "cevap": 2,
+      "aciklama": "İlk kullanımda ad, soyad ve unvan tam ve eksiksiz yazılır: \"Başbakan Recep Tayyip Erdoğan\". Diğerleri kısaltılmış ya da kurala aykırı biçimlerdir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "yazim-07-20",
+      "soru": "Haber dilinde unvan kısaltmalarının noktayla yapılmaması kuralının en önemli istisnası hangisidir?",
+      "secenekler": [
+        "Askerî unvanlar",
+        "Kent adları",
+        "Siyasi parti adları",
+        "Bakanlık adları",
+        "Akademik unvanlar (Prof. Dr., Doç. Dr.)"
+      ],
+      "cevap": 4,
+      "aciklama": "Unvan kısaltmaları noktasız yapılır (Alb, Gnkur); akademik unvanlar bu kuralın en önemli istisnasıdır.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "yazim-07-21",
+      "soru": "Haber dilindeki sayı yazımı kurallarına göre aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Tek başına \"1\" rakamla yazılır.",
+        "2–999 arası sayılar yazıyla yazılır.",
+        "Binli haneler yazı ve rakam karışık yazılır (2 bin 050).",
+        "Binli haneler yalnızca yazıyla yazılır.",
+        "Sıfır her zaman rakamla yazılır."
+      ],
+      "cevap": 2,
+      "aciklama": "0 ve 1 tek başına yazıyla, 2–999 rakamla, binli haneler yazı–rakam karışık yazılır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "yazim-07-22",
+      "soru": "Aşağıdakilerden hangisinde sayı yazımı **yanlıştır**?",
+      "secenekler": [
+        "- 10 derece",
+        "80 yaşındaki adam",
+        "2 bin 50",
+        "bir",
+        "yüzde 25"
+      ],
+      "cevap": 0,
+      "aciklama": "Isı dereceleri rakamla yazılır ama eksi işaretiyle değil: \"eksi 10 derece\" ya da \"sıfırın altında 10 derece\" yazılır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "yazim-07-23",
+      "soru": "Haber dilinde aşağıdakilerden hangisi yazıyla yazılır?",
+      "secenekler": [
+        "Canlıların yaşları",
+        "Isı dereceleri",
+        "Saatler",
+        "Eşyanın eskilik derecesi",
+        "Sayfa numaraları"
+      ],
+      "cevap": 3,
+      "aciklama": "Eşyanın eskilik derecesi yazıyla yazılır (on yıllık ev). Canlıların yaşları, ısı, saat ve sayfa numaraları rakamla yazılır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "yazim-07-24",
+      "soru": "Haber dilinde sıra sayılarının hangi biçimde yazılması tercih edilir?",
+      "secenekler": [
+        "3üncü",
+        "üçüncü",
+        "3.",
+        "III.",
+        "3'üncü"
+      ],
+      "cevap": 2,
+      "aciklama": "Sıra sayıları üç biçimde yazılabilir (3., 3üncü, üçüncü); haber dilinde noktalı yazım (3.) tercih edilir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "yazim-07-25",
+      "soru": "Aşağıdakilerden hangisinde tarih yazımı doğrudur?",
+      "secenekler": [
+        "29 haziran pazartesi",
+        "Eylül 18 2001",
+        "Geçtiğimiz eylül ayında",
+        "Yazlığa haziran başlarında çıkar",
+        "1984'lerde"
+      ],
+      "cevap": 3,
+      "aciklama": "Belli bir tarih bildirmeyen ay adı küçük yazılır. Önünde rakam olan ya da belirli bir zamanı bildiren ay/gün adları ise büyük harfle yazılmalıydı.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "yazim-07-26",
+      "soru": "Haberde kullanılan tarih içinde bulunulan yıla aitse nasıl yazılır?",
+      "secenekler": [
+        "Yıl rakamı mutlaka yazılır.",
+        "Yalnızca yıl yazılır.",
+        "Yıl rakamı verilmez.",
+        "Ay adı küçük harfle yazılır.",
+        "Tarih hiç yazılmaz."
+      ],
+      "cevap": 2,
+      "aciklama": "Tarih içinde bulunulan yıla aitse yıl yazılmaz; başka bir yıla aitse yıl rakamı verilir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "yazim-07-27",
+      "soru": "\"1965'li yıllar\" ifadesiyle ilgili ünitede ne söylenir?",
+      "secenekler": [
+        "Doğrudur, haberde tercih edilir.",
+        "\"1965'ler\" biçiminde yazılmalıdır.",
+        "Yalnızca yazılı basında kullanılabilir.",
+        "Yanlıştır; doğrusu \"1960'lı yıllar\"dır, çünkü tek bir 1965 yılı vardır.",
+        "Yazıyla yazılmalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Tek bir 1965 yılı olduğu için \"1965'li yıllar\" yanlıştır; on tane 1960'lı yıl olduğu için \"1960'lı yıllar\" doğrudur.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "yazim-07-28",
+      "soru": "Haberde saat yazımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Saat ile dakika arasına iki nokta (:) konur.",
+        "Kesin saat bilinmiyorsa \"saat 13.00 sularında\" denir.",
+        "\"Dün gece yarısı saat 01.30'da\" ifadesi doğrudur.",
+        "Saat ile dakika nokta ile ayrılır ve kesin değilse \"sıralarında\" denir.",
+        "\"Öğleden sonra saat 15.00'te\" yazılmalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Saat nokta ile yazılır (13.00); kesin saat yoksa \"sıralarında\" denir. \"Gece yarısı 01.30\" ve \"öğleden sonra 15.00\" gereksiz tekrardır.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "yazim-07-29",
+      "soru": "Ünitede zamanının mutlaka saat ve dakikayla verilmesi gereken haber türü hangisidir?",
+      "secenekler": [
+        "Deprem haberi",
+        "Trafik kazası haberi",
+        "Toplantı haberi",
+        "Hava durumu haberi",
+        "Konser haberi"
+      ],
+      "cevap": 0,
+      "aciklama": "Kesin saat vermek zorunlu olan haber deprem haberidir; depremin zamanı saat ve dakikayla bildirilir.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "yazim-07-30",
+      "soru": "\"Dahi\" anlamındaki \"de\" bağlacıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kendinden önceki sözcüğe bitişik yazılır.",
+        "Ünsüzü önceki sözcüğe göre \"te\" olabilir.",
+        "Ayrı yazılır; ünlüsü önceki sözcüğe uyar ama ünsüzü değişmez.",
+        "Her zaman \"da\" biçiminde yazılır.",
+        "Hiçbir uyuma girmez."
+      ],
+      "cevap": 2,
+      "aciklama": "\"De\" bağlacı ayrı yazılır; ünlüsü kalınlık–incelik bakımından uyar, ama baştaki ünsüz değişmez.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "yazim-07-31",
+      "soru": "Aşağıdakilerin hangisinde \"-de\" bulunma eki doğru kullanılmıştır?",
+      "secenekler": [
+        "sokak da",
+        "ev de (evin içinde anlamında)",
+        "sokakta",
+        "sokakda",
+        "kat da (katın üstünde anlamında)"
+      ],
+      "cevap": 2,
+      "aciklama": "Bulunma hâli bildiren -de eki bitişik yazılır ve sözcüğe hem ünsüz hem ünlü bakımından uyar: sokakta, evde, katta.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "yazim-07-32",
+      "soru": "\"Ki\" bağlacının bazı sözcüklerle kalıplaşarak bitişik yazıldığı örnekler hangisinde verilmiştir?",
+      "secenekler": [
+        "demek ki, kaldı ki",
+        "benimki, seninki",
+        "neyse ki, dedim ki",
+        "bugünkü, dünkü",
+        "mademki, sanki, halbuki"
+      ],
+      "cevap": 4,
+      "aciklama": "\"Ki\" bağlacı ayrı yazılır; ama mademki, sanki, halbuki kalıplaşıp bitişik yazılır. \"Bugünkü, benimki\" ise -ki ekidir.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "yazim-07-33",
+      "soru": "Genelde ses uyumuna uymayan \"-ki\" ekinin yuvarlaklaşarak \"-kü\" olduğu örnekler hangisidir?",
+      "secenekler": [
+        "duvardaki, akşamki",
+        "benimki, adamınki",
+        "bugünkü, dünkü, öbürkü",
+        "mademki, sanki",
+        "evdeki, yoldaki"
+      ],
+      "cevap": 2,
+      "aciklama": "-ki eki genelde ses uyumuna uymaz; ama bugünkü, dünkü, öbürkü sözcüklerinde ünlüsü yuvarlaklaşmıştır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "yazim-07-34",
+      "soru": "\"Mi\" soru ekinin yazımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Ayrı yazılır, önceki sözcüğün son ünlüsüne uyar; kendisine gelen kişi ekleri bitişik yazılır.",
+        "Kendinden önceki sözcüğe bitişik yazılır.",
+        "Her zaman \"mi\" biçiminde kalır.",
+        "Kişi ekleri soru ekinden ayrı yazılır.",
+        "Yalnızca fiillerden sonra kullanılır."
+      ],
+      "cevap": 0,
+      "aciklama": "\"Mi\" ayrı yazılır ama ünlü uyumuna girer (gördün mü?); soru ekine gelen kişi ekleri bitişik yazılır (okuyor musun?).",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "yazim-07-35",
+      "soru": "\"İle\" sözcüğü ünlüyle biten bir sözcüğe bitişik yazıldığında ne olur?",
+      "secenekler": [
+        "Hiçbir değişiklik olmaz.",
+        "Sözcük ayrı yazılmak zorundadır.",
+        "Baştaki \"i\" korunur (arabasiile).",
+        "Baştaki \"i\" sesi yerine \"y\" gelir ve \"e\" önceki ünlüye uyar (arabasıyla).",
+        "\"e\" sesi düşer."
+      ],
+      "cevap": 3,
+      "aciklama": "Ünlüyle biten sözcüğe bitişince \"i\" yerine \"y\" gelir; ünsüzle biten sözcüğe bitişince \"i\" düşer (taşla).",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "yazim-07-36",
+      "soru": "Yüklemle öznenin tekillik–çoğulluk bakımından birbirine uymasına ne denir ve bu Türkçede nasıl bir kuraldır?",
+      "secenekler": [
+        "Ses uyumu – katı bir kural",
+        "Bağlaç – yalnızca yazı dilinde geçerlidir",
+        "Tamlama – her zaman zorunludur",
+        "Ünlü uyumu – istisnasızdır",
+        "Uygunluk – katı bir kural değildir"
+      ],
+      "cevap": 4,
+      "aciklama": "Bu uyuma \"uygunluk\" denir; Türkçede başka dillerdeki gibi katı değildir, özne çoğul olsa da yüklem tekil olabilir.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "yazim-07-37",
+      "soru": "Özne bir organ adı olduğunda yüklem için hangi kural geçerlidir?",
+      "secenekler": [
+        "Yüklem kesinlikle tekil olur.",
+        "Yüklem kesinlikle çoğul olur.",
+        "Yüklem tekil ya da çoğul olabilir.",
+        "Yüklem birinci çoğul kişi olur.",
+        "Yüklem ikinci çoğul kişi olur."
+      ],
+      "cevap": 0,
+      "aciklama": "Organ adı özne olmuşsa yüklem kesinlikle tekildir: \"Dişlerim zonkluyor.\" Cansız varlık, sayı sözcüğü ve olay öznelerinde de yüklem tekil olur.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "yazim-07-38",
+      "soru": "\"Ben ve annem yarın İzmir'e …\" cümlesinde yüklem hangi kişide olmalıdır?",
+      "secenekler": [
+        "1. tekil kişi (gideceğim)",
+        "3. tekil kişi (gidecek)",
+        "1. çoğul kişi (gideceğiz)",
+        "2. çoğul kişi (gideceksiniz)",
+        "3. çoğul kişi (gidecekler)"
+      ],
+      "cevap": 2,
+      "aciklama": "Özne birinci tekil kişi ve başkalarından oluşuyorsa yüklem birinci çoğul kişi olur.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "yazim-07-39",
+      "soru": "Aşağıdakilerin hangisinde özne–yüklem uygunluk kuralına aykırılık vardır?",
+      "secenekler": [
+        "Ortadoğu'da savaş bulutları dolaşıyor.",
+        "Meyve ağaçları çiçek açmış.",
+        "Çanakkale Savaşları'nda iki taraftan 500 bin kişi öldü.",
+        "Ben ve annem yarın İzmir'e gideceğiz.",
+        "Çocuklar çiçekleri koparıyorlar, çimenleri çiğniyorlar, meyveleri etrafa saçıyordu."
+      ],
+      "cevap": 4,
+      "aciklama": "Bağımlı sıralı cümlelerde özne çoğulsa yalnızca son yüklem çoğul olur. Bu cümlede ilk yüklemler çoğul, sonuncusu tekil yapılmıştır.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "yazim-07-40",
+      "soru": "\"Bu kitapta ağırlığı cümle yapılarına verdik.\" cümlesinde tekil öznenin yükleminin çoğul yapılmasının nedeni nedir?",
+      "secenekler": [
+        "Saygı",
+        "Yabancı dil etkisi",
+        "Alçakgönüllülük",
+        "Organ adı kuralı",
+        "Sayı sözcüğü kuralı"
+      ],
+      "cevap": 2,
+      "aciklama": "Tekil özneli yüklem alçakgönüllülük (\"verdim\" yerine \"verdik\") ya da saygı (\"verir misin\" yerine \"verir misiniz\") için çoğul yapılabilir.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "yazim-07-41",
+      "soru": "Aşağıdakilerden hangisi bileşik sözcük **değildir**?",
+      "secenekler": [
+        "Karatavuk",
+        "Kuşpalazı",
+        "Rüzgârgülü",
+        "Pembeliköşk",
+        "Basımevi"
+      ],
+      "cevap": 3,
+      "aciklama": "Karatavuk, kuşpalazı, rüzgârgülü ve basımevi bileşik sözcüktür. \"Pembeliköşk\" kalıplaşmış bir bileşik sözcük değildir.",
+      "onemli": [
+        "8.1",
+        "8.2"
+      ]
+    },
+    {
+      "id": "yazim-07-42",
+      "soru": "\"Niçin, cumartesi, peki\" bileşik sözcükleri hangi yolla oluşmuştur?",
+      "secenekler": [
+        "Anlam değişmesi",
+        "İkileme",
+        "Tür değişmesi",
+        "Ses değişmesi (ses yitimi)",
+        "Pekiştirme"
+      ],
+      "cevap": 3,
+      "aciklama": "Bu sözcüklerde ögeler ses yitimine uğramıştır (ne için, cuma ertesi, pek iyi). Dedikodu, bilirkişi gibi sözcükler ise tür değişmesiyle oluşur.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "yazim-07-43",
+      "soru": "Deyimlerin yazılışıyla ilgili ünitedeki kural hangisidir?",
+      "secenekler": [
+        "Deyimler bitişik yazılır.",
+        "Deyimi oluşturan sözcükler ayrı yazılır.",
+        "Deyimler tırnak içinde yazılır.",
+        "Deyimler büyük harfle başlar.",
+        "Deyimler haberde hiç kullanılmaz."
+      ],
+      "cevap": 1,
+      "aciklama": "Deyim, dikkat çekici anlatım için oluşmuş kalıp sözdür ve onu oluşturan sözcükler ayrı yazılır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "yazim-07-44",
+      "soru": "Birkaç sözcükten oluşan kişi adları ve soyadlarıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Ad ve soyad bitişik yazılır.",
+        "Birkaç sözcüklü adlar ve soyadlar bitişik yazılır; ad ile soyad ayrı yazılır, yazım nüfus cüzdanına bağlıdır.",
+        "Birkaç sözcüklü adlar ayrı yazılır.",
+        "Soyadları her zaman küçük harfle başlar.",
+        "Adlar yazım kurallarına göre değiştirilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Gültekin, Çetinkaya gibi birkaç sözcüklü ad ve soyadlar bitişik; ad ile soyad ayrı yazılır. Yazım nüfus cüzdanındaki biçime bağlıdır.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "yazim-07-45",
+      "soru": "Aşağıdakilerden hangisinde ikinci sözcüğün küçük harfle yazılması doğrudur?",
+      "secenekler": [
+        "Van gölü",
+        "Ağrı dağı",
+        "Van kedisi",
+        "Lozan antlaşması",
+        "Sağlık bakanlığı"
+      ],
+      "cevap": 2,
+      "aciklama": "Özel ad ve tür adıyla yapılmış tür adlarında ikinci sözcük küçük yazılır (Van kedisi). Van Gölü, Ağrı Dağı, Lozan Antlaşması, Sağlık Bakanlığı ise her sözcüğü büyük harfle yazılır.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "yazim-07-46",
+      "soru": "Aşağıdaki bileşik eylemlerden hangisinin **ayrı** yazılması gerekir?",
+      "secenekler": [
+        "affetmek",
+        "emretmek",
+        "alıvermek",
+        "demeç vermek",
+        "hissetmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Ses türeyen (affetmek, hissetmek), ünlü düşen (emretmek) ya da ulaç ekiyle kurulan (alıvermek) bileşik eylemler bitişik; \"demeç vermek, açıklama yapmak\" gibi kalıplar ayrı yazılır.",
+      "onemli": [
+        "9.1",
+        "9.2"
+      ]
+    },
+    {
+      "id": "yazim-07-47",
+      "soru": "Ünitedeki uyarıya göre haber dilinde ekeylemler (idi, imiş, ise) nasıl yazılır?",
+      "secenekler": [
+        "Her zaman ayrı",
+        "Bitişik",
+        "Yalnızca \"ise\" ayrı",
+        "Kesme işaretiyle",
+        "Tırnak içinde"
+      ],
+      "cevap": 1,
+      "aciklama": "Ekeylemler ayrı da yazılabilir, ama haber dilinde bitişik yazılır (yorgundu, hastaymış, iyiyse).",
+      "onemli": [
+        "9.3"
+      ]
+    },
+    {
+      "id": "yazim-07-48",
+      "soru": "Terimlerin yazımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Bir terimi niteleyen sözcük her zaman bitişik yazılır.",
+        "Bileşik sözcük niteliğindeki terimler ayrı yazılır.",
+        "Terimi niteleyen sözcük ayrı yazılır; ama nitelenenle bütünleşip yeni terim oluşturursa bitişik yazılır.",
+        "Terimler büyük harfle başlar.",
+        "Terimler yalnızca Latince yazılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Sözcük vurgusu, dere alabalığı gibi niteleyenler ayrı; beyazpeynir gibi bütünleşenler ve atardamar gibi bileşik terimler bitişik yazılır.",
+      "onemli": [
+        "9.4"
+      ]
+    },
+    {
+      "id": "yazim-07-49",
+      "soru": "Pekiştirmeli sözcükler ve ikilemelerin yazımıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Pekiştirmeler ayrı, ikilemeler bitişik yazılır.",
+        "Pekiştirmeler bitişik (sapsarı, güpegündüz), ikilemelerde her sözcük ayrı (yavaş yavaş) yazılır.",
+        "İkisi de bitişik yazılır.",
+        "İkisi de kısa çizgiyle yazılır.",
+        "Pekiştirmeler yalnızca \"m\" ile kurulur."
+      ],
+      "cevap": 1,
+      "aciklama": "Pekiştirmeler m, p, r, s ünsüzleriyle kurulur ve bitişik yazılır; ikilemelerde her sözcük ayrı yazılır.",
+      "onemli": [
+        "9.5"
+      ]
+    },
+    {
+      "id": "yazim-07-50",
+      "soru": "Yabancı sözcüklerin yazımıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Başında iki ünsüz olan sözcüklerde araya ünlü konmaz (tren).",
+        "İç sesteki g'ler ğ'ye çevrilmez (program).",
+        "Coğrafya ve fotoğraf yerleşmiş istisnalardır.",
+        "\"io\" arasına y konur (biyoloji).",
+        "Başında iki ünsüz olan sözcükler araya ünlü konarak yazılır (tiren, pirofesör)."
+      ],
+      "cevap": 4,
+      "aciklama": "Başında iki ünsüz bulunan yabancı sözcüklerde ünsüzler arasına ünlü konmaz: tren, profesör, program.",
+      "onemli": [
+        "10.1",
+        "10.2",
+        "10.3"
+      ]
+    },
+    {
+      "id": "yazim-07-51",
+      "soru": "Yabancı sözcüklerde \"n\" ünsüzünün \"b\" ve \"p\" önünde \"m\"ye dönmesi kuralına uymayan sözcük hangisidir?",
+      "secenekler": [
+        "Ambar",
+        "Cambaz",
+        "Perşembe",
+        "İstanbul",
+        "Çember"
+      ],
+      "cevap": 3,
+      "aciklama": "Ambar, cambaz, perşembe, çember kurala uyar; İstanbul bu kurala uymayan istisnadır.",
+      "onemli": [
+        "10.4"
+      ]
+    },
+    {
+      "id": "yazim-07-52",
+      "soru": "Latin abecesi kullanan ulusların özel adlarının okunuşu metinde nasıl gösterilir?",
+      "secenekler": [
+        "Hiç gösterilmez.",
+        "Her geçtiği yerde dipnotla gösterilir.",
+        "Metinde geçtiği ilk yerde ayraç içinde ve baş harfi büyük gösterilir: Shakespeare (Şekspir).",
+        "Yalnızca başlıkta gösterilir.",
+        "Ad yalnızca okunuşuyla yazılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Özgün yazım korunur, okunuş ilk geçtiği yerde ayraç içinde gösterilir. Latin dışı abecelerden gelen adlar ise söylendiği gibi yazılır (Konfüçyüs).",
+      "onemli": [
+        "10.5"
+      ]
+    },
+    {
+      "id": "yazim-07-53",
+      "soru": "Anlamca genelleşerek terim niteliği kazanmış yabancı özel adlar (amper, volt, röntgen) nasıl yazılır?",
+      "secenekler": [
+        "Özgün yazılışıyla ve büyük harfle",
+        "Türkçe söylenişle ve küçük harfle",
+        "Tırnak içinde",
+        "Ayraç içinde okunuşuyla",
+        "Tamamı büyük harfle"
+      ],
+      "cevap": 1,
+      "aciklama": "Terimleşmiş özel adlar Türkçedeki söylenişe göre ve küçük harfle yazılır: amper, giyotin, jilet, kolonya.",
+      "onemli": [
+        "10.6"
+      ]
+    },
+    {
+      "id": "yazim-07-54",
+      "soru": "\"Bu oda güneş alır.\" cümlesinde \"güneş\" sözcüğünün küçük harfle yazılmasının nedeni nedir?",
+      "secenekler": [
+        "Cümle başında olmaması",
+        "Genel bir kavram (güneş ışığı) bildirmesi",
+        "Gezegen olmaması",
+        "Yabancı kökenli olması",
+        "Haber dilinde gök cisimlerinin hep küçük yazılması"
+      ],
+      "cevap": 1,
+      "aciklama": "Dünya, Güneş ve Ay gök bilimi konusu olduğunda büyük harfle yazılır; genel kavram bildirdiğinde küçük harfle yazılır.",
+      "onemli": [
+        "10.7"
+      ]
+    },
+    {
+      "id": "yazim-07-55",
+      "soru": "Aşağıdakilerden hangisi büyük harfle başlatılması gereken özel adlardan biri **değildir**?",
+      "secenekler": [
+        "Hayvanlara verilen adlar (Boncuk)",
+        "Dil adları (Almanca)",
+        "Din ve mezhep adları (Sünnilik)",
+        "Ulus adından türemiş sözcükler (Türklük)",
+        "Belli bir gün bildirmeyen ay adları (her haziran)"
+      ],
+      "cevap": 4,
+      "aciklama": "Belli bir tarih bildirmeyen ay ve gün adları küçük harfle yazılır. Hayvan adları, dil, din adları ve bunlardan türemiş sözcükler büyük harfle başlar.",
+      "onemli": [
+        "11.1"
+      ]
+    },
+    {
+      "id": "yazim-07-56",
+      "soru": "Özel adlara bağlı saygı sözcükleri, sanlar ve meslek adları nasıl yazılır?",
+      "secenekler": [
+        "Küçük harfle (hamdi bey)",
+        "Büyük harfle başlatılır (Hamdi Bey, Mimar Sinan)",
+        "Kısaltılarak",
+        "Tırnak içinde",
+        "Hiç yazılmaz"
+      ],
+      "cevap": 1,
+      "aciklama": "Özel adlara bağlı saygı sözcükleri, sanlar ve meslek adları büyük harfle başlatılır.",
+      "onemli": [
+        "11.2"
+      ]
+    },
+    {
+      "id": "yazim-07-57",
+      "soru": "Gazete haber başlıklarında her sözcük büyük harfle başlatılırken hangileri küçük harfle yazılır?",
+      "secenekler": [
+        "Özel adlar",
+        "Fiiller",
+        "\"ve, de, ile, ya, ki\" bağlaçları ve \"mi\" eki",
+        "Sayılar",
+        "Sıfatlar"
+      ],
+      "cevap": 2,
+      "aciklama": "Başlıklarda bağlaçlar ve mi eki küçük yazılır; başlığın tamamı büyük harfle yazılırsa bunlar da büyük yazılır.",
+      "onemli": [
+        "11.3"
+      ]
+    },
+    {
+      "id": "yazim-07-58",
+      "soru": "Kişi ad ve soyadları yazım kurallarına uymasa da nasıl yazılır?",
+      "secenekler": [
+        "Yazım kurallarına göre düzeltilir.",
+        "Nüfus cüzdanındaki yazılışıyla, değiştirilmeden kullanılır.",
+        "Küçük harfle yazılır.",
+        "Yalnızca soyadı yazılır.",
+        "Kısaltılarak yazılır."
+      ],
+      "cevap": 1,
+      "aciklama": "Devletçe belirlenmiş yer adlarında olduğu gibi, ad ve soyadların nüfus cüzdanındaki yazılışı da değiştirilmez.",
+      "onemli": [
+        "11.4"
+      ]
+    }
+  ]
+}

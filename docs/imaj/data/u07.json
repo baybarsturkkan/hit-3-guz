@@ -1,0 +1,1396 @@
+{
+  "unite": 7,
+  "kartlar": [
+    {
+      "on": "İzlenim yönetimi (Ünite 7)",
+      "arka": "Başkalarına sunduğumuz işaretleri denetleyerek bıraktığımız izlenimi yönetmek. Eleri Sampson: \"30 saniye kültürü\"."
+    },
+    {
+      "on": "İş etiketi",
+      "arka": "İş adabı; profesyonel yaşamda başarılı olmak ve kabul görmek için uyulması gereken nezaket kuralları."
+    },
+    {
+      "on": "Fortune 500 araştırması",
+      "arka": "İş etiketini bilenler: üst düzey yöneticilerin %80'i, orta kademenin %40'ı, yeni çalışanların %12'si."
+    },
+    {
+      "on": "Tanıştırma sırası",
+      "arka": "Küçük büyüğe, genç yaşlıya, ast üste, beyler hanımlara tanıştırılır; unvanlar kullanılır."
+    },
+    {
+      "on": "Kartvizit",
+      "arka": "Kimlik kartımızdır; arkası çizilmeden sunulur, masada kaydırılmaz. Japonlarda seremonidir (iki elin baş ve işaret parmağıyla)."
+    },
+    {
+      "on": "Ofis mobilyası",
+      "arka": "Çelik yerine ahşap masa; büyük ve heybetli koltuk; masa önünde iki koltuk; konferans masası yuvarlak."
+    },
+    {
+      "on": "Toplantı: katılımcı",
+      "arka": "Telefonu kapat, sözü kesme, beden dilini gözle; bacak sallama, kalem kapağı gibi hareketler yapma."
+    },
+    {
+      "on": "Telefon etiketi",
+      "arka": "3 çalmadan aç, isim ve bölümünü söyle, gülümse; arayan kim, nereden, kiminle görüşmek istediğini söyler."
+    },
+    {
+      "on": "E-posta etiketi (A.I.C.I.)",
+      "arka": "Kısaltma yok, ad-soyad yaz, sinirliyken gönderme; e-posta tek taraflı iletişimdir."
+    },
+    {
+      "on": "İş yemeği",
+      "arka": "Önce yemek, sonra söz: Restorana müşteriden önce git, kıdemliyi sağına oturt, iş konuşmasına ana yemekten sonra gir, hesabı önceden ayarla."
+    },
+    {
+      "on": "Servis sırası (davet)",
+      "arka": "Önce onur konuğu hanım (ev sahibi beyin sağındaki), en son ev sahibi bey."
+    },
+    {
+      "on": "Kokteyl",
+      "arka": "18.00'den sonra başlar, 20.00'de biter; bardak sol elde tutulur, sağ el tokalaşmaya serbest."
+    },
+    {
+      "on": "Sofra: çatal-bıçak",
+      "arka": "Ara verirken ters V; bitince paralel, saatin dördü yirmi geçe. En fazla 3 set, dıştan içe."
+    },
+    {
+      "on": "Hediye kültürü",
+      "arka": "Değer pahada değil düşüncede; iş yaşamında kravat ve parfüm alınmaz; konser davetiyesi çift verilir."
+    },
+    {
+      "on": "Çiçek götürme",
+      "arka": "Elde götürülen kısa saplı ve üstü açık; çiçekçiyle gönderilen uzun saplı ve üstü kapalı."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-07-01",
+      "soru": "Kitaba göre izlenim yönetimi neyi ifade eder?",
+      "secenekler": [
+        "Kurumun kâr oranını artırması",
+        "Bireyin yalnızca giyimini düzenlemesi",
+        "Kişinin başkalarının imajını değiştirmesi",
+        "Yöneticilerin personeli denetlemesi",
+        "Bireyin karşısındakine arzu edilen sonuca yönlendirmek için çeşitli bilgiler iletmesi; başkalarına sunduğumuz işaretleri denetlemeye yönelik"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İzlenim yönetimi bıraktığımız izlenimi yönetmek için sunduğumuz işaretleri denetlemektir ve yaşamın erken aşamalarında öğrenmeye değer bir beceridir.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-07-02",
+      "soru": "Eleri Sampson'un içinde yaşadığımızı söylediği, izlenimi kontrol edemezsek ağzımızı açmadan yanlış anlaşılma riskine girdiğimiz ortama ne ad verilir?",
+      "secenekler": [
+        "30 saniye kültürü",
+        "Görüntü uygarlığı",
+        "Ofis kültürü",
+        "Dijital kültür",
+        "Hızlı yaşam kültürü"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sampson'a göre \"30 saniye kültürü\" içinde yaşıyoruz.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-07-03",
+      "soru": "Mahmut Harmancı'nın 20 yıllık deneyimine dayanarak aktardığı görüşe göre denetime gidilen kurumdaki ilk temaslar neyi oluşturur?",
+      "secenekler": [
+        "Yalnızca denetim sonucunu",
+        "Hiçbir kalıcı izlenimi",
+        "Kurumla ilgili ilk izlenimi; bu çoğunlukla denetimden ayrılırken son kanaat de olur",
+        "Yalnızca yöneticilerin güvenilirliğini",
+        "Yalnızca çalışanların maaş düzeyini"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Havaalanında karşılanma, resepsiyon, makam ziyareti gibi temaslar ilk izlenimi oluşturur ve çoğunlukla son kanaat olur.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-07-04",
+      "soru": "Kitaba göre yönetimde başarının yüzde kaçı dışa yansıyan görünümdür?",
+      "secenekler": [
+        "%80",
+        "%40",
+        "%12",
+        "%55",
+        "%60"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitaba göre yönetimde başarının %80'i dışa yansıyan görünümdür.",
+      "onemli": [
+        "1.4"
+      ]
+    },
+    {
+      "id": "imaj-07-05",
+      "soru": "Profesyonel yaşamda başarılı olmak, iyi ilişkiler kurup kabul görmek ve örnek gösterilmek için uyulması gereken nezaket kurallarına ne ad verilir?",
+      "secenekler": [
+        "Protokol",
+        "Kurumsal kimlik",
+        "İzlenim yönetimi",
+        "İş etiketi (iş adabı)",
+        "Sosyal yaşam etiketi"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu tanım iş etiketine, diğer adıyla iş adabına aittir.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-07-06",
+      "soru": "Fortune 500 Dergisi'nin araştırmasına göre iş etiketini bilen çalışanlarla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Yeni çalışanların %80'i, üst düzey yöneticilerin %12'si bilmektedir.",
+        "Orta kademe yöneticilerin %80'i bilmektedir.",
+        "Üst düzeyde %80, orta kademede %40, yeni çalışanlarda %12 oranında bilinmektedir.",
+        "Üst düzey yöneticilerin %40'ı, yeni çalışanların %80'i bilmektedir.",
+        "Hiçbir kademede %50'yi geçen oran yoktur."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sonuçlar, yeni mezunların bu konuda kıdemlilerden daha çok kendini geliştirmesi gerektiğini düşündürür.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-07-07",
+      "soru": "Herkesi selamlamayı, mümkünse el sıkmayı ve kimseyi yok saymamayı İş Hayatımdan Kesitler ve Gençlere Tavsiyeler adlı kitabında öğütleyen işadamı kimdir?",
+      "secenekler": [
+        "Henry Ford",
+        "Steve Case",
+        "Jan Carlzon",
+        "Jackson Brown",
+        "Üzeyir Garih"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu öğüt Üzeyir Garih'e aittir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-07-08",
+      "soru": "Kitaba göre doğru tokalaşma nasıl yapılmalıdır?",
+      "secenekler": [
+        "Sol elle, göz temasından kaçınarak, çok sıkı",
+        "Göz temasıyla, sağ el uzatılarak, başparmak ile işaret parmağı arasındaki boşlukta karşıdakinin avuç içi kavranarak; ne çok sert ne çok gevşek",
+        "İki elle, çok uzun süre",
+        "Parmak uçlarından tutarak, gevşek",
+        "Başı eğerek, sol el uzatarak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Doğru tokalaşma sağ elle, göz temasıyla ve dengeli bir sıkışla yapılır.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-07-09",
+      "soru": "Tokalaşmada elini kimin önce uzatması gerekir?",
+      "secenekler": [
+        "Beyler hanımlardan önce",
+        "Genç yaşlıdan önce",
+        "Ast üstten önce",
+        "Müşteri satıcıdan önce",
+        "Hanımlar beylerden önce"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Hanımlar her zaman elini beylerden önce uzatmalıdır.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-07-10",
+      "soru": "Kitaba göre tanıştırma kuralıyla ilgili hangisi **yanlıştır**?",
+      "secenekler": [
+        "Küçük büyüğe tanıştırılır.",
+        "Genç yaşlıya tanıştırılır.",
+        "Büyük küçüğe tanıştırılır.",
+        "Ast üste tanıştırılır.",
+        "Beyler hanımlara tanıştırılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kural küçüğün büyüğe tanıştırılmasıdır; unvanlar da tanıştırma sırasında kullanılır ve tanışanlar \"memnun oldum\" der.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-07-11",
+      "soru": "Kitaba göre iş yerine gelen misafir nasıl karşılanmalı ve uğurlanmalıdır?",
+      "secenekler": [
+        "Oturarak karşılanmalı ve masada uğurlanmalıdır.",
+        "Bekletmeden ayakta karşılanmalı, ikram edilmeli ve ayakta kapıya kadar uğurlanmalıdır.",
+        "Sekretere devredilmelidir.",
+        "Önce bir süre bekletilmelidir.",
+        "Yalnızca tokalaşılıp geçilmelidir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İş yerindeki misafir evdeki misafirden ayırt edilmez; \"Bir selam bin hatır yapar\" atasözü hatırlanmalıdır.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-07-12",
+      "soru": "Kitaba göre kartvizitlerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kartvizitler kimlik kartlarımızdır; sunarken arkası çizilmemelidir.",
+        "Kartvizit yalnızca iş ortamında taşınır.",
+        "Kartvizit masada kaydırılarak verilmelidir.",
+        "Kartvizitin kâğıdı ve yazı karakteri önemsizdir.",
+        "Hanımlar kartvizitlerini cüzdanda taşımalıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kartvizit özenle hazırlanıp sunulmalı, kirli, kırışmış ya da karalanmış olmamalıdır; hanımlar sade gümüş ya da gümüş kaplama kartvizitlik kullanır.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-07-13",
+      "soru": "Kitaba göre hangi sektörlerin kartvizitleri daha yaratıcı ve dikkat çekici olabilir?",
+      "secenekler": [
+        "Bankacı, doktor, avukat",
+        "Yalnızca kamu çalışanları",
+        "Askerler ve polisler",
+        "Mimar, dekoratör, ressam, reklamcı, grafiker, modacı, müzisyen",
+        "Muhasebeciler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yaratıcı işler yapanlar farklı renk, şeffaf kâğıt ve yazı karakterleri kullanabilir; geleneksel sektörler açık zemin üzerine koyu yazıyı tercih eder.",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-07-14",
+      "soru": "Toplantıda kartvizitlerin masa üzerinden kaydırılarak verilmesi kitapta neye benzetilir?",
+      "secenekler": [
+        "Sinema biletine",
+        "Posta dağıtımına",
+        "Kumar masasında birbirine oyun kâğıdı fırlatan bir gruba",
+        "Açık büfeye",
+        "Ders notu dağıtımına"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitaba göre bu görüntü iş toplantısından çok kumar oynayan bir grubu anımsatır.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-07-15",
+      "soru": "Japonlarda kartvizit alıp verme nasıl yapılır?",
+      "secenekler": [
+        "Hafifçe eğilerek, iki elin baş ve işaret parmaklarıyla kartın iki ucundan tutarak; alınan kartvizit toplantı bitene kadar masada durur",
+        "Tek elle, hızlıca; kartvizit hemen cebe konur",
+        "Masanın üzerinden kaydırarak",
+        "Kartvizit hiç kullanılmaz",
+        "Kartvizitin arkası yazılarak verilir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Japonlarda kartvizit bir seremonidir; kartı doğru almayı bilmeyen daha başta iş yapma şansını yitirebilir.",
+      "onemli": [
+        "3.9"
+      ]
+    },
+    {
+      "id": "imaj-07-16",
+      "soru": "Aşağıdakilerden hangisi kitapta sayılan iş yeri genel kurallarından biri **değildir**?",
+      "secenekler": [
+        "Dedikodu yapmamak",
+        "Başkalarının odasına girerken izin istemek",
+        "Ofis içi gizliliğe önem vermek",
+        "Başarıları kıskanmadan tebrik etmek",
+        "Özel telefon görüşmelerini artırmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Özel telefon görüşmeleri asgaride tutulmalıdır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-07-17",
+      "soru": "Kitaba göre aşağıdakilerden hangisi iş yerinde dikkat edilmesi gereken kurallar arasındadır?",
+      "secenekler": [
+        "Başkalarının e-postalarını okumak",
+        "Başarıları tebrik etmek ve aynı iş yerindeki iki kişi arasındaki özel ilişkilere dikkat etmek",
+        "Dağınık masa bırakmak",
+        "Yüksek sesle konuşmak",
+        "Ortak yerleri özensiz kullanmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap başarıları tebrik etmeyi, kıskançlık duymamayı ve aynı iş yerinde çalışan iki kişi arasındaki özel ilişkilere dikkat etmeyi sayar.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-07-18",
+      "soru": "Kübikal düzende ve ofiste uyulması gereken kurallar arasında aşağıdakilerden hangisi vardır?",
+      "secenekler": [
+        "Speakerphone kullanılabilir.",
+        "Sulu yemekler yenilebilir.",
+        "Yüksek sesle konuşulabilir.",
+        "Speakerphone'dan konuşulmamalı ve koku yapan, sulu yemekler yenilmemelidir.",
+        "Masalar oyuncakla süslenebilir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kübikal düzende speakerphone'dan konuşulmaz, ofislerde koku yapan sulu yemekler yenmez.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-07-19",
+      "soru": "Kitaba göre ofis masası hangi malzemeden olmalıdır?",
+      "secenekler": [
+        "Cam",
+        "Plastik",
+        "Çelik",
+        "Çelik yerine ahşap (meşe, kiraz gibi)",
+        "Mermer"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ahşap daha pahalı, kalıcı ve güçlü bir görüntü yaratır; aksesuarda metal kullanılabilir.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "imaj-07-20",
+      "soru": "Kitaba göre ofis koltuğu ve kısa boylu kişilerle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Koltuk küçük olmalıdır.",
+        "Koltuk büyük ve heybetli olmalı; kısa boylu ve ufak tefek kişiler çok büyük koltuk kullanmamalıdır.",
+        "Herkes en büyük koltuğu kullanmalıdır.",
+        "Koltuk plastik olmalıdır.",
+        "Koltuğun boyutu önemsizdir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Çok büyük koltuk kısa boylu kişilerin otoritesini olumsuz etkiler.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "imaj-07-21",
+      "soru": "Kitaba göre masa önüne ne konmalıdır ve hangi deri renkleri siyahtan daha şık durur?",
+      "secenekler": [
+        "Üç koltuk; beyaz, gri",
+        "Tek sandalye; kırmızı",
+        "Bir kanepe; siyah",
+        "İki koltuk; sarı, mavi",
+        "İki koltuk; koyu bordo, koyu yeşil, koyu kahve"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Masanın önünde biri sağa biri sola iki koltuk olur; deri olabilir ve koyu bordo, koyu yeşil, koyu kahve siyahtan daha şıktır.",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "imaj-07-22",
+      "soru": "Büyük ofislerle ilgili kitaptaki öneri hangisidir?",
+      "secenekler": [
+        "3'lü ve 2 tekli koltuk, ortada alçak sehpa; yuvarlak konferans masası",
+        "Tek koltuk ve yüksek sehpa",
+        "Dikdörtgen konferans masası ve sandalyesiz",
+        "Yalnızca açık kübikaller",
+        "Çelik masalar"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Konferans masasının yuvarlak olması iletişimi kolaylaştırır.",
+      "onemli": [
+        "4.7"
+      ]
+    },
+    {
+      "id": "imaj-07-23",
+      "soru": "Kitaba göre küçük ve alçak tavanlı ofisleri daha büyük göstermek için hangi renk kullanılmalıdır ve normal ofisler için hangi renkler önerilir?",
+      "secenekler": [
+        "Koyu mavi; siyah",
+        "Kırmızı; sarı",
+        "Beyaz; fildişi ya da açık bej",
+        "Gri; kahverengi",
+        "Siyah; beyaz"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Küçük ofisler beyaza, normal ofisler fildişi ya da açık beje boyanabilir.",
+      "onemli": [
+        "4.8"
+      ]
+    },
+    {
+      "id": "imaj-07-24",
+      "soru": "Kitaba göre oturulan koltuğun tam arkasında ne bulunmalıdır ve bunun amacı nedir?",
+      "secenekler": [
+        "Pencere ya da simetrik bir tablo; kişiyle birlikte çerçeve oluşturup otoriter görünmesine yardım etmek",
+        "Dolap; düzeni göstermek",
+        "Boş duvar; sadelik",
+        "Televizyon; bilgi",
+        "Saat; zaman yönetimi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Koltuğun arkasındaki pencere ya da simetrik tablo kişinin otoriter ve güçlü görünmesine olumlu etki eder.",
+      "onemli": [
+        "4.9"
+      ]
+    },
+    {
+      "id": "imaj-07-25",
+      "soru": "Kitaba göre önemli iş adamlarının ofislerinde bulundurmadığı ve sekreterya bölümüne konması gereken eşya hangisidir?",
+      "secenekler": [
+        "Antika saatler",
+        "Tablolar",
+        "Ajanda",
+        "Dosyalarla dolu dolaplar",
+        "Çiçekler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dosya dolu dolapların sekreterya bölümünde olması daha uygundur; ayrıca çok modern ve çabuk modası geçecek tarzdan, görünür yerde özel eşyalardan, lüzumsuz kalabalıktan ve uyumsuz renklerden kaçınılır.",
+      "onemli": [
+        "4.10"
+      ]
+    },
+    {
+      "id": "imaj-07-26",
+      "soru": "Susan Bixler ve Lisa Dugar'ın kitabının adı nedir ve toplantılarda kimsenin oturmasına izin vermeyen işadamı kimdir?",
+      "secenekler": [
+        "The Tell-Tale Eye – Jan Carlzon",
+        "Algılama Yönetimi – Üzeyir Garih",
+        "5 Steps to Professional Presence – Henry Ford",
+        "Dinamik İnsan Becerileri – Steve Case",
+        "İş Hayatımdan Kesitler – Henry Ford"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitap, Henry Ford'un kendisi dışında kimsenin oturmasına izin vermeyerek zamanı doğru kullandığını aktarır.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-07-27",
+      "soru": "Toplantıya katılan biri için kitapta önerilen kurallardan hangisi yanlıştır?",
+      "secenekler": [
+        "Saati kaçırmamak",
+        "Kimsenin sözünü kesmemek",
+        "İyi dinleyici olmak",
+        "Konuşurken herkesle göz teması kurmak",
+        "Cep telefonunu açık tutup arada bakmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Toplantı öncesinde cep telefonu kapatılmalıdır.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-07-28",
+      "soru": "Aşağıdaki hareketlerden hangisi toplantıda tedirginlik, sabırsızlık ve asabiyet ifadesi olabileceği için yapılmaması gerekenler arasında **sayılmaz**?",
+      "secenekler": [
+        "Bacak sallamak",
+        "Konuşanı not alarak dinlemek",
+        "Kalem kapağını açıp kapamak",
+        "Saçla oynamak",
+        "Yumruk sıkmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Not almak olumlu bir davranıştır; diğerleri tedirginlik belirtisidir.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-07-29",
+      "soru": "Toplantıyı yöneten kişiyle ilgili kitapta öneri hangisidir?",
+      "secenekler": [
+        "Gündemi toplantıda sözlü açıklamak",
+        "Toplantıyı kararsız bitirmek",
+        "Konu dışına çıkanlara hiç müdahale etmemek",
+        "Notları yalnızca yöneticiye vermek",
+        "Gün, saat ve gündemi önceden yazılı bildirmek, zamanında başlatıp bitirmek, notları mazeretle katılamayanlara da ulaştırmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Toplantı aktif kararlar alarak bitirilmeli, konu dışına çıkanlar kibarca uyarılmalı, uzun toplantılarda ara verilmelidir.",
+      "onemli": [
+        "5.4",
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-07-30",
+      "soru": "Kitaba göre iş yerinde yapılacak kutlama ve partilerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Amaçsız yapılabilir.",
+        "Bitiş saati belirtilmemelidir.",
+        "Mutlaka bir amacı ve başlama-bitiş saati olmalı; aşırı alkol ve laubali hareketler itibar kaybına yol açabilir.",
+        "Katılanlar iş ortamında olduklarını unutabilir.",
+        "Büyük firmalarda herkesin doğum günü kutlanmalıdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kutlamalarda yönetimden biri amaca yönelik bir konuşma yapar; katılanlar hâlâ iş ortamında olduklarını unutmamalıdır.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "imaj-07-31",
+      "soru": "Kitaba göre iş yerinde gelen telefon kaç çalmadan açılmaya çalışılmalıdır?",
+      "secenekler": [
+        "1 kez",
+        "3 kez",
+        "5 kez",
+        "7 kez",
+        "10 kez"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İş yerinde telefon 3 kez çalmadan açılmalı, açan kişi isim ve bölümünü söylemelidir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-07-32",
+      "soru": "Telefonla birini ararken kitaba göre ne yapılmalıdır?",
+      "secenekler": [
+        "Kim olduğunu, nereden aradığını ve kiminle görüşmek istediğini bildirmek",
+        "Hiç tanıtmadan doğrudan istekte bulunmak",
+        "Aranan yoksa hiç mesaj bırakmamak",
+        "Mesajı alana teşekkür etmemek",
+        "Uzun mesaj bırakmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kişi yoksa kısa ve net mesaj bırakılır ve mesajı alana teşekkür edilir.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-07-33",
+      "soru": "Kitaba göre telefonla konuşurken neden selamlarken ve kapatırken hafifçe gülümsemek önerilir?",
+      "secenekler": [
+        "Görüntülü konuşma varsa gerekir.",
+        "Gülümseme süre kazandırır.",
+        "Karşı taraf bunu görür.",
+        "Gülümseme sese yansır ve karşı tarafta iyi etki yaratır.",
+        "Gülümseme yasaktır."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Gülümseme sese yansır; ayrıca telefonda sakız çiğnenmez, yemek yenmez.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-07-34",
+      "soru": "Cep telefonu kullanımıyla ilgili kitapta önerilen kural hangisidir?",
+      "secenekler": [
+        "Toplantıda sessize alınıp kullanılabilir",
+        "İş yemeğinde masada açık bırakılmalı",
+        "Toplantı, müşteri ziyareti ve iş yemeklerinde kapalı tutulmalı; aranan kişiye önce müsait olup olmadığı sorulmalı",
+        "Asistan aracılığıyla aranmalı",
+        "Sinemada açık tutulabilir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Cep telefonundan aranan kişilere önce müsait olup olmadıkları sorulur ve asistan aracılığıyla aranmaz.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-07-35",
+      "soru": "Faks gönderirken kapak sayfasında hangi bilgiler bulunmalıdır?",
+      "secenekler": [
+        "Tarih, faksın kimden kime gönderildiği, konu başlığı ve sayfa sayısı",
+        "Yalnızca gönderenin adı",
+        "Yalnızca sayfa sayısı",
+        "Yalnızca tarih",
+        "Hiçbir bilgi gerekmez"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Faksın firma antetli bir kapak sayfası olmalı ve bu bilgileri içermelidir; özel faksların iş yeri faksına gönderilmemesine özen gösterilmelidir.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-07-36",
+      "soru": "AOL'in kurucusu olup günlük e-postası 5.500'ü bulana dek hepsini kendisi yanıtlayan kişi kimdir?",
+      "secenekler": [
+        "Henry Ford",
+        "Jan Carlzon",
+        "Dexter Yager",
+        "Mahmut Harmancı",
+        "Steve Case"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu kişi AOL'in kurucusu Steve Case'dir.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-07-37",
+      "soru": "Uluslararası İmaj Danışmanları Derneği'nin (A.I.C.I.) e-posta etiketi notlarında aşağıdakilerden hangisi yer **almaz**?",
+      "secenekler": [
+        "İş yerinde ortak e-postalarla özel mesaj göndermeyin",
+        "Kısaltmaları bol kullanın",
+        "Mesajın sonuna ad ve soyad yazın",
+        "İmla hatası yapmayın",
+        "Sinirliyken e-posta göndermeyin"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kısaltmaları şirket dışındakiler anlamayabileceği için kullanılmaz.",
+      "onemli": [
+        "6.7"
+      ]
+    },
+    {
+      "id": "imaj-07-38",
+      "soru": "Kitaba göre e-posta iletişiminin özelliği ve sonucu nedir?",
+      "secenekler": [
+        "Çift taraflı ve en sıcak iletişimdir.",
+        "Beden dilini aktarır.",
+        "Müşteriler için her zaman en iyisidir.",
+        "Tek taraflı bir iletişimdir; müşteri diyaloglarında telefon ya da yüz yüze görüşmenin sıcaklığından uzaktır, her zaman tercih edilmemelidir.",
+        "Sesi duyurur."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: E-postada karşıyı göremez, sesini duyamaz, beden dilini okuyamazsınız.",
+      "onemli": [
+        "6.8"
+      ]
+    },
+    {
+      "id": "imaj-07-39",
+      "soru": "Gelen mektup ve yazıya bekletmeden aldığınızı belirten bir cevabın derhal yazılmasının \"ciddiyetin ifadesi\" olduğunu söyleyen kimdir?",
+      "secenekler": [
+        "Steve Case",
+        "Henry Ford",
+        "Özlem Çakır",
+        "Üzeyir Garih",
+        "Jan Carlzon"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu öğüt Üzeyir Garih'e aittir.",
+      "onemli": [
+        "6.9"
+      ]
+    },
+    {
+      "id": "imaj-07-40",
+      "soru": "Kitaba göre hangi yazışmada el yazısı, hangisinde firma antetli kâğıdı kullanılır?",
+      "secenekler": [
+        "Her ikisinde de el yazısı",
+        "Özel yazışmalarda el yazısı; işle ilgili yazışmalarda antetli kâğıt",
+        "Özel yazışmalarda antetli kâğıt; işte el yazısı",
+        "Her ikisinde de bilgisayar çıktısı",
+        "Hiçbirinde imza"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Tanıdıklarla özel yazışmalarda el yazısı daha yakın bulunur; kartvizit tebrik kartına zımbalanmaz.",
+      "onemli": [
+        "6.10"
+      ]
+    },
+    {
+      "id": "imaj-07-41",
+      "soru": "Telesekretere mesaj bırakırken kitaba göre hangi bilgiler mutlaka verilmelidir?",
+      "secenekler": [
+        "Yalnızca isim",
+        "Yalnızca telefon numarası",
+        "Adres",
+        "E-posta ve faks numarası",
+        "İsim, soyad ve telefon numarası"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Mesajlar kısa ve anlaşılır olmalı, isim, soyad ve telefon numarası bırakılmalıdır.",
+      "onemli": [
+        "6.11"
+      ]
+    },
+    {
+      "id": "imaj-07-42",
+      "soru": "Telekonferans konuşmalarıyla ilgili kitapta hangi kural vardır?",
+      "secenekler": [
+        "Önceden randevulaşılmalı; birbirini tanımayanları her ikisini de tanıyan kişi tanıştırmalı; herkese söz hakkı verilmelidir",
+        "Randevu gerekmez",
+        "Kimse tanıştırılmaz",
+        "Yalnızca yönetici konuşur",
+        "Konuşma süresi sınırsızdır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Telekonferans en az üç kişinin farklı mekânlardan katıldığı telefon görüşmesidir.",
+      "onemli": [
+        "6.12"
+      ]
+    },
+    {
+      "id": "imaj-07-43",
+      "soru": "Kitapta \"Evvel taam, sonra kelam\" sözü hangi bağlamda anılır?",
+      "secenekler": [
+        "Toplantılarda",
+        "Telefon görüşmelerinde",
+        "İş yemeklerinde",
+        "Hediye vermede",
+        "Yazışmalarda"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Önce yemek, sonra söz\" anlamındaki bu söz müşterilerle çıkılan iş yemekleri için anılır.",
+      "onemli": [
+        "7.1"
+      ]
+    },
+    {
+      "id": "imaj-07-44",
+      "soru": "Kitaba göre iş yemeklerinde aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Restorana müşterilerden önce gidilir; en kıdemli ya da en önemli kişi sağımıza oturtulur; menüler önce müşterilere sunulur.",
+        "Müşteriler beklenmeden yemeğe başlanır.",
+        "Menü önce ev sahibine verilir.",
+        "Müşteriler masadayken tanıdıklara selam için kalkılır.",
+        "Telefonlar açık tutulur."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Ayrıca restoran önceden denenmiş olmalı ve rezervasyon yapılmalıdır.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-07-45",
+      "soru": "İş yemeğinde iş konuşmalarına, müşteri başlatmadıkça ne zaman girilmelidir?",
+      "secenekler": [
+        "Oturulur oturulmaz",
+        "Çorbadan önce",
+        "Tatlıdan sonra",
+        "Ana yemekler yendikten sonra",
+        "Hiç girilmez"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İş konuşmalarına, müşteri hemen başlatmadığı takdirde ana yemekten sonra girilir.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-07-46",
+      "soru": "Müşterilerin önünde hesap ödememek için ne yapılmalıdır?",
+      "secenekler": [
+        "Hesap masada konuşulmalıdır.",
+        "Müşteriden ödemesi istenmelidir.",
+        "Kredi kartı önceden şef garsona verilmeli, sonunda yalnızca imza atılmalıdır.",
+        "Garson masaya çağrılmalıdır.",
+        "Nakit para masaya konmalıdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Böylece hesap işi müşteri önünde para tartışmadan sonuçlandırılır.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-07-47",
+      "soru": "Müşteriler masadayken kitaba göre ne yapılmamalıdır?",
+      "secenekler": [
+        "Cep telefonunu kapatmak",
+        "Önce müşterilere menü sunmak",
+        "Ekmek ve turşuyu önce sağdakine sunmak",
+        "Müşterilerle selamlaşmak",
+        "Tanıdıkları selamlamak için masadan kalkmak"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Müşteriler masadayken tanıdıkları selamlamak için masadan kalkılmaz.",
+      "onemli": [
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-07-48",
+      "soru": "Kitaba göre her sınıfın kendine ait \"statü sembolleri\" kullanarak o sınıfa ait olduğunu bildirmesi neye benzetilir?",
+      "secenekler": [
+        "\"Kimlik göstermek\"",
+        "\"Anons etmek\"",
+        "\"Reklam vermek\"",
+        "\"Sınav olmak\"",
+        "\"Gösteri yapmak\""
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Her sınıf kendi sembollerini kullanarak aidiyetini duyurur gibidir.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-07-49",
+      "soru": "Statü sembollerinin kullanımıyla ilgili kitapta hangi tehlike belirtilir?",
+      "secenekler": [
+        "Statü sembollerinin hiçbir zaman fark edilmemesi",
+        "Aynı sınıf bireylerin birbirini anlamaması",
+        "Sembollerin çok ucuz olması",
+        "Sembollerin yasak olması",
+        "Şehirli, yüksek gelirli kişinin sembollerinin taşralı orta sınıf müşteri tarafından tehdit edici görülmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Örneğin çok pahalı sembollerle müşteri ziyaretine giden genç hanım çalışanlar firma sahiplerinin şikâyet konusudur; müşteri hizmet bedelinin yüksek olacağını düşünür.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-07-50",
+      "soru": "Kitaba göre statü sembolleri konusunda akıllıca yol hangisidir?",
+      "secenekler": [
+        "En pahalı sembolleri satın almak",
+        "Hiçbir sembol kullanmamak",
+        "Kendi kimliğimizi, ilgi alanımızı ve işimizi daha iyi ifade eden araçlara yönelmek",
+        "Başkalarının sembollerini taklit etmek",
+        "Statü sembollerini gizlemek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Örneğin teknolojiye önem veren biri laptop ve çok fonksiyonlu telefonla kimliğini ortaya koyabilir.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-07-51",
+      "soru": "Davetiyedeki LCV kısaltması ne anlama gelir ve ne gerektirir?",
+      "secenekler": [
+        "Lütfen Cep Veriniz; telefon numarası vermek",
+        "Lütfen Cevap Veriniz; gelip gelmeyeceğimizi olumlu ya da olumsuz bildirmek",
+        "Lüks Cevap Vermeli; pahalı hediye getirmek",
+        "Lütfen Cevabı Veli'ye veriniz; vekil göndermek",
+        "Lütfen Çiçek Veriniz; çiçek getirmek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: LCV \"Lütfen Cevap Veriniz\" demektir; davetiyede varsa nezaketen haber verilir.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-07-52",
+      "soru": "Kitaba göre yemek davetlerinin başlama saatleri ve bitiş saatiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Öğle 12.30–13.00, akşam 20.00–20.30; bitiş saati belirtilmez",
+        "Öğle 10.00, akşam 18.00; bitiş saati belirtilir",
+        "Öğle 14.00, akşam 22.00; bitiş saati belirtilir",
+        "Öğle ve akşam aynı saatte başlar",
+        "Bitiş saati her zaman belirtilir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Yemek davetlerinde bitiş saati belirtilmez. Kokteyller ise başlama ve bitiş saati belirtilen davetlerdir.",
+      "onemli": [
+        "8.5"
+      ]
+    },
+    {
+      "id": "imaj-07-53",
+      "soru": "Oturmalı davette kitaba göre ne zaman yemeğe başlanır ve masadan kalkılır?",
+      "secenekler": [
+        "İlk yemek gelince hemen başlanır; istenildiğinde kalkılır",
+        "Ev sahibi gelmeden başlanır",
+        "Yalnızca konuklar kalkınca kalkılır",
+        "Herkesin yemeği gelip ev sahibi \"buyurun\" dedikten sonra başlanır; ev sahibi kalkmadan kalkılmaz",
+        "Yemek yarıda bırakılabilir"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ayrıca sofra sohbetine katılınmalı, hızlı yemek yenmemeli ve masadan kalkarken ev sahibine teşekkür edilmelidir.",
+      "onemli": [
+        "8.6"
+      ]
+    },
+    {
+      "id": "imaj-07-54",
+      "soru": "Davetlerde servis sırasında ilk ve son servis edilen kişiler kimlerdir?",
+      "secenekler": [
+        "İlk: ev sahibi bey; son: ev sahibi hanım",
+        "İlk: en yaşlı bey; son: en genç hanım",
+        "İlk: ev sahibi beyin sağındaki hanım (onur konuğu); son: ev sahibi bey",
+        "İlk: ev sahibi hanım; son: ev sahibi bey",
+        "İlk: en genç konuk; son: onur konuğu"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Sıra: ev sahibi beyin sağındaki hanım, solundaki hanım, diğer hanımlar, ev sahibi hanım, onun sağındaki bey, solundaki bey, diğer beyler, en sonda ev sahibi bey.",
+      "onemli": [
+        "8.7"
+      ]
+    },
+    {
+      "id": "imaj-07-55",
+      "soru": "Açık büfe davetlerinde kitaba göre aşağıdakilerden hangisi yapılabilir?",
+      "secenekler": [
+        "Servis kaşıklarıyla yemek alıp kaşıkları yerine koymak",
+        "Elle yiyecek almak",
+        "Tabağı tamamen doldurmak",
+        "Tatlıyı yemekle aynı tabağa almak",
+        "Büfe önünde uzun sohbet etmek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Dökülebilecek (kiraz, domates, spagetti, tavuk budu) yiyeceklerden uzak durulur; ev sahibi davet etmeden yiyecek alınmaz.",
+      "onemli": [
+        "8.8"
+      ]
+    },
+    {
+      "id": "imaj-07-56",
+      "soru": "Kokteyllerde kitaba göre bardak hangi elle tutulur ve neden?",
+      "secenekler": [
+        "Sağ elle; sol el serbest kalsın diye",
+        "İki elle; düşmesin diye",
+        "Hangisi olursa; fark etmez",
+        "Bardak masaya bırakılır",
+        "Sol elle; sağ el tokalaşmak için serbest kalsın diye"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kokteyller genelde 18.00'den sonra başlar, 20.00'de biter ve mutlaka başlama-bitiş saati konur.",
+      "onemli": [
+        "8.9"
+      ]
+    },
+    {
+      "id": "imaj-07-57",
+      "soru": "Peçetenin kitaba göre doğru kullanımı hangisidir?",
+      "secenekler": [
+        "Yaka arasına sıkıştırılır",
+        "Oturur oturmaz kucağa konur; tabak altına sıkıştırılmaz, önlük gibi takılmaz",
+        "Tabağın altına konur",
+        "Hiç kullanılmaz",
+        "Masanın üstüne serilir"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yemek bitmeden kalkılacaksa peçete sandalyeye, yemek tamamen bitince tabağın soluna gelişigüzel katlanarak bırakılır.",
+      "onemli": [
+        "8.10"
+      ]
+    },
+    {
+      "id": "imaj-07-58",
+      "soru": "Standart yemek servisi düzeninde masada en fazla kaç set çatal bıçak bulunur ve nasıl kullanılır?",
+      "secenekler": [
+        "En fazla 2 set; içten dışa doğru",
+        "En fazla 5 set; içten dışa doğru",
+        "En fazla 4 set; rastgele",
+        "En fazla 3 set; dıştan içe doğru",
+        "Tek set; fark etmez"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Setler dıştan içe doğru kullanılır.",
+      "onemli": [
+        "8.11"
+      ]
+    },
+    {
+      "id": "imaj-07-59",
+      "soru": "Yemeğe ara verildiğinde ve yemek bittiğinde çatal ve bıçak kitaba göre nasıl bırakılır?",
+      "secenekler": [
+        "Ara: masanın üstüne; bitiş: tabağın dışına",
+        "Ara: çapraz; bitiş: dik",
+        "Ara ve bitiş: aynı pozisyon",
+        "Ara: tabağın içinde uçları birbirine dönük ters V; bitiş: paralel, yan yana, saatin dördü yirmi geçe",
+        "Ara: peçetenin üstüne; bitiş: tabağın altına"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ara verilirken çatalın uçları yukarı bakar; bitince paralel ve saat 4'ü 20 geçe pozisyonunda bırakılır.",
+      "onemli": [
+        "8.12"
+      ]
+    },
+    {
+      "id": "imaj-07-60",
+      "soru": "Çorbanın içilmesiyle ilgili kitaba göre hangisi doğrudur?",
+      "secenekler": [
+        "Kaşık kendimize doğru kullanılır",
+        "Çorba kaşığının yanından, ses çıkarmadan; kaşık tabağın içinden dışına doğru kullanılır",
+        "Çorba kâseden doğrudan içilir",
+        "Ses çıkararak içilir",
+        "Çorbaya hemen tuz eklenir"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yemeğin tadına bakmadan tuz kullanılmaz.",
+      "onemli": [
+        "8.13"
+      ]
+    },
+    {
+      "id": "imaj-07-61",
+      "soru": "Ekmek ve tereyağıyla ilgili kitaba göre hangisi doğrudur?",
+      "secenekler": [
+        "Ekmek bıçakla kesilir",
+        "Tereyağı bütün dilime sürülür",
+        "Ekmek doğrudan tabağa konur",
+        "Ekmek hiç yenmez",
+        "Ekmek elle küçük parçalara bölünür ve tereyağı bu parçalara sürülür; masada bıçakla kesilmez"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Ekmek sepetten alınıp tabağın sol üst köşesindeki küçük tabağa konur.",
+      "onemli": [
+        "8.14"
+      ]
+    },
+    {
+      "id": "imaj-07-62",
+      "soru": "Kitaba göre yemek sırasında aşağıdakilerden hangisi yapılabilir?",
+      "secenekler": [
+        "Dirsekleri masaya koymamak, ağız doluyken konuşmamak, çatal bıçakla işaret etmemek",
+        "Dirsekleri masaya koymak",
+        "Çatal bıçakla işaret etmek",
+        "Hanımlar makyajını masada tazelemek",
+        "Lüks restoranda ketçap istemek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kimse sigara içmiyorsa içilmez; büyük çanta ve evrak masaya konmaz; masada yalnız hanımların küçük çantaları bulunabilir.",
+      "onemli": [
+        "8.15"
+      ]
+    },
+    {
+      "id": "imaj-07-63",
+      "soru": "Kitaba göre hediyenin değerini ne belirler?",
+      "secenekler": [
+        "Fiyatı",
+        "Markası",
+        "Onu alanın ince düşüncesi",
+        "Paketinin büyüklüğü",
+        "Verenin makamı"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hediyenin değeri pahası değil, ince düşüncedir; hediye alanın ilgilendiği ve kullanabileceği bir şey olmalıdır.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "imaj-07-64",
+      "soru": "Kitaba göre iş yaşamında aşağıdaki hediyelerden hangisi alınmamalıdır?",
+      "secenekler": [
+        "Kravat ve parfüm gibi özel hediyeler",
+        "Ajanda",
+        "Kalem seti",
+        "Kitap",
+        "Masa üstü aksesuarı"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İş yaşamında kravat, parfüm gibi özel hediyeler alınmaz.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "imaj-07-65",
+      "soru": "Hediye paketine ne iliştirilmelidir?",
+      "secenekler": [
+        "Fatura",
+        "Kartvizit zımbalanarak",
+        "Fiyat etiketi",
+        "El yazısıyla yazılmış, imzalanmış ve dilekleri içeren bir kart",
+        "Basılı bir not"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Hediyenin cinsi kadar sunumuna da özen gösterilmelidir.",
+      "onemli": [
+        "9.3"
+      ]
+    },
+    {
+      "id": "imaj-07-66",
+      "soru": "Kitaba göre hastaya verilebilecek hediyeler hangileridir?",
+      "secenekler": [
+        "Parfüm, kravat, saat",
+        "Yemek, içki, sigara",
+        "Kitap, dergi, çiçek",
+        "Mücevher, saat, çanta",
+        "Oyuncak, bilgisayar, telefon"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hastaya kitap, dergi ve çiçek verilebilir.",
+      "onemli": [
+        "9.4"
+      ]
+    },
+    {
+      "id": "imaj-07-67",
+      "soru": "Klasik müzik konseri, gösteri ya da müzikal davetiyesi hediye edilirken kitaba göre neye dikkat edilmelidir?",
+      "secenekler": [
+        "Tek davetiye yeterlidir",
+        "Davetiye hiç verilmemelidir",
+        "Davetiye pahalı olmalıdır",
+        "Davetiye eşe verilmemelidir",
+        "Mutlaka çift davetiye verilmelidir"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Hem hanımlara hem erkeklere verilebilecek bu hediyede çift davetiye şarttır.",
+      "onemli": [
+        "9.5"
+      ]
+    },
+    {
+      "id": "imaj-07-68",
+      "soru": "Kitap hediye ederken kitabın içine yazı yazıp imzalama konusunda kitaptaki kural nedir?",
+      "secenekler": [
+        "Her zaman imzalayın",
+        "Kendiniz yazmadıysanız kitabın içine yazı yazıp imzalamayın",
+        "Hiçbir zaman not düşmeyin",
+        "Yalnızca erkeklere imzalayın",
+        "Yalnızca hastalara imzalayın"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitabı kendiniz yazmadıysanız içine yazı yazıp imzalamamalısınız.",
+      "onemli": [
+        "9.6"
+      ]
+    },
+    {
+      "id": "imaj-07-69",
+      "soru": "Çiçek hediyesiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Elde götürülen uzun saplı ve üstü kapalı olmalıdır.",
+        "Gönderilen çiçek kısa saplı olmalıdır.",
+        "Çiçek hediye edilmemelidir.",
+        "Her çiçek her ortama uygundur.",
+        "Yemek davetine elde götürülen kısa saplı ve üstü açık; çiçekçiyle gönderilen uzun saplı ve üstü kapalı olmalıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Çiçekçiye ısmarlanıyorsa aranjman ve renkler konusunda bilgi alınmalıdır.",
+      "onemli": [
+        "9.7"
+      ]
+    },
+    {
+      "id": "imaj-07-70",
+      "soru": "Kitaba göre sosyal yaşamda kadın-erkek ilişkileriyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Hanımlar kapalı mekânda şapkalarını çıkarmalıdır.",
+        "Erkekler her zaman önce selam vermelidir.",
+        "Erkekler önce hanımların selam vermesini beklemeli; kapalı mekâna girer girmez şapkalarını çıkarmalıdır.",
+        "Erkekler şapkasını mekânda çıkarmaz.",
+        "Hanımlar mutlaka ayağa kalkarak selamlamalıdır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hanımlar restoran ve tiyatroda şapkalarını çıkarmaz.",
+      "onemli": [
+        "9.8"
+      ]
+    },
+    {
+      "id": "imaj-07-71",
+      "soru": "Restoranla ilgili ve el öpme konusunda kitaba göre hangisi doğrudur?",
+      "secenekler": [
+        "Erkekler restorana hanımlardan sonra girer; eller her yerde öpülür.",
+        "Erkekler restorana hanımlardan önce girer, sonra çıkar; hanımların eli yalnızca kapalı mekânlarda öpülür.",
+        "Hanımlar önce girer, önce çıkar; el hiç öpülmez.",
+        "Erkekler önce girer, önce çıkar; eller yalnızca açık havada öpülür.",
+        "Giriş sırası önemsizdir; eller her yerde öpülür."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu kural, giriş-çıkış sırası ve el öpme yerini birlikte belirler.",
+      "onemli": [
+        "9.9"
+      ]
+    },
+    {
+      "id": "imaj-07-72",
+      "soru": "Restoranda tanıdıklarını selamlarken kitaba göre hangi durumda kalkılması şarttır?",
+      "secenekler": [
+        "Erkeklerin selamlama için ayağa kalkması şarttır; hanımlar oturdukları yerden selamlayabilir",
+        "Hanımların ayağa kalkması şarttır; erkekler oturabilir",
+        "Kimse kalkmaz",
+        "Yalnızca yaşlılar kalkar",
+        "Herkes sürekli kalkar"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Hanımlar çok yaşlı ve saygıdeğer kişilerle karşılaşırlarsa ayağa kalkabilirler.",
+      "onemli": [
+        "9.10"
+      ]
+    },
+    {
+      "id": "imaj-07-73",
+      "soru": "Farklı kültürlerle ilişkilerde kitaba göre hangi konulara girilmemelidir?",
+      "secenekler": [
+        "Hava durumu",
+        "Yemek kültürü",
+        "Spor",
+        "Din, ırk ve politika",
+        "Müzik"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu konularla ilgili tartışmalardan uzak durulmalıdır (Filistinli–İsrail örneği); ayrıca tabu konular öğrenilip konuşulmamalıdır.",
+      "onemli": [
+        "10.1"
+      ]
+    },
+    {
+      "id": "imaj-07-74",
+      "soru": "Sürekli göz temasıyla ilgili kitaba göre kültürler arası fark hangisidir?",
+      "secenekler": [
+        "Japonlar rahatsız olmaz, Amerikalılar tehdit edici bulur",
+        "Her ikisi de çok rahatsız olur",
+        "Amerikalılar rahatsız olmazken Japonlar tehdit edici bulabilir",
+        "Her ikisi de çok sever",
+        "Fark yoktur"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Beden dili, jest ve mimiklerin anlamı kültürden kültüre değişir.",
+      "onemli": [
+        "10.2"
+      ]
+    },
+    {
+      "id": "imaj-07-75",
+      "soru": "Kitaptaki İsviçreli işadamının Uzakdoğu'lu işadamına götürdüğü masa saatinin hoş karşılanmamasının nedeni nedir?",
+      "secenekler": [
+        "Saatin o bölgede ölümü çağrıştıran bir sembol olması",
+        "Saatin çok pahalı olması",
+        "Saatin çalışmaması",
+        "Saatin paketinin kötü olması",
+        "Saatin rengi"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bazı hediyelik eşyaların, renklerin ve şekillerin bazı memleketlerde sembolik anlamları olabilir.",
+      "onemli": [
+        "10.3"
+      ]
+    },
+    {
+      "id": "imaj-07-76",
+      "soru": "Her gün üç kişiye iltifat etmeyi, güneşin doğuşunu izlemeyi, \"lütfen\" demeyi ve \"pabuçların boyalı olsun\" demeyi öğütleyen isim kimdir?",
+      "secenekler": [
+        "Üzeyir Garih",
+        "Henry Ford",
+        "Jan Carlzon",
+        "İsmail Özmen",
+        "Jackson Brown"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu öğütler Jackson Brown'a aittir; İsmail Özmen'in Dünya Düşünce Antolojisi'nde yer alır.",
+      "onemli": [
+        "11.1"
+      ]
+    },
+    {
+      "id": "imaj-07-77",
+      "soru": "Yönetimde sekreter, odacı ve şoför gibi makama teklifsiz giren çıkan kişilere ne ad verilir?",
+      "secenekler": [
+        "Has adamlar",
+        "Kimliksiz kişiler",
+        "Teşkilat temsilcileri",
+        "Gizli yöneticiler",
+        "Danışma görevlileri"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu kişiler yöneticinin yokluğunda onun adına davranır ve izlenim açısından çok önemlidir.",
+      "onemli": [
+        "11.2"
+      ]
+    },
+    {
+      "id": "imaj-07-78",
+      "soru": "Yöneticinin görevden ayrılmasıyla işbaşındaki hâli arasında fark bulunmaması neyi gösterir?",
+      "secenekler": [
+        "Yönetimin başarısızlığını",
+        "Yöneticinin önemsizliğini",
+        "Çalışanların tembelliğini",
+        "Kurumsallaşmış etkin bir yönetimi",
+        "Yönetimin kapalı olduğunu"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yöneticinin varlığı ile yokluğu arasında fark olmaması kurumsallaşmış etkin yönetimin göstergesidir.",
+      "onemli": [
+        "11.3"
+      ]
+    },
+    {
+      "id": "imaj-07-79",
+      "soru": "Dışarıdan gelenlerin ilk muhatabı olan ve teşkilatı temsil eden ilk kişi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Genel müdür",
+        "Şoför",
+        "Kalite uzmanı",
+        "Danışma (müracaat) servisindeki görevli",
+        "Mali müşavir"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Girişteki görevli teşkilatı temsil eden ilk kişidir; temiz, düzgün giyimli, kibar ve saygılı olması olumlu etki yapar.",
+      "onemli": [
+        "11.4"
+      ]
+    },
+    {
+      "id": "imaj-07-80",
+      "soru": "Jan Carlzon'un tatile çıkarken kurduğu sistemin anlamı nedir?",
+      "secenekler": [
+        "Telefon çalarsa başarmıştır",
+        "Telefon çalmazsa başarmıştır (insanlar sorumluluğu kabul edip kararlarını kendileri verir); çalarsa başaramamıştır",
+        "Tatil sırasında hep iletişimde olmak gerekir",
+        "Yönetici vazgeçilmezdir",
+        "Sorumluluk üst yönetimde toplanmalıdır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Carlzon 1981'de 39 yaşında 20 milyon dolar zarardaki SAS'ın başına geçti ve kısa sürede 54 milyon dolar kâra ulaştı.",
+      "onemli": [
+        "11.5"
+      ]
+    },
+    {
+      "id": "imaj-07-81",
+      "soru": "Kitaba göre \"başarılı olmak\" ve \"görünmeyen, bilinmeyen başarı\" için hangisi doğrudur?",
+      "secenekler": [
+        "Başarı her zaman kendiliğinden görünür.",
+        "Başarılı görünmek gereksizdir.",
+        "Görünmeyen başarı en değerli başarıdır.",
+        "Yöneticiler kendilerini pazarlamamalıdır.",
+        "Başarılı olmak başarılı görünmek demektir; görünmeyen ve bilinmeyen başarı başarısızlık demektir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Yönetici sürekli kendini pazarlayan biridir ve yaptıklarını olumlu biçimde dışa yansıtmak zorundadır.",
+      "onemli": [
+        "11.6"
+      ]
+    },
+    {
+      "id": "imaj-07-82",
+      "soru": "Kitaba göre iş arayanlar için aşağıdaki öğütlerden hangisi vardır?",
+      "secenekler": [
+        "Şimdiki ya da eski patronları hakkında asla kötü konuşmamalıdır; çünkü kimse kindar birini işe almak istemez.",
+        "Patronlarını eleştirmelidir.",
+        "Rakip firmaları yermelidir.",
+        "Eski işyeriyle ilgili şikâyet etmelidir.",
+        "Kurumuna düşük değer biçmelidir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İşine ve kurumuna yüksek değer biçenler kendileri de değerli görülür.",
+      "onemli": [
+        "11.7"
+      ]
+    },
+    {
+      "id": "imaj-07-83",
+      "soru": "Kitaba göre profesyonel bir izlenim bırakma arayışındakilerin unutmaması gereken nokta aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Güçlü bir imaj bilgi ve becerinin yerini tamamen alabilir.",
+        "İyi bir neden varsa rol yapmak yorucu olmaz ve fark edilmez.",
+        "Kapsamlı bilgi ve becerinin yerini hiçbir şey dolduramaz; ancak zayıf imajlar kariyere telafisiz zarar verebilir.",
+        "Ben merkezli olmak profesyonel izlenimi güçlendirir.",
+        "Rakipleri eleştirmek olumlu bir ortam yaratır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İyi bir neden için bile olsa rol yapmak yorucudur ve fark edilir; olabileceğimiz en iyi profesyonel kendimiz olmalıyız.",
+      "onemli": [
+        "11.8"
+      ]
+    }
+  ]
+}

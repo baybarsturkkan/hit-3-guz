@@ -1,0 +1,418 @@
+{
+  "unite": 8,
+  "kartlar": [
+    { "on": "Haz kelimesinin kökeni", "arka": "Yunanca \"hedone\". Hedonizm (hazcılık) de bu kelimeden türemiştir." },
+    { "on": "Hedonist (hazcı) kime denir?", "arka": "Yaşamda tek iyinin ve güzelin haz (özellikle duyumsal haz) olduğunu savunana." },
+    { "on": "Hedonizm kimin öğretisiyle başladı?", "arka": "Aristippos (Kyrene Okulu). Epikuros ile derinleşti." },
+    { "on": "Aristippos'un üç psişik yaşantısı", "arka": "Yumuşak (haz), şiddetli ve sert (acı), sessiz (ne haz ne acı)." },
+    { "on": "Niceliksel / niteliksel hazcılık", "arka": "Niceliksel: Aristippos, hazzı bedensel olana indirger.\nNiteliksel: Epikuros, manevi hazları üstün tutar." },
+    { "on": "Hegesias", "arka": "Hazcı kötümserlik: çoğu insan hazza ulaşamaz, yapılacak şey acıdan kaçmaktır." },
+    { "on": "Epikuros'a göre gerçek zevkin kaynağı", "arka": "Huzurlu ve korkudan arınmış ruh." },
+    { "on": "Epikuros'un üç haz türü", "arka": "Doğal ve zorunlu (beslenme), doğal ama zorunlu olmayan (cinsellik), ne doğal ne zorunlu (zenginlik, lüks)." },
+    { "on": "Statik / kinetik haz", "arka": "Statik: kalıcı zihinsel-ruhsal dinginlik.\nKinetik: bedensel, geçici ama yoğun haz." },
+    { "on": "Faydacılık (Bentham, Mill)", "arka": "Bireyci mutluluk yerine toplumsal mutluluk; mutluluk en yüksek değerdir. Mill: kural yararcılığı." },
+    { "on": "Psikolojik / ahlaki hazcılık", "arka": "Psikolojik: bütün bilinçli eylemlerin amacı hazdır (3 şekil).\nAhlaki (etik): insan hazlarının peşinde olmalıdır (2 şekil)." },
+    { "on": "Hedonik / faydacı tüketim", "arka": "Hedonik: keyif, süreç odaklı, arzuyla harekete geçer.\nFaydacı: rasyonel, ihtiyaç odaklı." },
+    { "on": "İhtiyaç – istek – arzu", "arka": "Zorunluluk – dilek – tutku. Arzu ertelenemez." },
+    { "on": "Etki-tepki kuramı", "arka": "Temelleri Thorndike, geliştiren Hull; diğer adı Sistematik Davranışçı Kuram. Doğru bilgi doğru gözlemle elde edilir." },
+    { "on": "Homeostaz ve Bernard", "arka": "Organizmanın iç dengesini koruma çabası. Bernard: iç ortam (1850'ler); iki mekanizma: hormonlar ve kan akımı. Cannon: negatif geri bildirim (1932)." }
+  ],
+  "sorular": [
+    {
+      "id": "ikna-08-01",
+      "soru": "Hedonizm düşüncesi ilk olarak hangi düşünürün öğretisi olarak başlamıştır?",
+      "secenekler": ["Epikuros", "Theodoros", "Aristippos", "Sigmund Freud", "Jeremy Bentham"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hedonizm Kyrene Okulu'nda Aristippos'un öğretisi olarak başlamış, daha sonra Epikuros ile derinleşmiştir.",
+      "onemli": ["1.4"]
+    },
+    {
+      "id": "ikna-08-02",
+      "soru": "Hedonizm kelimesinin türetildiği \"hedone\" sözcüğü hangi dile aittir ve ne anlama gelir?",
+      "secenekler": ["Latince, erdem", "Yunanca, haz", "Arapça, nefis", "Yunanca, akıl", "Latince, fayda"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Haz, Yunanca \"hedone\" kelimesinin karşılığıdır; hedonizm de bu kelimeden türemiştir.",
+      "onemli": ["1.1"]
+    },
+    {
+      "id": "ikna-08-03",
+      "soru": "Ünitede haz kavramı için verilen bilgilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Hoşa giden her şeyin yarattığı bir duygudur.",
+        "Acının karşıtı olarak ele alınır.",
+        "Bir ihtiyacın karşılanmasından duyulan zevk verici duyumdur.",
+        "Mutluluğun temel kaynağıdır.",
+        "Yalnızca toplumsal sorumlulukların yerine getirilmesiyle ortaya çıkar."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Haz, ihtiyaç ya da isteğin doyurulmasından duyulan zevk verici duyumdur; toplumsal sorumlulukla tanımlanmaz. Diğer şıklar ünitedeki tanımın parçalarıdır.",
+      "onemli": ["1.2"]
+    },
+    {
+      "id": "ikna-08-04",
+      "soru": "Yaşamda tek iyinin ve güzelin haz, özellikle de duyumsal haz olduğunu savunan görüşü benimseyen kişi için hangi sıfat kullanılır?",
+      "secenekler": ["Faydacı", "Stoacı", "Kötümser", "Hedonist", "Rasyonalist"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Hazcı ya da hedonist, yaşamda tek iyinin haz olduğunu savunan yaklaşım için kullanılan sıfattır.",
+      "onemli": ["1.3"]
+    },
+    {
+      "id": "ikna-08-05",
+      "soru": "Aristippos'a göre hazla bağlantılı üç psişik yaşantıdan hangisi hazzı ortaya çıkarır?",
+      "secenekler": ["Yumuşak yaşantı", "Şiddetli yaşantı", "Sert yaşantı", "Sessiz yaşantı", "Kinetik yaşantı"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Aristippos'a göre kişiyi doğayla uyumlu kılan yumuşak yaşantı hazzı doğurur; şiddetli ve sert yaşantı acıya yol açar, sessiz yaşantıda ne haz ne acı vardır.",
+      "onemli": ["1.5"]
+    },
+    {
+      "id": "ikna-08-06",
+      "soru": "Aristippos'un hazcılık anlayışıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Manevi hazları maddi hazlardan üstün tuttuğu için niteliksel hazcılıktır.",
+        "Hazları doğal ve zorunlu olanlar gibi üç türe ayırır.",
+        "Hazzı bedensel olana indirgediği için niceliksel hazcılık olarak adlandırılır.",
+        "Toplumsal mutluluğu en yüksek değer sayar.",
+        "Hazzın kaynağının belirleyici olduğunu savunur."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Aristippos hazzı türlere ayırmayıp bedensel olana indirgediği için görüşüne niceliksel hazcılık denir; ona göre hazların kaynağı önemli değildir ve maddi hazlar daha değerlidir. A ve B Epikuros'a aittir.",
+      "onemli": ["1.6"]
+    },
+    {
+      "id": "ikna-08-07",
+      "soru": "Hazcılığı, bireyi yalnızca zevk peşinde koşan ve hiçbir toplumsal sorumluluk üstlenmeyen tamamen egoist bir anlayışla öne çıkaran düşünür kimdir?",
+      "secenekler": ["Hegesias", "Epikuros", "Stuart Mill", "Theodoros", "Sokrates"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bu egoist hazcılık anlayışı Theodoros'a aittir. Hegesias ise hazcı kötümserliğin temsilcisidir.",
+      "onemli": ["1.7"]
+    },
+    {
+      "id": "ikna-08-08",
+      "soru": "İnsanların çoğunun hazza ulaşacak olanağı olmadığını, bu yüzden yapılacak şeyin yalnızca acıdan kaçmak olduğunu söyleyen \"hazcı kötümser\" düşünür hangisidir?",
+      "secenekler": ["Aristippos", "Hegesias", "Herakleitos", "Epikuros", "Aristoteles"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hazcı kötümserlik olarak bilinen yaklaşımın temsilcisi Hegesias'tır.",
+      "onemli": ["1.8"]
+    },
+    {
+      "id": "ikna-08-09",
+      "soru": "\"Gerçek zevkin kaynağı huzurlu ve korkudan arınmış ruhtur\" görüşü hangi düşünüre aittir?",
+      "secenekler": ["Epikuros", "Aristippos", "Theodoros", "Jeremy Bentham", "Clark Hull"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Epikuros'a göre gerçek zevkin kaynağı huzurlu ve korkudan arınmış ruhtur; bu zevke ancak anlık zevkten vazgeçebilenler ulaşır.",
+      "onemli": ["2.1"]
+    },
+    {
+      "id": "ikna-08-10",
+      "soru": "Okumak, öğrenmek ve anlamak gibi manevi hazları anlık maddi hazlardan üstün tutan hazcılık anlayışı hangisidir?",
+      "secenekler": ["Niceliksel hazcılık", "Psikolojik hazcılık", "Hazcı kötümserlik", "Kural yararcılığı", "Niteliksel hazcılık"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Epikuros'un hazlar arasında ayrım yapan ve manevi hazları üstün tutan anlayışına niteliksel hazcılık denir.",
+      "onemli": ["2.2"]
+    },
+    {
+      "id": "ikna-08-11",
+      "soru": "Epikuros'un haz sınıflandırmasına göre \"zenginlik ve lüks isteği\" hangi tür hazza örnektir?",
+      "secenekler": [
+        "Doğal ve zorunlu",
+        "Doğal ama zorunlu olmayan",
+        "Ne doğal ne zorunlu",
+        "Statik ve kalıcı",
+        "Zorunlu ama doğal olmayan"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Epikuros'a göre beslenme doğal ve zorunlu, cinsellik doğal ama zorunlu olmayan, zenginlik ve lüks isteği ise ne doğal ne zorunlu hazlardır.",
+      "onemli": ["2.3"]
+    },
+    {
+      "id": "ikna-08-12",
+      "soru": "Epikuros'un ayrımına göre bedensel hazlarla özdeşleşen, geçici ama yoğun hazlara ne ad verilir?",
+      "secenekler": ["Statik haz", "Manevi haz", "Kinetik haz", "Sessiz haz", "Doğal haz"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Geçici ama yoğun bedensel hazlar kinetik hazlardır. Kalıcı zihinsel ve ruhsal dinginlik ise statik hazdır.",
+      "onemli": ["2.4"]
+    },
+    {
+      "id": "ikna-08-13",
+      "soru": "Antik dönem hazcılığından modern dönem faydacılığına geçişle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Antik dönemde toplumsal mutluluk, modern dönemde bireyci mutluluk esas alınmıştır.",
+        "Aristippos ve Epikuros mutluluğu bireyci gördü; Bentham ve Stuart Mill ile toplumsal mutluluk öne çıktı.",
+        "Faydacılık, Kyrene Okulu'nda Theodoros tarafından kurulmuştur.",
+        "Modern dönemde haz kavramı tamamen terk edilmiştir.",
+        "Faydacılıkta mutluluk yalnızca bireyin kendi çabasıyla, başkalarından bağımsız elde edilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Antik hazcılar bireyci mutluluğu, Bentham ve Stuart Mill'in faydacı yaklaşımı ise \"her şey insan için\" anlayışıyla toplumsal mutluluğu esas almıştır.",
+      "onemli": ["3.1"]
+    },
+    {
+      "id": "ikna-08-14",
+      "soru": "Yararcı (faydacı) etikle ilgili aşağıdaki ifadelerden hangileri doğrudur?\nI. Mutluluk en yüksek değerdir.\nII. Eylemin ahlaki değeri, yarattığı iyilik, haz ve refahla ölçülür.\nIII. İyi olan faydasız, kötü olan faydalı sayılır.",
+      "secenekler": ["Yalnız I", "Yalnız III", "I ve II", "II ve III", "I, II ve III"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: I ve II doğrudur. III yanlıştır; faydacı yaklaşımda iyi olan faydalı, kötü olan faydasız sayılır.",
+      "onemli": ["3.2"]
+    },
+    {
+      "id": "ikna-08-15",
+      "soru": "J. S. Mill'in yarar ilkesi, herkesin en yüksek iyiliği sağlayacak ahlak kurallarını izlemesini öneren hangi yaklaşıma dayanır?",
+      "secenekler": ["Niteliksel hazcılık", "Psikolojik hazcılık", "Hazcı kötümserlik", "Kural yararcılığı", "Hedonik tüketim"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Mill'in yarar ilkesi kural yararcılığına dayanır; bu yaklaşım topluluktaki herkesin en yüksek mutluluğa ulaşmasını sağlayacak ahlak kuralları kurmaya çalışır.",
+      "onemli": ["3.3"]
+    },
+    {
+      "id": "ikna-08-16",
+      "soru": "Bireyin bütün bilinçli eylemlerinin amacının hazza ulaşmak olduğunu belirten yaklaşım hangisidir?",
+      "secenekler": ["Ahlaki hazcılık", "Psikolojik hazcılık", "Niceliksel hazcılık", "Kural yararcılığı", "Faydacı tüketim"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu tanım psikolojik hazcılığa aittir; kendi içinde üç şekli vardır. Ahlaki hazcılık ise insanın hazlarının peşinde olması gerektiğini söyler.",
+      "onemli": ["3.4"]
+    },
+    {
+      "id": "ikna-08-17",
+      "soru": "\"Eylemlerin temeli zaten hazzı gerçekleştirmek olduğuna göre bireyler hazlarını gerçekleştirme peşinde olmalıdır\" diyen ve diğer adı etik hazcılık olan yaklaşım hangisidir?",
+      "secenekler": ["Psikolojik hazcılık", "Hazcı kötümserlik", "Etki-tepki kuramı", "Niteliksel hazcılık", "Ahlaki hazcılık"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu ahlaki (etik) hazcılıktır; iki temel şekli vardır. Psikolojik hazcılık bir gereklilik değil, bütün bilinçli eylemlerin hazza yöneldiği tespitini yapar.",
+      "onemli": ["3.5"]
+    },
+    {
+      "id": "ikna-08-18",
+      "soru": "Ürünlerin tüketici tarafından kullanılmasıyla ortaya çıkan duygusal hayallere ve fantezilere dikkat çeken kavram hangisidir?",
+      "secenekler": ["Hedonik tüketim", "Faydacı tüketim", "Rasyonel tüketim", "Fizyolojik tüketim", "Sosyal tüketim"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Hedonik tüketim, ürün kullanımıyla doğan duygusal hayal ve fantezilere odaklanır; burada ürünler kişisel sembol olarak görülür.",
+      "onemli": ["4.1"]
+    },
+    {
+      "id": "ikna-08-19",
+      "soru": "Ünitede hedonik tüketimi harekete geçiren temel unsur olarak hangisi gösterilir?",
+      "secenekler": ["İhtiyaç", "Zorunluluk", "Arzu", "Fiyat", "Rasyonel bilinç"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Ürünün sembolik değeri ve satın alınınca doğması beklenen duygu, yani arzu hedonik tüketimi harekete geçirir; tüketici böylece başarı, saygınlık ve statü duygularına ulaşır.",
+      "onemli": ["4.2"]
+    },
+    {
+      "id": "ikna-08-20",
+      "soru": "Alışveriş motivasyonunun ayrıldığı iki temel yaklaşım hangi seçenekte doğru verilmiştir?",
+      "secenekler": [
+        "Hedonik ve duygusal tüketim",
+        "Hedonik ve sosyal tüketim",
+        "Hedonik ve fizyolojik tüketim",
+        "Hedonik ve faydacı tüketim",
+        "Faydacı ve rasyonel tüketim"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Alışveriş motivasyonu hedonik ve faydacı tüketim olarak ikiye ayrılır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "ikna-08-21",
+      "soru": "Hedonik tüketimle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Keyif almaya önem verir.",
+        "Süreç odaklıdır.",
+        "Rasyonel olmasa bile haz vereni tercih eder.",
+        "Ürünleri kişisel sembol olarak görür.",
+        "İhtiyaç odaklı ve rasyonel bilinçle hareket eder."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Rasyonel bilinçle ve ihtiyaç odaklı hareket etmek faydacı tüketimin özelliğidir; hedonik tüketim keyif ve süreç odaklıdır.",
+      "onemli": ["4.3"]
+    },
+    {
+      "id": "ikna-08-22",
+      "soru": "İhtiyaç, istek ve arzu kavramlarıyla ilgili hangisi doğrudur?",
+      "secenekler": [
+        "İhtiyaç tutkuyla, arzu zorunlulukla eşleşir.",
+        "Arzular ertelenebilir, ihtiyaçlar ertelenemez.",
+        "İhtiyaç zorunlulukla, istek dilekle, arzu tutkuyla eşleşir; arzular ertelenemez.",
+        "İhtiyaçlar üzerinde hiçbir denetim kurulamaz.",
+        "Arzuyu doyurmamak bir güç göstergesi sayılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İhtiyaç zorunlulukla, istek dilekle, arzu tutkuyla eşleşir. İhtiyaçlar denetlenip ertelenebilir; arzular ise ertelenemez ve doyurulmamaları zayıflık belirtisi sayılır.",
+      "onemli": ["4.4"]
+    },
+    {
+      "id": "ikna-08-23",
+      "soru": "Hedonist tüketimi arzunun ölüp yeniden doğduğu bir döngü olarak anlatan ve her doyumun yeni bir arayış başlattığını söyleyen isim kimdir?",
+      "secenekler": ["Sigmund Freud", "Stephen Gould", "Claude Bernard", "Clark Hull", "Jeremy Bentham"],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Stephen Gould'a göre nesne arzulanır, elde edilip tüketilir, mutluluk arzuyu kısa süreliğine yok eder ve ardından başka bir nesne için yeni arayış başlar.",
+      "onemli": ["4.5"]
+    },
+    {
+      "id": "ikna-08-24",
+      "soru": "Zevklerin doyurulmasını bireyin var olma koşulu sayan ve doyurulmayan zevklerin ruhsal rahatsızlıklara yol açabileceğini söyleyen, bu yönüyle hedonizmle örtüşen düşünür kimdir?",
+      "secenekler": ["Thorndike", "Epikuros", "Walter Cannon", "Stuart Mill", "Sigmund Freud"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu görüş Sigmund Freud'a aittir ve hedonizmin savunduğu düşünceyle örtüşür.",
+      "onemli": ["4.6"]
+    },
+    {
+      "id": "ikna-08-25",
+      "soru": "Ünitede hedonizmin ikna eylemine sunduğu yöntem hangisidir?",
+      "secenekler": [
+        "Kişiye baskı uygulayarak davranışını zorla değiştirmek",
+        "Belli bir davranışın sonunda hazza ulaşılacağını ve acıdan korunulacağını söyleyerek davranışı yönlendirmek",
+        "Kişiyi yalnızca mantıksal kanıtlarla ikna etmek",
+        "Kişinin bilinç yönelimlerini tamamen göz ardı etmek",
+        "Kişiyi tüketimden uzaklaştırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hedonizm, insanın acıdan kaçıp hazza yöneldiği savıyla ikna edene hemen her koşulda kullanabileceği bir yöntem sunar: davranışın sonunda haz vaat etmek.",
+      "onemli": ["4.7"]
+    },
+    {
+      "id": "ikna-08-26",
+      "soru": "Etki-tepki kuramı bağlamında \"organizmanın eksikliğini çektiği her şey\" nasıl adlandırılır?",
+      "secenekler": ["Uyarıcı", "Tepki", "Doyum", "İhtiyaç", "Homeostaz"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Organizmanın eksikliğini çektiği her şeye ihtiyaç denir; ihtiyaç eksikliği organizmada gerginlik yaratır.",
+      "onemli": ["5.1"]
+    },
+    {
+      "id": "ikna-08-27",
+      "soru": "Etki-tepki kuramına göre ihtiyacın giderilmesi sürecinin doğru sıralaması hangisidir?",
+      "secenekler": [
+        "Doyum → algılama → ihtiyacın ortaya çıkması → yönelme",
+        "İhtiyacın ortaya çıkması (etki) → algılama → yönelme → doyum (tepki)",
+        "Yönelme → ihtiyacın ortaya çıkması → doyum → algılama",
+        "Algılama → doyum → yönelme → ihtiyacın ortaya çıkması",
+        "İhtiyacın ortaya çıkması → doyum → algılama → yönelme"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Önce ihtiyaç ortaya çıkar (etki), organizma bunu algılar, ilgili duruma yönelir ve doyuma ulaşır (tepki). Ünite bu sürecin lineer olmadığını da vurgular.",
+      "onemli": ["5.2"]
+    },
+    {
+      "id": "ikna-08-28",
+      "soru": "Temelleri Thorndike tarafından atılan ve daha sonra Hull tarafından geliştirilen kuram hangisidir?",
+      "secenekler": ["Etki-tepki kuramı", "Klasik koşullanma kuramı", "Psikanalitik kuram", "Sosyal öğrenme kuramı", "Faydacılık kuramı"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Thorndike'ın temellerini attığı, Hull'un geliştirdiği kuram Etki-Tepki Kuramı, diğer adıyla Sistematik Davranışçı Kuramdır. Klasik koşullanma Pavlov ile anılır.",
+      "onemli": ["5.3"]
+    },
+    {
+      "id": "ikna-08-29",
+      "soru": "\"…… kuramında doğru bilgiye ulaşmanın yolu doğru gözlem yapmaktır; öğrenme, organizmaların eylemlerinde gerçekleşen değişiklik olarak tanımlanır.\"\nBoşluğa hangisi gelmelidir?",
+      "secenekler": ["Hedonizm", "Ahlaki hazcılık", "Faydacılık", "Psikolojik hazcılık", "Etki-tepki"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Etki-tepki kuramında davranışlar gözlemlenebilir olmalıdır; doğru bilgi doğru gözlemle elde edilir ve öğrenme eylemlerdeki değişikliktir.",
+      "onemli": ["5.4"]
+    },
+    {
+      "id": "ikna-08-30",
+      "soru": "Thorndike'a göre etki-tepki kuramının bilgi temeli nedir?",
+      "secenekler": [
+        "Uyarıcı ile tepki arasındaki bağ",
+        "Bilinçdışı dürtüler",
+        "Toplumsal mutluluk ilkesi",
+        "İç salgı bezlerinin işleyişi",
+        "Arzunun ölüp yeniden doğması"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Thorndike'a göre temel, uyarıcı ile tepki arasındaki bağdır; bağın güçlenmesi davranışı oluşturur, zayıflaması ortadan kaldırır. Davranışın sonucu da davranışı etkiler.",
+      "onemli": ["5.5"]
+    },
+    {
+      "id": "ikna-08-31",
+      "soru": "Maslow'un ayrımına göre aşağıdakilerden hangisi bir \"gelişim güdüsü\"dür?",
+      "secenekler": ["Açlık", "Susuzluk", "Dışkılama", "Merak", "Barınma"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Merak, sevgi verme ve kendini geliştirme potansiyeli giderildikçe artan gelişim güdüleridir. Açlık, susuzluk ve dışkılama eksiklik güdüleridir.",
+      "onemli": ["5.6"]
+    },
+    {
+      "id": "ikna-08-32",
+      "soru": "Eksikliğin giderilmesinde hayatta kalmaya yönelik birincil güdüler ile kendini gerçekleştirme gibi ikincil güdülerin etkili olduğunu söyleyen ve kavramı bir sistem olarak gören isim kimdir?",
+      "secenekler": ["Thorndike", "Pavlov", "Claude Bernard", "Clark Hull", "Skinner"],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Clark Hull birincil ve ikincil güdüleri ayırmış, bunların içsel ve dışsal kaynaklardan oluştuğunu belirtmiştir.",
+      "onemli": ["5.7"]
+    },
+    {
+      "id": "ikna-08-33",
+      "soru": "Organizmanın değişen dış çevre koşullarına karşı iç dengesini korumaya çalışmasına ne ad verilir?",
+      "secenekler": ["Homeostaz", "Hedonizm", "Kinetik haz", "Koşullanma", "Faydacılık"],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Homeostaz, organizmanın denge kurma arayışıdır ve ünitede iknanın anahtar kavramlarından biri olarak gösterilir.",
+      "onemli": ["6.1"]
+    },
+    {
+      "id": "ikna-08-34",
+      "soru": "1850'lerde \"İç Ortam\" ve \"İç Ortamın Değişmezliği\" kuramını ortaya koyan bilim insanı kimdir?",
+      "secenekler": ["Walter Cannon", "Clark Hull", "Claude Bernard", "Thorndike", "Karen Horney"],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Claude Bernard'a göre organizma ancak iç ortam dengesini koruyabildiği sürece hayatta kalır.",
+      "onemli": ["6.2"]
+    },
+    {
+      "id": "ikna-08-35",
+      "soru": "Claude Bernard'a göre iç ortamın dengesini sağlayan iki temel kontrol mekanizması hangileridir?",
+      "secenekler": [
+        "Sinir sistemi ve kas sistemi",
+        "İç salgılar (hormonlar) ve kan akımının kontrolü",
+        "Solunum ve sindirim",
+        "Negatif geri bildirim ve hipotalamus",
+        "Birincil ve ikincil güdüler"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bernard iç salgıları (hormonlar) ve kan akımının kontrolünü iki temel mekanizma olarak görmüştür. Negatif geri bildirim ve hipotalamus Cannon'un katkısıdır.",
+      "onemli": ["6.3"]
+    },
+    {
+      "id": "ikna-08-36",
+      "soru": "1932'de \"The Wisdom of the Body\" kitabında homeostazın korunmasında negatif geri bildirim mekanizmalarını anlatan ve otonom sistemin hipotalamus tarafından denetlendiğini ortaya koyan isim kimdir?",
+      "secenekler": ["Claude Bernard", "Thorndike", "Sigmund Freud", "Clark Hull", "Cannon"],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bernard'ın kuramını Cannon geliştirmiş ve 1932'deki bu kitabında negatif geri bildirimi anlatmıştır.",
+      "onemli": ["6.4"]
+    },
+    {
+      "id": "ikna-08-37",
+      "soru": "Ünitede etki-tepki kuramı ve ikna ilişkisi için söylenenlerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kitle iletişim araçları mesaj bombardımanıyla ihtiyaç yaratabilir ya da var olan ihtiyacı hatırlatabilir.",
+        "İhtiyacı olmayan ya da ihtiyacının farkında olmayan kişiyi eyleme geçirmek daha zahmetlidir.",
+        "Etki tek başına davranışı ortaya çıkarmak için her zaman yeterlidir.",
+        "Organizma belirsizliği ve kararsızlığı sevmez, bir an önce dengeye ulaşmak ister.",
+        "Organizmada dengesizlik ve açlık yaratmak istenen davranışa yöneltmede önemlidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Ünite, etkinin önemli olduğunu ama tek başına yeterli sayılamayacağını açıkça belirtir. Diğer ifadeler ünitede yer alır.",
+      "onemli": ["6.5"]
+    },
+    {
+      "id": "ikna-08-38",
+      "soru": "Ünitenin tanımına göre ikna nasıl bir süreçtir?",
+      "secenekler": [
+        "Kişiye baskı uygulayarak hızlı sonuç alma süreci",
+        "Yalnızca reklamcılıkta kullanılan bir satış tekniği",
+        "Kişinin rızası aranmadan davranış değiştirme yöntemi",
+        "Baskı yapmadan, kişinin kendi rızasıyla sistematik bir tutum kazandırma çabası içeren iletişim süreci",
+        "Organizmanın iç dengesini bozmadan sürdüren biyolojik süreç"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İkna, organizmaya baskı yapmadan, bilinçli bir çabayla ve kişinin rızasıyla tutum kazandırmaya çalışan iletişim sürecidir; esas olan kişiyi razı etmektir.",
+      "onemli": ["6.6"]
+    },
+    {
+      "id": "ikna-08-39",
+      "soru": "Hazcılıkla ilgili aşağıdaki ifadelerden hangisi **söylenemez**?",
+      "secenekler": [
+        "Psikolojik anlamda zevk arayışı ya da zevke adanmışlık biçimidir.",
+        "Modern dönemde faydacılık kuramının doğmasına katkı sağlamıştır.",
+        "İlk olarak Stuart Mill'in yetiştirdiği öğrenciler tarafından ele alınmıştır.",
+        "Haz, acının karşıtı olan bir duygudur.",
+        "Haz mutluluğun temel kaynağı sayılır."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Hedonizm ilk olarak Sokrates'in öğrencilerinin kurduğu Kyrene Okulu'nda, Aristippos ile ele alınmıştır. Stuart Mill modern dönem faydacılığının temsilcisidir.",
+      "onemli": ["1.4", "3.1"]
+    }
+  ]
+}

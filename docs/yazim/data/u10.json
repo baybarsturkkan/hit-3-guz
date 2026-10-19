@@ -1,0 +1,445 @@
+{
+  "unite": 10,
+  "kartlar": [
+    {
+      "on": "Trafik kazası için doğru fiil",
+      "arka": "Meydana gelmek. Kaza olmaz, oluşmaz, gerçekleşmez."
+    },
+    {
+      "on": "Trafik haberinde ilk verilecek bilgi",
+      "arka": "Kaç kişinin öldüğü ya da yaralandığı. Araç hasarı sonra gelir."
+    },
+    {
+      "on": "\"2 kişi ölürken 3 kişi yaralandı\"",
+      "arka": "Yanlış. Doğrusu: \"2 kişi öldü, 3 kişi yaralandı.\" Ölmek ve yaralanmak ayrı eylemlerdir."
+    },
+    {
+      "on": "Kazanın nedenini kim belirler?",
+      "arka": "Haberci değil; yetkililer, görgü tanıkları ya da araçtaki kişiler (kaynak gösterilir)."
+    },
+    {
+      "on": "\"İlk belirlemelere göre\"",
+      "arka": "Ölü ya da yaralı sayısının artabileceği anlamına gelir."
+    },
+    {
+      "on": "Yaralılar için doğru kalıp",
+      "arka": "Hastaneye kaldırıldı, tedavi altına alındı. (Götürüldü, yatırıldı denmez.)"
+    },
+    {
+      "on": "Taburcu",
+      "arka": "Yalnızca yatarak tedavi sonrası olur. Ayakta tedavi gören taburcu olmaz."
+    },
+    {
+      "on": "\"Kimliksiz\" yerine",
+      "arka": "\"Kimliği henüz belirlenemeyen\" denir."
+    },
+    {
+      "on": "\"Soruşturma başlatıldı\" cümlesi",
+      "arka": "Haberin sonuna eklemeye gerek yok; yasal olarak zaten yapılan işlemdir."
+    },
+    {
+      "on": "Polis-adliye haberinde ilk cümle",
+      "arka": "Olayın sonucu ya da özeti; ardından bilgiler önem sırasıyla."
+    },
+    {
+      "on": "Tören ön haberi",
+      "arka": "Programlar ve davetiyeler nedeniyle birkaç gün önceden hatırlatma amacıyla yazılır."
+    },
+    {
+      "on": "Tören haberinde saat",
+      "arka": "Kesin verilir: \"saat 16.00'da\". \"Sıralarında\" kullanılmaz."
+    },
+    {
+      "on": "Dış haberlerin kaynağı",
+      "arka": "AP, AFP, Reuters bültenleri; AA çevirmenleri Türkçeleştirip Türkçe haber formatına getirir."
+    },
+    {
+      "on": "Bisiklet benzetmesi",
+      "arka": "Haber yazmak tarifle değil, bol pratikle öğrenilir."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "yazim-10-01",
+      "soru": "Ünitede haber yazmayı öğrenmek hangi benzetmeyle anlatılır?",
+      "secenekler": [
+        "Bir binayı temelden çatıya inşa etmeye",
+        "Bisiklete binmeyi öğrenmeye; tarif yetmez, düşe kalka pratik gerekir",
+        "Bir dili sözlükten ezberlemeye",
+        "Bir yapbozu tamamlamaya",
+        "Bir haritayı okumaya"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap, kimsenin bisiklete binmeyi tarifle öğrenmediğini; habercilikte de yoğun pratik gerektiğini söyler.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "yazim-10-02",
+      "soru": "Aşağıdakilerden hangisi trafik kazası haberinin başlığında ya da girişinde kullanılabilecek bir ifadedir?",
+      "secenekler": [
+        "Trafik canavarı yine can aldı",
+        "Azrail iş başındaydı",
+        "Yollar kana bulandı",
+        "Bursa'da dün meydana gelen trafik kazasında 2 kişi öldü",
+        "Alkol yine kazaya sebep oldu"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Diğer şıklar yoruma açık yakıştırmalardır ve trafik haberlerinde kullanılmaz.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "yazim-10-03",
+      "soru": "Haber dilinde trafik kazası için hangi fiil kullanılır?",
+      "secenekler": [
+        "Trafik kazası oluştu",
+        "Trafik kazası oldu",
+        "Trafik kazası gerçekleşti",
+        "Trafik kazası yapıldı",
+        "Trafik kazası meydana geldi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Haber dilinde trafik kazası olmaz, oluşmaz, gerçekleşmez; \"meydana gelir\".",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "yazim-10-04",
+      "soru": "Bir trafik kazası haberi yazılırken öncelikle hangi bilgi verilmelidir?",
+      "secenekler": [
+        "Kazada kaç kişinin öldüğü ya da yaralandığı",
+        "Araçlardaki hasar",
+        "Araçların markası",
+        "Araçların hızı",
+        "Araçların plakaları"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kaza duyulunca önce ölü ve yaralı sayısı merak edilir; araçlardaki hasar daha sonra ilgilenilen bir konudur.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "yazim-10-05",
+      "soru": "\"Kazada 2 kişi ölürken, 3 kişi de yaralandı.\" cümlesiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Doğrudur; haber diline en uygun kalıptır.",
+        "Yanlıştır; doğrusu \"2 kişi öldü, 3 kişi yaralandı\" olmalıdır.",
+        "Doğrudur; ancak sayılar yazıyla yazılmalıdır.",
+        "Yanlıştır; yaralı sayısı ölü sayısından önce verilmelidir.",
+        "Doğrudur; yalnızca \"de\" bağlacı kaldırılmalıdır."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ölmek ve yaralanmak iki ayrı eylemdir; her ikisinin eylem değerini hissettirmek için \"2 kişi öldü, 3 kişi yaralandı\" yazılır.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "yazim-10-06",
+      "soru": "Trafik kazası haberinde kazanın nedeni nasıl verilmelidir?",
+      "secenekler": [
+        "Haberci olay yerindeki izlenimine göre nedeni kendisi belirler.",
+        "Neden hiçbir zaman yazılmaz.",
+        "Neden yalnızca başlıkta verilir.",
+        "Neden okurun tahminine bırakılır.",
+        "Neden yetkililere, görgü tanıklarına ya da araçtaki kişilere dayandırılarak verilir."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kazanın nedenini haberci belirlememelidir; yetkililer, görgü tanıkları ya da araçtakiler kaynak gösterilir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "yazim-10-07",
+      "soru": "\"…kazada, ilk belirlemelere göre 2 kişi öldü, 3 kişi yaralandı.\" cümlesindeki \"ilk belirlemelere göre\" sözü hangi anlamda kullanılmıştır?",
+      "secenekler": [
+        "Ölü ya da yaralı sayısı artabilir.",
+        "Haber resmî kaynaktan alınmamıştır.",
+        "Kazanın nedeni kesinleşmiştir.",
+        "Kaza dün değil bugün olmuştur.",
+        "Yaralıların hepsi taburcu edilmiştir."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"İlk belirlemelere göre\" ölü ya da yaralı sayılarının artabileceğini anlatır.",
+      "onemli": [
+        "2.6"
+      ]
+    },
+    {
+      "id": "yazim-10-08",
+      "soru": "Kazada yaralananlar için ünitede önerilen doğru ifade hangisidir?",
+      "secenekler": [
+        "Yaralılar hastaneye götürüldü.",
+        "Yaralılar hastaneye yatırıldı.",
+        "Yaralılar hastaneye gönderildi.",
+        "Hastaneye kaldırılan yaralılar tedavi altına alındı.",
+        "Yaralılar hastaneye verildi."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Yaralılar hastaneye kaldırılır ve tedavi altına alınır; hastaneye götürülmez, yatırılmaz.",
+      "onemli": [
+        "2.7"
+      ]
+    },
+    {
+      "id": "yazim-10-09",
+      "soru": "\"Kazada hafif yaralanan ve ayakta tedavi gören 3 kişi taburcu oldu.\" cümlesiyle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Yanlıştır; ayakta tedavi görenler taburcu olmaz, taburcu yatarak tedavi sonrasında olur.",
+        "Doğrudur; ayakta tedavi sonrası taburcu olunur.",
+        "Doğrudur; yalnızca \"oldu\" yerine \"edildi\" yazılmalıdır.",
+        "Yanlıştır; hafif yaralılar haberde hiç anılmaz.",
+        "Yanlıştır; taburcu kelimesi haber dilinde hiç kullanılmaz."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Taburcu edilmek, hastanede belirli bir süre yatarak tedavi görmenin sonucudur; ayakta tedavi görenler taburcu olmaz.",
+      "onemli": [
+        "2.8"
+      ]
+    },
+    {
+      "id": "yazim-10-10",
+      "soru": "Kazada ölen ve adı soyadı belirlenemeyen bir kişi için hangi ifade kullanılmalıdır?",
+      "secenekler": [
+        "Kimliksiz bir kişi",
+        "Adı bilinmeyen biri",
+        "Kimliği henüz belirlenemeyen bir kişi",
+        "Kimsesiz bir kişi",
+        "Meçhul bir şahıs"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Kimliksiz\" denmez; \"kimliği henüz belirlenemeyen\" denerek kimliğin daha sonra belirleneceği ima edilir.",
+      "onemli": [
+        "2.9"
+      ]
+    },
+    {
+      "id": "yazim-10-11",
+      "soru": "Bir kazada ölenlerin sayısı çoksa kimlikler nasıl verilir?",
+      "secenekler": [
+        "Kimlikler hiç verilmez.",
+        "\"Kazada ölenlerin adları şöyle:\" ya da \"Kazada ölenler şunlar:\" kalıbıyla liste hâlinde",
+        "Yalnızca önemli kişilerin adı verilir.",
+        "Adlar yalnızca başlıkta sıralanır.",
+        "Adlar haberin girişinde tek cümlede verilir."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sayı çoksa \"…adları şöyle:\" ya da \"…şunlar:\" kalıbıyla liste verilir; sayı azsa adlar cümle içinde yazılır.",
+      "onemli": [
+        "2.10"
+      ]
+    },
+    {
+      "id": "yazim-10-12",
+      "soru": "Ünitede trafik kazası haberinin sonuna \"Olayla ilgili soruşturma başlatıldı.\" cümlesinin eklenmesi hakkında ne söylenir?",
+      "secenekler": [
+        "Mutlaka eklenmelidir; haberin olmazsa olmazıdır.",
+        "Yalnızca ölümlü kazalarda eklenmelidir.",
+        "Haberin girişine taşınmalıdır.",
+        "Eklemeye gerek yoktur; bunlar yasal olarak zaten yapılan işlemlerdir.",
+        "Yalnızca yetkili izin verirse eklenebilir."
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Soruşturmanın başlatılması ya da sürmesi yasal işlemlerdir; habere eklemeye gerek yoktur.",
+      "onemli": [
+        "2.11"
+      ]
+    },
+    {
+      "id": "yazim-10-13",
+      "soru": "Aşağıdakilerden hangisi trafik kazası haberinde verilmesi gereken bilgiler arasında **yer almaz**?",
+      "secenekler": [
+        "Ölü ve yaralıların adı, soyadı, yaşı, mesleği ya da unvanı",
+        "Şoförlerin kazadan sonraki durumu",
+        "Yolun kapanıp kapanmadığı, trafiğin aksayıp aksamadığı",
+        "Habercinin kazanın kimin kusuru olduğuna dair kişisel yorumu",
+        "Şoför, muavin ve hosteslerin ölü ya da yaralılar arasında olup olmadığı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Haberci yorum yapmaz ve kazanın nedenini kendisi belirlemez. Diğer bilgiler kitapta sayılan ögelerdir.",
+      "onemli": [
+        "2.5"
+      ]
+    },
+    {
+      "id": "yazim-10-14",
+      "soru": "Polis-adliye haberlerinde olayın sonucu ya da özeti, diğer haber türlerinde olduğu gibi nereye yerleştirilir?",
+      "secenekler": [
+        "Son cümlede",
+        "İlk cümlede",
+        "Ortasında",
+        "Üçüncü paragrafta",
+        "Yalnızca başlıkta"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sonuç ya da özet ilk cümlede verilir; ardından olay, önemine göre sıralanan bilgilerle anlatılır.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "yazim-10-15",
+      "soru": "\"Bildirilen programlar ve gönderilen davetiyeler nedeniyle, toplantı ön haberleri birkaç gün önceden hatırlatma amacıyla yazılır.\" Bu açıklama hangi haber türüne aittir?",
+      "secenekler": [
+        "Polis-adliye haberi",
+        "Trafik kazası haberi",
+        "Dış haber",
+        "İç haber",
+        "Tören haberi"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu tanım tören haberleri bölümünde yer alır; toplantı ön haberleri hatırlatma amacıyla yazılır.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "yazim-10-16",
+      "soru": "Bir toplantı ön haberi yazarken eldeki veriler arasında aşağıdakilerden hangisi sayılmaz?",
+      "secenekler": [
+        "Toplantının adı ve amacı",
+        "Toplantının yeri ve günü",
+        "Toplantının sonunda alınacak kararlar",
+        "Katılacak kişiler",
+        "Ele alınacak konular"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Ön haber toplantıdan önce yazıldığı için alınacak kararlar henüz bilinmez. Veriler; ad, amaç, yer, gün, katılanlar ve konulardır.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "yazim-10-17",
+      "soru": "Kitapta aynı verilerle iki farklı biçimde yazılmış panel haberleri verilmesinin amacı nedir?",
+      "secenekler": [
+        "Hiçbir haberin tek bir yazılış biçimi olmadığını göstermek",
+        "Birinci haberin yanlış olduğunu göstermek",
+        "Panel haberlerinin yazılmaması gerektiğini göstermek",
+        "Uzun haberin her zaman daha iyi olduğunu göstermek",
+        "Ön haberlerin yalnızca ajanslarca yazılabileceğini göstermek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu örnekler, hiçbir haberin tek bir yazılış biçimi olmadığının somut kanıtı olarak verilmiştir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "yazim-10-18",
+      "soru": "Bir şube açılış töreni haberinde \"Şube, dün saat 16.00 sıralarında düzenlenen törenle açıldı.\" yazılması neden yanlıştır?",
+      "secenekler": [
+        "Törenler \"düzenlenmez\", \"yapılır\".",
+        "Tören haberlerinde saat hiç verilmez.",
+        "Törenlerde açılış saati kesin verilir; \"sıralarında\" kullanılmaz.",
+        "\"Dün\" yerine tarih yazılmalıdır.",
+        "Açılış haberleri edilgen cümleyle yazılmaz."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Törenlerde açılış saati kesin olarak verilir; \"sıralarında\" kullanılmaz. Ayrıca kitap \"yapılan\" değil \"düzenlenen\" törenle der.",
+      "onemli": [
+        "4.4"
+      ]
+    },
+    {
+      "id": "yazim-10-19",
+      "soru": "Kitaptaki açılış töreni haberi notlarına göre aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "Genel Müdür açılış konuşmasında…",
+        "Cumhurbaşkanı törene bir telgraf gönderdi.",
+        "Törene çeşitli bakanlar çelenk gönderdi.",
+        "Genel Müdür konuşmasında…",
+        "Genel Müdür törende yaptığı konuşmada…"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kitap \"açılış konuşmasında\" ya da \"konuşmasında\" yerine \"törende yaptığı konuşmada\"; \"telgraf\" yerine \"kutlama mesajı\"; \"çeşitli bakanlar\" yerine \"çok sayıda bakan\"; \"çelenk\" yerine \"çiçek\" der.",
+      "onemli": [
+        "4.5"
+      ]
+    },
+    {
+      "id": "yazim-10-20",
+      "soru": "Kitaptaki cenaze haberi örneğine göre aşağıdakilerden hangisi doğru bir kullanımdır?",
+      "secenekler": [
+        "Tabut camiye götürüldü.",
+        "Tabut camiye gönderildi.",
+        "Tabut omuzlarda taşınarak camiye getirildi.",
+        "Cenaze mezarlığa yollandı.",
+        "Tabut camiye teslim edildi."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kitapta tabutun camiye \"getirildiği\" yazılır; götürülmez, gönderilmez. Cenaze ise toprağa verilir (defnedilir).",
+      "onemli": [
+        "4.6"
+      ]
+    },
+    {
+      "id": "yazim-10-21",
+      "soru": "İç haber örneklerinde parantez içinde \"ödedi (ödeme yaptı)\", \"geçen (geçtiğimiz) yıl\", \"yükseldi (ulaştı)\" gibi seçeneklerin verilmesinin amacı nedir?",
+      "secenekler": [
+        "Haberi uzatmak",
+        "Haberciye tekrardan kaçınmak için kullanabileceği eşanlamlı seçenekleri göstermek",
+        "Yanlış kullanımları işaretlemek",
+        "Okura sözlük sunmak",
+        "Haberin yabancı dile çevrilmesini kolaylaştırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Parantez içindeki eşanlamlı ve yakın anlamlı seçenekler, haberin tekrardan kurtarılması için kullanılabilecek kelime zenginliğini gösterir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "yazim-10-22",
+      "soru": "Türkiye'de dış haberlerin kaynağı genellikle hangisidir?",
+      "secenekler": [
+        "Görgü tanıkları",
+        "Yerel radyolar",
+        "Dergiler",
+        "AP, AFP, Reuters gibi uluslararası ajansların bültenlerinin Anadolu Ajansınca yapılan çevirileri",
+        "Yabancı büyükelçiliklerin web siteleri"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dış haberlerin kaynağı büyük oranda uluslararası ajans bültenleridir; bunlar genellikle Anadolu Ajansı çevirmenlerince Türkçeleştirilir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "yazim-10-23",
+      "soru": "Yabancı ajans bültenlerinden çevrilen dış haberlerle ilgili hangisi doğrudur?",
+      "secenekler": [
+        "Çevrilen haberler Türkçe haber formatına getirilir; yine de diller arasındaki cümle kurgusu farkı bazen hissedilir.",
+        "Çevrilen haberler orijinal formatında, kelimesi kelimesine yayımlanır.",
+        "Bültenler yalnızca Almanca ve İtalyanca hazırlanır.",
+        "Dış haberler çevrilmeden İngilizce yayımlanır.",
+        "Çeviri sırasında hiçbir biçim farkı oluşmaz."
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İngilizce ve Fransızca ağırlıklı bültenler Türkçeleştirilip Türkçe haber formatına uyarlanır; ancak cümle kurgusu farkı bazı haberlerde kendini gösterir.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "yazim-10-24",
+      "soru": "Trafik kazası haberinin ikinci cümlesinde \"şoför X yönetimindeki… Y'nin kullandığı…\" ve \"gitmekte olan… karşı yönden gelen…\" gibi farklı kalıpların kullanılmasının nedeni nedir?",
+      "secenekler": [
+        "Kazanın nedenini belirtmek",
+        "Tekrara düşmemek",
+        "Haberciyi sorumluluktan kurtarmak",
+        "Şoförlerin kusurunu göstermek",
+        "Haberi kısaltmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitap bu kalıpların \"giden, gelen\" ya da \"kullanan\" kelimelerini yinelememek, yani tekrara düşmemek için kullanıldığını belirtir.",
+      "onemli": []
+    }
+  ]
+}

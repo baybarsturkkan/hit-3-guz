@@ -1,0 +1,982 @@
+{
+  "unite": 9,
+  "kartlar": [
+    {
+      "on": "Doğru giyinmek / etkili giyinmek",
+      "arka": "Doğru: işe ve kişiliğe uygun, kendi içinde uyumlu giyinmek.\nEtkili: başkalarında çarpıcı bir etki bırakmak."
+    },
+    {
+      "on": "Giyim açısından üç sektör",
+      "arka": "Geleneksel–konservatif (banka, hukuk, kamu), hizmet (turizm, sağlık, halkla ilişkiler), yaratıcı (reklam, moda, sanat)."
+    },
+    {
+      "on": "Gardırobun dört temel kriteri",
+      "arka": "Kuruma, pozisyona, hedeflere ve yaş–vücut–tonlamaya uygunluk. Bugün için değil, hedeflenen yer için giyin."
+    },
+    {
+      "on": "İş için en uygun kumaş",
+      "arka": "%100 yün; en kalitelisi cool wool (light wool). Karışımda sentetik oranı %45'i geçmemeli."
+    },
+    {
+      "on": "Smokin (black tie)",
+      "arka": "Yalnız gece. Siyah papyon, saten yaka, açık paça siyah şeritli pantolon, mutlaka siyah yelek, siyah rugan ayakkabı."
+    },
+    {
+      "on": "Frak (white tie)",
+      "arka": "Gündüz ve gece. Kuyruklu ceket, beyaz papyon; yelek gece beyaz, gündüz siyah; eldiven sol elde tutulur."
+    },
+    {
+      "on": "Resmî davetiye",
+      "arka": "Üçüncü kişinin ağzıyla yazılır, en az 15 gün önce gönderilir, hemen cevap verilir."
+    },
+    {
+      "on": "Modası geçmeyen kravatlar",
+      "arka": "Düz, küçük puantiyeli ve diyagonal çizgili. Boyu kemer tokasının üstünde."
+    },
+    {
+      "on": "Broadcloth / oxford",
+      "arka": "Broadcloth: takım içine giyilen ince, yumuşak pamuklu.\nOxford: spor gömleklerin kalın pamuklusu."
+    },
+    {
+      "on": "Sıcak ton / soğuk ton",
+      "arka": "Sıcak: deri altı buğday, sarı, yeşil.\nSoğuk: deri altı pembe, beyaz, mavi. Lacivert herkese uyar."
+    },
+    {
+      "on": "Serbest giyim nerede, ne zaman başladı?",
+      "arka": "Çoğunluğa göre 1989'da ABD, California, Silikon Vadisi."
+    },
+    {
+      "on": "Serbest giyimin dört amacı",
+      "arka": "Rahatlık, yaratıcılığı artırmak, iletişimi desteklemek, hiyerarşiyi görüntüde azaltmak."
+    },
+    {
+      "on": "Serbest giyimin üç modeli (Amiel ve Micheal)",
+      "arka": "Klasik (anahtar: ceket), smart casual (erkekte yakalı gömlek), relaxed casual (kot pantolon; en az tercih edilen)."
+    },
+    {
+      "on": "Jackson Lewis verileri",
+      "arka": "Serbest giyimli firmaların %25'inde cinsel taciz davaları arttı; şirketlerin %45'i kurumsal giyime dönmek istedi."
+    },
+    {
+      "on": "Pro Con GFK araştırması (2001)",
+      "arka": "İstanbul, 103 yönetici. Serbest giyim oranı %40, yazılı giyim kodu %49 (en çok geleneksel sektörde)."
+    }
+  ],
+  "sorular": [
+    {
+      "id": "imaj-09-01",
+      "soru": "İşe ve kişiliğe uygun, giysilerin de birbiriyle uyumlu olduğu ve kişide huzur ile emin olma duygusu yaratan giyinme biçimi nasıl adlandırılır?",
+      "secenekler": [
+        "Etkili giyinmek",
+        "Resmî giyinmek",
+        "Serbest giyinmek",
+        "Doğru giyinmek",
+        "Trendy giyinmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Doğru giyinmek uygunluk ve uyumdur. Etkili giyinmek ise başkaları üzerinde çarpıcı bir etki bırakmaktır.",
+      "onemli": [
+        "1.1"
+      ]
+    },
+    {
+      "id": "imaj-09-02",
+      "soru": "Başkaları üzerinde \"çarpıcı\" bir etki bırakmayı ifade eden ve ikna ile kalıcı ilişki kurmaya yardım eden kavram hangisidir?",
+      "secenekler": [
+        "Doğru giyinmek",
+        "Renk analizi",
+        "Klasik stil",
+        "Monokromatik giyim",
+        "Etkili giyinmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Etkili giyinmek çarpıcı bir etki bırakmaktır; hem iş hem sosyal yaşamda ikna ve ilişki kurmaya yarar.",
+      "onemli": [
+        "1.2"
+      ]
+    },
+    {
+      "id": "imaj-09-03",
+      "soru": "Ünitede belirtildiğine göre kişinin görüntüsü aşağıdakilerden hangisini **ortaya koymaz**?",
+      "secenekler": [
+        "Kan grubu",
+        "Eğitim ve kültür düzeyi",
+        "Ekonomik durumu",
+        "Geldiği yer (şehirli, taşralı)",
+        "Ruh hâli"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Görüntü; geldiği yer, eğitim–kültür düzeyi, sofistikelik, statü, meslek, ruh hâli, ekonomik durum ve kültürel geçmiş hakkında ipucu verir; kan grubu bunlar arasında yoktur.",
+      "onemli": [
+        "1.3"
+      ]
+    },
+    {
+      "id": "imaj-09-04",
+      "soru": "Ünitede giyim açısından yapılan sektör ayrımı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kamu, özel, sivil toplum",
+        "Geleneksel–konservatif, hizmet, yaratıcı",
+        "Birincil, ikincil, üçüncül",
+        "Üretim, ticaret, finans",
+        "Yerel, ulusal, uluslararası"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sektörler giyim açısından geleneksel–konservatif, hizmet ve yaratıcı olarak üçe ayrılır.",
+      "onemli": [
+        "2.1"
+      ]
+    },
+    {
+      "id": "imaj-09-05",
+      "soru": "Diğer sektörlere göre daha ciddi, daha kurallara bağlı ve daha otokratik olan; çalışanların görüntüsünün \"Bana güvenebilirsiniz\" demesi gereken sektöre aşağıdakilerden hangisi örnektir?",
+      "secenekler": [
+        "Reklamcılık",
+        "Moda",
+        "Bankacılık",
+        "Turizm",
+        "Tiyatro"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bankacılık, sigortacılık, hukuk, mali müşavirlik, politika ve kamu geleneksel–konservatif sektördür; mali ve hukuki işler nedeniyle güven ön plandadır.",
+      "onemli": [
+        "2.2"
+      ]
+    },
+    {
+      "id": "imaj-09-06",
+      "soru": "Belirli bir giyim tarzı şart koşulmasa da çalışanlardan yaklaşılabilir, hizmet odaklı, derli toplu ve profesyonel görüntü beklenen sektörde aşağıdaki meslek gruplarından hangisi yer alır?",
+      "secenekler": [
+        "Hukuk",
+        "Mimarlık",
+        "Sinema",
+        "Halkla ilişkiler",
+        "Mali müşavirlik"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Halkla ilişkiler; turizm, sağlık, insan kaynakları, eğitim, danışmanlık ve bilişimle birlikte hizmet sektöründedir.",
+      "onemli": [
+        "2.3"
+      ]
+    },
+    {
+      "id": "imaj-09-07",
+      "soru": "Yaratıcı sektörde aşağıdakilerden hangisinin, yaratıcı ekibe göre daha dikkatli ve daha tutucu giyinmesi gerekir?",
+      "secenekler": [
+        "Grafikerler",
+        "Metin yazarları",
+        "Stajyer tasarımcılar",
+        "Ressamlar",
+        "Müşteri temsilcileri ve direktörler"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Müşteri temsilcileri ve direktörler müşterilerle sık görüştüğü için yaratıcı ekipten daha tutucu giyinmelidir.",
+      "onemli": [
+        "2.4"
+      ]
+    },
+    {
+      "id": "imaj-09-08",
+      "soru": "Geleneksel ve konservatif sektörde çalışan erkekler için aşağıdaki takım renklerinden hangisi, renklerin dilinde güven vermediği gerekçesiyle **önerilmez**?",
+      "secenekler": [
+        "Kahverengi",
+        "Lacivert",
+        "Gri",
+        "Antrasit",
+        "İnce çizgili lacivert"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kahverengi takım güven vermediği için bu sektörde giyilmez; lacivert, gri, antrasit ve ince çizgilileri en uygun renklerdir.",
+      "onemli": [
+        "3.1"
+      ]
+    },
+    {
+      "id": "imaj-09-09",
+      "soru": "Siyah takım elbisenin kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "En uygun gündüz iş kıyafetidir",
+        "Resmî ortamlar, akşam yemekleri ve davetler içindir; gündüz iş için giyilmez",
+        "Yalnızca hizmet sektöründe giyilir",
+        "Yalnızca iş görüşmelerinde giyilir",
+        "Yaratıcı sektörde yasaktır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Siyah takım resmî ortamlar ve akşam davetleri için uygundur; gündüz iş için giyilmez.",
+      "onemli": [
+        "3.2"
+      ]
+    },
+    {
+      "id": "imaj-09-10",
+      "soru": "Geleneksel sektörde çalışan ve yaşından genç görünen bir kadının pastel renkli takımlardan kaçınması neden önerilir?",
+      "secenekler": [
+        "Pastel renkler çabuk kirlendiği için",
+        "Pastel renkler pahalı olduğu için",
+        "Pastel renkler otorite kaybına yol açtığı için",
+        "Pastel renkler sadece kışın giyildiği için",
+        "Pastel renkler erkeklere özgü olduğu için"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Pastel renkler otorite kaybına neden olur; yaşından genç gösterenlere önerilmez.",
+      "onemli": [
+        "3.3"
+      ]
+    },
+    {
+      "id": "imaj-09-11",
+      "soru": "Hizmet sektörüyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Müşteri hizmetin kalitesini çalışanın kalitesiyle de ölçer",
+        "Takım olmayan ceketli üçlü kombinler önerilir",
+        "Kişiye yakışıyorsa kahverengi giyilebilir",
+        "Klasik stil dışında hiçbir kombin giyilemez",
+        "Erkekler pastel pembe ve lila gömlek giyebilir"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Hizmet sektöründe klasik stilin yanında takım olmayan üçlü kombinler ve daha trendy giyim de mümkündür.",
+      "onemli": [
+        "3.4"
+      ]
+    },
+    {
+      "id": "imaj-09-12",
+      "soru": "İş gardırobu oluştururken kullanılan dört temel kriter arasında aşağıdakilerden hangisi **yoktur**?",
+      "secenekler": [
+        "Kuruma uygunluk",
+        "Pozisyona uygunluk",
+        "Hedeflere uygunluk",
+        "Yaşa, vücut yapısına ve tonlamaya uygunluk",
+        "Sezonun en yeni modasına uygunluk"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dört kriter kurum, pozisyon, hedef ve yaş–vücut–tonlamadır; bugün için değil hedeflenen yer için giyinilir.",
+      "onemli": [
+        "3.5"
+      ]
+    },
+    {
+      "id": "imaj-09-13",
+      "soru": "Dört mevsim giyilebilen, yazın terletmeyen ve kışın üşütmeyen, iş için en kaliteli yünlü kumaş hangisidir?",
+      "secenekler": [
+        "Cool wool (light wool)",
+        "Flanel",
+        "Tüvit",
+        "Polar",
+        "Kadife"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: %100 yünlülerin en kalitelisi en ince yün olan cool wool'dur. Tüvit, flanel, kadife ve polar iş için uygun görülmez.",
+      "onemli": [
+        "3.6"
+      ]
+    },
+    {
+      "id": "imaj-09-14",
+      "soru": "%100 yünlü kumaş alınamıyorsa, yün karışımlı kumaşta polyester gibi sentetik malzemenin oranı en fazla ne olmalıdır?",
+      "secenekler": [
+        "%15",
+        "%45",
+        "%35",
+        "%25",
+        "%60"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Sentetik oranı %45'i geçmemelidir (ör. %55 yün, %45 polyester).",
+      "onemli": [
+        "3.7"
+      ]
+    },
+    {
+      "id": "imaj-09-15",
+      "soru": "Doğal dokulu olmasına rağmen çok buruştuğu için iş yaşamına hiç uygun görülmeyen kumaş hangisidir?",
+      "secenekler": [
+        "Gabardin",
+        "Krep",
+        "Keten",
+        "Viskon",
+        "Cool wool"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Keten çok buruştuğu için iş için uygun değildir. Gabardin tok, krep dökümlü ve az buruşan kumaşlardır.",
+      "onemli": [
+        "3.8"
+      ]
+    },
+    {
+      "id": "imaj-09-16",
+      "soru": "İş görüşmesine hazırlıkla ilgili aşağıdakilerden hangisi ünitedeki önerilerle **çelişir**?",
+      "secenekler": [
+        "Görüşme öncesi uykuyu almak",
+        "Firmanın kurum kültürü ve giyim kodu hakkında bilgi edinmek",
+        "30 saniyelik basamak konuşması hazırlamak",
+        "Hazırlığı yalnızca kıyafet seçimiyle sınırlı tutmak",
+        "Görüşme haftasında olumlu ve destekleyici insanlarla zaman geçirmek"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İş görüşmesine içten dışa, yani hem bedensel–zihinsel hem görünüş açısından hazırlanmak gerekir.",
+      "onemli": [
+        "4.1"
+      ]
+    },
+    {
+      "id": "imaj-09-17",
+      "soru": "Serbest giyim uygulaması olmayan bir bankaya iş görüşmesine giden erkek aday için en uygun kıyafet hangisidir?",
+      "secenekler": [
+        "Kot pantolon ve polo yaka tişört",
+        "Spor ceket ve kısa kollu gömlek",
+        "Kahverengi takım ve pembe gömlek",
+        "Siyah takım, siyah gömlek ve siyah kravat",
+        "Koyu renk takım elbise, uzun kollu beyaz ya da mavi gömlek ve klasik kravat"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Geleneksel ve hizmet sektöründe görüşmeye koyu renk takım, uzun kollu beyaz/mavi gömlek ve klasik kravatla gidilir.",
+      "onemli": [
+        "4.2"
+      ]
+    },
+    {
+      "id": "imaj-09-18",
+      "soru": "Bütün hafta serbest giyim uygulayan yaratıcı bir firmadaki iş görüşmesi için ünitede ne önerilir?",
+      "secenekler": [
+        "Ceketli, kravatsız üçlü kombin",
+        "Eşofman takımı",
+        "Smokin",
+        "Kot ceket ve şort",
+        "Frak"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Klasik serbest giyim örnek alınarak ceketli, kravatsız üçlü kombin giyilebilir; ceket kişiyi daha otoriter ve işini bilir gösterir.",
+      "onemli": [
+        "4.3"
+      ]
+    },
+    {
+      "id": "imaj-09-19",
+      "soru": "Kokteyllerle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "21.00'de başlayıp 02.00'de biter",
+        "Hafta içiyse iş kıyafetiyle katılmanın sakıncası yoktur",
+        "Mutlaka smokin giyilir",
+        "Davetiyesi en az 15 gün önce gönderilir",
+        "Uzun tuvalet zorunludur"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kokteyller 17.30–18.00'de başlayıp 19.30 civarı biten kısa partilerdir; hafta içi iş kıyafetiyle gidilebilir. 21.00–02.00 baloya aittir.",
+      "onemli": [
+        "5.1"
+      ]
+    },
+    {
+      "id": "imaj-09-20",
+      "soru": "Resmî davetlerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Davetiyeler üçüncü kişinin ağzıyla yazılır",
+        "Yazılı davetiyeler en az 15 gün önce gönderilir",
+        "Davetiyeye cevap vermek gerekmez, gidilip gidilmemesi serbesttir",
+        "Öğle ya da akşam yemeği şeklinde olabilir",
+        "Davete katılım için hemen cevap verilmelidir"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Resmî davetlere katılım konusunda hemen cevap vermek gerekir.",
+      "onemli": [
+        "5.2"
+      ]
+    },
+    {
+      "id": "imaj-09-21",
+      "soru": "Genellikle 21.00'de müzikle başlayıp 02.00 gibi biten balolarda erkekler ve kadınlar çoğunlukla ne giyer?",
+      "secenekler": [
+        "Erkekler takım elbise, kadınlar tayyör",
+        "Erkekler frak, kadınlar diz boyu elbise",
+        "Erkekler blazer, kadınlar kokteyl elbisesi",
+        "Erkekler smokin, kadınlar uzun tuvalet",
+        "Herkes spor kıyafet"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Balolarda erkekler çoğunlukla smokin, kadınlar uzun tuvalet giyer.",
+      "onemli": [
+        "5.3"
+      ]
+    },
+    {
+      "id": "imaj-09-22",
+      "soru": "Smokin ve frakla ilgili aşağıdaki eşleştirmelerden hangisi doğrudur?",
+      "secenekler": [
+        "Smokin: white tie – gündüz ve gece",
+        "Frak: black tie – yalnız gece",
+        "Frak yalnız orkestra sanatçılarına özgüdür",
+        "Smokin ve frak yalnız gündüz giyilir",
+        "Smokin: black tie – yalnız gece; frak: white tie – gündüz ve gece"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Smokin (black tie) yalnız gece; frak (white tie) hem gündüz hem gece giyilebilir.",
+      "onemli": [
+        "5.4"
+      ]
+    },
+    {
+      "id": "imaj-09-23",
+      "soru": "Smokinin parçalarıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Pantolon duble paçadır",
+        "Ceket yakası saten kaplıdır",
+        "Papyon siyahtır",
+        "Pantolonun yan dikişinde siyah şerit bulunur",
+        "Yelek mutlaka siyahtır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Smokin pantolonu kesinlikle açık paçadır; duble paça kullanılmaz.",
+      "onemli": [
+        "5.5"
+      ]
+    },
+    {
+      "id": "imaj-09-24",
+      "soru": "Frak giyiminde aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Papyon siyah ve parlak saten olur",
+        "Yelek gece beyaz, gündüz siyahtır",
+        "Yelek yerine siyah kumaş kemer herkes için uygundur",
+        "Deri eldiven ellere giyilir",
+        "Gömlek yumuşak ve dökümlü olmalıdır"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Frakta yelek gece beyaz, gündüz siyahtır. Papyon beyazdır; kemeri yalnız orkestra sanatçıları ve solistler kullanır; eldiven giyilmez, sol elde tutulur; gömlek kolalıdır.",
+      "onemli": [
+        "5.6"
+      ]
+    },
+    {
+      "id": "imaj-09-25",
+      "soru": "\"Kaymakam'ın smokini medeniyettir\" yazısında smokin giymenin bir adet ve medeniyet gereği olduğunu vurgulayan yazar kimdir?",
+      "secenekler": [
+        "Ertuğrul Özkök",
+        "Özlem Çakır",
+        "Güngör Uras",
+        "Susan Bixler",
+        "Ilene Amiel"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu yazı Milliyet yazarı Güngör Uras'a aittir. Ertuğrul Özkök ise Altın Portakal'daki özensiz sanatçıları eleştirmiştir.",
+      "onemli": [
+        "5.7"
+      ]
+    },
+    {
+      "id": "imaj-09-26",
+      "soru": "Klasik stil giyimi demode görünmekten korumak için aksesuarlar ne sıklıkla yenilenmelidir?",
+      "secenekler": [
+        "Her ay",
+        "Her mevsim",
+        "On yılda bir",
+        "En az iki yılda bir",
+        "Hiç yenilenmemeli"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Aksesuarlara takımlardan daha az yatırım yapıldığından en az iki yılda bir yenilenmeleri önerilir.",
+      "onemli": [
+        "6.1"
+      ]
+    },
+    {
+      "id": "imaj-09-27",
+      "soru": "Aşağıdaki kravat türlerinden hangisi profesyonel yaşamda **kullanılmamalıdır**?",
+      "secenekler": [
+        "Düz renkli kravat",
+        "Küçük puantiyeli kravat",
+        "Diyagonal çizgili kravat",
+        "Lacivert düz kravat",
+        "Golf sopası desenli temalı kravat"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Temalı kravatlar (mikili, pokemonlu, golf sopalı, amblemli, atlı) profesyonel yaşamda kullanılmaz.",
+      "onemli": [
+        "6.2"
+      ]
+    },
+    {
+      "id": "imaj-09-28",
+      "soru": "Kravatla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kravat boyu kemer tokasının üstünde olmalıdır",
+        "Kaliteli kravatın kumaşı düz kesilmiştir",
+        "Kravat bağlarken gömleğin üst düğmesi açık bırakılır",
+        "Kaliteli kravat parmakta sağa sola döner",
+        "Kravat gevşek bağlanmalıdır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kravat boyu kemer tokasının üstünde olmalıdır. Kaliteli kravatın kumaşı diyagonal kesilmiştir ve parmakta düz durur.",
+      "onemli": [
+        "6.3"
+      ]
+    },
+    {
+      "id": "imaj-09-29",
+      "soru": "Ünitede iş için en şık erkek gömleği olarak hangisi gösterilir ve gömlek kolu ceketten ne kadar dışarıda olmalıdır?",
+      "secenekler": [
+        "Mavi düğmeli yaka – 3 cm",
+        "Beyaz İtalyan yaka – 1–1,5 cm",
+        "Pembe hakim yaka – hiç görünmemeli",
+        "Siyah klasik yaka – 2 cm",
+        "Pötikare spor yaka – 1 cm"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: En şık iş gömleği beyaz İtalyan yakalıdır; gömlek kolu ceketten 1–1,5 cm dışarıda olmalıdır.",
+      "onemli": [
+        "6.4"
+      ]
+    },
+    {
+      "id": "imaj-09-30",
+      "soru": "Aşağıdakilerden hangisi takım elbise içine **giyilebilecek** bir gömlektir?",
+      "secenekler": [
+        "Kısa kollu gömlek",
+        "Hakim yaka gömlek",
+        "Beyaz zeminli boyuna ince çizgili gömlek",
+        "Oduncu gömlek",
+        "Düğmeli yakalı gömlek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Beyaz ya da mavi zeminli boyuna ince çizgili gömlek her zaman kullanılabilir. Kısa kollu, düğmeli yakalı, hakim yaka, oduncu ve pötikare spor gömlekler takım içine giyilmez.",
+      "onemli": [
+        "6.5"
+      ]
+    },
+    {
+      "id": "imaj-09-31",
+      "soru": "Takım elbise içine giyilen ince ve yumuşak pamuklu gömlek kumaşına ne ad verilir?",
+      "secenekler": [
+        "Oxford",
+        "Flanel",
+        "Gabardin",
+        "Broadcloth",
+        "Jarse"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Takım içine giyilen ince pamukluya broadcloth, spor gömleklerin kalın pamuklusuna oxford denir.",
+      "onemli": [
+        "6.6"
+      ]
+    },
+    {
+      "id": "imaj-09-32",
+      "soru": "Erkek giyiminde kemer, askı, çorap ve ayakkabıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Kemer ile ayakkabı rengi aynı olmalıdır",
+        "Takım elbise içine düğmeli askı kullanılır",
+        "Renkler belden aşağı koyulaşarak inmelidir",
+        "En resmî ayakkabı rengi siyahtır",
+        "Askı ve kemer birlikte kullanılmalıdır"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Askı ile kemer katiyen bir arada kullanılmaz; askı yoksa mutlaka kemer kullanılır.",
+      "onemli": [
+        "6.7",
+        "6.8"
+      ]
+    },
+    {
+      "id": "imaj-09-33",
+      "soru": "Profesyonel yaşamda takı kullanımıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Erkekler evlilik yüzüğü ve saat dışında takı kullanmamalıdır",
+        "Kadınlar her parmağa yüzük takabilir",
+        "Sallanan halka küpeler en uygun modeldir",
+        "Dalgıç ve dijital saatler iş için idealdir",
+        "Halhal ve hızma kadınlar için önerilir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Erkekler evlilik yüzüğü ve saat dışında takı kullanmaz; kadınlar evlilik yüzüğü hariç toplam iki yüzük takabilir, küpeler kulağa yapışık olmalıdır.",
+      "onemli": [
+        "6.9"
+      ]
+    },
+    {
+      "id": "imaj-09-34",
+      "soru": "Eczacıbaşı grubunun yaptırdığı araştırmaya göre Türklerin deodorant kullanımında yaptığı en büyük hata nedir?",
+      "secenekler": [
+        "Çok fazla parfüm kullanmak",
+        "Önce terleyip sonra elbiseye deodorant sıkmak",
+        "Deodorantı akşam kullanmak",
+        "Erkek deodorantını kadınların kullanması",
+        "Deodorantı yalnızca kışın kullanmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: En büyük hata önce terleyip sonra elbiseye deodorant sıkmaktır. Araştırmaya göre yaklaşık her 5 kişiden biri deodorant kullanmıyor.",
+      "onemli": [
+        "6.10"
+      ]
+    },
+    {
+      "id": "imaj-09-35",
+      "soru": "Kısa boylu kadınlar için aşağıdaki önerilerden hangisi **yanlıştır**?",
+      "secenekler": [
+        "Boyuna ince çizgili takımlar giyilebilir",
+        "Monokromatik giysiler tercih edilmeli",
+        "Duble paçalı pantolonlar giyilmeli",
+        "Uzun ceketler giyilmemeli",
+        "Paçası aşağı doğru daralan pantolonlar giyilmeli"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kısa boylular duble paça kullanmamalıdır; duble paça uzun boylulara önerilir.",
+      "onemli": [
+        "7.1",
+        "7.5"
+      ]
+    },
+    {
+      "id": "imaj-09-36",
+      "soru": "Uzun boylu bir kadına aşağıdakilerden hangisi önerilir?",
+      "secenekler": [
+        "Boyuna çizgili giysiler",
+        "Derin V yakalar",
+        "Yalnızca monokromatik giysiler",
+        "Alt ve üst bedende farklı renkler, enine çizgili ya da pötikare giysiler",
+        "Uzun boyu vurgulayan dar kesim tek renk elbiseler"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Uzun boylulara alt ve üstte farklı renkler, duble paça, enine çizgi ve pötikare, bisiklet ya da balıkçı yaka önerilir.",
+      "onemli": [
+        "7.2"
+      ]
+    },
+    {
+      "id": "imaj-09-37",
+      "soru": "Ünitede uzun boylu erkekler için \"ideal\" olarak gösterilen takım hangisidir?",
+      "secenekler": [
+        "Boyuna çizgili takım",
+        "Siyah gece takımı",
+        "Tek düğmeli dar takım",
+        "Kısa ceketli takım",
+        "Kruvaze takım"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Uzun boylu erkekler için kruvaze takımlar idealdir; boyuna çizgili takımlardan kaçınmalıdırlar.",
+      "onemli": [
+        "7.3"
+      ]
+    },
+    {
+      "id": "imaj-09-38",
+      "soru": "Beli kalın olan bir kadın için aşağıdakilerden hangisi önerilir?",
+      "secenekler": [
+        "Kemer kullanmamak; düşük belli ya da A kesim elbise giymek",
+        "Vücudu saran atlet giymek",
+        "Geniş kemerle beli vurgulamak",
+        "Bluzu pantolonun içine sıkıca sokmak",
+        "Yüksek belli dar etek giymek"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Beli kalın olanlar kesinlikle kemer kullanmamalı, düşük belli ve A kesim elbiseler giymeli, dikkati yakaya ve omuza çekmelidir.",
+      "onemli": [
+        "7.4"
+      ]
+    },
+    {
+      "id": "imaj-09-39",
+      "soru": "Deri altı pigmentasyonu buğday, sarı ya da yeşil olan kişilere hangi renk grubu daha çok yakışır?",
+      "secenekler": [
+        "Soğuk renkler",
+        "Sıcak renkler",
+        "Yalnızca siyah ve beyaz",
+        "Yalnızca pastel tonlar",
+        "Fosforlu renkler"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Buğday, sarı, yeşil alt tonlu kişiler sıcak tondadır ve sıcak renklerle daha iyi görünür; pembe, beyaz, mavi alt tonlular soğuk tondadır.",
+      "onemli": [
+        "8.1"
+      ]
+    },
+    {
+      "id": "imaj-09-40",
+      "soru": "Renk analizi neye bakılarak yapılır?",
+      "secenekler": [
+        "Kişinin burcu ve doğum ayına",
+        "Kişinin mesleğine ve maaşına",
+        "Cilt, saç ve göz rengine bakılarak deri altı pigmentasyonuna",
+        "Sezonun moda renklerine",
+        "Kişinin kilosu ve boyuna"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Renk analizi cilt, saç ve göz rengine bakılarak deri altı pigmentasyonunun incelenmesiyle yapılır.",
+      "onemli": [
+        "8.2"
+      ]
+    },
+    {
+      "id": "imaj-09-41",
+      "soru": "Ünitede hemen hemen tüm renk gruplarının rahatlıkla kullanabileceği renk olarak hangisi gösterilir?",
+      "secenekler": [
+        "Siyah",
+        "Portakal",
+        "Fuşya",
+        "Lacivert",
+        "Fıstık yeşili"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Lacivert hemen hemen tüm grupların kullanabileceği renktir. Siyah ise bazı açık tenli gruplarda yüze yakın kullanılmamalıdır.",
+      "onemli": [
+        "8.3"
+      ]
+    },
+    {
+      "id": "imaj-09-42",
+      "soru": "Aşağıdaki renklerden hangisi ünitede **soğuk** renkler arasında sayılır?",
+      "secenekler": [
+        "Kiremit kırmızısı",
+        "Haki yeşil",
+        "Somon",
+        "Devetüyü",
+        "Mürdüm"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Mürdüm; bordo, vişne, fuşya, lila gibi soğuk renklerdendir. Diğerleri sıcak renklerdir.",
+      "onemli": [
+        "8.4"
+      ]
+    },
+    {
+      "id": "imaj-09-43",
+      "soru": "Çoğunluğun görüşüne göre serbest giyim uygulaması nerede ve hangi yılda başlamıştır?",
+      "secenekler": [
+        "California Silikon Vadisi, 1989",
+        "New York Wall Street, 1985",
+        "Kanada, 1975",
+        "Londra City, 1992",
+        "San Diego, 1999"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kanada'da başladığını söyleyenler olsa da çoğunluk 1989'da California'daki Silikon Vadisi'ni kabul eder.",
+      "onemli": [
+        "9.1"
+      ]
+    },
+    {
+      "id": "imaj-09-44",
+      "soru": "Aşağıdakilerden hangisi serbest giyim uygulamasına geçişin dört temel amacından biri **değildir**?",
+      "secenekler": [
+        "Çalışanlara rahatlık sağlamak",
+        "Çalışanların giyim harcamalarını sıfırlamak",
+        "İletişimi desteklemek",
+        "Hiyerarşiyi görüntüde azaltmak",
+        "Yaratıcılığı artırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Dört amaç rahatlık, yaratıcılık, iletişimi destekleme ve hiyerarşiyi görüntüde azaltmadır.",
+      "onemli": [
+        "9.2"
+      ]
+    },
+    {
+      "id": "imaj-09-45",
+      "soru": "Jackson Lewis hukuk firmasının verilerine göre serbest giyimi uygulayan firmaların yüzde kaçında cinsel taciz davaları artmıştır?",
+      "secenekler": [
+        "%5",
+        "%15",
+        "%25",
+        "%45",
+        "%87"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Firmaların %25'inde cinsel taciz davaları artmıştır. %45, bir yıl sonra kurumsal giyime dönmek isteyen şirketlerin oranıdır.",
+      "onemli": [
+        "9.3"
+      ]
+    },
+    {
+      "id": "imaj-09-46",
+      "soru": "ABD İnsan Kaynakları Yönetimi Derneği'nin 2000 yılındaki araştırmasına göre serbest giyim uygulayan firma oranı nasıl değişmiştir?",
+      "secenekler": [
+        "%40'tan %49'a çıkmıştır",
+        "%25'ten %45'e çıkmıştır",
+        "%87'den %99'a çıkmıştır",
+        "%99'dan %87'ye düşmüştür",
+        "Değişmemiştir"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Serbest giyim uygulayan firma oranı 1999'da %99 iken 2000'de %87'ye düşmüştür.",
+      "onemli": [
+        "9.4"
+      ]
+    },
+    {
+      "id": "imaj-09-47",
+      "soru": "\"The New Professional Image\" adlı kitabında birçok kişinin serbest giyimden rahatsızlık duyduğunu ve kendini otorite sahibi hissetmediğini belirten yazar kimdir?",
+      "secenekler": [
+        "Ilene Amiel",
+        "Angie Micheal",
+        "Güngör Uras",
+        "Özlem Çakır",
+        "Susan Bixler"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu tespit Susan Bixler'e aittir.",
+      "onemli": [
+        "9.5"
+      ]
+    },
+    {
+      "id": "imaj-09-48",
+      "soru": "Serbest giyimin çalışanlar açısından dezavantajlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "Kadınlara erkeklerden daha çok dezavantaj yaratmış, ikinci bir gardırop ihtiyacı doğurmuştur",
+        "Erkeklere kadınlardan daha çok dezavantaj yaratmıştır",
+        "Parçaları takım elbiseden çok daha pahalıdır",
+        "Hareket rahatlığını azaltmıştır",
+        "Takım ruhunu tamamen ortadan kaldırmıştır"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kurallara uymayan dekolte, mini, şeffaf kıyafetler nedeniyle kadınlar daha çok itibar kaybetmiş; çalışanlar ikinci bir gardırop kurmak zorunda kalmıştır.",
+      "onemli": [
+        "9.6"
+      ]
+    },
+    {
+      "id": "imaj-09-49",
+      "soru": "Yalnızca cuma günleri uygulanan serbest giyime ne ad verilir?",
+      "secenekler": [
+        "Smart Casual",
+        "Casual Friday",
+        "Relaxed Casual",
+        "Black Tie",
+        "White Tie"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Yalnız cuma uygulanan serbest giyim Casual Friday'dir. Smart casual'daki \"smart\" derli toplu, düzgün anlamındadır.",
+      "onemli": [
+        "9.7"
+      ]
+    },
+    {
+      "id": "imaj-09-50",
+      "soru": "\"Business Casual\" adlı kitapta serbest giyimi üç ayrı modelle inceleyen yazarlar kimlerdir?",
+      "secenekler": [
+        "Jones ve Pittman",
+        "Susan Bixler ve Özlem Çakır",
+        "Ilene Amiel ve Angie Micheal",
+        "Ertuğrul Özkök ve Güngör Uras",
+        "Wayne ve Ferris"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Serbest giyimin üç modelini Ilene Amiel ve Angie Micheal tanımlamıştır.",
+      "onemli": [
+        "9.8"
+      ]
+    },
+    {
+      "id": "imaj-09-51",
+      "soru": "Serbest giyimin en resmî modeli olan, geleneksel iş giyimine en yakın ve anahtar parçası ceket olan model hangisidir; hangi sektörlere önerilir?",
+      "secenekler": [
+        "Rahat serbest giyim – bilişim",
+        "Smart casual – turizm",
+        "Casual Friday – reklamcılık",
+        "Klasik serbest giyim – bankacılık, sigortacılık, hukuk gibi geleneksel sektörler",
+        "Relaxed casual – mimarlık"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Klasik serbest giyim en resmî modeldir, anahtar parçası cekettir ve geleneksel–konservatif sektörlere önerilir.",
+      "onemli": [
+        "9.9"
+      ]
+    },
+    {
+      "id": "imaj-09-52",
+      "soru": "Erkekler için anahtar parçası yakalı gömlek, kadınlar için 2–3 parçalı kıyafet olan ve yarı konservatif sektörlere önerilen serbest giyim modeli hangisidir?",
+      "secenekler": [
+        "Klasik serbest giyim",
+        "Kurumsal giyim",
+        "Rahat serbest giyim (relaxed casual)",
+        "Black tie",
+        "Spor, şık serbest giyim (smart casual)"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Smart casual modelinde anahtar parça erkekte yakalı gömlektir; turizm, sağlık, eğitim, reklamcılık gibi yarı konservatif sektörlere önerilir.",
+      "onemli": [
+        "9.10"
+      ]
+    },
+    {
+      "id": "imaj-09-53",
+      "soru": "Rahat serbest giyim (relaxed casual) modeliyle ilgili aşağıdakilerden hangisi doğrudur?",
+      "secenekler": [
+        "En az tercih edilen modeldir; erkekte anahtar parça kot pantolondur",
+        "Erkekte anahtar parça cekettir",
+        "Bankacılığa önerilir",
+        "En çok tercih edilen modeldir",
+        "Müşteri ziyaretlerinde en uygun modeldir"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Relaxed casual en az tercih edilen modeldir; anahtar parça kot pantolondur. Müşteri ziyaretine gidenler bu sektörde bile klasik serbest giyimi seçmelidir.",
+      "onemli": [
+        "9.11"
+      ]
+    },
+    {
+      "id": "imaj-09-54",
+      "soru": "Özlem Çakır'ın \"Profesyonel İş Yaşamında Kişisel İmaj\" araştırması hangi şirketle, nerede ve kaç yöneticiyle yapılmıştır?",
+      "secenekler": [
+        "Jackson Lewis – San Diego – 165",
+        "Pro Con GFK – İstanbul – 103",
+        "Eczacıbaşı – Ankara – 200",
+        "Pro Con GFK – New York – 165",
+        "İK Yönetimi Derneği – İzmir – 103"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Araştırma 2001'de Pro Con GFK ile İstanbul'da 103 yöneticiyle yapılmıştır. 165 kişilik araştırma Amiel ve Micheal'ın ABD çalışmasıdır.",
+      "onemli": [
+        "10.1"
+      ]
+    },
+    {
+      "id": "imaj-09-55",
+      "soru": "Pro Con GFK araştırmasına katılan kuruluşlarda serbest giyim ve yazılı giyim kodu uygulama oranları sırasıyla nedir?",
+      "secenekler": [
+        "%25 – %45",
+        "%87 – %99",
+        "%40 – %49",
+        "%31 – %29",
+        "%49 – %40"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Serbest giyim uygulama oranı %40, yazılı giyim kodu uygulama oranı %49'dur.",
+      "onemli": [
+        "10.2"
+      ]
+    },
+    {
+      "id": "imaj-09-56",
+      "soru": "Pro Con GFK araştırmasına göre serbest giyime en olumlu bakan ve yazılı giyim kodunun en yaygın olduğu sektörler sırasıyla hangileridir?",
+      "secenekler": [
+        "Geleneksel – yaratıcı",
+        "Hizmet – yaratıcı",
+        "Yaratıcı – hizmet",
+        "Yaratıcı – geleneksel",
+        "Geleneksel – hizmet"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Serbest giyime en olumlu bakan yaratıcı sektördür; en tutucu olan ve yazılı giyim kodunun en yaygın olduğu sektör ise gelenekseldir.",
+      "onemli": [
+        "10.3",
+        "10.4"
+      ]
+    },
+    {
+      "id": "imaj-09-57",
+      "soru": "Araştırmada yazılı giyim kodu uygulamasının olumsuz değerlendirilme nedenleri arasında ön sırada yer alan hangisidir?",
+      "secenekler": [
+        "Müşteride iyi izlenim yaratması",
+        "Ortak şirket kültürü oluşturması",
+        "Görev ve statülerin belirlenmesini sağlaması",
+        "Rahatsız edici giyim tarzlarını engellemesi",
+        "Sürekli resmî giyimin motivasyonu ve yaratıcılığı düşürmesi, tek tip giyimin monotonluk yaratması"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Olumsuz görüşlerin başında motivasyon ve yaratıcılığın düşmesi ile monotonluk gelir. Diğer şıklar giyim kodunun gerekçe ya da yararlarıdır.",
+      "onemli": [
+        "10.5"
+      ]
+    }
+  ]
+}
