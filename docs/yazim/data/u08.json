@@ -65,19 +65,21 @@
   "sorular": [
     {
       "id": "yazim-08-01",
-      "soru": "Noktalama işaretlerinin yazılı anlatımdaki temel işlevi aşağıdakilerden hangisidir?",
+      "soru": "Noktalama işaretlerinin işlevi nedir?",
       "secenekler": [
-        "Yalnızca bildirme cümlelerinin sonunu göstermek",
-        "Anlamı bilerek belirsizleştirmek",
-        "Okumayı kolaylaştırmak, duygu ve düşünceyi daha açık anlatmak ve yazıyı düzenlemek",
-        "Bağımsız cümleleri her durumda birbirinden ayırmak",
-        "Yalnızca açıklama yapılacağını haber vermek"
+        "Yazılı anlatımda, okumayı kolaylaştırmaya, duygu ve düşüncelerin daha açık anlatılmasına ve yazının düzenlenmesine yardımcı olur.",
+        "Bildirme ve isteme tümcelerinin sonuna eklenir.",
+        "Aralarında anlam ilişkisi bulunan bağımsız tümceleri ayırır.",
+        "Arkasından açıklama yapmak için kullanılır.",
+        "Anlamı muğlâklaştırır."
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Noktalama işaretleri okumayı kolaylaştırır, anlatımı açıklaştırır ve yazıyı düzenler. Diğer şıklar tek tek işaretlerin görevlerinden birini anlatır ya da yanlıştır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Noktalama işaretleri okumayı kolaylaştırır, anlatımı açıklaştırır ve yazıyı düzenler. Diğer şıklar tek tek işaretlerin görevlerinden birini anlatır ya da yanlıştır.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "yazim-08-02",
@@ -93,7 +95,8 @@
       "aciklama": "Doğru cevap A: Gereğinden fazla noktalama, yazarın derdini kelimelerle tam anlatamadığını gösterir; bu yüzden işaretler mantıkla ve gerektiği için kullanılmalıdır.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-03",
@@ -109,24 +112,27 @@
       "aciklama": "Doğru cevap D: Feyza Hepçilingirler, Banu Gümüştüs'ün noktalama işaretlerini kedi gözlerine benzettiğini aktarır. Melih Cevdet Anday'ın sözü noktalı virgülle ilgilidir.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-04",
-      "soru": "Aşağıdakilerden hangisi nokta işaretinin kullanıldığı yerlerden biri **değildir**?",
+      "soru": "Hangisi nokta işaretinin kullanıldığı yerlerden biri değildir?",
       "secenekler": [
-        "Kimi kısaltmalardan sonra",
-        "Sıra gösteren rakamlardan sonra",
-        "Saat ile dakika arasında",
-        "Cümle içinde eş görevli kelimeler arasında",
-        "Anlamca tam cümlelerin sonunda"
+        "Anlamca tam tümceler sonu.",
+        "Tümce içinde eş görevli sözcükler arasında.",
+        "Kimi kısaltmalardan sonra.",
+        "Sıra gösteren rakamlardan sonra.",
+        "Belli bir saatle artık dakikaları arasında."
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Eş görevli kelimeler arasına virgül konur. Kısaltmalar, sıra sayıları, saat–dakika ve tam cümle sonu noktanın kullanım yerleridir.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Eş görevli kelimeler arasına virgül konur. Kısaltmalar, sıra sayıları, saat–dakika ve tam cümle sonu noktanın kullanım yerleridir.",
       "onemli": [
         "2.2",
         "2.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "yazim-08-05",
@@ -142,7 +148,8 @@
       "aciklama": "Doğru cevap B: Nokta, cümlenin sınırını belirler ve alçalan tonu karşılar. Noktalı virgül ise yükselen tonu karşılar.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-06",
@@ -158,23 +165,26 @@
       "aciklama": "Doğru cevap E: Rakamlar arasında nokta çarpı işareti yerine kullanılabilir; ayrıca alt bölümleri gösteren rakam ve harflerden sonra konur (burada kapama ayracı da olur).",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-07",
-      "soru": "Aşağıdakilerden hangisi virgülün kullanıldığı yerlerden biridir?",
+      "soru": "Hangisi virgül işaretinin kullanıldığı yerlerden biridir?",
       "secenekler": [
-        "Alıntılarda tırnak işaretinden önce",
-        "Yazılarda ve mektuplarda seslenme kelimelerinden sonra",
-        "Cümle değerindeki anlatımların sonunda",
-        "Rakamlar arasında çarpı işareti yerine",
-        "Anlamca birbirini tamamlayan bağımsız cümleler arasında"
+        "Tümce değerinde olan anlatımların sonunda.",
+        "Anlamca birbirine bağlı ve birbirini tamamlayan tümceler arası.",
+        "Yazılarda, mektuplarda seslenme sözcüklerinden sonra.",
+        "Alıntılarda tırnak iminden önce.",
+        "Rakamlar arasında çarpı imi yerine."
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: \"Sayın Müdürüm,\" gibi seslenmelerden sonra virgül konur. Alıntıdan önce iki nokta, cümle değerindeki anlatımlardan sonra ve çarpı yerine nokta, tamamlayan bağımsız cümleler arasına noktalı virgül konur.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Sayın Müdürüm,\" gibi seslenmelerden sonra virgül konur. Alıntıdan önce iki nokta, cümle değerindeki anlatımlardan sonra ve çarpı yerine nokta, tamamlayan bağımsız cümleler arasına noktalı virgül konur.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "yazim-08-08",
@@ -190,7 +200,8 @@
       "aciklama": "Doğru cevap A: Yüklemleri ayrı olan sıralı cümleler virgülle ayrılmıştır. Virgül eş görevli kelime ve öbekler arasında da kullanılır.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-09",
@@ -206,23 +217,26 @@
       "aciklama": "Doğru cevap E: Virgüller, cümleye açıklama katan ara sözün başında ve sonunda kullanılmıştır. Vurgulanmak istenen özne ya da tümleçten sonra da virgül konur.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-10",
-      "soru": "Bir şiir parçasında virgül; eş görevli kelime öbeklerini ayırmak, ara sözü ayırmak, vurgulanan ögeyi belirtmek ve sıralı cümleleri ayırmak için kullanılmış, ama hiç aktarma yapılmamıştır. Bu parçada virgülün hangi işlevine örnek **yoktur**?",
+      "soru": "Eğer o şiirler, o romanlar, o öyküler, o tiyatro yapıtları olmasaydı, söylemek bile fazla, duygularımız daha az bilinecek, bilgilerimiz daha az olacaktı. Çünkü edebiyat, daha iyi duymamızı, daha iyi düşünmemizi sağlar. Daha doğru, daha insanca yaşamamıza yardımcı olur. Bu parçada, virgülün işlevleriyle ilgili olarak aşağıda verilenlerden hangisine uygun bir örnek yoktur?",
       "secenekler": [
-        "Tırnak içine alınmamış aktarma sözün bittiği yeri gösterme",
+        "Özel olarak vurgulanması gereken bir öğeyi belirtme",
         "Ara sözleri ayırma",
-        "Art arda gelen eş görevli kelime öbeklerini ayırma",
-        "Özellikle vurgulanmak istenen ögeyi belirtme",
+        "Art arda sıralanan eş görevli sözcük kümelerini ayırma",
+        "Tırnak içinde verilmeyen aktarma cümlelerini belirtme",
         "Sıralı cümleleri birbirinden ayırma"
       ],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: Tırnak içine alınmamış aktarmalarda sözün bittiği yere virgül konur (ör. \"Yarın gelirim, dedi.\"); parçada aktarma olmadığı için bu işleve örnek yoktur.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Tırnak içine alınmamış aktarmalarda sözün bittiği yere virgül konur (ör. \"Yarın gelirim, dedi.\"); parçada aktarma olmadığı için bu işleve örnek yoktur.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "yazim-08-11",
@@ -239,7 +253,8 @@
       "onemli": [
         "3.5",
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-12",
@@ -255,23 +270,26 @@
       "aciklama": "Doğru cevap C: Noktalı virgül yükselen tonu karşılar ve anlamca bağlı bağımsız cümleleri ayırır. Nokta ise alçalan tonu karşılar.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-13",
-      "soru": "I. Dost, gücümü ( ) düşman, görevlerimi gösterir.\nII. İnsanı yoran ( ) çoğu zaman kendi kaygısıdır.\nIII. Akıllı kişi ( ) aynı hatayı iki kez yapmaz.\nIV. Mutluluk ( ) çoğu zaman küçük şeylerdedir.\nV. Yorgundum ( ) işe gitmedim.\nNumaralı cümlelerin hangisinde ayraçla gösterilen yere noktalı virgül getirilmelidir?",
+      "soru": "I. Dost, gücümü ( ) düşman, görevlerimi gösterir.\nII. Bedenimizi hasta eden ( ) ruhumuzun baskısıdır.\nIII. İnsan akılla pir olur ( ) saçı sakalı ağartmakla değil\nIV. Akıllı insan ( ) iki kez bir taşa dokunmaz.\nV. Büyük mutluluklar ( ) büyük acıların yanı başındadır.\nYukarıda numaralanmış cümlelerin hangisinde, parantezle ( ) gösterilen yere noktalı virgül (;) getirilmelidir?",
       "secenekler": [
-        "II",
-        "III",
-        "IV",
-        "V",
-        "I"
+        "I.",
+        "II.",
+        "III.",
+        "IV.",
+        "V."
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: I. cümlede ögeleri arasında virgül bulunan iki sıralı cümle vardır; bunlar noktalı virgülle ayrılır. Diğerlerinde virgül ya da hiç işaret gerekir.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: I. cümlede ögeleri arasında virgül bulunan iki sıralı cümle vardır; bunlar noktalı virgülle ayrılır. Diğerlerinde virgül ya da hiç işaret gerekir.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "yazim-08-14",
@@ -288,7 +306,8 @@
       "onemli": [
         "4.2",
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-15",
@@ -304,57 +323,64 @@
       "aciklama": "Doğru cevap D: Söz, noktalı virgül için Melih Cevdet Anday'a aittir.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-16",
-      "soru": "Aşağıdakilerden hangisi iki nokta işaretinin kullanıldığı yerlerden biri **değildir**?",
+      "soru": "Hangisi iki nokta işaretinin kullanıldığı yerlerden biri değildir?",
       "secenekler": [
-        "Alıntıların baş tarafından çıkarılmış sözlerin yerine",
-        "Alıntılarda tırnak işaretinden önce",
-        "Açıklama ya da örnek verilecek cümlenin sonunda",
-        "Bölme işleminde bölünen ile bölen arasında",
-        "Konuşma çizgisinden önce"
+        "Arkasından açıklama yapılacak ya da örnek verilecek tümcenin sonu.",
+        "Alıntılarda, tırnak iminden önce.",
+        "Yazı içinde bir kişinin konuşmasını göstermek için kullanılan “ - “ iminden önce.",
+        "Matematiksel bölme işleminde, bölünenle bölen arası.",
+        "Alıntıların, baş tarafından çıkarılmış sözlerin yerine."
       ],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: Alıntının baş tarafından çıkarılan sözler yerine üç nokta konur. Diğer şıklar iki noktanın kullanım yerleridir.",
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Alıntının baş tarafından çıkarılan sözler yerine üç nokta konur. Diğer şıklar iki noktanın kullanım yerleridir.",
       "onemli": [
         "5.1",
         "6.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "yazim-08-17",
-      "soru": "\"Hayatta zor olan üç şey vardır ( ) Bir sırrı saklamak ( ) bir kırgınlığı unutmak ( ) boş zamanı iyi kullanmak ( )\"\nAyraçlarla gösterilen yerlere sırasıyla hangi işaretler getirilmelidir?",
+      "soru": "Hayatta güç olan üç şey vardır ( ) Bir sırrı saklamak ( ) bir yarayı unutmak ( ) boş zamanı kullanmak ( ) Yukarıda parantezlerle belirtilen yerlere aşağıdakilerden hangisinde verilen noktalama işaretleri getirilmelidir?",
       "secenekler": [
-        "(;) (,) (,) (.)",
-        "(:) (;) (,) (…)",
         "(:) (,) (,) (.)",
+        "(:) (;) (,) (…)",
+        "(;) (,) (,) (.)",
         "(.) (,) (,) (.)",
         "(.) (;) (;) (…)"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Açıklama öncesinde iki nokta, sıralanan eş görevli öbekler arasında virgül, cümle sonunda nokta gelir. İki noktadan sonraki bölüm cümle değerinde olduğu için büyük harfle başlamıştır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Açıklama öncesinde iki nokta, sıralanan eş görevli öbekler arasında virgül, cümle sonunda nokta gelir. İki noktadan sonraki bölüm cümle değerinde olduğu için büyük harfle başlamıştır.",
       "onemli": [
         "5.2",
         "5.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "yazim-08-18",
-      "soru": "\"Cahillik üç türlüdür( ) Hiçbir şey bilmemek( ) gerekeni bilmemek ve gereksiz şeyleri bilmek( )\" cümlesinde boşluklara sırasıyla hangi işaretler gelmelidir?",
+      "soru": "Cahillik üç türlüdür( ) Hiçbir şey bilmemek( ) gerekeni bilmemek ve bir sürü gereksiz şeyleri bilmek( ) Yukarıdaki cümlede parantezlerle boş bırakılan yerlere sırasıyla aşağıdaki noktalama işaretlerinden hangileri getirilmelidir?",
       "secenekler": [
         "(.) (,) (.)",
         "(:) (,) (…)",
         "(:) (;) (.)",
-        "(;) (.) (:)",
+        "(;)(.)(:)",
         "(:) (,) (.)"
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Açıklamadan önce iki nokta, sıralananlar arasında virgül, cümle sonunda nokta gelir. Cümle bitmiş olduğu için üç nokta uygun değildir.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "yazim-08-19",
@@ -370,7 +396,8 @@
       "aciklama": "Doğru cevap A: Üç nokta, yazıda açıklanmak istenmeyen ad ve kelimelerin yerine konur; adın baş harfinden sonra da kullanılabilir (A…'da).",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-20",
@@ -386,23 +413,26 @@
       "aciklama": "Doğru cevap D: Sıra noktalar alıntıdaki atlanmış bölümleri gösterir ve ayraç içinde de kullanılabilir.",
       "onemli": [
         "6.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-21",
-      "soru": "Aşağıdakilerin hangisinde noktalama işareti yanlış kullanılmıştır?",
+      "soru": "Hangisinde noktalama işareti yanlış kullanılmıştır?",
       "secenekler": [
         "18.10.1986",
-        "Bu yaz çok yorgundum; ama dinlenemedim.",
+        "Köyümüzde, bizi bekleyenlerin bulunduğunu hiç unutma.",
+        "Bu yaz çok yorgundum; ama kısa bir dinlenme olanağı bile bulamadım.",
         "Ay, ayağıma bastınız.",
-        "Gitmeyeceksin demek?",
-        "Köyümüzde, bizi bekleyenler olduğunu unutmadım."
+        "Gitmeyeceksin demek?"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: \"Ay\" bir ünlemdir; ardından ünlem işareti gelmelidir (Ay! ayağıma bastınız). Diğerlerinde tarih noktası, noktalı virgül, soru işareti ve vurgu virgülü doğrudur.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Ay\" bir ünlemdir; ardından ünlem işareti gelmelidir (Ay! ayağıma bastınız). Diğerlerinde tarih noktası, noktalı virgül, soru işareti ve vurgu virgülü doğrudur.",
       "onemli": [
         "7.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "yazim-08-22",
@@ -418,7 +448,8 @@
       "aciklama": "Doğru cevap B: Kesin olduğuna inanılmayan bilgilerin yanına ayraç içinde soru işareti konur. Alay ve küçümseme için ayraç içinde ünlem (!) kullanılır.",
       "onemli": [
         "7.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-23",
@@ -434,7 +465,8 @@
       "aciklama": "Doğru cevap C: Anlamca birbirini tamamlayan soru cümleleri virgülle ayrılır ve soru işareti yalnızca en sona konur.",
       "onemli": [
         "7.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-24",
@@ -450,7 +482,8 @@
       "aciklama": "Doğru cevap D: Ayraç içindeki ünlem işareti şaşma, küçümseme, alay ya da güvensizlik bildirir; bu amaçla soru işaretiyle birlikte (!?) de kullanılabilir.",
       "onemli": [
         "7.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-25",
@@ -466,7 +499,8 @@
       "aciklama": "Doğru cevap E: Soru işareti de ünlem işareti de gerektiğinde yazı başlıklarında kullanılabilir.",
       "onemli": [
         "7.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-26",
@@ -482,7 +516,8 @@
       "aciklama": "Doğru cevap A: Bu kullanımda tırnak işaretine \"denden\" denir.",
       "onemli": [
         "8.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-27",
@@ -499,7 +534,8 @@
       "onemli": [
         "8.1",
         "8.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-28",
@@ -515,7 +551,8 @@
       "aciklama": "Doğru cevap E: Alıntı içindeki alıntı tek tırnakla gösterilir.",
       "onemli": [
         "8.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-29",
@@ -531,7 +568,8 @@
       "aciklama": "Doğru cevap A: Ayraç içindeki açıklamaya yapılan ek açıklama köşeli ayraç içinde gösterilir.",
       "onemli": [
         "9.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-30",
@@ -547,7 +585,8 @@
       "aciklama": "Doğru cevap A: Ayraç açıklayıcı sözler ve ara sözler için kullanılır; açıklanan kelimenin çekim eki ayraç kapandıktan sonra gelebilir.",
       "onemli": [
         "9.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-31",
@@ -564,7 +603,8 @@
       "onemli": [
         "10.1",
         "10.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-32",
@@ -580,7 +620,8 @@
       "aciklama": "Doğru cevap C: \"Aile, -gil\" anlamı veren -ler kesmeyle ayrılmaz; \"benzerleri\" anlamı veren -ler kesmeyle ayrılır.",
       "onemli": [
         "10.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-33",
@@ -596,7 +637,8 @@
       "aciklama": "Doğru cevap B: Ünitede özellikle \"meb'us\" değil \"mebus\" yazılacağı belirtilir. Aile anlamlı -ler ve özel adlardan türeyen kelimelerde kesme kullanılmaz. Kesme ancak söyleyişte düşen ünlünün yerine konur (Karac'oğlan).",
       "onemli": [
         "10.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-34",
@@ -612,7 +654,8 @@
       "aciklama": "Doğru cevap D: Tarihler arasında başlangıç–bitiş, Yunan-Roma'da ortaklık, Alman-Fransız'da karşıtlık bildirilir.",
       "onemli": [
         "11.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-35",
@@ -628,23 +671,26 @@
       "aciklama": "Doğru cevap D: Ara sözler virgüllerle, ayraç içinde ya da iki kısa çizgi arasında gösterilebilir.",
       "onemli": [
         "11.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-08-36",
-      "soru": "\"Çalışkan bir öğrenciyi geliştirmek isterseniz ( ) ona zor görevler verin ( ) çekingen bir öğrenciyi kazanmak isterseniz ( ) onu cesaretlendirin.\"\nAyraçlarla gösterilen yerlere sırasıyla hangi işaretler getirilmelidir?",
+      "soru": "Olgun bir insanı dost edinmek isterseniz ( ) eleştirin ( ) basit bir adamı dost edinmek isterseniz ( ) methedin. Yukarıda parantezlerle belirtilen yerlere aşağıdakilerden hangisinde verilen noktalama işaretleri getirilmelidir?",
       "secenekler": [
-        "(;) (:) (;)",
-        "(,) (:) (,)",
         "(,) (;) (;)",
-        "(:) (,) (;)",
-        "(,) (;) (,)"
+        "(,) (;) (,)",
+        "(,) (:) (,)",
+        "(;) (:) (;)",
+        "(;) (;) (;)"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Ögeler arasında virgül, iki sıralı cümle arasında noktalı virgül kullanılır; ikinci cümlenin ögesi yine virgülle ayrılır.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Ögeler arasında virgül, iki sıralı cümle arasında noktalı virgül kullanılır; ikinci cümlenin ögesi yine virgülle ayrılır.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "yazim-08-37",
@@ -661,7 +707,8 @@
       "onemli": [
         "4.4",
         "5.2"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

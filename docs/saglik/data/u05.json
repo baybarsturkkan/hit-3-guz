@@ -1,20 +1,62 @@
 {
   "unite": 5,
   "kartlar": [
-    { "on": "Osmanlı'da sağlık hizmetinin yönü", "arka": "19. yüzyıl başına kadar orduya yönelik; halka hizmet şifahaneler ve özel hekimlerce (Selçuklu geleneği)." },
-    { "on": "Reisül Etibba'lık", "arka": "Hekimbaşılık; Osmanlı'da sağlıktan sorumlu tek devlet kurumu. 19. yüzyılda yerine Batılı yapılar geldi." },
-    { "on": "Memleket tabipliği / hükümet tabipliği", "arka": "1871: memleket tabipliği.\n1913: hükümet tabipliği; illerde sağlık müdürlükleri, bulaşıcı hastalık ve çevre sağlığı ilk kez taşrada." },
-    { "on": "Dahiliye ve Sıhhiye Nezareti (1914)", "arka": "Sağlığın ilk kez bakanlık düzeyinde yönetimi; Sıhhiye Müdüriyeti Umumiyesi, Karantina İdaresi, Hicaz Sıhhiye İdaresi." },
-    { "on": "Mayıs 1920 – Adnan Adıvar", "arka": "Sıhhiye ve Muavenatı İçtimaiye Vekâleti (Sağlık ve Sosyal Yardım Bakanlığı); o dönem dünyada çok az sağlık bakanlığı vardı." },
-    { "on": "Tıphane-i Amire", "arka": "II. Mahmut, 14 Mart 1827; gelişerek İstanbul Üniversitesi Tıp Fakültesi oldu." },
-    { "on": "Umumi Hıfzısıhha Kanunu", "arka": "1930; koruyucu sağlık hizmetlerinin anayasası, dönemin en kritik gelişmesi." },
-    { "on": "Sağlık mevzuatının sacayağı", "arka": "1928 Tababet ve Şuabatı Kanunu, 1930 Umumi Hıfzısıhha Kanunu, 1936 Sağlık Bakanlığı Teşkilat Kanunu." },
-    { "on": "Hıfzısıhha Müessesesi tarihçesi", "arka": "1928 kuruldu; 1941'de Enstitü ve Mektep olarak ikiye ayrıldı; 1983'te okul kapandı." },
-    { "on": "Hıfzısıhha okullarının özellikleri", "arka": "Çoğu özerk akademik kuruluş; halk sağlığı eğitimi, araştırması ve bakanlığa danışmanlık; lisansüstü/doktora, yalnız hekimlere değil." },
-    { "on": "Birinci On Yıllık Millî Sağlık Planı", "arka": "1946; nitelikliydi ama sağlık merkezleri ilçelerde açıldığı için tam uygulanamadı." },
-    { "on": "1940'lardan 1960'lara", "arka": "Tedaviye yönelim, koruyucu hizmetler ikinci planda; hastanecilik Sağlık Bakanlığı'na geçti; uluslararası kuruluşların etkisi." },
-    { "on": "1961 Anayasası md. 49", "arka": "Sağlık hakkı sosyal hak; devlet herkesin beden ve ruh sağlığı içinde yaşamasını ve tıbbi bakım görmesini sağlamakla ödevli." },
-    { "on": "224 sayılı kanun ve başarısızlığı", "arka": "Sağlık hizmetlerinin sosyalleştirilmesi; 1961 Anayasası'ndan 8 ay önce. Dirican: temel neden yönetim yetersizliği." }
+    {
+      "on": "Osmanlı'da sağlık hizmetinin yönü",
+      "arka": "19. yüzyıl başına kadar orduya yönelik; halka hizmet şifahaneler ve özel hekimlerce (Selçuklu geleneği)."
+    },
+    {
+      "on": "Reisül Etibba'lık",
+      "arka": "Hekimbaşılık; Osmanlı'da sağlıktan sorumlu tek devlet kurumu. 19. yüzyılda yerine Batılı yapılar geldi."
+    },
+    {
+      "on": "Memleket tabipliği / hükümet tabipliği",
+      "arka": "1871: memleket tabipliği.\n1913: hükümet tabipliği; illerde sağlık müdürlükleri, bulaşıcı hastalık ve çevre sağlığı ilk kez taşrada."
+    },
+    {
+      "on": "Dahiliye ve Sıhhiye Nezareti (1914)",
+      "arka": "Sağlığın ilk kez bakanlık düzeyinde yönetimi; Sıhhiye Müdüriyeti Umumiyesi, Karantina İdaresi, Hicaz Sıhhiye İdaresi."
+    },
+    {
+      "on": "Mayıs 1920 – Adnan Adıvar",
+      "arka": "Sıhhiye ve Muavenatı İçtimaiye Vekâleti (Sağlık ve Sosyal Yardım Bakanlığı); o dönem dünyada çok az sağlık bakanlığı vardı."
+    },
+    {
+      "on": "Tıphane-i Amire",
+      "arka": "II. Mahmut, 14 Mart 1827; gelişerek İstanbul Üniversitesi Tıp Fakültesi oldu."
+    },
+    {
+      "on": "Umumi Hıfzısıhha Kanunu",
+      "arka": "1930; koruyucu sağlık hizmetlerinin anayasası, dönemin en kritik gelişmesi."
+    },
+    {
+      "on": "Sağlık mevzuatının sacayağı",
+      "arka": "1928 Tababet ve Şuabatı Kanunu, 1930 Umumi Hıfzısıhha Kanunu, 1936 Sağlık Bakanlığı Teşkilat Kanunu."
+    },
+    {
+      "on": "Hıfzısıhha Müessesesi tarihçesi",
+      "arka": "1928 kuruldu; 1941'de Enstitü ve Mektep olarak ikiye ayrıldı; 1983'te okul kapandı."
+    },
+    {
+      "on": "Hıfzısıhha okullarının özellikleri",
+      "arka": "Çoğu özerk akademik kuruluş; halk sağlığı eğitimi, araştırması ve bakanlığa danışmanlık; lisansüstü/doktora, yalnız hekimlere değil."
+    },
+    {
+      "on": "Birinci On Yıllık Millî Sağlık Planı",
+      "arka": "1946; nitelikliydi ama sağlık merkezleri ilçelerde açıldığı için tam uygulanamadı."
+    },
+    {
+      "on": "1940'lardan 1960'lara",
+      "arka": "Tedaviye yönelim, koruyucu hizmetler ikinci planda; hastanecilik Sağlık Bakanlığı'na geçti; uluslararası kuruluşların etkisi."
+    },
+    {
+      "on": "1961 Anayasası md. 49",
+      "arka": "Sağlık hakkı sosyal hak; devlet herkesin beden ve ruh sağlığı içinde yaşamasını ve tıbbi bakım görmesini sağlamakla ödevli."
+    },
+    {
+      "on": "224 sayılı kanun ve başarısızlığı",
+      "arka": "Sağlık hizmetlerinin sosyalleştirilmesi; 1961 Anayasası'ndan 8 ay önce. Dirican: temel neden yönetim yetersizliği."
+    }
   ],
   "sorular": [
     {
@@ -29,37 +71,62 @@
       ],
       "cevap": 0,
       "aciklama": "Osmanlı'da sağlık hizmetleri 19. yüzyıl başına kadar orduya yönelikti; halka hizmet yöneticilerin ve hayırsever zenginlerin kurduğu şifahanelerle ya da özel hekimlerce verilirdi. Bu, Selçuklu geleneğinin sürdürülmesidir.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-02",
       "soru": "Osmanlı devlet örgütlenmesinde sağlık hizmetlerinin yürütülmesinden sorumlu tek kurum hangisiydi?",
-      "secenekler": ["Sıhhiye Nezareti", "Reisül Etibba'lık (Hekimbaşılık)", "Karantina İdaresi", "Tıphane-i Amire", "Hıfzısıhha Müessesesi"],
+      "secenekler": [
+        "Sıhhiye Nezareti",
+        "Reisül Etibba'lık (Hekimbaşılık)",
+        "Karantina İdaresi",
+        "Tıphane-i Amire",
+        "Hıfzısıhha Müessesesi"
+      ],
       "cevap": 1,
       "aciklama": "Osmanlı'da sağlık hizmetlerinden sorumlu tek kurum Reisül Etibba'lık, yani Hekimbaşılık kurumuydu.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-03",
-      "soru": "Osmanlı'da sağlık hizmetlerinin örgütlenmesiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Osmanlı’da sağlık hizmetlerinin örgütlenmesi ile ilgili ifadelerden hangisi doğru değildir?",
       "secenekler": [
-        "Sağlık hizmetleri 19. yüzyıl başına kadar orduya yönelikti.",
-        "Halka yönelik hizmetler hayırsever zenginlerin kurduğu şifahanelerle yürütülürdü.",
-        "19. yüzyıldan itibaren uluslararası kapitalizmin etkisine girilmesine rağmen sağlık Batılı yaklaşımlardan etkilenmemiştir.",
-        "Hekimbaşılık sağlıktan sorumlu tek kurumdu.",
-        "19. yüzyılda Hekimbaşılığın yerine Batılı yapılar getirildi."
+        "Osmanlı’da sağlık hizmetleri özellikle 19. yüzyılın başlangıcına kadar orduya yönelik olmuştur.",
+        "19. yüzyılın başlangıcına kadar Osmanlı’da halka yönelik sağlık hizmetleri, yöneticilerin ve hayırsever zenginlerin kurduğu hastane ve şifahanelerle ya da özel tababet yapan hekimlerce yürütülmüştür.",
+        "Osmanlı’da devlet örgütlenmesi içinde yer alan Reisül Etibba’lık Kurumu (Hekimbaşılık), 19. yüzyılın başlangıcına kadar sağlık hizmetlerinin yürütülmesinden sorumlu tek kurumdu.",
+        "19. yüzyıldan itibaren Osmanlı uluslararası kapitalizmin etkisi altına girmesine rağmen sağlık alanında Batılı yaklaşımların etkisine girmemiştir.",
+        "19. yüzyıldan itibaren Osmanlı’da sağlık alanında Batılı yaklaşımların etkisine girilmiş ve bu çerçevede Hekimbaşılık kurumunun yerine Batılı yapılar getirilmiştir."
       ],
-      "cevap": 2,
+      "cevap": 3,
       "aciklama": "19. yüzyıldan itibaren uluslararası kapitalizmin etkisiyle sağlık alanı da Batılı yaklaşımların etkisine girmiş, Hekimbaşılığın yerine Batılı yapılar getirilmiştir.",
-      "onemli": ["1.3"]
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-05-04",
       "soru": "Osmanlı'da halka sunulan sağlık hizmetleri 1871'den itibaren hangi yapı altında örgütlenmiştir?",
-      "secenekler": ["Hükümet tabipliği", "Sağlık ocakları", "Hekimbaşılık", "Memleket tabipliği", "Sağlık müdürlükleri"],
+      "secenekler": [
+        "Hükümet tabipliği",
+        "Sağlık ocakları",
+        "Hekimbaşılık",
+        "Memleket tabipliği",
+        "Sağlık müdürlükleri"
+      ],
       "cevap": 3,
       "aciklama": "1871'den itibaren hizmetler \"memleket tabipliği\" altında örgütlenmiştir; 1913'te bunun yerine \"hükümet tabipliği\" kavramına geçilmiştir.",
-      "onemli": ["1.4"]
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-05",
@@ -73,7 +140,10 @@
       ],
       "cevap": 4,
       "aciklama": "1913'te illerde sağlık müdürlükleri kurulmuş, hükümet tabipliğine geçilmiş ve bulaşıcı hastalıklar ile çevre sağlığı işleri ilk kez taşraya ulaştırılmıştır.",
-      "onemli": ["1.5"]
+      "onemli": [
+        "1.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-06",
@@ -87,21 +157,28 @@
       ],
       "cevap": 0,
       "aciklama": "Nezaret üç kuruluştan oluşuyordu: Sıhhiye Müdüriyeti Umumiyesi, Karantina İdaresi ve Hicaz Sıhhiye İdaresi. Tıphane-i Amire 1827'de II. Mahmut'un açtığı tıp okuludur.",
-      "onemli": ["1.6"]
+      "onemli": [
+        "1.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-07",
-      "soru": "TBMM'nin açılmasından sonra Adnan Adıvar ile kurulan Sıhhiye ve Muavenatı İçtimaiye Vekâleti (Mayıs 1920) neden önemli bir gelişmedir?",
+      "soru": "TBMM ilanından sonra oluşan hükümette, Adnan Adıvar ile başlatılan, Sıhhiye ve Muavenatı İçtimaiye Vekaleti’nin (Sağlık ve Sosyal Yardım Bakanlığı’nın) kurulması hangi nedenle önemlidir?",
       "secenekler": [
-        "Aynı tarihlerde dünyada hiçbir ülkede sağlık bakanlığı olmadığı için",
-        "Aynı tarihlerde dünyada sağlık bakanlığı olan ülke sayısı çok az olduğu için",
-        "Aynı tarihlerde dünyadaki pek çok ülkede sağlık bakanlıkları zaten kurulmuş olduğu için",
-        "Başka ülkelerdeki sağlık bakanlıkları çok yetersiz olduğu için",
-        "Dünya Sağlık Örgütü'nün desteğiyle kurulduğu için"
+        "Aynı tarihlerde dünyada hiçbir ülkede sağlık bakanlığı olmaması nedeniyle.",
+        "Aynı tarihlerde dünyada pek çok ülkede sağlık bakanlıklarının zaten kurulmuş olması nedeniyle.",
+        "Aynı tarihlerde dünyadaki sağlık bakanlıklarının sayısının çok az olması nedeniyle.",
+        "Aynı tarihlerde dünyanın başka ülkelerindeki sağlık bakanlıklarının çok yetersiz olması nedeniyle.",
+        "b ve d"
       ],
-      "cevap": 1,
+      "cevap": 2,
       "aciklama": "Bakanlığın kurulması, aynı tarihlerde dünyada sağlık bakanlığı olan ülkelerin çok az olması nedeniyle önemlidir; hiç olmadığı söylenmez.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "saglik-05-08",
@@ -115,51 +192,81 @@
       ],
       "cevap": 2,
       "aciklama": "Dönemin bakanlığı bulaşıcı hastalıklarla mücadele ve göç–savaş nedeniyle öksüz kalan çocukların bakımı gibi sosyal sorunlara ağırlık vermiştir.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-09",
-      "soru": "Türkiye'de 1923'e gelindiğinde sağlık alanıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Türkiye’de sağlık alanında 1923’lere gelindiğinde yaşananlarla ilgili ifadelerden hangisi doğru değildir?",
       "secenekler": [
-        "Devletin sağlık örgütü yetersizdi.",
-        "Geleneksel bakanlık yapısı yeniden yapılandırıldı.",
-        "Yeni bir kuşak yaratarak yeni bir toplumun kurulmasına katkı hedeflendi.",
-        "Dönemin en önemli etkinliği kanserle mücadeleydi.",
-        "Savaş ve bulaşıcı hastalıklarla kırılan nüfusun kurtarılması hedeflendi."
+        "1923’e gelindiğinde devletin sağlık örgütü yetersizdir.",
+        "1923’e gelindiğinde geleneksel bakanlık yapısı yeniden yapılandırılmıştır.",
+        "1923’e gelindiğinde, dönemin en önemli etkinliği kanserle mücadele olmuştur.",
+        "1923’e gelindiğinde, dönemin en önemli etkinliği bulaşıcı hastalıklarla mücadele olmuştur.",
+        "1923’e gelindiğinde bakanlık yeni bir kuşak yaratarak yeni bir toplum kurulmasına katkıda bulunmayı hedeflemiştir."
       ],
-      "cevap": 3,
+      "cevap": 2,
       "aciklama": "Dönemin en önemli etkinliği kanserle değil, bulaşıcı hastalıklarla mücadeleydi.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "saglik-05-10",
       "soru": "Osmanlı'da Fatih'le başlayan ve tüm Osmanlı döneminde süren ruh sağlığı kurumları hangi yıl Sağlık Bakanlığı'na devredilmiştir?",
-      "secenekler": ["1913", "1920", "1923", "1930", "1924"],
+      "secenekler": [
+        "1913",
+        "1920",
+        "1923",
+        "1930",
+        "1924"
+      ],
       "cevap": 4,
       "aciklama": "Ruh sağlığı kurumları 1924'te Sağlık Bakanlığı'na devredilmiştir. Hekim dışı sağlık personeli yetiştirme de 1924'te resmîleşmiştir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-11",
       "soru": "II. Mahmut'un Batılılaşma süreci içinde 14 Mart 1827'de açtığı ve gelişerek İstanbul Üniversitesi Tıp Fakültesi'ne dönüşen kurum hangisidir?",
-      "secenekler": ["Tıphane-i Amire", "Hıfzısıhha Mektebi", "Darülfünun", "Sıhhiye Nezareti", "Karantina İdaresi"],
+      "secenekler": [
+        "Tıphane-i Amire",
+        "Hıfzısıhha Mektebi",
+        "Darülfünun",
+        "Sıhhiye Nezareti",
+        "Karantina İdaresi"
+      ],
       "cevap": 0,
       "aciklama": "14 Mart 1827'de açılan Tıphane-i Amire, gelişerek İstanbul Üniversitesi Tıp Fakültesi olmuştur.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-12",
-      "soru": "Türkiye'de sağlık alanının gelişimiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Türkiye’de sağlık alanının gelişimi ile ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Ruh sağlığı kurumları 1924'te Sağlık Bakanlığı'na devredilmiştir.",
-        "1940–1945 döneminin en önemli özelliği sağlık alt yapısının oluşması ve bugüne uzanan hukuksal çerçevenin çizilmesidir.",
-        "Tıphane-i Amire gelişerek İstanbul Üniversitesi Tıp Fakültesi olmuştur.",
-        "1930 Umumi Hıfzısıhha Kanunu koruyucu sağlık hizmetlerinin anayasasıdır.",
-        "1930–1939 döneminde sağlık alt yapısı oluşturulmuştur."
+        "Fatih’le başlayan, ruh sağlığı hastalıkları için kurum açılması bütün Osmanlı döneminde devam etmiş, bu kurumlar 1924’de Sağlık Bakanlığı’na devredilmiştir.",
+        "II. Mahmut’un Batılılaşma süreci bağlamında 14 Mart 1827’de açtığı “Tıphane-i Amire” gelişerek İstanbul Üniversitesi Tıp Fakültesi olmuştur.",
+        "Yasadan öte bir özelliğe sahip 1930 tarihli “Umumi Hıfzısıhha Kanunu” ülkedeki koruyucu sağlık hizmetlerinin Anayasası’dır ve dönemin en kritik gelişmelerinin başında gelmektedir.",
+        "1930-1939 döneminde sağlık alt yapısı oluşturulmuş ve sağlık alanının bugüne kadar uzanan hukuksal çerçevesi çizilmiştir.",
+        "1940-1945 döneminin en önemli özelliği sağlık alt yapısının oluşması ve sağlık alanının bugüne kadar uzanan hukuksal çerçevesinin çizilmesidir."
       ],
-      "cevap": 1,
+      "cevap": 4,
       "aciklama": "Alt yapının oluştuğu ve hukuksal çerçevenin çizildiği dönem 1930–1939'dur. 1940–1945'te ise savaş ekonomisi olumlu eğilimi kesintiye uğratmıştır.",
-      "onemli": ["2.6", "2.7"]
+      "onemli": [
+        "2.6",
+        "2.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-05-13",
@@ -173,7 +280,10 @@
       ],
       "cevap": 2,
       "aciklama": "Dönemin temel özelliği hizmetlerin koruyucu / halk sağlığı hizmetleri olarak görülmesi ve tedaviye az yer verilmesidir. Osmanlı dahil, hizmetlerin kırsala ulaştığı ilk dönemdir.",
-      "onemli": ["2.8"]
+      "onemli": [
+        "2.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-14",
@@ -187,7 +297,10 @@
       ],
       "cevap": 3,
       "aciklama": "Cumhuriyetin asıl sorunları bulaşıcı hastalıklar ve bebek ölümlülüğüydü; bu yüzden bulaşıcı hastalıklarla mücadele edilmiş ve doğumlar teşvik edilmiştir.",
-      "onemli": ["2.9"]
+      "onemli": [
+        "2.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-15",
@@ -201,7 +314,10 @@
       ],
       "cevap": 4,
       "aciklama": "Sacayağı 1928 Tababet Kanunu, 1930 Umumi Hıfzısıhha Kanunu ve 1936 Sağlık Bakanlığı Teşkilat Kanunu'dur. 224 sayılı kanun 1961 Anayasası'ndan 8 ay önce yürürlüğe girmiştir.",
-      "onemli": ["2.10"]
+      "onemli": [
+        "2.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-16",
@@ -215,21 +331,28 @@
       ],
       "cevap": 0,
       "aciklama": "Hükümet tabiplikleri, Osmanlı'nın memleket tabipliklerinin ve 1913'te başlatılan uygulamanın devamıdır; bu, sağlığın Osmanlı'nın son dönem izlerini taşıdığını gösterir.",
-      "onemli": ["2.11"]
+      "onemli": [
+        "2.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-17",
-      "soru": "Türkiye'de sağlık alanında 1940–1945 dönemiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Türkiye’de sağlık alanında 1940-1945 dönemi yaşananlarla ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Savaş ekonomisi sağlıkta olumlu giden eğilimi kesintiye uğrattı.",
-        "Sağlıkta olumlu giden eğilim bu dönemde daha da arttı.",
-        "İnsan gücü açısından önemli gelişme Hıfzısıhha Mektebi'nin kurulmasıdır.",
-        "1941'de bir kanunla Hıfzısıhha Müessesesi Enstitü ve Mektep olarak ikiye ayrıldı.",
-        "Savaş ekonomisi her şeye damgasını vurdu."
+        "1940-1945 dönemi iktisadi ve sosyal yaşamda olduğu gibi sağlık alanında da olumlu gelişmelerin kesilmesine yol açmıştır.",
+        "1940-1945 döneminde insan gücü açısından önemli bir gelişme Hıfzısıhha Mektebi’nin kurulmasıdır.",
+        "1941’de çıkarılan bir kanunla Hıfzısıhha Müessesesi, Enstitü ve Mektep olarak iki ayrı kuruluşa dönüştürülmüştür.",
+        "Sağlık alanında olumlu giden eğilim 1940-1945 döneminde daha da artmıştır.",
+        "1940-1945 döneminde her şeye damgasını vuran savaş ekonomisi sağlık alanında da olumlu giden eğilimi kesintiye uğratmıştır."
       ],
-      "cevap": 1,
+      "cevap": 3,
       "aciklama": "1940–1945'te savaş ekonomisi sağlıktaki olumlu eğilimi artırmamış, kesintiye uğratmıştır.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "saglik-05-18",
@@ -243,21 +366,28 @@
       ],
       "cevap": 2,
       "aciklama": "Dedeoğlu'na göre hıfzısıhha, sağlığın korunması anlamındadır ve halk sağlığı olarak anlaşılmalıdır.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-19",
-      "soru": "Hıfzısıhha Müessesesi ile ilgili aşağıdaki bilgilerden hangisi **yanlıştır**?",
+      "soru": "Hıfzısıhha Müessesesi ile ilgili aşağıdaki bilgilerden hangisi yanlıştır?",
       "secenekler": [
-        "Hıfzısıhha Müessesesi 1928'de kurulmuştur.",
-        "1941'de bir kanunla Enstitü ve Mektep olarak iki ayrı kuruluşa dönüştürülmüştür.",
-        "1950'den sonra Mektep'e destek azalmış, binaları tıp fakültelerine devredilmiştir.",
-        "Hıfzısıhha Müessesesi 1980'de kurulmuştur.",
-        "Okul 1983'te resmen kapanmıştır."
+        "Hıfzısıhha Müessesesi 1980’de kurulmuştur.",
+        "Hıfzısıhha Müessesesi 1928’de kurulmuştur.",
+        "Hıfzısıhha Müessesesi, 1941’de çıkarılan bir kanunla Enstitü ve Mektep olarak iki ayrı kuruluşa dönüştürülmüştür.",
+        "1950’den sonra Mektep’e destek azalmış ve binaları tıp fakültelerine devredilmiştir.",
+        "Hıfzısıhha, sağlığın korunması anlamındadır ve halk sağlığı olarak anlaşılmalıdır."
       ],
-      "cevap": 3,
+      "cevap": 0,
       "aciklama": "Hıfzısıhha Müessesesi 1928'de kurulmuştur; 1980 tarihi yanlıştır.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-05-20",
@@ -271,7 +401,10 @@
       ],
       "cevap": 4,
       "aciklama": "Her ülkede bir veya birden fazla hıfzısıhha okulu vardır; bunların pek azı üniversiteye bağlıdır, çoğu özerk akademik kuruluştur.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-21",
@@ -285,7 +418,10 @@
       ],
       "cevap": 0,
       "aciklama": "Hıfzısıhha okulları halk sağlığı eğitimi, araştırması, bakanlığa danışmanlık, politika–strateji geliştirme, planlama ve mevzuat hazırlamadan sorumludur; hastane işletmeciliği yapmaz.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-22",
@@ -299,7 +435,10 @@
       ],
       "cevap": 1,
       "aciklama": "Bu kurumlarda araştırma ve eğitim el ele gider; eğitim yalnız hekimlere yönelik değildir, genellikle lisansüstü ve doktora eğitimi verilir; öğretim üyeleri diğer sağlık kuruluşlarında da çalışabilir.",
-      "onemli": ["3.6"]
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-23",
@@ -313,21 +452,28 @@
       ],
       "cevap": 2,
       "aciklama": "Nitelikli halk sağlığı eğitim ve araştırmasının yapılması gereken yerler olan hıfzısıhha okulları artık Türkiye'de yoktur; bu durum yetersiz eğitim ve araştırmanın temel nedenlerindendir.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-24",
-      "soru": "Türkiye'de sağlık alanında 1946–1953 dönemiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Türkiye’de sağlık alanında 1946-1953 dönemi yaşananlarla ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "1946'da Birinci On Yıllık Millî Sağlık Planı benimsenmiştir.",
-        "Savaş sonrası sağlık sorunlarına acil çözüm arayışı bu planla yürütülmeye çalışılmıştır.",
-        "Plan oldukça nitelikliydi ama sağlık merkezleri genellikle ilçelerde açıldığı için tam uygulanamadı.",
-        "Birinci On Yıllık Millî Sağlık Planı tam olarak uygulanabilmiştir.",
-        "1945'ten sonra Sağlık Bakanlığı istikrarını yitirmeye başlamıştır."
+        "1946’da “Birinci On Yıllık Milli Sağlık Planı” benimsenmiştir.",
+        "Savaş sonrası sağlık sorunlarına acil çözüm bulma arayışı, 1946’da benimsenen “Birinci On Yıllık Milli Sağlık Planı” ile yürütülmeye çalışılmıştır.",
+        "1946’da benimsenen “Birinci On Yıllık Milli Sağlık Planı” tam olarak uygulanabilmiştir.",
+        "1946’da benimsenen “Birinci On Yıllık Sağlık Planı” oldukça nitelikli olmasına rağmen sağlık merkezlerinin genellikle ilçelerde açılmış olması sebebiyle tam olarak uygulanamamıştır.",
+        "1945’den sonra sağlık bakanlarının sık sık değişir olmasından dolayı Sağlık Bakanlığı istikrarını yitirmeye başlamıştır."
       ],
-      "cevap": 3,
+      "cevap": 2,
       "aciklama": "Plan nitelikli olmasına karşın sağlık merkezlerinin genellikle ilçelerde açılması nedeniyle tam uygulanamamıştır.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "saglik-05-25",
@@ -341,7 +487,10 @@
       ],
       "cevap": 4,
       "aciklama": "1946'da ülkenin ikinci tıp fakültesi olan Ankara Tıp Fakültesi açılmıştır. Ege Tıp Fakültesi ise 1955'te açılmıştır.",
-      "onemli": ["4.2"]
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-26",
@@ -355,21 +504,28 @@
       ],
       "cevap": 0,
       "aciklama": "1945'ten sonra sağlık bakanlarının sık sık değişmesi nedeniyle Sağlık Bakanlığı istikrarını yitirmeye başlamıştır.",
-      "onemli": ["4.3"]
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-27",
-      "soru": "Türkiye'de sağlık alanında 1950 sonrası gelişmelerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Türkiye’de sağlık alanında 1950 sonrasında yaşananlarla ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "1954–1961 döneminde sağlıkta uluslararası ilişkiler önemli yer tutmuştur.",
-        "1954–1961 döneminde sağlıkta henüz uluslararası kuruluşların yönlendirmesine girilmemiştir.",
-        "1950'lerin ortasında dünyaya açılma politikasıyla DSÖ ile ilişkiler başlamıştır.",
-        "1952'de Sağlık Bakanlığı bünyesinde Ana ve Çocuk Sağlığı Örgütü kurulmuştur.",
-        "Bu dönemde bazı alanlarda uluslararası kuruluşların yönlendirmesine girilmiştir."
+        "1954-1961 döneminde sağlık alanında uluslararası ilişkiler önemli bir yer tutmaktadır.",
+        "1954-1961 döneminde sağlıkta uluslararası kuruluşların yönlendirmesine henüz girilmiş değildir.",
+        "1954-1961 döneminde sağlıkta bazı alanlarda uluslararası kuruluşların yönlendirmesine girilmiştir.",
+        "1950’li yılların ortasında hükümetin dünyaya açılması politikası çerçevesinde Dünya Sağlık Örgütü ile ilişkiler başlamıştır.",
+        "1952 yılında DSÖ (Dünya Sağlık Örgütü) ve UNICEF ile ilişkiler gelişmiş ve buna paralel olarak Sağlık Bakanlığı bünyesinde Ana ve Çocuk Sağlığı Örgütü kurulmuştur."
       ],
       "cevap": 1,
       "aciklama": "1954–1961 döneminde sağlıkta bazı alanlarda uluslararası kuruluşların yönlendirmesine girilmiştir; \"henüz girilmemiştir\" ifadesi yanlıştır.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "saglik-05-28",
@@ -383,7 +539,10 @@
       ],
       "cevap": 2,
       "aciklama": "1952'de DSÖ ve UNICEF ile ilişkiler kapsamında Sağlık Bakanlığı bünyesinde Ana ve Çocuk Sağlığı Örgütü kurulmuştur.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-29",
@@ -397,21 +556,28 @@
       ],
       "cevap": 3,
       "aciklama": "Cumhuriyetin nüfus artışı politikasıyla çocuk ve genç nüfus çok artmış, küçük yaşlardaki sağlık sorunları daha ayrıntılı ele alınmayı gerektirmiş; bu yüzden nüfus artışını desteklemekten vazgeçilmiştir.",
-      "onemli": ["4.6"]
+      "onemli": [
+        "4.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-30",
-      "soru": "1940'lı yıllardan 1960'lı yıllara uzanan dönemde Türkiye'nin sağlık alanı için aşağıdakilerden hangisi söylenemez?",
+      "soru": "Hangisi Türkiye’de sağlık alanında 1940’lardan 1960’lara kadar olan dönemin özelliklerinden değildir?",
       "secenekler": [
-        "Koruyucu hekimlik çalışmaları terk edilmeye başlandı.",
-        "Tedavi edici hizmetlere yönelindi.",
-        "Uluslararası kuruluşların etkisine girildi.",
-        "Hastanecilik hizmetleri bütünüyle Sağlık Bakanlığı'na geçti.",
-        "Sağlıkta koruyucu hizmetlere yönelindi."
+        "Koruyucu hekimlik çalışmaları terk edilmeye başlanmıştır.",
+        "Sağlıkta tedavi edici hizmetlere yönelinmiştir.",
+        "Sağlıkta koruyucu hizmetlere yönelinmiştir.",
+        "Sağlıkta uluslararası kuruluşların etkisi altına girilmiştir.",
+        "Hastanecilik hizmetleri bütünüyle Sağlık Bakanlığı’na geçmiştir."
       ],
-      "cevap": 4,
+      "cevap": 2,
       "aciklama": "Bu dönemde tedavi hizmetlerine yönelindiği için koruyucu hizmetler ikinci plana atılmıştır; koruyucu hizmetlere yönelme bu dönemin özelliği değildir.",
-      "onemli": ["4.7"]
+      "onemli": [
+        "4.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "saglik-05-31",
@@ -425,7 +591,10 @@
       ],
       "cevap": 0,
       "aciklama": "Uluslararası kuruluşların etkisiyle UNICEF ile işbirliğinde kimyasal maddelerin yaygın alınması gibi olumsuz örnekler yaşanmış; Doğu Avrupa'dan etkilenen koruyucu hekimlik çalışmaları terk edilmeye başlanmıştır.",
-      "onemli": ["4.8"]
+      "onemli": [
+        "4.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-32",
@@ -439,7 +608,10 @@
       ],
       "cevap": 1,
       "aciklama": "Sağlık hakkı 1961 Anayasası'nın 49. maddesinde sosyal hak olarak düzenlenmiştir; devlet herkesin beden ve ruh sağlığı içinde yaşamasını ve tıbbi bakım görmesini sağlamakla ödevlidir.",
-      "onemli": ["5.1"]
+      "onemli": [
+        "5.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-33",
@@ -453,7 +625,10 @@
       ],
       "cevap": 2,
       "aciklama": "Yıldırım konut, maddi–manevi gelişme, işkence yasağı, ana–çocuğun korunması, uygun iş, dinlenme, elverişli ücret ve sosyal güvenliği sayar. Ücretsiz özel hastane hizmeti bu listede yoktur.",
-      "onemli": ["5.2"]
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-34",
@@ -467,21 +642,29 @@
       ],
       "cevap": 3,
       "aciklama": "Devletin sosyal ödevi \"iktisadi gelişme ve mali kaynakların yeterliliği ölçüsüyle\" sınırlıdır; yine de devlet asgari yaşam koşullarını sağlama ödevini bırakamaz ve bu hakların başında sağlık hakkı gelir.",
-      "onemli": ["5.3"]
+      "onemli": [
+        "5.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-35",
-      "soru": "Sağlık hakkıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık hakkı ile ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Sağlık hakkı 1961 Anayasası'nın 49. maddesinde sosyal hak olarak düzenlenmiştir.",
-        "Devletin yoksul ailelerin sağlığa uygun konut ihtiyacı için önlem alması sağlık hakkının gereğidir.",
-        "Sosyalleştirme çabaları 1961 Anayasası'ndan 8 ay önce yürürlüğe giren 224 sayılı kanunla başlamıştır.",
-        "224 sayılı kanunun uygulanmasında yönetim yetersizliği nedeniyle başarı sağlanamamıştır.",
-        "224 sayılı kanun başarıyla uygulanmıştır."
+        "Sağlık hakkı, 1961 Anayasası 49. Maddesi’nde bir sosyal hak olarak düzenlenmiştir.",
+        "1961 Anayasası 49. Madde’deki “devlet yoksul ve dar gelirli ailelerin sağlık şartlarına uygun konut ihtiyaçlarını karşılayıcı tedbirleri alır” ifadesi sağlık hakkının bir sosyal hak olarak düzenlemesinin gereğidir.",
+        "Sağlık hizmetlerinin sosyalleştirilmesi çabaları 1961 Anayasası’ndan 8 ay önce yürürlüğe giren 224 sayılı “sağlık hizmetlerinin sosyalleştirilmesi hakkında kanun” ile başlatılmıştır.",
+        "1961 Anayasası’ndan 8 ay önce yürürlüğe giren 224 sayılı “sağlık hizmetlerinin sosyalleştirilmesi hakkında kanun”un uygulamasında yönetim yetersizliğinden dolayı başarılı sağlanamamıştır.",
+        "1961 Anayasası’ndan 8 ay önce yürürlüğe giren 224 sayılı “sağlık hizmetlerinin sosyalleştirilmesi hakkında kanun” başarıyla uygulanmıştır."
       ],
       "cevap": 4,
       "aciklama": "Dirican'a göre 224 sayılı kanunun uygulanmasında başarısız olunmuştur; temel neden yönetim yetersizliğidir.",
-      "onemli": ["5.4", "5.5"]
+      "onemli": [
+        "5.4",
+        "5.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "saglik-05-36",
@@ -495,7 +678,10 @@
       ],
       "cevap": 0,
       "aciklama": "Kanunda kuramsal olarak bu hükümler vardır; ancak hekiminden köy ebesine kadar hiçbir personel bunların nasıl uygulanacağı konusunda özel eğitim görmediğinden başarılı olunamamıştır.",
-      "onemli": ["5.6"]
+      "onemli": [
+        "5.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-37",
@@ -509,7 +695,10 @@
       ],
       "cevap": 1,
       "aciklama": "Başarısızlığın nedenleri yönlendirme, eşgüdüm ve toplum katılımı gibi yönetim ve iletişim yetersizlikleridir; bu yüzden sağlık iletişimi uzmanı gerekir. Ama herhangi bir iletişim uzmanının sağlık iletişimi uzmanı sayılması meslek etiği açısından olanaklı değildir.",
-      "onemli": ["5.7"]
+      "onemli": [
+        "5.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-05-38",
@@ -523,7 +712,10 @@
       ],
       "cevap": 2,
       "aciklama": "224 sayılı \"Sağlık Hizmetlerinin Sosyalleştirilmesi Hakkında Kanun\" 1961 Anayasası'ndan 8 ay önce yürürlüğe girmiş, İnsan Hakları Evrensel Bildirgesi'ne dayanmıştır; Yıldırım'a göre Anayasa ile aynı anlayışa sahiptir.",
-      "onemli": ["5.4"]
+      "onemli": [
+        "5.4"
+      ],
+      "tur": "yz"
     }
   ]
 }

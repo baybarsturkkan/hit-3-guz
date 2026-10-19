@@ -65,19 +65,21 @@
   "sorular": [
     {
       "id": "ikna-10-01",
-      "soru": "Kişilik açısından doğum sırasının önemli olduğunu ileri süren kuramcı kimdir?",
+      "soru": "Kişilik bağlamında doğum sırasının önemli olduğunu ifade eden kişi aşağıdaki isimlerden hangisidir?",
       "secenekler": [
         "Sigmund Freud",
-        "Eric Berne",
-        "Carl Gustav Jung",
+        "Alfred Adler",
+        "Carl Gustave Jung",
         "Karen Horney",
-        "Alfred Adler"
+        "Eric Berne"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Adler'e göre doğum sırası kişiliği etkiler; ilk çocuk, ikinci çocuk, en küçük çocuk ve tek çocuğun farklı özellikleri vardır.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Adler'e göre doğum sırası kişiliği etkiler; ilk çocuk, ikinci çocuk, en küçük çocuk ve tek çocuğun farklı özellikleri vardır.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-10-02",
@@ -93,7 +95,8 @@
       "aciklama": "Doğru cevap B: Adler 1902'de Freud'un öğrencisi oldu, birlikte Viyana Psikanaliz Topluluğu'nu kurdular; 1911'de koptu. 1937'de İskoçya'da öldü. Analitik psikoloji Jung'a aittir.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-03",
@@ -109,7 +112,8 @@
       "aciklama": "Doğru cevap E: Adler 1912'de Bireysel Psikoloji Topluluğu'nu kurmuş ve bireysel psikoloji ekolünün kurucusu sayılmıştır.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-04",
@@ -125,7 +129,8 @@
       "aciklama": "Doğru cevap C: Adler'in ağabeyi onun rakibiydi; çocukluğu kıskançlık, kendini önemsiz hissetme ve reddedilme duygularıyla geçti. Tahta bebek Jung'un çocukluğuna aittir.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-05",
@@ -141,23 +146,26 @@
       "aciklama": "Doğru cevap E: Adler Oedipal kompleksi gereksiz bulmuş ve bilinçaltına atma eylemlerini savunma eğilimi olarak görmüştür.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-06",
-      "soru": "Alfred Adler'in bireysel psikoloji kuramına ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Alfred Adler’in Bireysel Psikoloji Kuramı’na ilişkin aşağıdakilerden hangisi yanlıştır?",
       "secenekler": [
-        "Sosyal bir çerçeve üzerinde gelişmiştir.",
-        "Kişiliğin özgünlüğüne önem verir.",
-        "Kişiliğin birlik ve bütünlüğünü vurgular.",
-        "Bakışı geçmişe dönüktür.",
-        "Doğum sırasını kişilik açısından etkili sayar."
+        "Bireysel psikoloji sistemi sosyal bir çerçeve üzerinde gelişmektedir.",
+        "Kişiliğin özgünlüğü önem arz etmektedir.",
+        "Kişiliğin birlik ve bütünlüğü üzerinde durmaktadır.",
+        "Bakışı geçmişe doğrudur.",
+        "Doğum sırası kişilik bağlamında etkilidir."
       ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Geçmiş yaşantıları vurgulayan Freud'dur; Adler'in bakışı geleceğe dönüktür.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-10-07",
@@ -173,7 +181,8 @@
       "aciklama": "Doğru cevap C: Kişiliği bölümlere (id, ego, süperego) ayırmak Freud'un yaklaşımının temelidir; Adler ise kişiliğin birlik ve bütünlüğünü vurgular.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-08",
@@ -189,7 +198,8 @@
       "aciklama": "Doğru cevap E: Adler aile ve çevreye, yani sosyal çevrenin etkisine odaklanmıştır; ona göre insan davranışını biyolojik değil sosyal güçler belirler.",
       "onemli": [
         "1.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-09",
@@ -205,23 +215,26 @@
       "aciklama": "Doğru cevap A: Bireysel psikolojiye göre bütün davranışlar hedefe yönelik ve amaçlıdır; birey kendi bütünlüğünü içinde taşır, kendini yaratan da odur.",
       "onemli": [
         "1.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-10",
-      "soru": "I. Kişinin geçmişe ait ilk anıları\nII. Kardeşler arasındaki doğum sırası\nIII. Rüyalara getirilen yorumlar\nAdler'in kişiliği teşhis etmek için kendi geliştirdiği yöntemler hangileridir?",
+      "soru": "I. Bireyin eski anıları\nII. Ailenin kaçıncı çocuğu olduğu\nIII. Rüyaların nasıl yorumlandığı Adler, kişiliğin teşhisini kendi icat ettiği üç yönteme dayandırmıştır. Yukarıdakilerden hangisi/hangileri bu yöntemlerdendir?",
       "secenekler": [
-        "Yalnız I",
-        "Yalnız II",
         "I ve II",
+        "Yalnız II",
         "II ve III",
+        "I ve III",
         "I, II ve III"
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Adler kişiliğin teşhisini eski anılara, doğum sırasına ve rüyaların yorumuna dayandırmıştır.",
       "onemli": [
         "1.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-10-11",
@@ -237,7 +250,8 @@
       "aciklama": "Doğru cevap C: İlk çocuk kardeşi doğunca ebeveyn ilgisini kaybeder; Adler bunu travmatik bulur ve bu çocuğun ileride tutucu, güç yönelimli ve liderliğe yatkın olabileceğini söyler.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-12",
@@ -253,7 +267,8 @@
       "aciklama": "Doğru cevap E: İkinci çocuk baştan bir rakibe sahip olduğu için hızlı gelişir ve kardeşinden iyi olduğunu kanıtlamaya çalışır.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-13",
@@ -269,7 +284,8 @@
       "aciklama": "Doğru cevap D: En küçük çocuk en çok şımartılandır; güçsüzlük hissedebilir, ama rekabetin itici gücüyle engelleri aşmada kardeşlerini geçebilir.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-14",
@@ -285,7 +301,8 @@
       "aciklama": "Doğru cevap E: Tek çocuk ailenin ilgi odağı olarak büyür, ileride de bunu ister ve akranlarıyla sorun yaşayabilir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-15",
@@ -301,7 +318,8 @@
       "aciklama": "Doğru cevap B: Adler aşağılık kompleksini ve onun \"küçük kardeşi\" üstünlük kompleksini bu biçimde tanımlar.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-16",
@@ -317,7 +335,8 @@
       "aciklama": "Doğru cevap A: Adler üstünlük kompleksini bir ödünleme (telafi) eylemi olarak görür; bu yüzden aşağılık kompleksi kendisiyle birlikte üstünlük kompleksini getirir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-17",
@@ -333,7 +352,8 @@
       "aciklama": "Doğru cevap E: Birey telafiyi yaratamıyorsa içine kapanıp asosyalleşebilir. Asosyal, insanlarla iyi ilişki kuramayan kişidir.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-18",
@@ -349,7 +369,8 @@
       "aciklama": "Doğru cevap D: Aşağılık duygusu herkeste olan, kişiyi daha iyiye iten doğal bir duygudur; aşağılık kompleksi ise bu duygunun süreklileşmesi ve yanlış davranışlara yol açmasıdır.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-19",
@@ -365,7 +386,8 @@
       "aciklama": "Doğru cevap A: Adler'e göre yetersizlik algısı gerçek yetersizlikten daha etkilidir; insanı ya çalışmaya ya da içine kapanmaya iter.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-20",
@@ -381,23 +403,26 @@
       "aciklama": "Doğru cevap B: Adler'in yaklaşımı psikodinamik yaklaşım olarak bilinir; kişiliğin bütün, devamlı ve başarıya endeksli olması temel öncülleridir.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-21",
-      "soru": "Adler'e göre insanların davranışlarını yönlendiren üç amaçtan biri aşağıdakilerden hangisidir?",
+      "soru": "Adler’e göre üç farklı türde amaçla davranış gerçekleştirilmektedir. Aşağıdakilerden hangisi bu amaçlardan biridir?",
       "secenekler": [
+        "Prestij sağlama",
         "İlgi çekme",
         "Sevilme",
         "Para kazanma",
-        "Prestij sağlama",
         "Aidiyet"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Adler'e göre üç davranış amacı üstünlük sağlama, başarılı olma ve prestij sağlamadır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Adler'e göre üç davranış amacı üstünlük sağlama, başarılı olma ve prestij sağlamadır.",
       "onemli": [
         "3.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-10-22",
@@ -413,7 +438,8 @@
       "aciklama": "Doğru cevap D: Adler'in üç esas hedefi aile kurmak, meslek sahibi olmak ve topluma uyum sağlamaktır (toplumla etkileşim). Kolektif bilinç dışı Jung'un kavramıdır.",
       "onemli": [
         "3.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-23",
@@ -429,7 +455,8 @@
       "aciklama": "Doğru cevap A: Hedefin aşağılık duygusuna yönelik mesaj hazırlamak ikna başarısını artırabilir; reklamlarda saygınlık mesajlarıyla sık kullanılır, ama manipülatif ve etik açıdan sorgulanabilir.",
       "onemli": [
         "3.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-24",
@@ -445,7 +472,8 @@
       "aciklama": "Doğru cevap D: Jung analitik psikolojinin kurucusudur; Freud'un öğrencisiyken onun öğretilerinin bir bölümünü reddetmiştir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-25",
@@ -461,7 +489,8 @@
       "aciklama": "Doğru cevap E: Jung'a göre insan boş bir zihinle doğmaz; zihninde yaşam boyu yol gösteren ilk imgeleri taşır.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-26",
@@ -477,7 +506,8 @@
       "aciklama": "Doğru cevap A: Jung'a göre psişe bilinç ve bilinç dışından oluşur; bilinç dışı kişisel bilinç dışı ve kolektif bilinç dışı olarak ikiye ayrılır.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-27",
@@ -493,11 +523,12 @@
       "aciklama": "Doğru cevap C: Jung bu kavramları ilk ortaya atan kişidir; ona göre sağlık için ikisi birlikte bulunmalı, kişilik sorunları bu dengenin kurulamamasından doğar.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-28",
-      "soru": "Jung'un kuramında bilinci, kişisel bilinç dışını ve kolektif bilinç dışını birlikte kapsayan yapıya ne ad verilir?",
+      "soru": "Jung’a göre bilinç, kişisel bilinç dışı ve kolektif bilinç dışının tümünü kapsayan yapı aşağıdakilerden hangisidir?",
       "secenekler": [
         "Psişe",
         "Arketip",
@@ -509,7 +540,9 @@
       "aciklama": "Doğru cevap A: Jung kişiliğin tümüne psişe der; psişe bilinçli ve bilinçsiz bütün eylem, düşünce ve duyguları içerir.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-10-29",
@@ -525,7 +558,8 @@
       "aciklama": "Doğru cevap A: Jung kişiliğe bütünsel yaklaşır; kişilik doğuştan bir bütündür ve psikanalist bu bütünlüğü korumaya çalışır.",
       "onemli": [
         "5.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-30",
@@ -541,7 +575,8 @@
       "aciklama": "Doğru cevap A: Freud libidoda cinselliği öne çıkarır; Jung ise libidoya zihinsel güç anlamı verir ve psişik enerjiyi libido olarak tanımlar.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-31",
@@ -557,7 +592,8 @@
       "aciklama": "Doğru cevap B: Jung'un üç ilkesi karşıtlık, eşdeğerlilik ve entropidir. Haz ve gerçeklik ilkeleri Freud'un id ve egosuna ilişkindir.",
       "onemli": [
         "5.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-32",
@@ -573,7 +609,8 @@
       "aciklama": "Doğru cevap D: Karşıtlık ilkesine göre enerji bir karşıtlık çiftinin bir ucundan öbürüne akar; sevginin nefrete dönüşmesi ve yin-yang buna örnektir.",
       "onemli": [
         "5.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-33",
@@ -589,7 +626,8 @@
       "aciklama": "Doğru cevap B: Eşdeğerlilik ilkesine göre psişenin bir bölgesinde kaybolan enerji eşdeğer biçimde başka bir alanda ortaya çıkar; ilke enerjinin korunumuna dayanır.",
       "onemli": [
         "5.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-34",
@@ -605,7 +643,8 @@
       "aciklama": "Doğru cevap A: Entropi (kitapta \"etropi\") ilkesine göre enerji güçlüden zayıfa akar; kirli suya temiz su eklenince suyun temizlenmesi buna örnektir.",
       "onemli": [
         "5.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-35",
@@ -621,23 +660,26 @@
       "aciklama": "Doğru cevap C: Ego bilincin merkezindedir; kimliğin sürekliliğini sağlar ve iç-dış bütün deneyimler onun süzgecinden geçer.",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-36",
-      "soru": "Egonun komşusu olarak tanımlanan, bilince erişememiş ya da eriştikten sonra çatışma yarattığı için bastırılmış yaşantıları barındıran katman hangisidir?",
+      "soru": "Ego’ya komşu olan bölge olarak ifade edilen, bilince erişememiş veya eriştikten sonra çatışma yaratması sebebiyle bastırılmış veya geri gönderilmiş yaşantıları içinde barındıran kavram aşağıdakilerden hangisidir?",
       "secenekler": [
+        "Kişisel Bilinç Dışı",
         "İd",
         "Persona",
-        "Kişisel bilinç dışı",
         "Gölge",
         "Süperego"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Kişisel bilinç dışı egonun komşusudur; bu içerikler bilince geri dönebilir ve rüyalara yansır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kişisel bilinç dışı egonun komşusudur; bu içerikler bilince geri dönebilir ve rüyalara yansır.",
       "onemli": [
         "6.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-10-37",
@@ -653,23 +695,26 @@
       "aciklama": "Doğru cevap D: Kolektif bilinç dışı doğuştan gelen gizli bellektir; bireysel değil evrenseldir. Egonun komşusu kişisel bilinç dışıdır.",
       "onemli": [
         "6.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-38",
-      "soru": "Kolektif bilinç dışına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Kolektif bilinç dışına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Zihnimizde nötr biçimde yer alır.",
-        "Bütün bireyler zihinlerinde depolanmış bilgiyle doğar.",
-        "İnsanlığın doğuşundan beri var olan ortak bir bilinçtir.",
-        "Bilinçle temas ettiğinde zayıflar.",
-        "Savaşlar, fanteziler, efsane ve masallar kolektif bilinç dışını oluşturur."
+        "Zihnimizde nötr bir biçimde yer alırlar.",
+        "Tüm bireyler zihinlerinde depolanmış bilgi ile dünyaya gelmektedir.",
+        "İnsanlığın doğuşundan itibaren var olan ortak bir bilinçtir.",
+        "Bilinç ile temas ettiğinde zayıflamaktadır.",
+        "Bütün insani deneyimler, sanatçıların deneyimleri, savaşlar, ruhsal deneyimler, fanteziler, efsane ve masallar kolektif bilinç dışını oluşturmaktadır."
       ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Jung'a göre bilinç dışı bilinçle temas ettiğinde zayıflamaz, güçlenir.",
       "onemli": [
         "6.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-10-39",
@@ -685,7 +730,8 @@
       "aciklama": "Doğru cevap B: Arketipler insanlığın ortak deneyimlerinden gelen ilkel imgelerdir; atalarının deneyimi sayesinde insan yılanla karşılaşmadan ondan korkar. Arketipler fotoğraf değil, \"banyo edilmesi gereken film\" gibidir.",
       "onemli": [
         "6.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-40",
@@ -701,7 +747,8 @@
       "aciklama": "Doğru cevap C: Kolektif bilinç dışı ve arketip Jung'un en önemli katkılarıdır ve Freud'la çatışmasına yol açmıştır.",
       "onemli": [
         "6.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-41",
@@ -717,7 +764,8 @@
       "aciklama": "Doğru cevap E: Başlıca arketipler özben, persona, anima, animus, gölge ve mandaladır. Süperego Freud'un kişilik birimidir.",
       "onemli": [
         "6.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-42",
@@ -733,11 +781,12 @@
       "aciklama": "Doğru cevap B: Özben bütünlüğün merkezidir; diğer arketiplerin bilince çıkışını düzenlediği için \"düzenleme arketipi\" de denir.",
       "onemli": [
         "7.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-43",
-      "soru": "\"Jung'a göre …… kişinin kendisi ve başkaları tarafından algılandığı yapay kişiliktir; sevmediğimiz kişilerle ilişkimizi bu arketip düzenler.\"\nBoşluğa hangisi gelmelidir?",
+      "soru": "“Jung’a göre ………. kişinin kendisi ve başkaları tarafından algılandığı yapmacık kişiliktir. Sevmediğimiz kişilerle olan ilişkimizi bu arketip düzenler.” Yukarıdaki boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
       "secenekler": [
         "Animus",
         "Ben",
@@ -749,7 +798,9 @@
       "aciklama": "Doğru cevap D: Persona (bürünen kişilik) bir anlamda imaj yaratma işidir ve kolektif bilinçaltından en uzak yanımızdır.",
       "onemli": [
         "7.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-10-44",
@@ -765,11 +816,12 @@
       "aciklama": "Doğru cevap A: Mandala tanrısallığın doğasını temsil eden bir simgedir; Türk mitolojisindeki dört yön ve renkleri de mandala örneği sayılır.",
       "onemli": [
         "7.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-45",
-      "soru": "Egonun karanlık yüzü olarak tanımlanan, kötü duygularımızın saklandığı ve hemcinslerimizle ilişkilerimizi düzenleyen arketip hangisidir?",
+      "soru": "Egonun karanlık yüzü olarak ifade edilen ve kötü duygularımızın saklandığı yer olarak belirtilen arketip aşağıdakilerden hangisidir?",
       "secenekler": [
         "Gölge",
         "Anima",
@@ -781,7 +833,9 @@
       "aciklama": "Doğru cevap A: Gölge personaya zıttır; hayvansal güdüleri barındırır ve kolektif bilincin kapısıdır. Reddedilirse kişilik sönükleşir.",
       "onemli": [
         "7.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-10-46",
@@ -798,23 +852,26 @@
       "onemli": [
         "7.5",
         "7.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-47",
-      "soru": "Jung'a göre içe dönük kişiliğe sahip olanlar için hangisi doğrudur?",
+      "soru": "Jung’a göre içe dönük kişiliğe sahip olanlar için aşağıdaki ifadelerden hangisi doğrudur?",
       "secenekler": [
         "Kolayca toplumsal ilişkilere ve etkileşime girerler.",
         "Yalnızlıktan hoşlanmazlar.",
         "Tartışmaktan kaçınmazlar.",
-        "Dış etkenlerce harekete geçirilirler.",
-        "Kendi çevreleriyle iyi ilişki kurarlar ama topluma rahat uyum sağlayamazlar."
+        "Dış etkenlerce harekete geçirilebilirler.",
+        "İçsel olarak zengindirler ve kendi çevreleriyle iyi ilişki kurarlar."
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: İçe dönükler kendi çevreleriyle iyi ilişki kursalar da düşünceleri toplumunkiyle çatıştığı için topluma rahat uyum sağlayamaz. Diğer şıklar dışa dönük tipin özellikleridir.",
       "onemli": [
         "8.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-10-48",
@@ -830,7 +887,8 @@
       "aciklama": "Doğru cevap E: Susup kenara çekilmek içe dönük tipin davranışıdır; dışa dönükler tartışmayı tercih eder.",
       "onemli": [
         "8.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-49",
@@ -846,7 +904,8 @@
       "aciklama": "Doğru cevap B: Jung, bir davranışın içe ya da dışa dönük sayılması için bir huy biçiminde karşımıza çıkması gerektiğini söyler.",
       "onemli": [
         "8.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-50",
@@ -862,7 +921,8 @@
       "aciklama": "Doğru cevap C: Jung'un psikolojik tipleri sekizdir: iki yönelim ile dört işlevin birleşimi.",
       "onemli": [
         "8.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-51",
@@ -878,7 +938,8 @@
       "aciklama": "Doğru cevap C: Bu özellikler dışa dönük düşünen tipe aittir; düzen kurmada iyidir ve grup için değerlidir.",
       "onemli": [
         "8.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-52",
@@ -894,7 +955,8 @@
       "aciklama": "Doğru cevap B: İçe dönük düşünen tip olaylardan çok fikir ve nedenlerle ilgilenir; filozoflar bu tipe örnektir.",
       "onemli": [
         "8.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-53",
@@ -910,7 +972,8 @@
       "aciklama": "Doğru cevap D: Dışa dönük duygusal tip geleneksel, genel kabul görmüş değerlere bağlıdır ve sosyal yaşamın oluşmasında etkilidir.",
       "onemli": [
         "8.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-54",
@@ -926,7 +989,8 @@
       "aciklama": "Doğru cevap B: İçe dönük duygusal tip derin duygularını ifade etmekten kaçınır ve kendi doğrularına sarsılmazca inanır.",
       "onemli": [
         "8.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-55",
@@ -942,7 +1006,8 @@
       "aciklama": "Doğru cevap A: Dışa dönük duyusal tip duyusal gerçekliğe önem verir, soyut gerçeklere sabırsızdır; duyguları ise yüzeyseldir.",
       "onemli": [
         "8.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-56",
@@ -958,7 +1023,8 @@
       "aciklama": "Doğru cevap C: İçe dönük duyusal tip dış uyaranlara çok duyarlıdır ve kolay incinebilir; geçmişle bugünü sürekli karşılaştırır.",
       "onemli": [
         "8.10"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-57",
@@ -974,7 +1040,8 @@
       "aciklama": "Doğru cevap D: Dışa dönük sezgili tipin hayatını sezgileri biçimlendirir; duyusal tip ise aynı evi yalnızca boş bir ev olarak görür.",
       "onemli": [
         "8.11"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-10-58",
@@ -990,7 +1057,8 @@
       "aciklama": "Doğru cevap A: İçe dönük sezgili tip yoğun sezgileri yüzünden dış gerçeklikten uzaklaşabilir; bilim, felsefe, din alanlarında çalışanlar ve sanatçılar bu tipe örnektir.",
       "onemli": [
         "8.12"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

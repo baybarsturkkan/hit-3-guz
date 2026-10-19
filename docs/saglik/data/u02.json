@@ -1,20 +1,62 @@
 {
   "unite": 2,
   "kartlar": [
-    { "on": "Sağlık sorunlarının niteliği", "arka": "Çoğu bireysel değil toplumsaldır (makro); kişisel değil kamusal düzeyde ele alınmalıdır." },
-    { "on": "Eşitsiz sağlık koşullarını gidermek için devletin üçlüsü", "arka": "Hukuk düzeni, kamu politikaları, kurumsallaşma yelpazesi. Bu düzen toplumsallaşma (iletişim) parametrelerinin izin verdiği ölçüde kurulur." },
-    { "on": "Oskay: iletişim ve toplumsallaşma", "arka": "İletişim özünde toplumsallaşmayı anlatır; iletişim yoluyla toplumsallaşırız." },
-    { "on": "Sönmez: toplumsallaşmanın üç özelliği", "arka": "İhtiyaçlar genelleşmiş; çeşitlenmiş ve karşılanma süreleri uzamış; birleşik ve bağımlı ihtiyaçlar ortaya çıkmış." },
-    { "on": "Tüketim alt yapısı örneği", "arka": "Kent planlaması: konut, iletişim ağı ve donanım kullanımında eşgüdümü sağlar." },
-    { "on": "Bireysel ve ortak tüketim", "arka": "Mekanik olarak çelişmez; bireysel tüketim giderek ortak tüketime bağımlı hâle gelir (özel araç–yol–toplu taşıma)." },
-    { "on": "Devlet müdahalesinin iki etkeni", "arka": "1) Sermayenin teknik–ekonomik ihtiyaçları\n2) Toplumsal–siyasal talepler ve sosyal denge kaygısı" },
-    { "on": "Ortak tüketim araçları", "arka": "Sağlık, eğitim ve kültür, konut, ulaşım, kentsel alt yapı, sosyal güvenlik." },
-    { "on": "Belek: bireysel davranış bozukluğu", "arka": "Sağlığı a priori (önsel) olarak bozmaz; kendisi makro belirlenimlidir." },
-    { "on": "Belek'e göre sigara", "arka": "Esas olarak ezilen sınıfların alışkanlığı; zor yaşam koşullarıyla başa çıkma mekanizması." },
-    { "on": "Boratav'ın oranları", "arka": "Üniversite mezunu olma şansı: yüksek nitelikli ücretli çocuğunda ortalamanın 2,7 katı; niteliksiz hizmet işçisi çocuğunda 0,7." },
-    { "on": "Belek'e göre sağlığı belirleyen sosyoekonomik etken", "arka": "Üretim ilişkileri içinde belirlenen sınıfsal konum." },
-    { "on": "Üç sağlık iletişimi tanımı", "arka": "Sağlık Bakanlığı Sözlüğü: araçsal (dar).\nÇınarlı: yöntemsel.\nBecerikli: bütüncül." },
-    { "on": "Becerikli'ye göre sağlık iletişiminin hedefleri", "arka": "Sağlık hizmetlerinin tanıtılması, doğru bilgilerin yayılması, sağlık davranışlarının geliştirilmesi, tutumların değiştirilmesi." }
+    {
+      "on": "Sağlık sorunlarının niteliği",
+      "arka": "Çoğu bireysel değil toplumsaldır (makro); kişisel değil kamusal düzeyde ele alınmalıdır."
+    },
+    {
+      "on": "Eşitsiz sağlık koşullarını gidermek için devletin üçlüsü",
+      "arka": "Hukuk düzeni, kamu politikaları, kurumsallaşma yelpazesi. Bu düzen toplumsallaşma (iletişim) parametrelerinin izin verdiği ölçüde kurulur."
+    },
+    {
+      "on": "Oskay: iletişim ve toplumsallaşma",
+      "arka": "İletişim özünde toplumsallaşmayı anlatır; iletişim yoluyla toplumsallaşırız."
+    },
+    {
+      "on": "Sönmez: toplumsallaşmanın üç özelliği",
+      "arka": "İhtiyaçlar genelleşmiş; çeşitlenmiş ve karşılanma süreleri uzamış; birleşik ve bağımlı ihtiyaçlar ortaya çıkmış."
+    },
+    {
+      "on": "Tüketim alt yapısı örneği",
+      "arka": "Kent planlaması: konut, iletişim ağı ve donanım kullanımında eşgüdümü sağlar."
+    },
+    {
+      "on": "Bireysel ve ortak tüketim",
+      "arka": "Mekanik olarak çelişmez; bireysel tüketim giderek ortak tüketime bağımlı hâle gelir (özel araç–yol–toplu taşıma)."
+    },
+    {
+      "on": "Devlet müdahalesinin iki etkeni",
+      "arka": "1) Sermayenin teknik–ekonomik ihtiyaçları\n2) Toplumsal–siyasal talepler ve sosyal denge kaygısı"
+    },
+    {
+      "on": "Ortak tüketim araçları",
+      "arka": "Sağlık, eğitim ve kültür, konut, ulaşım, kentsel alt yapı, sosyal güvenlik."
+    },
+    {
+      "on": "Belek: bireysel davranış bozukluğu",
+      "arka": "Sağlığı a priori (önsel) olarak bozmaz; kendisi makro belirlenimlidir."
+    },
+    {
+      "on": "Belek'e göre sigara",
+      "arka": "Esas olarak ezilen sınıfların alışkanlığı; zor yaşam koşullarıyla başa çıkma mekanizması."
+    },
+    {
+      "on": "Boratav'ın oranları",
+      "arka": "Üniversite mezunu olma şansı: yüksek nitelikli ücretli çocuğunda ortalamanın 2,7 katı; niteliksiz hizmet işçisi çocuğunda 0,7."
+    },
+    {
+      "on": "Belek'e göre sağlığı belirleyen sosyoekonomik etken",
+      "arka": "Üretim ilişkileri içinde belirlenen sınıfsal konum."
+    },
+    {
+      "on": "Üç sağlık iletişimi tanımı",
+      "arka": "Sağlık Bakanlığı Sözlüğü: araçsal (dar).\nÇınarlı: yöntemsel.\nBecerikli: bütüncül."
+    },
+    {
+      "on": "Becerikli'ye göre sağlık iletişiminin hedefleri",
+      "arka": "Sağlık hizmetlerinin tanıtılması, doğru bilgilerin yayılması, sağlık davranışlarının geliştirilmesi, tutumların değiştirilmesi."
+    }
   ],
   "sorular": [
     {
@@ -29,15 +71,27 @@
       ],
       "cevap": 3,
       "aciklama": "Kitaba göre sağlık sorunlarının çoğu bireysel değil toplumsaldır; bu nedenle kişisel değil kamusal düzeyde ele alınmalıdır.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-02",
       "soru": "Üniteye göre bireylerin sağlık konusundaki davranış, tutum ve mevcut durumlarını esas olarak ne belirler?",
-      "secenekler": ["Makro faktörler", "Kişisel irade", "Genetik miras", "Şans", "Medya kullanım alışkanlıkları"],
+      "secenekler": [
+        "Makro faktörler",
+        "Kişisel irade",
+        "Genetik miras",
+        "Şans",
+        "Medya kullanım alışkanlıkları"
+      ],
       "cevap": 0,
       "aciklama": "Bireylerin sağlıkla ilgili davranış, tutum ve durumları esas olarak makro (toplumsal) faktörlerle belirlenir.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-03",
@@ -51,7 +105,11 @@
       ],
       "cevap": 4,
       "aciklama": "Kitaba göre hukuk düzeni, kamu politikaları ve kurumsallaşma yelpazesi eşitsiz koşulları gidermede önemlidir; bu düzen ancak alt yapıdaki toplumsallaşma (iletişim) parametrelerinin izin verdiği ölçüde sağlanır.",
-      "onemli": ["1.3", "1.4"]
+      "onemli": [
+        "1.3",
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-04",
@@ -65,7 +123,10 @@
       ],
       "cevap": 1,
       "aciklama": "Oskay'a göre iletişim özünde toplumsallaşmayı anlatır; yani iletişim yoluyla toplumsallaşırız.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-05",
@@ -79,21 +140,28 @@
       ],
       "cevap": 2,
       "aciklama": "Sağlıklı iletişim olmadan sağlığın kurumsallaşması olamaz; bu yüzden işler bir sağlık alanı bireylere bırakılamaz ve kamusal–kurumsal düzen gerektirir.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-06",
-      "soru": "Sinan Sönmez'e göre ihtiyaçların toplumsallaşma süreciyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "İhtiyaçların toplumsallaşması ve bu toplumsallaşma sürecine ilişkin özelliklerden hangisi yanlıştır?",
       "secenekler": [
-        "Farklı ihtiyaçların karşılanma yolları arasında hiçbir ilişki yoktur.",
-        "İhtiyaçlar zaman içinde genelleşmiştir.",
-        "İhtiyaçlar çeşitlenmiş ve karşılanma süreleri uzamıştır.",
-        "Birleşik ve bağımlı ihtiyaçlar ortaya çıkmıştır.",
-        "Bazı ihtiyaçlar tüm bireyleri kapsayacak biçimde karşılanır."
+        "Değişik ihtiyaçların giderilme yöntemleri arasında bir ilişki yoktur.",
+        "Değişik ihtiyaçların giderilme yöntemleri arasındaki ilişki pekişmiştir.",
+        "İhtiyaçlar zaman içinde genelleşmiştir; bazı tür ihtiyaçların tüm bireyleri kapsayacak biçimde giderilmesi söz konusudur.",
+        "İhtiyaçlar çeşitlenmiştir.",
+        "Birleşik ve bağımlı ihtiyaçlar ortaya çıkmıştır."
       ],
       "cevap": 0,
       "aciklama": "Sönmez'e göre farklı ihtiyaçların karşılanma yolları arasındaki ilişki pekişmiştir; ilişki olmadığını söylemek yanlıştır.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-02-07",
@@ -107,29 +175,45 @@
       ],
       "cevap": 3,
       "aciklama": "Sönmez'e göre ihtiyaçlardaki bireyselleşme toplumsallaşmayla çelişkiye düşmez; tam tersine toplumsallaşmanın ögesidir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-08",
-      "soru": "İhtiyaçların karşılanmasına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "İhtiyaçların giderilmesine ilişkin olarak aşağıdakilerden hangisi yanlıştır?",
       "secenekler": [
-        "Bir bireyin ihtiyacının karşılanması başka bir bireyin ihtiyaçlarını etkiler.",
-        "Bir kullanım değerinin yaratılması başka bir kullanım değerini ortaya çıkarır.",
-        "İhtiyaçların karşılanması farklı mal ve hizmetlerin birleşimini gerektirmez.",
-        "Konutun barınmaya elverişliliği bireyin sağlığını etkiler.",
-        "Mal ve hizmetlerin kullanımında eşgüdüm, tüketim için gerekli bir hizmettir."
+        "Bir bireyin ihtiyaçlarının giderilmesi, bir diğer bireyin ihtiyaçlarını etkilemektedir.",
+        "Bir kullanım değerinin yaratılması, başka bir kullanım değerini ortaya çıkarmaktadır.",
+        "İhtiyaçların karşılanması değişik mal ve hizmetlerin birleşimini gerektirmez.",
+        "Mal ve hizmetlerin kullanımlarında eşgüdümün sağlanması, aynı zamanda tüketim için gerekli bir hizmet olarak yorumlanabilir.",
+        "Tüketimde yer alan bazı kullanım değerleri önemli sayılabilecek tüketim alt yapılarına dönüşmektedir."
       ],
       "cevap": 2,
       "aciklama": "Birleşik ve bağımlı ihtiyaçlar nedeniyle ihtiyaçların karşılanması çok farklı mal ve hizmetlerin birleşimini gerektirir; C şıkkı bunun tersini söyler.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "saglik-02-09",
       "soru": "Sönmez'in, mal ve hizmetlerin kullanımında eşgüdüm sağlayan ve kullanım değerlerinin tüketim alt yapısına dönüşmesine verdiği örnek aşağıdakilerden hangisidir?",
-      "secenekler": ["Reklamcılık", "Bankacılık", "Turizm", "Tarım politikası", "Kent planlaması"],
+      "secenekler": [
+        "Reklamcılık",
+        "Bankacılık",
+        "Turizm",
+        "Tarım politikası",
+        "Kent planlaması"
+      ],
       "cevap": 4,
       "aciklama": "Konut, iletişim ağı ve diğer donanımların kullanımında eşgüdümü sağlayan kent planlaması örneği verilmiştir; böylece bazı kullanım değerleri tüketim alt yapısına dönüşür.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-10",
@@ -143,7 +227,10 @@
       ],
       "cevap": 1,
       "aciklama": "Örnek, bireysel tüketimin ortak tüketime bağımlı hâle geldiğini gösterir; Sönmez aynı yargıyı sağlık ve eğitime de taşır. Bireysel ve ortak kullanımın mekanik olarak çeliştiğini söylemek ise olanaksızdır.",
-      "onemli": ["2.7"]
+      "onemli": [
+        "2.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-11",
@@ -157,23 +244,44 @@
       ],
       "cevap": 3,
       "aciklama": "Toplumsal ve siyasal örgütlenme ortak ihtiyaçların alanını genişletir; bireyler sendikalar, meslek kuruluşları ve siyasi partiler aracılığıyla taleplerini açıklar.",
-      "onemli": ["2.8"]
+      "onemli": [
+        "2.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-12",
       "soru": "Sönmez'e göre ihtiyaçlar ve tüketim toplumsallaştıkça devletin ekonomiye daha fazla müdahale etmesine yol açan etkenler hangileridir?\nI. Sermayenin teknik ve ekonomik ihtiyaçları\nII. Toplumsal ve siyasal talepler ile sosyal denge kaygısı\nIII. Devletin tüm üretimi tek başına üstlenme hedefi",
-      "secenekler": ["I ve II", "Yalnız I", "Yalnız II", "II ve III", "I, II ve III"],
+      "secenekler": [
+        "I ve II",
+        "Yalnız I",
+        "Yalnız II",
+        "II ve III",
+        "I, II ve III"
+      ],
       "cevap": 0,
       "aciklama": "Sönmez iki etken sayar: sermayenin teknik–ekonomik ihtiyaçları (birikimin sürmesi) ve toplumsal–siyasal talepler ile sosyal denge kaygısı. III kitapta yer almaz.",
-      "onemli": ["2.9"]
+      "onemli": [
+        "2.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-13",
       "soru": "Sönmez'in saydığı, devletin faaliyet gösterdiği ortak tüketim araçları arasında aşağıdakilerden hangisi **yoktur**?",
-      "secenekler": ["Sağlık", "Eğitim ve kültür", "Konut", "Sosyal güvenlik", "Lüks tüketim malları"],
+      "secenekler": [
+        "Sağlık",
+        "Eğitim ve kültür",
+        "Konut",
+        "Sosyal güvenlik",
+        "Lüks tüketim malları"
+      ],
       "cevap": 4,
       "aciklama": "Ortak tüketim araçları sağlık, eğitim ve kültür, konut, ulaşım, kentsel alt yapı ve sosyal güvenliktir. Lüks tüketim malları bu grupta yer almaz.",
-      "onemli": ["2.10"]
+      "onemli": [
+        "2.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-14",
@@ -187,21 +295,28 @@
       ],
       "cevap": 2,
       "aciklama": "Kitaba göre böyle bir çaba sağlıklı bir sağlık alanı oluşturmada etkili olamaz; çünkü iletişim birincil değil ikincil düzeyden işlevselleştirilmektedir.",
-      "onemli": ["2.11"]
+      "onemli": [
+        "2.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-15",
-      "soru": "Sağlığı etkileyen etkenlerin bireysel olduğunu savunan görüşe göre aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Sağlığı etkileyen faktörlerin bireysel olduğunu savunanlara göre aşağıdakilerden hangisi yanlıştır?",
       "secenekler": [
-        "Sağlığı şanssızlık, dikkatsizlik ve kötü alışkanlıklar bozar.",
-        "Sağlığı geliştirmek için makro ölçeğe yönelmek gerekir.",
-        "Makro ölçeğe yönelmek enerji kaybına yol açar.",
-        "Kendi olumsuz tercihleriyle sağlığını yitirenler toplumun gelişmesini engelleyebilir.",
-        "Makro ölçeğe yönelmek bireysel sorumlulukların gözden kaçmasına neden olur."
+        "Sağlığı şanssızlık, dikkatsizlik, kötü alışkanlıklar gibi bireye ilişkin, dar kapsamlı faktörler bozmaktadır.",
+        "Sağlığı geliştirmek açısından makro ölçeğe yönelmek gerekmektedir.",
+        "Sağlığı geliştirmek açısından makro ölçeğe yönelmek enerji kaybına yol açmaktadır.",
+        "Olumsuz tercihleri sonucunda sağlıklarını yitirmiş olanlar, toplumun genelinin gelişmesini engelleyebilir.",
+        "Bireysel davranışlardaki olumsuzluklar bireyin sağlığını bozar."
       ],
       "cevap": 1,
       "aciklama": "Bireyci görüş (Murray, Gakidon, Frank) makro ölçeğe yönelmenin enerji kaybı olduğunu savunur; makro ölçeğe yönelmeyi gerekli gören bu görüş değil, Belek'tir.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "saglik-02-16",
@@ -215,7 +330,10 @@
       ],
       "cevap": 3,
       "aciklama": "Belek'e göre bireysel davranış bozukluğu sağlığı önsel biçimde bozmaz; bizzat kendisi makro (sosyoekonomik) etkenlerle belirlenir. Şanssızlık da çoğu kez toplumsal belirlenimlidir.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-17",
@@ -229,29 +347,45 @@
       ],
       "cevap": 0,
       "aciklama": "Belek'e göre sigara esas olarak ezilen sınıfların alışkanlığıdır ve ezilmişlikle başa çıkma mekanizmasıdır; kamu politikaları ve zararlı ürün üreten şirketlerin politikalarından çok etkilenir.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-18",
       "soru": "Boratav'ın verilerine göre babası yüksek nitelikli ücretli sınıfında olanların üniversite mezunu olma şansı ortalamanın kaç katıdır?",
-      "secenekler": ["0,7", "1,5", "2,7", "3,2", "4,0"],
+      "secenekler": [
+        "0,7",
+        "1,5",
+        "2,7",
+        "3,2",
+        "4,0"
+      ],
       "cevap": 2,
       "aciklama": "Boratav'a göre bu şans ortalamanın 2,7 katıdır; niteliksiz hizmet işçilerinin çocuklarında ise 0,7'ye düşer. Belek bu veriyle düşük eğitimin aileden devralınan sosyoekonomik pozisyonun sonucu olduğunu gösterir.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-19",
-      "soru": "Sağlığı etkileyen etkenlerle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Sağlığa ilişkin etkenlerle ilgili olarak hangisi yanlıştır?",
       "secenekler": [
-        "Bireysel davranış bozukluğu sağlığı önsel olarak bozmaz.",
-        "Aileden devralınan sosyoekonomik pozisyon sağlık üzerinde belirleyicidir.",
-        "Bireyin kendi sınıfsal konumu sağlığının belirleyicilerindendir.",
-        "Kötü koşullarda yaşayanlar daha sık hastalanır.",
-        "Ebeveynlerin sınıfsal konumu bireyin sağlığı üzerinde belirleyici değildir."
+        "Bireysel davranış bozukluğu apriori (önsel) biçimde sağlığı bozmaz.",
+        "Aileden/geçmişten devralınan sosyoekonomik pozisyonun dayattığı çeşitli ekonomik ve psikolojik yönelimler bireylerin sağlıkları üzerinde belirleyici etki oluşturur.",
+        "Bireylerin ebeveynlerinin sınıfsal konumları, bireylerin kendi sağlıkları üzerinde belirleyici etkenlerden biridir.",
+        "Bireylerin ebeveynlerinin sınıfsal konumları, bireylerin kendi sağlıkları üzerinde belirleyici değildir.",
+        "Bireylerin kendi sınıfsal konumları, sağlıklarını belirleyici etkenlerden biridir."
       ],
-      "cevap": 4,
+      "cevap": 3,
       "aciklama": "Belek'e (Power ve Matthews'a dayanarak) göre ebeveynlerin sınıfsal konumu, en az bireyin kendi sınıfsal konumu kadar sağlığının belirleyicisidir.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-02-20",
@@ -265,7 +399,10 @@
       ],
       "cevap": 1,
       "aciklama": "Belek'e göre yukarı kayış bir istisnadır; bir ailedeki yükselişi başka bir ailenin düşüşü dengeler. Herkes yükselseydi toplum eşitlenir ve rekabet ortadan kalkardı.",
-      "onemli": ["3.6"]
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-21",
@@ -279,29 +416,46 @@
       ],
       "cevap": 3,
       "aciklama": "Belek'e göre davranış, eğitim, gelir gibi bireysel etkenler makro bir ortamda oluşur; sağlığı belirleyen sosyoekonomik etken üretim ilişkileri içinde belirlenen sınıfsal konumdur.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-22",
-      "soru": "Sağlık Bakanlığı'nın Sağlığın Teşviki ve Geliştirilmesi Sözlüğü'ndeki sağlık iletişimi tanımına göre aşağıdakilerden hangisi **geçerli değildir**?",
+      "soru": "Aşağıdakilerden hangisi sağlık iletişimi için geçerli değildir?",
       "secenekler": [
-        "Halkı sağlık kaygıları hakkında bilgilendirmek için kilit bir stratejidir.",
-        "Önemli sağlık konularını kamunun gündeminde tutar.",
-        "Halka yararlı sağlık bilgilerinin yayılmasını sağlar.",
-        "Tanım, Dünya Sağlık Örgütü'nün bir yayınından uyarlanmıştır.",
-        "Bireysel ve toplum sağlığının belli konularındaki farkındalığı artırmaz."
+        "Sağlık iletişimi, halkı sağlık endişeleri hakkında bilgilendirmek için kilit bir stratejidir.",
+        "Sağlık iletişimi, önemli sağlık konularını kamunun gündeminde tutmak için kilit bir stratejidir.",
+        "Sağlık iletişimi yoluyla halka yararlı sağlık bilgileri yayılır.",
+        "Sağlık iletişimi, sağlık gelişiminin önemi hakkındaki farkındalığı arttırır.",
+        "Sağlık iletişimi, bireysel ve toplum sağlığının belli konuları hakkındaki farkındalığı arttırmaz."
       ],
       "cevap": 4,
       "aciklama": "Sözlük tanımına göre kitle iletişim ve multi-medya araçlarının kullanımı bireysel ve toplum sağlığı konusundaki farkındalığı artırır; E şıkkı bunun tersidir.",
-      "onemli": ["4.1", "4.2"]
+      "onemli": [
+        "4.1",
+        "4.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-02-23",
       "soru": "Sağlık Bakanlığı Sözlüğü'ne göre aşağıdakilerden hangisi sağlık iletişiminin kapsadığı alanlardan biri **değildir**?",
-      "secenekler": ["Hisse senedi analizi", "Sağlık gazeteciliği", "Risk iletişimi", "Sosyal pazarlama", "Eğitici eğlence (edutainment)"],
+      "secenekler": [
+        "Hisse senedi analizi",
+        "Sağlık gazeteciliği",
+        "Risk iletişimi",
+        "Sosyal pazarlama",
+        "Eğitici eğlence (edutainment)"
+      ],
       "cevap": 0,
       "aciklama": "Sözlüğe göre alan; edutainment, sağlık gazeteciliği, sosyal pazarlama ve risk iletişiminin yanında kişilerarası, kurumsal ve sosyal iletişimi ile medya desteğini kapsar.",
-      "onemli": ["4.3"]
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-24",
@@ -315,7 +469,10 @@
       ],
       "cevap": 2,
       "aciklama": "Sağlık iletişimi kitle ve multi-medya iletişiminden hikâye anlatma, kukla gösterisi ve şarkılar gibi geleneksel biçimlere kadar uzanır; pembe diziler gibi mevcut medyaya da eklenebilir.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-25",
@@ -329,57 +486,82 @@
       ],
       "cevap": 1,
       "aciklama": "Sözlük tanımında iletişim araçsal bağlamda ele alınmış; sağlık iletişimi dar anlamda, iletişimin toplumsallaşmadaki yeri öncelenmeden açımlanmıştır.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-26",
       "soru": "Sağlık iletişiminin sosyal pazarlama, medyada savunuculuk ve halkla ilişkiler yöntemleriyle katkı sağladığını belirten ve iletişimin yöntemsel niteliğini öne çıkaran tanım kime aittir?",
-      "secenekler": ["İlker Belek", "Sinan Sönmez", "Ünsal Oskay", "Çınarlı", "Boratav"],
+      "secenekler": [
+        "İlker Belek",
+        "Sinan Sönmez",
+        "Ünsal Oskay",
+        "Çınarlı",
+        "Boratav"
+      ],
       "cevap": 3,
       "aciklama": "Bu tanım Çınarlı'nın \"Sağlık İletişimi ve Medya\" (2008) kitabındandır ve Becerikli tarafından uyarlanmıştır; iletişimin araçsal değil yöntemsel nitelikleri öne çıkar.",
-      "onemli": ["4.6"]
+      "onemli": [
+        "4.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-02-27",
-      "soru": "Sağlık iletişimiyle ilgili aşağıdaki ifadelerden hangisi **geçerli değildir**?",
+      "soru": "Aşağıdakilerden hangisi sağlık iletişimi için geçerli değildir?",
       "secenekler": [
-        "Hedeflerinden biri sağlıkla ilgili doğru bilgilerin yayılmasıdır.",
-        "Sosyal pazarlama ve halkla ilişkiler yöntemlerini kullanır.",
-        "Yalnızca kişilerarası iletişim düzeyinde ele alınabilir.",
-        "Hedeflerinden biri sağlık hizmetlerinin tanınmasıdır.",
-        "İlgi alanı ulusal ve evrensel sağlık programlarına kadar uzanır."
+        "Sağlık iletişiminin hedeflerinden biri sağlıkla ilgili doğru bilgilerin yayılmasıdır.",
+        "Sağlık iletişimi, sağlığın geliştirilmesiyle ilgili alanlarda; sosyal pazarlama, medyada savunuculuk ve halkla ilişkiler yöntemlerini kullanarak önemli katkılar sağlamaktadır.",
+        "Sağlık iletişimi, yalnızca kişilerarası iletişim düzeyinde ele alınabilir.",
+        "Sağlık iletişimi, hem kitle iletişimi düzeyinde hem de kişilerarası iletişim düzeyinde ele alınabilir.",
+        "Sağlık iletişiminin hedeflerinden biri sağlık hizmetlerinin tanınmasıdır."
       ],
       "cevap": 2,
       "aciklama": "Becerikli'ye göre sağlık iletişimi hem kitle iletişimi hem kişilerarası iletişim düzeyinde ele alınır; \"yalnızca\" kişilerarası demek yanlıştır.",
-      "onemli": ["4.7"]
+      "onemli": [
+        "4.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "saglik-02-28",
-      "soru": "Becerikli'ye göre aşağıdakilerden hangisi sağlık iletişiminin hedeflerinden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi sağlık iletişiminin hedeflerinden değildir?",
       "secenekler": [
-        "Güzellik ürünlerinin tanıtılması",
-        "Sağlık hizmetlerinin tanıtılması",
+        "Güzellik malzemeleri hakkında bilgi vermek",
+        "Sağlık hizmetlerinin tanınması",
         "Sağlıkla ilgili doğru bilgilerin yayılması",
         "Sağlık davranışlarının geliştirilmesi",
-        "Sağlıkla ilgili tutumların değiştirilmesi"
+        "Sağlıkla ilgili olumlu tutumların geliştirilmesi"
       ],
       "cevap": 0,
       "aciklama": "Hedefler sağlık hizmetlerinin bilinir kılınması, doğru bilginin yayılması, sağlık davranışlarının geliştirilmesi ve tutumların değişmesidir. Güzellik ürünlerinin tanıtımı bir hedef değildir.",
-      "onemli": ["4.8"]
+      "onemli": [
+        "4.8"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "saglik-02-29",
-      "soru": "İletişim, toplumsallaşma ve sağlık iletişimiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "İletişim ve toplumsallaşma ile sağlık iletişimine ilişkin aşağıda verilen ifadelerden hangisi yanlıştır?",
       "secenekler": [
         "İletişim yoluyla toplumsallaşırız.",
-        "İletişim–toplumsallaşma ilişkisi, sağlık iletişimini kavramsal olarak anlamada önemlidir.",
-        "Sağlıklı iletişim sağlıklı bir toplumsallaşmayı hazırlayabilir.",
-        "Sağlık sorunlarının çoğunlukla makro (toplumsal) nitelik taşıdığını görmek gerekir.",
-        "Sağlık iletişimini yönetmek için sorunların çoğunlukla mikro (bireysel) nitelikte olduğunu görmek gerekir."
+        "Toplumsallaştığımız için iletişimde bulunuruz.",
+        "İletişim ve toplumsallaşma arasındaki ilişki sağlık iletişiminin kavramsal olarak anlaşılmasında önem taşır.",
+        "Sağlık iletişimini yönetebilmek için sağlık sorunlarının çoğunlukla mikro yani bireysel nitelik taşıdığını görmek gerekir.",
+        "Sağlık iletişimini yönetebilmek için sağlık sorunlarının çoğunlukla makro yani toplumsal nitelik taşıdığını görmek gerekir."
       ],
-      "cevap": 4,
+      "cevap": 3,
       "aciklama": "Kitabın temel savı sağlık sorunlarının çoğunlukla makro, yani toplumsal nitelikli olduğudur; mikro (bireysel) olduğunu söyleyen ifade yanlıştır.",
-      "onemli": ["1.1", "2.1"]
+      "onemli": [
+        "1.1",
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     }
   ]
 }

@@ -61,89 +61,99 @@
   "sorular": [
     {
       "id": "ikna-03-01",
-      "soru": "Kişinin zihninde tasarladığı ideal ben ile gerçek ben arasındaki farka ne ad verilir?",
+      "soru": "Kişinin zihninde tasarladığı ideal olanla gerçek olan ben arasındaki farka ne denir?",
       "secenekler": [
-        "Empati",
         "Sempati",
-        "Öz güven / öz saygı",
-        "Önsezi",
-        "Bağlanma düzeyi"
+        "Güven",
+        "Empati",
+        "Öz güven/Öz saygı",
+        "Önsezi"
       ],
-      "cevap": 2,
+      "cevap": 3,
       "aciklama": "Öz güven/öz saygı ideal ben ile gerçek ben arasındaki farktır; ikisi ne kadar yakınsa öz güven o kadar yüksektir.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-03-02",
-      "soru": "Aşağıdakilerden hangisi hedefin ikna edilebilirliğini etkileyen kişilik özelliklerinden biri olarak **sayılmaz**?",
+      "soru": "Aşağıdakilerden hangisi, dinleyicinin/hedefin ikna edilebilirliğini etkileyen kişilik özelliğinden biri değildir?",
       "secenekler": [
         "Zekâ düzeyi",
-        "Duygu durumu",
-        "Öz güven",
         "Empati yeteneği",
+        "Duygu durumu",
+        "Öz güveni",
         "Bağlanma düzeyi"
       ],
-      "cevap": 3,
+      "cevap": 1,
       "aciklama": "Hedefin özellikleri öz saygı/öz güven, duygu durumu, görüş birlikteliği, bağlanma düzeyi, zekâ düzeyi ve savunma amaçlı tepkilerdir. Empati yeteneği bu listede yoktur.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-03-03",
-      "soru": "Aşağıdakilerden hangisi ikna edici mesaj hazırlanırken dikkat edilecek noktalardan biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi ikna edici iletişimde mesajın içermesi gereken özelliklerden biri değildir?",
       "secenekler": [
-        "Yalan",
         "Mizah",
+        "Korku",
         "Kanıt",
         "Basit dil kullanımı",
-        "Korku"
+        "Yalan"
       ],
-      "cevap": 0,
+      "cevap": 4,
       "aciklama": "Mesajda basit dil, kanıt, korku ve mizah gibi unsurlar gözetilir. Yalan ikna edici mesajın unsuru değildir.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-03-04",
-      "soru": "Aşağıdakilerden hangisi ikna edici iletişimin amacıdır?",
+      "soru": "Aşağıda yer alan ifadelerden hangisi ikna edici iletişimin amaçlarından biridir?",
       "secenekler": [
-        "Hedefi kandırmak",
-        "Hedefi zorlamak",
-        "Hedefin kafasını karıştırmak",
-        "Hedefi dolandırmak",
-        "Hedefte tutum ve davranış değişikliği yaratmak"
+        "Dinleyiciyi/hedefi kandırmak",
+        "Dinleyiciyi/hedefi zorlamak",
+        "Dinleyicide/hedefte tutum ve davranış değişikliği yaratmak",
+        "Dinleyiciyi/hedefi dolandırmak",
+        "Dinleyicinin/hedefin kafasını karıştırmak"
       ],
-      "cevap": 4,
+      "cevap": 2,
       "aciklama": "İkna edici iletişimin amacı hedefte istenen yönde tutum ve davranış değişikliği yaratmaktır; kandırma ve zorlama ikna değildir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-03-05",
-      "soru": "İkna edici iletişimle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Aşağıda yer alan açıklamalardan hangisi ikna edici iletişime ilişkin olarak hatalı bir ifadedir?",
       "secenekler": [
-        "Hedefin kendi tutumuna bağlılık derecesi iletiyi kabul etmesini etkiler.",
-        "Mesaj gerektiği kadar tekrar edilerek hafızada yer etmesi sağlanmalıdır.",
-        "Zeki bir insanı ikna etmek imkânsızdır.",
-        "En uygun aracın seçilmesi iknanın başarısını doğrudan etkiler.",
-        "Söylemin eylem yaratmasında görüş birlikteliği belirleyicidir."
+        "İkna edici söylemin, alıcıda eylem yaratabilmesi için görüş birliğine ihtiyaç duyulması.",
+        "Dinleyicinin/hedefin kendi tutumuna olan bağlılık derecesi, onun iletiyi kabul etmesini veya reddetmesini etkiler.",
+        "İletilen mesaj gerektiği kadar tekrar edilerek alıcının/hedef kitlenin kavraması ve hafızasında yer etmesi sağlanmalıdır.",
+        "Zeki insanı ikna etmek imkansızdır.",
+        "İkna edici iletişimde mesaj hedef kitleye gönderilirken en uygun aracın seçilmesi iknanın başarısını doğrudan etkilemektedir."
       ],
-      "cevap": 2,
+      "cevap": 3,
       "aciklama": "Zeki insanları ikna etmek imkânsız değildir; yalnızca daha çok çaba ve mantıklı gerekçe gerekir.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-03-06",
-      "soru": "Aşağıdakilerden hangisi ikna edici söylemin alıcıda eylem yaratmasında belirleyici etkenler arasında **sayılmaz**?",
+      "soru": "Aşağıdakilerden hangisi ikna edici söylemin alıcıda eylem yaratabilmesinde belirleyici olan etmenlerden biri değildir?",
       "secenekler": [
-        "Kaynakla görüş birlikteliği",
+        "Alıcı ve kaynak arasında görüş birlikteliği olması",
         "Konuya ilişkin bilgi düzeyi",
         "Eğitim",
         "Motivasyon unsurları",
@@ -153,72 +163,82 @@
       "aciklama": "Görüş birlikteliği, bilgi düzeyi, eğitim, zekâ, tutum-bağlanma, motivasyon ve kişilik özellikleri belirleyicidir. Empati yeteneği sayılmaz.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-03-07",
-      "soru": "\"Hedefin kendi tutumunu ne derecede önemsediği\" ifadesi hangi kavramı tanımlar?",
+      "soru": "“Dinleyicinin/hedefin tutumu ne derecede önemsediğidir.” Yukarıdaki tanımlama aşağıdakilerden hangisine aittir?",
       "secenekler": [
         "Bilgi düzeyi",
-        "Bağlanma düzeyi",
+        "Empati yeteneği",
         "Zekâ düzeyi",
-        "Duygu durumu",
+        "Bağlanma düzeyi",
         "Öz güven"
       ],
-      "cevap": 1,
+      "cevap": 3,
       "aciklama": "Bağlanma düzeyi, hedefin tutumuna bağlılık derecesidir. Kaynak önce bu bağlılığın şiddetini bilmelidir.",
       "onemli": [
         "2.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-03-08",
-      "soru": "Zekâ düzeyi ile ikna arasındaki ilişkiye dair aşağıdakilerden hangisi **söylenemez**?",
+      "soru": "İkna edici iletişimde zekâ düzeyine ilişkin aşağıdakilerden hangisi söylenemez?",
       "secenekler": [
-        "Zekâ düzeyi ikna edilebilirlikte çok etkili değildir.",
-        "Zekâsı yüksek kişiler tutarsız tartışmalardan daha az etkilenir.",
+        "Zekâ düzeyi, ikna edilebilirlik konusunda çok etkili değildir.",
+        "Zekâ seviyesi yüksek olan bireyler, anlamsız ve tutarsız tartışmalardan zekâ seviyesi düşün olan insanlara oranla daha az etkilenmektedir.",
         "Zeki insanları ikna etmek kolaydır.",
-        "İkna ile zekâ arasında tam doğrusal bir ilişki yoktur.",
-        "Zeki insanlar karşısındakini daha iyi analiz edebilir."
+        "İkna ile zekâ arasında tam olarak doğrusal bir ilişki olduğunu söylemek mümkün değildir.",
+        "Zeki insanlar karşısındaki bireyi daha iyi analiz edebilir."
       ],
       "cevap": 2,
       "aciklama": "Zeki insanları ikna etmek daha çok çaba ve mantıklı gerekçe gerektirir; kolay olduğu söylenemez.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-03-09",
-      "soru": "İkna sürecinde mesajın özelliklerine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "İkna sürecinde mesajın özelliklerine ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Mesaj hedefin eğitim ve algılama seviyesine uygun olmalıdır.",
-        "Mesaj anlaşılır ve bilinen kavramlar üzerine kurulmalıdır.",
-        "Mesaj olabildiğince sık tekrar edilmelidir.",
-        "Mesaj en uygun araçla iletilmelidir.",
-        "Mesaj hem duygulara hem bilişlere seslenmelidir."
+        "Tüm mesajlar hedef kitlenin eğitim ve algılama seviyesine uygun olarak hazırlanmalıdır.",
+        "İkna edici iletişimde anlaşılır, bilinir kavramlar üzerinde mesaj kurgulanmalıdır.",
+        "Mesaj, çok sık tekrar edilmelidir.",
+        "En uygun aktarım aracı üzerinden mesaj hedef kitleye iletilmelidir.",
+        "Mesaj çift yönlü gönderilmelidir."
       ],
       "cevap": 2,
       "aciklama": "Mesaj gerektiği kadar tekrar edilmelidir; çok sık tekrar dikkatin kaybolmasına ve bıkkınlığa yol açar.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-03-10",
-      "soru": "Duygu durumunun ikna üzerindeki etkisiyle ilgili aşağıdakilerden hangisi **söylenemez**?",
+      "soru": "İkna edici iletişimde duygu durumuna ilişkin aşağıdakilerden hangisi söylenemez?",
       "secenekler": [
-        "Olumsuz duygu, kişinin çıkış yolu aramasını hızlandırır.",
-        "Dengesi bozulmuş kişiyi dengeye getirme çabasında iknanın başarısı azalır.",
-        "Olumlu duygu durumu öğrenme arzusunu ve yaratıcılığı artırabilir.",
-        "Olumsuz duygu kişinin diğer mesajlara kapanmasına yol açabilir.",
-        "Olumlu duygu durumunda yüz gergin değildir, ses tonu sakindir."
+        "Hedef konumunda olan kişinin olumsuz bir duygu hali içinde olması, bu duygu durumundan çıkış yolu aramasını hızlandırmaktadır.",
+        "Dengesi bozulmuş olan bireyi dengeli konuma getirme çabasında iknanın başarısı azalır.",
+        "Olumlu duygu durumu, bireylerin yeni şeyler öğrenme arzusunu destekleyebilir ve yaratıcılığını arttırabilir.",
+        "Olumsuz duygu hali pek çok zaman bireyin sadece o duyguya odaklanmasına ve diğer mesajlara kapalı olmasına da neden olabilmektedir.",
+        "Olumlu duygu durumlarında vücut gevşek, çatık olmayan kaşlar, gergin olmayan hatta gülümseyen bir yüz, sakin bir ses tonu, ılımlı bir tavır söz konusudur."
       ],
       "cevap": 1,
       "aciklama": "Ünitede dengesi bozulmuş kişiyi dengeye getirme çabasında iknanın başarıyla gerçekleştirilebileceği belirtilir; başarı azalmaz.",
       "onemli": [
         "2.3",
         "2.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-03-11",
@@ -234,7 +254,8 @@
       "aciklama": "Hedef, mesajın ulaşması amaçlanan kişi, grup ya da kitledir; mesajı kendi duygu, düşünce ve deneyimiyle çözümler.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-12",
@@ -250,7 +271,8 @@
       "aciklama": "Aynı sunumu dinleyenlerin ikna olma eşikleri farklıdır; mesaja tek başına ya da topluluk içinde maruz kalmak da etkiyi değiştirir.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-13",
@@ -266,7 +288,8 @@
       "aciklama": "Öz güveni yüksek kişiler tutumlarını kolay değiştirmez, temkinlidir ve iknaya daha dirençlidir.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-14",
@@ -282,7 +305,8 @@
       "aciklama": "Var olan tutumu güçlendirmeye yönelik ikna daha kolay etki yaratır. Örneğin seçmenler daha önce oy verdikleri partiye yine oy vermeye eğilimlidir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-15",
@@ -298,7 +322,8 @@
       "aciklama": "Kendini hedef olarak hisseden kişi direnç geliştirir. Yuvarlak masa aynı düzlemde olunduğunu hissettirerek iknanın etkisini artırır.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-16",
@@ -314,7 +339,8 @@
       "aciklama": "Bu mesaj tanımı Cüceloğlu'na aittir.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-17",
@@ -330,7 +356,8 @@
       "aciklama": "Gürüz ve Eğinli'ye göre mesaj, kaynağın iletmek istediklerini kodlara ve simgelere dönüştürmesiyle ortaya çıkar.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-18",
@@ -346,7 +373,8 @@
       "aciklama": "İletişim bilimcilerin çoğuna göre ne söylendiğinden çok nasıl söylendiği, içerikten çok bağlam etkilidir.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-19",
@@ -362,7 +390,8 @@
       "aciklama": "Reklamlarda 13–14 yaşındaki izleyicinin anlayabileceği bir dil tercih edilir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-20",
@@ -378,7 +407,8 @@
       "aciklama": "Toplulukçu yapıdaki toplumlarda dışlanma korkusu yoğundur ve kararlar başkalarının değerlendirmesine göre şekillenir.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-21",
@@ -394,7 +424,8 @@
       "aciklama": "Yüz yüze iletişimde araç kullanılmaz; yanlış anlamalar anında fark edilir ve geri bildirim hemen alınır.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-22",
@@ -410,7 +441,8 @@
       "aciklama": "\"Siz kirletin, biz temizleriz\" anlamı taşıyan bu slogan duygulara yöneliktir. Deterjanın ne kadar iyi temizlediğini anlatan mesajlar ise bilişseldir.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-23",
@@ -426,7 +458,8 @@
       "aciklama": "Reklamlarda kullanılan kanıtlar çoğunlukla bilimsel laboratuvarlardan ya da araştırma enstitülerinden alınır; ünlü kullanımı da kanıt kategorisindedir.",
       "onemli": [
         "4.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-24",
@@ -442,7 +475,8 @@
       "aciklama": "Hedefe yol haritası çizmek, nelerle karşılaşacağını ve ne yapması gerektiğini açıkça göstermektir; hedef ne yapacağını bilemez hâlde bırakılmamalıdır.",
       "onemli": [
         "4.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-25",
@@ -458,7 +492,8 @@
       "aciklama": "Çok korkutucu mesaj karşısında hedef savunma mekanizmasıyla tehlikeyi kendinden uzak görür. Bu yüzden korkunun dozu iyi ayarlanmalıdır.",
       "onemli": [
         "4.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-26",
@@ -474,7 +509,8 @@
       "aciklama": "Markalar komedyenin pozitif enerjisini markaya aktarmak ister; bunun için komedyen imajı ile marka imajı örtüşmelidir.",
       "onemli": [
         "4.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-27",
@@ -490,7 +526,8 @@
       "aciklama": "Gürültü, kalabalık, sıcaklık gibi dikkat dağıtıcı unsurlar mesajın istenen etkiyi yaratmasının en önemli engellerindendir.",
       "onemli": [
         "4.10"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-28",
@@ -506,7 +543,8 @@
       "aciklama": "Mesajın içerik (bilgi düzeyi) ve ilişki (kaynağın kişisel özellikleri ve alıcıya dair düşünceleri) olmak üzere iki temel özelliği vardır.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-29",
@@ -522,7 +560,8 @@
       "aciklama": "Kaynağın niyetleri yönlendirmek, vazgeçirmek, ilişki kurmak ve satmaktır. Cezalandırmak bunlardan biri değildir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-30",
@@ -538,7 +577,8 @@
       "aciklama": "Tekrar öğrenmenin en etkili yollarındandır; ancak çok sık tekrar dikkatin kaybolmasına ve bıkkınlığa yol açar, az tekrar ise kitleye ulaşmayı zorlaştırır.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-03-31",
@@ -554,7 +594,8 @@
       "aciklama": "Olumlu duygu durumu gerginliğin olmadığı hâldir; öğrenme arzusunu ve yaratıcılığı destekler, kişi en azından dinlemeye razı olur.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

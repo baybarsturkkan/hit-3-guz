@@ -127,6 +127,8 @@ function jsonKontrol(dosya, slug, n, maddeler) {
   const idDeseni = new RegExp(`^${slug}-${iki(n)}-\\d{2,3}$`)
   const konum = [0, 0, 0, 0, 0]
   const kapsanan = new Set()
+  let uniteSonuSay = 0
+  const uniteSonuNo = new Set()
   sorular.forEach((s, i) => {
     const sy = `${yer} soru ${i + 1}${s?.id ? ` (${s.id})` : ''}`
     if (!idDeseni.test(s?.id ?? '')) hata(sy, `id "${slug}-${iki(n)}-NN" biçiminde olmalı`)
@@ -148,6 +150,13 @@ function jsonKontrol(dosya, slug, n, maddeler) {
       if (!maddeler.includes(o)) hata(sy, `"onemli": "${o}" diye bir kutu maddesi yok`)
       kapsanan.add(o)
     }
+    if (s?.tur !== undefined && !['unite-sonu', 'yz'].includes(s.tur)) hata(sy, '"tur" "unite-sonu" ya da "yz" olmalı')
+    if (s?.tur === 'unite-sonu') {
+      uniteSonuSay++
+      if (!(Number.isInteger(s.uniteSonu) && s.uniteSonu >= 1)) hata(sy, '"uniteSonu" (kitaptaki soru no) pozitif tam sayı olmalı')
+      else if (uniteSonuNo.has(s.uniteSonu)) uyari(sy, `"uniteSonu": ${s.uniteSonu} başka bir soruya da verilmiş`)
+      else uniteSonuNo.add(s.uniteSonu)
+    } else if (s?.uniteSonu !== undefined) hata(sy, '"uniteSonu" yalnızca "tur": "unite-sonu" ile kullanılır')
     metinler.push(s?.soru ?? '', ...(s?.secenekler ?? []), s?.aciklama ?? '')
   })
   const eksik = maddeler.filter((m) => !kapsanan.has(m))
@@ -157,7 +166,7 @@ function jsonKontrol(dosya, slug, n, maddeler) {
     if (enCok / sorular.length > 0.4) uyari(yer, `doğru şıklar dengesiz (A–E: ${konum.join('/')})`)
     if (konum.includes(0)) uyari(yer, `hiç doğru cevap olmayan şık var (A–E: ${konum.join('/')})`)
   }
-  return { sorular: sorular.length, kartlar: kartlar.length, metinler }
+  return { sorular: sorular.length, kartlar: kartlar.length, metinler, uniteSonu: uniteSonuSay }
 }
 
 // ---- birebir kopya taraması ----
@@ -233,16 +242,10 @@ function cikmisKontrol(d) {
   })
   const enCok = Math.max(...konum)
   if (sorular.length >= 10 && enCok / sorular.length > 0.35) uyari(yer, `doğru şıklar dengesiz (A–E: ${konum.join('/')})`)
-  // Kaynak soru derlemesiyle birebir kopya taraması (yerelde varsa)
-  const sk = path.join(METIN, 'sorular')
-  if (fs.existsSync(sk)) {
-    const anahtar = d.ad.split(' ')[0].toLocaleLowerCase('tr')
-    for (const f of fs.readdirSync(sk)) {
-      if (f.toLocaleLowerCase('tr').includes(anahtar)) kopyaTara(path.join(sk, f), metinler.join('\n'), yer)
-    }
-  }
+  // Not: çıkmış ve ünite sonu soruları birebir yayımlanabilir; sorular için kaynakla kopya taraması yapılmaz.
+  const ek = sorular.filter((s) => Array.isArray(s?.kaynak) && s.kaynak.every((k) => k === 'Ek soru')).length
   const dagilim = [...uniteSay.entries()].sort((a, b) => a[0] - b[0]).map(([u, n]) => `${u}:${n}`).join(' ')
-  return `${sorular.length} çıkmış · konum ${konum.join('/')} · ünite ${dagilim || '-'}`
+  return `${sorular.length - ek} çıkmış + ${ek} ek (yz) · konum ${konum.join('/')} · ünite ${dagilim || '-'}`
 }
 
 // ---- docs altında kaynak dosya olmamalı ----
@@ -266,6 +269,7 @@ for (const d of DERSLER) {
   let hazir = 0
   let soru = 0
   let kart = 0
+  let uniteSonu = 0
   for (let n = 1; n <= 14; n++) {
     const md = path.join(DOCS, d.slug, `${iki(n)}.md`)
     const js = path.join(DOCS, d.slug, 'data', `u${iki(n)}.json`)
@@ -288,10 +292,10 @@ for (const d of DERSLER) {
     const j = jsonKontrol(js, d.slug, n, maddeler)
     soru += j.sorular
     kart += j.kartlar
+    uniteSonu += j.uniteSonu
     const kaynak = path.join(METIN, d.slug, `u${iki(n)}.txt`)
     if (raporla && fs.existsSync(kaynak)) {
       kopyaTara(kaynak, metin, rel(md))
-      kopyaTara(kaynak, j.metinler.join('\n'), rel(js))
     }
   }
   const cikmisOzet = cikmisKontrol(d)
@@ -300,7 +304,9 @@ for (const d of DERSLER) {
     uyarilar.length = oncekiUyari
     continue
   }
-  ozet.push(`${d.kisa.padEnd(18)} ${String(hazir).padStart(2)}/14 ünite · ${String(soru).padStart(4)} soru · ${String(kart).padStart(4)} kart`)
+  ozet.push(
+    `${d.kisa.padEnd(18)} ${String(hazir).padStart(2)}/14 ünite · ${String(soru).padStart(4)} soru (${uniteSonu} ünite sonu + ${soru - uniteSonu} yz) · ${String(kart).padStart(4)} kart`,
+  )
   if (cikmisOzet) ozet.push(`${''.padEnd(18)} ${cikmisOzet}`)
 }
 

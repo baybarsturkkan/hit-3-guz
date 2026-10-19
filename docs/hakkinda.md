@@ -7,7 +7,7 @@ title: Hakkında
 Bu site, AUZEF Halkla İlişkiler ve Tanıtım lisans programı 3. sınıf güz dönemi öğrencilerinin derslere daha kolay çalışabilmesi için gönüllü olarak hazırlandı. Ücretsizdir, reklam içermez, giriş gerektirmez.
 
 ::: warning Gayriresmî bir kaynaktır
-Bu sitenin İstanbul Üniversitesi veya AUZEF ile hiçbir resmî bağlantısı yoktur. Özetler dersin e-kitaplarından sadeleştirilerek kendi cümlelerimizle yazıldı; sorular özgündür. Hata olabilir: sınava hazırlanırken **resmî e-kitabı esas al**, burayı tekrar ve pekiştirme için kullan.
+Bu sitenin İstanbul Üniversitesi veya AUZEF ile hiçbir resmî bağlantısı yoktur. Özetler dersin e-kitaplarından sadeleştirilerek kendi cümlelerimizle yazıldı; sorular önceki yılların sınav sorularından ve e-kitabın ünite sonu sorularından alınmış ya da kitaptan yapay zekâ ile hazırlanmıştır. Hata olabilir: sınava hazırlanırken **resmî e-kitabı esas al**, burayı tekrar ve pekiştirme için kullan.
 :::
 
 ## Dersler

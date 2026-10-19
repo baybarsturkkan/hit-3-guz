@@ -1,186 +1,421 @@
 {
   "unite": 9,
   "kartlar": [
-    { "on": "Kurumsal iletişim nasıl bir disiplindir?", "arka": "Sezgisel değil; kanıta dayalı, ölçülebilir ve sonuç odaklı stratejik bir disiplin." },
-    { "on": "Araştırmanın doğrudan işlevleri", "arka": "Geri bildirim, biçimlendirici katkı (mesajı güçlendirme/revize), hedefe ulaşma derecesini gösterme." },
-    { "on": "Araştırmanın dolaylı işlevleri", "arka": "C-suite'in güvenini artırma, iş odaklılığı kanıtlama, karar masasında yer edinme." },
-    { "on": "Araştırmanın üç aşamalı döngüsü", "arka": "Biçimlendirici (öncesi) → süreç içi izleme (sırası) → değerlendirici (sonrası)." },
-    { "on": "Ön analiz anketi", "arka": "Biçimlendirici araştırmanın en yaygın yöntemi; bilgi, tutum ve davranış düzeyini ölçer." },
-    { "on": "A/B testi", "arka": "Mesajın dili, görseli ve formatının geniş kitleye sunulmadan önce denenmesi; farklı biçimlerin etkisini karşılaştırır." },
-    { "on": "Süreç içi izleme (monitoring)", "arka": "Kampanya sırasında erişim, medya yansıması ve dijital etkileşimin anlık takibi." },
-    { "on": "Değerlendirici araştırma", "arka": "Sonuçları başlangıç hedefleriyle (benchmark) karşılaştırır, ROI'yi ortaya koyar." },
-    { "on": "Genel itibar değerlendirmesi", "arka": "Kampanyadan bağımsız, zamanla biriken algının uzun vadeli izleme (tracking) ve itibar indeksleriyle ölçümü." },
-    { "on": "Nitel ve nicel yöntem farkı", "arka": "Nitel: \"neden\", derinlik, küçük örneklem.\nNicel: \"ne kadar\", genellenebilirlik." },
-    { "on": "Karma tasarım", "arka": "Nitel ve nicel yöntemlerin birlikte kullanılması." }
+    {
+      "on": "Kurumsal iletişim nasıl bir disiplindir?",
+      "arka": "Sezgisel değil; kanıta dayalı, ölçülebilir ve sonuç odaklı stratejik bir disiplin."
+    },
+    {
+      "on": "Araştırmanın doğrudan işlevleri",
+      "arka": "Geri bildirim, biçimlendirici katkı (mesajı güçlendirme/revize), hedefe ulaşma derecesini gösterme."
+    },
+    {
+      "on": "Araştırmanın dolaylı işlevleri",
+      "arka": "C-suite'in güvenini artırma, iş odaklılığı kanıtlama, karar masasında yer edinme."
+    },
+    {
+      "on": "Araştırmanın üç aşamalı döngüsü",
+      "arka": "Biçimlendirici (öncesi) → süreç içi izleme (sırası) → değerlendirici (sonrası)."
+    },
+    {
+      "on": "Ön analiz anketi",
+      "arka": "Biçimlendirici araştırmanın en yaygın yöntemi; bilgi, tutum ve davranış düzeyini ölçer."
+    },
+    {
+      "on": "A/B testi",
+      "arka": "Mesajın dili, görseli ve formatının geniş kitleye sunulmadan önce denenmesi; farklı biçimlerin etkisini karşılaştırır."
+    },
+    {
+      "on": "Süreç içi izleme (monitoring)",
+      "arka": "Kampanya sırasında erişim, medya yansıması ve dijital etkileşimin anlık takibi."
+    },
+    {
+      "on": "Değerlendirici araştırma",
+      "arka": "Sonuçları başlangıç hedefleriyle (benchmark) karşılaştırır, ROI'yi ortaya koyar."
+    },
+    {
+      "on": "Genel itibar değerlendirmesi",
+      "arka": "Kampanyadan bağımsız, zamanla biriken algının uzun vadeli izleme (tracking) ve itibar indeksleriyle ölçümü."
+    },
+    {
+      "on": "Nitel ve nicel yöntem farkı",
+      "arka": "Nitel: \"neden\", derinlik, küçük örneklem.\nNicel: \"ne kadar\", genellenebilirlik."
+    },
+    {
+      "on": "Karma tasarım",
+      "arka": "Nitel ve nicel yöntemlerin birlikte kullanılması."
+    }
   ],
   "sorular": [
     {
       "id": "kurumsal-09-01",
       "soru": "Kitaba göre kurumsal iletişim nasıl bir disiplin olarak yürütülmelidir?",
-      "secenekler": ["Sezgilere ve kişisel deneyimlere dayalı", "Kanıta dayalı, ölçülebilir ve sonuç odaklı", "Yalnızca yaratıcılığa dayalı", "Verilerden bağımsız", "Yalnızca reklam bütçesine bağlı"],
+      "secenekler": [
+        "Sezgilere ve kişisel deneyimlere dayalı",
+        "Kanıta dayalı, ölçülebilir ve sonuç odaklı",
+        "Yalnızca yaratıcılığa dayalı",
+        "Verilerden bağımsız",
+        "Yalnızca reklam bütçesine bağlı"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Kurumsal iletişim sezgiyle değil, kanıta dayalı ve sonuç odaklı yürütülmesi gereken stratejik bir disiplindir.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-02",
       "soru": "Kitaba göre sorun/konu yönetimi ve kriz iletişimi süreçlerinin başarısı doğrudan neye dayanır?",
-      "secenekler": ["Güçlü bir araştırma ve ölçümleme altyapısına", "Yalnızca CEO'nun karizmasına", "Reklam bütçesinin büyüklüğüne", "Logonun yenilenmesine", "Şansa"],
+      "secenekler": [
+        "Güçlü bir araştırma ve ölçümleme altyapısına",
+        "Yalnızca CEO'nun karizmasına",
+        "Reklam bütçesinin büyüklüğüne",
+        "Logonun yenilenmesine",
+        "Şansa"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Riskleri önceden görmek ve krizde doğru karar almak ancak sistematik veri toplamayla mümkündür.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-03",
       "soru": "İletişim araştırmalarının kurumun stratejik hedeflerine ulaşmasında gördüğü iki işlev hangisidir?",
-      "secenekler": ["Yasal ve mali", "Biçimlendirici (faaliyetleri yönlendiren) ve değerlendirici (sonuçları denetleyen)", "Görsel ve işitsel", "İç ve dış reklam", "Taktik ve operasyonel"],
+      "secenekler": [
+        "Yasal ve mali",
+        "Biçimlendirici (faaliyetleri yönlendiren) ve değerlendirici (sonuçları denetleyen)",
+        "Görsel ve işitsel",
+        "İç ve dış reklam",
+        "Taktik ve operasyonel"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Araştırmalar hem faaliyetleri yönlendirir hem de sonuçları denetler.",
-      "onemli": ["1.3"]
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-04",
       "soru": "Aşağıdakilerden hangisi kurumsal iletişim araştırmasının doğrudan işlevlerinden biridir?",
-      "secenekler": ["Üst yönetimin iletişim birimine güveninin artması", "Karar masasında kalıcı yer edinilmesi", "Uygulanan stratejilerin hedef kitledeki algısal ve davranışsal yansımalarını görünür kılan geri bildirim", "Bütçe onaylarının kolaylaşması", "İş odaklılığın kanıtlanması"],
+      "secenekler": [
+        "Üst yönetimin iletişim birimine güveninin artması",
+        "Karar masasında kalıcı yer edinilmesi",
+        "Uygulanan stratejilerin hedef kitledeki algısal ve davranışsal yansımalarını görünür kılan geri bildirim",
+        "Bütçe onaylarının kolaylaşması",
+        "İş odaklılığın kanıtlanması"
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Geri bildirim, biçimlendirici katkı ve hedef ulaşım derecesi doğrudan işlevlerdir; diğer seçenekler dolaylı işlevlerdir.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-05",
-      "soru": "Aşağıdakilerden hangisi araştırmanın kurumsal iletişime sağladığı dolaylı katkılardandır?",
-      "secenekler": ["Kampanya mesajının görsel tasarımını optimize etmek", "Hedef kitleyi segmentlere ayırmak", "Metin alternatiflerini A/B testiyle incelemek", "İletişim biriminin tepe yönetim gözündeki değerini ve güvenilirliğini yükseltmek", "Haftalık yayın akışını denetlemek"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Üst yönetimin güveni, iş odaklılık ve karar mekanizmalarına katılım dolaylı işlevlerdir.",
-      "onemli": ["2.2", "2.3"]
+      "soru": "Kurumsal iletişim araştırmalarının dolaylı (indirect) etkileri değerlendirildiğinde, aşağıdakilerden hangisi bu kapsamda yer alır?",
+      "secenekler": [
+        "Kampanya mesajının görsel tasarımını optimize etmek",
+        "İletişim biriminin CEO ve üst yönetim nezdindeki stratejik değerini ve güvenilirliğini artırmak",
+        "Hedef kitleyi sosyo-demografik özelliklerine göre segmentlere ayırmak",
+        "Sosyal medyada kullanılacak metin alternatiflerini A/B testi ile incelemek",
+        "Bütçelenen faaliyetlerin haftalık yayın akışını denetlemek"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Üst yönetimin güveni, iş odaklılık ve karar mekanizmalarına katılım dolaylı işlevlerdir.",
+      "onemli": [
+        "2.2",
+        "2.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "kurumsal-09-06",
       "soru": "Aşağıdakilerden hangisi kurumsal iletişim araştırmasının dolaylı işlevlerinden biridir?",
-      "secenekler": ["Mesajların uygulanmadan önce test edilmesi", "Kampanya sırasında erişim oranlarının takibi", "İletişim faaliyetlerinin revize edilmesi", "Hedef kitlenin mevcut tutumlarının belirlenmesi", "Araştırma verileriyle üst yönetimin iletişim fonksiyonuna duyduğu güvenin artırılması"],
+      "secenekler": [
+        "Mesajların uygulanmadan önce test edilmesi",
+        "Kampanya sırasında erişim oranlarının takip edilmesi",
+        "İletişim faaliyetlerinin revize edilmesi",
+        "Hedef kitlenin mevcut tutumlarının belirlenmesi",
+        "Araştırmaya dayalı veriler aracılığıyla üst yönetimin iletişim fonksiyonuna duyduğu güvenin artırılması"
+      ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Yönetim kurulunun güveni dolaylı işlevdir. Revizyon ve test etme doğrudan (biçimlendirici) işlevdir.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 11
     },
     {
       "id": "kurumsal-09-07",
-      "soru": "Araştırmaya dayalı verilerin kurumsal iletişim birimine sağladığı yönetsel katkılardan biri hangisidir?",
-      "secenekler": ["Faaliyetlerin tamamen sezgiye dayandırılması", "İletişim biriminin stratejik karar alma süreçlerindeki konumunun güçlenmesi", "İletişimin diğer yönetim fonksiyonlarından bağımsızlaşması", "Bütçenin sonuçlardan bağımsız artırılması", "Yalnızca medya görünürlüğüne odaklanılması"],
+      "soru": "Araştırmaya dayalı verilerin kurumsal iletişim birimine sağladığı yönetsel katkılardan biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İletişim faaliyetlerinin tamamen sezgilere dayandırılmasını sağlamak",
+        "İletişim biriminin stratejik karar alma süreçlerindeki konumunu güçlendirmek",
+        "Kurumsal iletişimi diğer yönetim fonksiyonlarından bağımsızlaştırmak",
+        "İletişim bütçesinin sonuçlardan bağımsız olarak artırılmasını sağlamak",
+        "Yalnızca medya görünürlüğüne odaklanmayı mümkün kılmak"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Veri sunan iletişim yöneticisi stratejik karar masasında (decision-making table) kalıcı yer edinir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "kurumsal-09-08",
       "soru": "Kitaba göre araştırma ile ilgili aşağıdakilerden hangisi doğrudur?",
-      "secenekler": ["Araştırma yalnızca kampanya sonundaki etki araştırmasıdır.", "Araştırma yalnızca kriz anında yapılır.", "Araştırma başlangıçtan sonuca kesintisiz bir döngüdür: biçimlendirici, süreç içi izleme ve değerlendirici aşamalardan oluşur.", "Araştırma yalnızca reklam ajanslarının işidir.", "Araştırma yalnızca nicel yöntemlerle yapılır."],
+      "secenekler": [
+        "Araştırma yalnızca kampanya sonundaki etki araştırmasıdır.",
+        "Araştırma yalnızca kriz anında yapılır.",
+        "Araştırma başlangıçtan sonuca kesintisiz bir döngüdür: biçimlendirici, süreç içi izleme ve değerlendirici aşamalardan oluşur.",
+        "Araştırma yalnızca reklam ajanslarının işidir.",
+        "Araştırma yalnızca nicel yöntemlerle yapılır."
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Araştırmayı yalnızca etki araştırması sanmak yanlıştır; veri her aşamada kullanılmalıdır.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-09",
-      "soru": "Biçimlendirici (formative) araştırmanın stratejik iletişim açısından temel amacı nedir?",
-      "secenekler": ["Kampanya bitince yatırım getirisini hesaplamak", "Kampanya sürecinde medya görünürlüğünü anlık izlemek", "Uzun vadeli itibarı yıllık ölçmek", "Sorunu tanımlamak, hedef kitleyi anlamak ve stratejiyi uygulama öncesinde şekillendirmek", "Kampanyanın üst yönetimce onaylanmasını sağlamak"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Biçimlendirici araştırma kampanya öncesi durum analizidir; paydaşları gruplara ayırır ve mevcut algıyı tespit eder.",
-      "onemli": ["3.2"]
+      "soru": "Biçimlendirici (Formative) araştırmanın stratejik iletişim açısından temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kampanya tamamlandıktan sonra yatırım getirisini hesaplamak",
+        "Kampanya sürecinde medya görünürlüğünü anlık olarak takip etmek",
+        "Sorunu tanımlamak, hedef kitleyi anlamak ve iletişim stratejisini uygulama öncesinde şekillendirmek",
+        "Kurumun uzun vadeli itibarını yıllık olarak ölçmek",
+        "Kampanyanın üst yönetim tarafından onaylanmasını sağlamak"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Biçimlendirici araştırma kampanya öncesi durum analizidir; paydaşları gruplara ayırır ve mevcut algıyı tespit eder.",
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "kurumsal-09-10",
       "soru": "Hedef kitlenin bilgi, tutum ve davranış düzeyini ölçen ve biçimlendirici araştırmanın en yaygın yöntemi olan araç hangisidir?",
-      "secenekler": ["Ön analiz anketi (pre-campaign survey)", "İtibar indeksi", "Medya takibi", "Yatırım getirisi analizi", "Faaliyet raporu"],
+      "secenekler": [
+        "Ön analiz anketi (pre-campaign survey)",
+        "İtibar indeksi",
+        "Medya takibi",
+        "Yatırım getirisi analizi",
+        "Faaliyet raporu"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Ön analiz anketi en yaygın biçimlendirici araştırma yöntemidir.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-11",
       "soru": "İletişim stratejisinin uygulanabilirliğini incelemek ve kamuoyu algısını derinlemesine anlamak için kullanılan, ABD ve Avrupa'da büyük şirketlerin önemli bütçe ayırdığı yöntem hangisidir?",
-      "secenekler": ["Benchmark", "Odak grup çalışmaları", "ROI hesabı", "Medya yansıma analizi", "Faaliyet raporu"],
+      "secenekler": [
+        "Benchmark",
+        "Odak grup çalışmaları",
+        "ROI hesabı",
+        "Medya yansıma analizi",
+        "Faaliyet raporu"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Odak gruplar bazı büyük projelerin geleceğini belirler; son yıllarda kullanımı artmıştır.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-12",
-      "soru": "İletilerin dili ve formatının geniş kitlelere sunulmadan önce küçük gruplar ya da dijital kanallar üzerinde test edilmesi araştırmanın hangi aşamasına denk gelir?",
-      "secenekler": ["Değerlendirici araştırma", "Kampanya sonrası izleme", "Genel itibar indeksi ölçümü", "Medya yansıma analizi", "Biçimlendirici araştırma"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Mesaj ön testleri ve A/B testleri biçimlendirici araştırmanın parçasıdır.",
-      "onemli": ["3.5"]
+      "soru": "İletişim stratejisinin yürütülmesi sürecinde, iletilerin dili ve formatının geniş kitlelere sunulmadan önce küçük gruplar veya dijital kanallar üzerinde test edilmesi araştırmanın hangi aşamasına denk gelmektedir?",
+      "secenekler": [
+        "Değerlendirici Araştırma (Evaluative Research)",
+        "Kampanya Sonrası İzleme (Post-campaign Tracking)",
+        "Biçimlendirici Araştırma (Formative Research)",
+        "Genel İtibar İndeksi Ölçümü",
+        "Medya Yansıma Analizi"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Mesaj ön testleri ve A/B testleri biçimlendirici araştırmanın parçasıdır.",
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "kurumsal-09-13",
-      "soru": "A/B testlerinin stratejik iletişimde kullanılmasının temel amacı nedir?",
-      "secenekler": ["Bir mesajın farklı versiyonlarından hangisinin kitlede daha etkili olduğunu görmek", "Kampanya bitince ROI hesaplamak", "Genel itibarı uzun vadede izlemek", "Çalışan bağlılığını ölçmek", "Medyanın kuruma tutumunu belirlemek"],
+      "soru": "A/B testlerinin stratejik iletişimde kullanılmasının temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Farklı mesaj veya içerik biçimlerinin hedef kitle üzerindeki etkisini karşılaştırmak",
+        "Kampanya sonrası yatırım getirisini hesaplamak",
+        "Kurumun genel itibarını uzun vadede takip etmek",
+        "Çalışanların kuruma bağlılık düzeyini ölçmek",
+        "Medya kuruluşlarının kuruma yönelik tutumlarını belirlemek"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: A/B testleri dil, görsel ve format alternatiflerini karşılaştırır; kitaba göre yeni bir süreçtir ve güvenilirliği tartışmalıdır.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "kurumsal-09-14",
-      "soru": "Aşağıdakilerden hangisi süreç içi ölçümleme (monitoring) kapsamında değerlendirilir?",
-      "secenekler": ["Kampanya öncesi odak grup yapmak", "Kampanya sonrası itibar endeksi oluşturmak", "Kampanya sırasında medya yansımalarını ve dijital etkileşimleri takip etmek", "Hedef kitlenin kampanya öncesi tutumlarını ölçmek", "Uzun dönemli itibarı karşılaştırmak"],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Süreç içi izleme kampanya sırasında erişim, medya yansıması ve etkileşimi anlık izler; aksaklıklara erken müdahale sağlar.",
-      "onemli": ["3.6"]
+      "soru": "Aşağıdakilerden hangisi süreç içi ölçümleme (monitoring) kapsamında değerlendirilebilir?",
+      "secenekler": [
+        "Kampanya öncesi odak grup çalışması yapmak",
+        "Kampanya sırasında medya yansımalarını ve dijital etkileşimleri takip etmek",
+        "Kampanya sonrası itibar endeksi oluşturmak",
+        "Hedef kitlenin kampanya öncesindeki tutumlarını ölçmek",
+        "Kurumun uzun dönemli itibarını karşılaştırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Süreç içi izleme kampanya sırasında erişim, medya yansıması ve etkileşimi anlık izler; aksaklıklara erken müdahale sağlar.",
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "kurumsal-09-15",
-      "soru": "Değerlendirici (evaluative) araştırmanın temel işlevi aşağıdakilerden hangisidir?",
-      "secenekler": ["Hedef kitleyi kampanya öncesinde segmentlere ayırmak", "Mesajları kampanya öncesinde test etmek", "Kampanya sürecindeki aksaklıklara anlık müdahale etmek", "İç iletişim kanallarını yeniden yapılandırmak", "Kampanya sonuçlarını başlangıçta belirlenen hedef ve göstergelerle karşılaştırmak"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Değerlendirici araştırma benchmark'larla karşılaştırma yapar ve ROI'yi raporlar.",
-      "onemli": ["3.7"]
+      "soru": "Değerlendirici (Evaluative) araştırmanın temel işlevi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Hedef kitleyi kampanya öncesinde segmentlere ayırmak",
+        "Mesajların kampanya öncesinde test edilmesini sağlamak",
+        "Kampanya sürecindeki aksaklıklara anlık müdahale etmek",
+        "Kampanya sonuçlarını başlangıçta belirlenen hedef ve göstergelerle karşılaştırmak",
+        "Kurumun iç iletişim kanallarını yeniden yapılandırmak"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Değerlendirici araştırma benchmark'larla karşılaştırma yapar ve ROI'yi raporlar.",
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "kurumsal-09-16",
-      "soru": "Kampanya öncesi veriler ile kampanya sonrası sonuçların karşılaştırılması ve yatırılan bütçenin hedeflere katkısının (ROI) raporlanması hangi araştırma yaklaşımıyla ilişkilidir?",
-      "secenekler": ["Süreç içi izleme", "Biçimlendirici araştırma", "Mesaj ön testi", "Değerlendirici araştırma", "Odak grup çalışması"],
+      "soru": "Kampanya öncesi veriler ile kampanya sonrası sonuçların karşılaştırılması hangi araştırma yaklaşımıyla doğrudan ilişkilidir?",
+      "secenekler": [
+        "Biçimlendirici araştırma",
+        "Süreç içi izleme",
+        "Odak grup araştırması",
+        "Değerlendirici araştırma",
+        "Mesaj ön testi"
+      ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Benchmark ve ROI değerlendirici araştırmanın araçlarıdır.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "kurumsal-09-17",
-      "soru": "Bir kurumun tekil kampanyasından bağımsız olarak, paydaşların zihninde zamanla kademeli biçimde biriken genel algı ve saygınlığı belirlemeye yönelik yaklaşım hangisidir?",
-      "secenekler": ["Anlık süreç içi izleme", "Mesaj ön testi", "Genel itibar ve profil ölçümlemesi", "A/B testi", "Odak grup toplantısı"],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Genel itibar değerlendirmesi özellikle büyük şirketler ve kamu kurumları için hayatidir.",
-      "onemli": ["4.1"]
+      "soru": "Bir organizasyonun belirli bir zaman dilimindeki tekil kampanyasından bağımsız olarak, paydaşların zihninde zamanla kademeli şekilde biriken genel algı ve saygınlık düzeyini belirlemek için kullanılan değerlendirme yaklaşımı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Anlık Süreç İçi İzleme",
+        "Genel İtibar ve Profil Ölçümlemesi",
+        "Mesaj Ön Testi",
+        "Sosyal Medya A/B Testi",
+        "Odak Grup Arama Toplantısı"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Genel itibar değerlendirmesi özellikle büyük şirketler ve kamu kurumları için hayatidir.",
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "kurumsal-09-18",
-      "soru": "Genel itibar değerlendirmesini belirli bir kampanyanın değerlendirilmesinden ayıran temel özellik nedir?",
-      "secenekler": ["Yalnızca kampanya sırasında yapılması", "Yalnızca medya görünürlüğünü ölçmesi", "Yalnızca kampanya bütçesini değerlendirmesi", "Kurumun paydaşlar nezdindeki genel algısını uzun vadede izlemeye odaklanması", "Yalnızca çalışan görüşlerine dayanması"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Genel itibar uzun vadeli izleme araştırmaları (tracking research) ve itibar indeksleriyle ölçülür.",
-      "onemli": ["4.2"]
+      "soru": "Genel itibar değerlendirmesini belirli bir iletişim kampanyasının değerlendirilmesinden ayıran temel özellik aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yalnızca kampanya sırasında yapılması",
+        "Sadece medya görünürlüğünü ölçmesi",
+        "Kurumun paydaşlar nezdindeki genel algısını uzun vadede izlemeye odaklanması",
+        "Yalnızca kampanya bütçesini değerlendirmesi",
+        "Sadece çalışanların görüşlerine dayanması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Genel itibar uzun vadeli izleme araştırmaları (tracking research) ve itibar indeksleriyle ölçülür.",
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 12
     },
     {
       "id": "kurumsal-09-19",
       "soru": "Kurumsal iletişim araştırmalarında veri toplama stratejisi kurgulanırken genellikle hangi tasarım tercih edilir?",
-      "secenekler": ["Yalnızca nitel tasarım", "Yalnızca nicel tasarım", "Nitel ve nicel yöntemlerin bir arada kullanıldığı karma tasarım", "Hiçbir yöntem kullanmayan sezgisel tasarım", "Yalnızca deneysel laboratuvar tasarımı"],
+      "secenekler": [
+        "Yalnızca nitel tasarım",
+        "Yalnızca nicel tasarım",
+        "Nitel ve nicel yöntemlerin bir arada kullanıldığı karma tasarım",
+        "Hiçbir yöntem kullanmayan sezgisel tasarım",
+        "Yalnızca deneysel laboratuvar tasarımı"
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Kitaba göre karma tasarımlar tercih edilir.",
-      "onemli": ["4.3"]
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-09-20",
-      "soru": "Aşağıdakilerden hangisi nitel araştırma yöntemlerinin kurumsal iletişimdeki temel avantajıdır?",
-      "secenekler": ["Geniş kitlelere istatistiksel olarak genellenebilir veri sunması", "Algıların ve tutumların ardındaki nedenleri derinlemesine anlama imkânı sağlaması", "Tamamen standart sayısal metrikler üretmesi", "Her zaman nicel anketlerden ucuz olması", "ROI'yi doğrudan yüzde olarak hesaplamaya elverişli olması"],
+      "soru": "Aşağıdakilerden hangisi nitel araştırma yöntemlerinin kurumsal iletişimdeki temel avantajlarından biridir?",
+      "secenekler": [
+        "Geniş kitlelere istatistiksel olarak genellenebilir veriler sunması",
+        "Algıların ve tutumların arkasında yatan nedenleri derinlemesine anlama imkanı sağlaması",
+        "Tamamen standardize edilmiş sayısal metrikler üretmesi",
+        "Bütçe ve zaman açısından her zaman nicel anketlerden daha düşük maliyetli olması",
+        "Yatırım getirisini (ROI) doğrudan yüzdesel oranlarla hesaplamaya elverişli olması"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Nitel yöntemler \"neden\" sorusuna derinlemesine yanıt verir; genelleme ise nicel yöntemlerin avantajıdır.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "kurumsal-09-21",
       "soru": "Nicel araştırma yöntemleri için aşağıdakilerden hangisi söylenebilir?",
-      "secenekler": ["Odak grup ve derinlemesine görüşmeye dayanır.", "Örneklemi küçüktür ve genelleme yapılamaz.", "Algıların arka planındaki \"neden\" sorusuna odaklanır.", "Anket, veri analitiği ve itibar indeksleriyle \"ne kadar\" sorusuna yanıt verir; genellenebilir kanıt sunar.", "Hiçbir hazırlık titizliği gerektirmez."],
+      "secenekler": [
+        "Odak grup ve derinlemesine görüşmeye dayanır.",
+        "Örneklemi küçüktür ve genelleme yapılamaz.",
+        "Algıların arka planındaki \"neden\" sorusuna odaklanır.",
+        "Anket, veri analitiği ve itibar indeksleriyle \"ne kadar\" sorusuna yanıt verir; genellenebilir kanıt sunar.",
+        "Hiçbir hazırlık titizliği gerektirmez."
+      ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Nicel yöntemler genellenebilir ve karşılaştırılabilir; ama derin tutumları kaçırabilir ve yanlış hazırlanırsa yanıltabilir.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     }
   ]
 }

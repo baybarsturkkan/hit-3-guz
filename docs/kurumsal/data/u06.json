@@ -65,23 +65,26 @@
       "aciklama": "Doğru cevap B: Kitap ağ modellerini merkeziyetçi (hiyerarşik) ve merkeziyetçi olmayan (esnek/demokratik) olarak ikiye ayırır.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-02",
-      "soru": "Merkezi model (wheel/tekerlek) ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Merkezi Model (Wheel / Tekerlek) ile ilgili aşağıda verilen ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "İletişimin merkezinde tek bir lider ya da yetkili birim bulunur.",
+        "İletişimin merkezinde tek bir lider veya yetkili birim bulunur.",
         "Karar alma ve uygulama hızı oldukça yüksektir.",
-        "Çalışanların tatmin düzeyi genellikle düşüktür.",
-        "Merkezdeki kişide bilgi yüklemesi oluşabilir.",
-        "Üyeler kendi aralarında doğrudan ve yoğun bir yatay iletişim kurar."
+        "Üyeler kendi aralarında doğrudan ve yoğun bir yatay iletişim kurarlar.",
+        "Çalışanların doyum ve tatmin düzeyi genellikle düşüktür.",
+        "Merkezdeki kişi üzerinde bilgi yüklemesi (information overload) oluşabilir."
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Merkezi modelde üyeler yalnızca merkezdekiyle konuşur; kendi aralarında doğrudan iletişim yoktur.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Merkezi modelde üyeler yalnızca merkezdekiyle konuşur; kendi aralarında doğrudan iletişim yoktur.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "kurumsal-06-03",
@@ -98,119 +101,134 @@
       "onemli": [
         "1.2",
         "1.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-04",
-      "soru": "Liderin merkeze yakın durduğu ve alt birimlerle onun arasında ara kademelerin (bölüm amirlerinin) köprü işlevi gördüğü ağ modeli hangisidir?",
+      "soru": "Hiyerarşik yapının belirgin olduğu, merkeze yakın bir lider ile alt birimler arasında \"köprü\" görevi gören ara kademelerin (departman amirlerinin) yer aldığı iletişim ağ modeli aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Serbest model",
-        "Dairesel model",
-        "Y modeli",
-        "Tekerlek modeli",
-        "Matris model"
+        "Y Modeli",
+        "Serbest Model",
+        "Dairesel Model",
+        "Tekerlek Modeli",
+        "Matrix Model"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Y modelinde yetki devri kısmen başlar; ama en alt kademedeki çalışanın merkeze ulaşması zorlaşır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Y modelinde yetki devri kısmen başlar; ama en alt kademedeki çalışanın merkeze ulaşması zorlaşır.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "kurumsal-06-05",
-      "soru": "Bir askerî birlikte ya da katı bir kamu kurumunda emirlerin dikey bir hat boyunca kademeli olarak aktarıldığı, komuta zincirinin net olduğu iletişim ağ modeli hangisidir?",
+      "soru": "Bir askerî birlikte veya katı bir kamu kurumunda emirlerin dikey bir hat boyunca strictly yukarıdan aşağıya aktarıldığı, komuta zincirinin net olduğu iletişim ağ modeli aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Serbest model",
-        "Dairesel model",
-        "Tekerlek modeli",
-        "Zincir modeli",
-        "Matris model"
+        "Serbest Model",
+        "Zincir Modeli",
+        "Dairesel Model",
+        "Tekerlek Modeli",
+        "Matrix Modeli"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Zincir modeli askerî yapılar ve katı bürokratik örgütler için uygundur.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Zincir modeli askerî yapılar ve katı bürokratik örgütler için uygundur.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "kurumsal-06-06",
-      "soru": "İletişimin dikey bir hatta uzaması nedeniyle mesajın yolda çarpıtılma, gecikme ya da kaybolma riskinin en yüksek olduğu ve yatay iletişimin yok denecek kadar az olduğu model hangisidir?",
+      "soru": "İletişimin dikey bir hatta uzaması sebebiyle mesajın yolda çarpıtılma, gecikme veya kaybolma riskinin en yüksek olduğu model aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Zincir modeli",
-        "Serbest model",
-        "Dairesel model",
-        "Tekerlek modeli",
-        "Proje takımı modeli"
+        "Serbest Model",
+        "Zincir Modeli",
+        "Dairesel Model",
+        "Tekerlek Modeli",
+        "Proje Takımı Modeli"
       ],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: Zincirde kanal uzadıkça mesaj bozulur ve gecikir.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Zincirde kanal uzadıkça mesaj bozulur ve gecikir.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "kurumsal-06-07",
-      "soru": "Dairesel (circle) iletişim modelinin temel özelliği aşağıdakilerden hangisidir?",
+      "soru": "Dairesel (Circle) iletişim modelinin temel özelliklerinden biri aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Bütün iletişimin tek bir liderden geçmesi",
-        "Her üyenin sadece iki yanındaki üyeyle konuşabilmesi; yatay iletişimin öne çıkması",
-        "Her üyenin aynı anda herkesle konuşabilmesi",
-        "Bilginin yalnızca üstten alta inmesi",
-        "Bilginin sadece yazılı araçlarla dolaşması"
+        "Tüm iletişimin tek bir lider üzerinden gerçekleşmesi",
+        "Üyelerin yalnızca bitişik iki üyeyle iletişim kurabilmesi ve yatay iletişimin ön planda olması",
+        "Tüm üyelerin aynı anda bütün üyelerle iletişim kurabilmesi",
+        "İletişimin yalnızca üst yönetimden çalışanlara doğru gerçekleşmesi",
+        "Bilgi akışının yalnızca yazılı iletişim araçlarıyla sağlanması"
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Dairesel modelde herkes sağındaki ve solundaki kişiyle konuşur; hiyerarşi belirgin değildir, karar yavaştır.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 11
     },
     {
       "id": "kurumsal-06-08",
-      "soru": "Yatay etkileşimin hâkim olduğu, tek lider bulunmadığı için koordinasyonun güçleşebildiği ve kitaba göre daha çok Avrupa ve Amerika'daki alternatif/radikal alt kültür gruplarında görülen kapalı ağ modeli hangisidir?",
+      "soru": "Üyelerin yalnızca sağındaki ve solundaki iki kişiyle iletişim kurabildiği, daha çok yatay etkileşimin hâkim olduğu ve tarihsel olarak alternatif/radikal gruplarda görülen kapalı ağ modeli aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Y modeli",
-        "Zincir modeli",
-        "Merkezi model",
-        "Serbest model",
-        "Dairesel model (circle)"
+        "Y Modeli",
+        "Zincir Modeli",
+        "Dairesel Model (Circle)",
+        "Merkezi Model",
+        "Serbest Model"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Dairesel model kapalı bir halka yapısıdır; araştırmalara göre üye tatmini merkezi modellerden yüksektir.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Dairesel model kapalı bir halka yapısıdır; araştırmalara göre üye tatmini merkezi modellerden yüksektir.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "kurumsal-06-09",
-      "soru": "Tüm üyelerin birbiriyle hiçbir kısıtlama, hiyerarşi ya da aracı olmaksızın doğrudan iletişim kurabildiği, çalışan tatmininin en yüksek olduğu ağ modeli hangisidir?",
+      "soru": "Tüm üyelerin birbiriyle hiçbir kısıtlama, hiyerarşik engel veya aracı olmaksızın doğrudan ve anlık iletişim kurabildiği, çalışan tatmininin en yüksek olduğu ağ modeli aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Zincir modeli",
-        "Y modeli",
-        "Serbest model (all-channel)",
-        "Merkezi model (wheel)",
-        "Dairesel model (circle)"
+        "Zincir Modeli (Chain)",
+        "Y Modeli",
+        "Merkezi Model (Wheel)",
+        "Serbest Model (All-Channel)",
+        "Dairesel Model (Circle)"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Serbest (tüm kanallı) model demokratik, esnek ve katılım odaklıdır.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Serbest (tüm kanallı) model demokratik, esnek ve katılım odaklıdır.",
       "onemli": [
         "1.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "kurumsal-06-10",
-      "soru": "Esnek yapısı, yenilikçiliği desteklemesi ve tüm üyelerin eşit katılımına izin vermesi nedeniyle AR-GE ekipleri ve proje takımları için en uygun ağ modeli hangisidir; bu modelin dezavantajı nedir?",
+      "soru": "Esnek yapısı, yenilikçiliği desteklemesi ve tüm üyelerin eşit katılımına izin vermesi sebebiyle startup'lar, AR-GE ekipleri ve yazılım takımları için en uygun ağ modeli aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Merkezi model – liderde bilgi yüklemesi",
-        "Serbest model – krizde hızlı kararı zorlaştırması ve bilgi kirliliği",
-        "Zincir modeli – mesajın çarpıtılması",
-        "Y modeli – alt kademenin merkeze ulaşamaması",
-        "Dairesel model – tek liderin aşırı yetkisi"
+        "Zincir Modeli",
+        "Y Modeli",
+        "Merkezi Model",
+        "Serbest Model (All-Channel)",
+        "Katı Hiyerarşik Model"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Serbest model postmodern, ağ tipi örgütler, proje takımları ve AR-GE için idealdir; ama krizde hızlı kararı zorlaştırabilir ve haber akışında karmaşa doğurabilir.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Serbest model postmodern, ağ tipi örgütler, proje takımları ve AR-GE için idealdir; ama krizde hızlı kararı zorlaştırabilir ve haber akışında karmaşa doğurabilir.",
       "onemli": [
         "1.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "kurumsal-06-11",
@@ -226,7 +244,8 @@
       "aciklama": "Doğru cevap D: Dairesel model komite ve çalışma gruplarına uygundur; AR-GE ve ağ tipi örgütler serbest modelle eşleşir.",
       "onemli": [
         "1.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-12",
@@ -242,39 +261,44 @@
       "aciklama": "Doğru cevap C: Ağ Toplumu teorisi Manuel Castells'e aittir.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-13",
-      "soru": "Manuel Castells'in Ağ Toplumu teorisini ayrıntılı biçimde işlediği üçleme hangisidir?",
+      "soru": "Manuel Castells’in Ağ Toplumu teorisini detaylıca işlediği, bu alandaki en temel ve meşhur üçleme eseri aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Kapital",
-        "Akışkan Modernlik",
-        "Katı Olan Her Şey Buharlaşıyor",
-        "Enformasyon Çağı: Ekonomi, Toplum ve Kültür",
-        "Sanayi Toplumunun Geleceği"
+        "Kapital / Das Kapital",
+        "Enformasyon Çağı: Ekonomi, Toplum ve Kültür / The Information Age: Economy, Society and Culture",
+        "Ağ Yapıları ve İletişim Etiği",
+        "Sanayi Toplumunun Geleceği",
+        "Dijital Çağda Kurumsal Yönetim"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Castells'in üçlemesi Enformasyon Çağı'dır. Akışkan Modernlik Bauman'ın, Katı Olan Her Şey Buharlaşıyor Berman'ın eseridir.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Castells'in üçlemesi Enformasyon Çağı'dır. Akışkan Modernlik Bauman'ın, Katı Olan Her Şey Buharlaşıyor Berman'ın eseridir.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "kurumsal-06-14",
-      "soru": "Castells'in Ağ Toplumu yaklaşımına göre aşağıdakilerden hangisi doğrudur?",
+      "soru": "Manuel Castells’in Ağ Toplumu yaklaşımına göre aşağıdakilerden hangisi doğrudur?",
       "secenekler": [
-        "Güç yalnızca fiziksel mekân ve hiyerarşik otoriteden kaynaklanır.",
-        "Kurumlar tamamen kapalı ve dikey yapılar olarak faaliyet gösterir.",
-        "Dijitalleşme paydaşlarla iletişim ihtiyacını azaltmıştır.",
-        "Bilgi akışı yalnızca belirli yöneticilerin kontrolündeki kanallardan gerçekleşir.",
-        "Toplumsal ve kurumsal örgütlenmenin temel mantığı esnek ve yatay ağlara kaymıştır."
+        "Modern toplumlarda güç yalnızca fiziksel mekân ve hiyerarşik otoriteden kaynaklanır.",
+        "Ağ toplumunda kurumlar tamamen kapalı ve dikey yapılar olarak faaliyet gösterir.",
+        "Ağ toplumunda toplumsal ve kurumsal örgütlenmenin temel mantığı esnek ve yatay ağlara doğru kaymıştır.",
+        "Dijitalleşme kurumların paydaşlarla iletişim kurma ihtiyacını azaltmıştır.",
+        "Ağ toplumunda bilgi akışı yalnızca belirli yöneticilerin kontrolündeki kanallardan gerçekleşir."
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Castells'e göre sanayi toplumu enformasyonel kapitalizme yerini bırakmış, örgütlenme dikey hiyerarşiden esnek ve yatay ağlara geçmiştir.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Castells'e göre sanayi toplumu enformasyonel kapitalizme yerini bırakmış, örgütlenme dikey hiyerarşiden esnek ve yatay ağlara geçmiştir.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 12
     },
     {
       "id": "kurumsal-06-15",
@@ -290,39 +314,44 @@
       "aciklama": "Doğru cevap A: Castells'e göre ağ, birbirine bağlı düğümlerden (nodes) oluşur.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-16",
-      "soru": "Manuel Castells'e göre enformasyon çağında güç ve meşruiyetin temel kaynağı nedir?",
+      "soru": "Manuel Castells’in \"Ağ Toplumu\" teorisine göre, günümüz enformasyon çağında güç ve meşruiyetin temel kaynağı aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Mülk ve fabrika sayısının büyüklüğü",
-        "Bilgi akışlarını denetleme, ağlara bağlanma ve ağları yönetme kapasitesi (ağ gücü)",
-        "Unvan ve bürokratik mevki",
-        "Mesai saatlerinin sıkı denetimi",
-        "Coğrafi yerleşimin genişliği"
+        "Mülkiyet büyüklüğü ve fiziksel fabrika sayısı",
+        "Unvanlar ve katı bürokratik mevki hiyerarşisi",
+        "Bilgi akışlarını denetleme ve ağlara bağlanma kapasitesi",
+        "Mesai saatlerinin katı kurallarla denetlenmesi",
+        "Ülke sınırları içindeki coğrafi yerleşimin genişliği"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Ağ toplumunda güç, Ağ Gücü (Network Power) denen akışları denetleme ve ağları yönetme kapasitesinden doğar. Unvan ve mevki sanayi toplumuna aittir.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Ağ toplumunda güç, Ağ Gücü (Network Power) denen akışları denetleme ve ağları yönetme kapasitesinden doğar. Unvan ve mevki sanayi toplumuna aittir.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "kurumsal-06-17",
-      "soru": "Castells'in teorisinde geleneksel sanayi toplumundaki \"belirli bir coğrafyaya ya da binaya bağlı olma\" durumunun yerini alan kavram hangisidir?",
+      "soru": "Castells’in teorisinde, geleneksel sanayi toplumundaki \"belirli bir coğrafyaya veya binaya bağlı olma\" durumunun yerini alan kavram aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Yerel mekân",
-        "Zamansız zaman",
-        "Akışlar mekânı (space of flows)",
-        "Disiplinli mekân",
-        "Kapalı ağlar"
+        "Yerel Mekân",
+        "Fiziksel Odak",
+        "Akışlar Mekânı (Space of Flows)",
+        "Disiplinli Mekân",
+        "Kapalı Ağlar"
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Akışlar mekânı, dijital ağlar üzerinden mekândan bağımsız etkileşimi anlatır. Zamansız zaman ise mesai saatlerinin yerini alan eşzamanlılıktır.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "kurumsal-06-18",
@@ -338,7 +367,8 @@
       "aciklama": "Doğru cevap D: Zamansız zaman, sanayi toplumunun çizgisel ve disiplinli zamanının yerini alan anlık ve eşzamanlı akıştır.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-19",
@@ -354,7 +384,8 @@
       "aciklama": "Doğru cevap C: Kurumlar artık ağların kesişim noktasıdır; esnek ve merkeziyetçi olmayan ağ modelleri sürdürülebilirliğin anahtarıdır.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-06-20",
@@ -370,7 +401,8 @@
       "aciklama": "Doğru cevap A: Sanayi toplumunda değer maddi sermaye ve fiziksel üretimden, ağ toplumunda enformasyon, veri ve sembol üretiminden doğar.",
       "onemli": [
         "2.8"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

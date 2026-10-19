@@ -61,19 +61,21 @@
   "sorular": [
     {
       "id": "ikna-02-01",
-      "soru": "Aşağıdakilerden hangisi iknada kaynağı başarıya ulaştıran özellikler arasında **sayılmaz**?",
+      "soru": "Aşağıdakilerden hangisi, iknada kaynağı başarıya ulaştıran özelliklerden biri değildir?",
       "secenekler": [
-        "Güvenilirlik / öz güven",
-        "Sosyodemografik özellikler",
-        "Zekâ",
-        "Fiziksel görünüş / beden dili",
-        "İletişim becerisi"
+        "Kaynağın Güvenilirliği/Öz güveni",
+        "Kaynağın Sosyodemografik Özellikleri",
+        "Kaynağın Zekâsı",
+        "Kaynağın Fiziksel Görünüşü/Beden Dili",
+        "Kaynağın İletişim Becerisi"
       ],
       "cevap": 2,
       "aciklama": "Kaynağın özellikleri güvenilirlik/öz güven, sosyodemografik özellikler, fiziksel görünüş/beden dili, iletişim becerisi ve empati yeteneğidir. Zekâ ayrı bir başlık değildir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-02-02",
@@ -89,113 +91,126 @@
       "aciklama": "İknanın istenen sonuca ulaşmasının ilk koşulu kaynağın başarılı olmasıdır; kaynak başarılıysa iknanın başarıyla sonuçlanması mümkündür.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-03",
-      "soru": "Aşağıdakilerden hangisi kaynakta güvensizliği en çok etkileyen etkenlerden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi kaynakta güvensizliği en fazla etkileyen faktörlerden biri değildir?",
       "secenekler": [
+        "Köken",
         "Belirsizlik",
         "Dedikodu",
         "Korku",
-        "Köken",
         "Kaygı"
       ],
-      "cevap": 3,
+      "cevap": 0,
       "aciklama": "Güvensizlik etkenleri ön yargı, korku, kaygı, yalan söylemek, belirsizlik, dedikodu ve öz güven eksikliğidir. Köken bu listede yer almaz.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-02-04",
-      "soru": "Yeni tanıştığımız bir kişiyle el sıkışırken korumaya çalıştığımız, resmî ilişkilerde kullanılan mesafe hangi proksemik alana girer?",
+      "soru": "Genellikle yeni tanıştığımız kişilerle aramızda bulunmasına özen gösterdiğimiz mesafe aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Mahrem alan",
-        "Kişisel alan",
-        "Genel alan",
-        "Sosyal alan",
-        "Kamusal alan"
+        "Özel (Mahrem) Alan",
+        "Kişisel Alan",
+        "Sosyal Alan",
+        "Kamusal Alan",
+        "Genel Alan"
       ],
-      "cevap": 3,
+      "cevap": 2,
       "aciklama": "Sosyal alan (50–100 cm) komşular, az çok tanıdıklar ve yeni tanıştığımız kişilerle korunan mesafedir.",
       "onemli": [
         "8.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-02-05",
-      "soru": "Bakış, duruş gibi en etkili insani yönleri ve hareketi inceleyen beden dili disiplini hangisidir?",
+      "soru": "Bireylerin bakış, duruş gibi en insani yönlerini inceleyen bilim alanı aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Kinezik",
         "Proksemik",
-        "Fonetik",
-        "Semiyotik",
-        "Empati"
+        "Kinezik",
+        "Empati",
+        "Sosyal psikoloji",
+        "Psikoloji"
       ],
-      "cevap": 0,
+      "cevap": 1,
       "aciklama": "Kinezik hareketi, bakış ve duruşu inceler. Proksemik ise mekânı inceler.",
       "onemli": [
         "5.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-02-06",
-      "soru": "Aşağıdakilerden hangisi kaynağın iletişim becerisini **yanlış** kullandığını gösterir?",
+      "soru": "Aşağıdakilerden hangisi kaynağın iletişim becerilerini yanlış kullandığının bir göstergesidir?",
       "secenekler": [
-        "Beden dilini etkin kullanması",
+        "Beden dilini etkili/etkin bir şekilde kullanması",
         "Etkin dinleme becerisi geliştirmesi",
-        "Açık ve saydam olması",
+        "Açık olması",
         "Empati kurması",
-        "Sen dilini kullanması"
+        "Sen dili kullanması"
       ],
       "cevap": 4,
       "aciklama": "Kendini doğru ifade etmek için sen dilinden kaçınmak gerekir. Diğer şıklar iletişim becerisinin doğru kullanımlarıdır.",
       "onemli": [
         "9.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-02-07",
-      "soru": "Aşağıdakilerden hangisi güven kavramının unsurlarından biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi güven kavramı içerisinde yer alan unsurlardan değildir?",
       "secenekler": [
         "Uzmanlık",
-        "Özgünlük",
         "Samimiyet",
+        "Öz güven",
         "Tutarlılık",
-        "Analitik düşünme"
+        "Özgünlük"
       ],
-      "cevap": 1,
+      "cevap": 4,
       "aciklama": "Güvenin unsurları uzmanlık, samimiyet, öz güven, tutarlılık ve analitik düşünmedir. Özgünlük bu listede yoktur.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-02-08",
-      "soru": "Aşağıdakilerden hangisi kaynağın sosyodemografik özelliklerinden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi kaynağın sosyodemografik özelliklerinden değildir?",
       "secenekler": [
         "Yaş",
         "Cinsiyet",
         "Eğitim",
-        "Din (inanç)",
-        "Fiziksel görünüş"
+        "Fiziksel görünüş",
+        "Din (inanç)"
       ],
-      "cevap": 4,
+      "cevap": 3,
       "aciklama": "Sosyodemografik özellikler yaş, cinsiyet, eğitim, din (inanç) ve meslektir. Fiziksel görünüş ayrı bir kaynak özelliğidir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-02-09",
-      "soru": "Aşağıdaki renk–anlam eşleştirmelerinden hangisi **yanlıştır**?",
+      "soru": "Aşağıdaki renk-anlam eşleştirmelerinden hangisi yanlıştır?",
       "secenekler": [
-        "Kırmızı – dinamizm, canlılık, mutluluk",
-        "Siyah – duygusallık, hüzün",
-        "Yeşil – lüks, gösteriş",
-        "Mavi – huzur, sakinlik",
-        "Pembe – uyum, neşe, sevgi"
+        "Kırmızı – Dinamizm, canlılık, mutluluk",
+        "Siyah – Duygusallık, hüzün",
+        "Yeşil – Lüks, gösteriş",
+        "Mavi – Huzur, sakin olma",
+        "Pembe – Uyum, neşe, şirinlik, sevgi"
       ],
       "cevap": 2,
       "aciklama": "Lüks ve gösteriş mor renge atfedilir. Yeşil doğa, güven, yaratıcılık ve rahatlatmayla ilişkilidir.",
@@ -206,39 +221,45 @@
         "7.5",
         "7.6",
         "7.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-02-10",
-      "soru": "\"Kişinin kendini başkasının yerine koyarak onun duygu durumunu anlamaya ve olaylara onun bakış açısıyla bakmaya çalışması\" hangi kavramın tanımıdır?",
+      "soru": "“Bir insanın kendisini bir diğerinin yerine koyma yoluyla onun duygu durumunu anlamaya çalışması, onların bakış açılarıyla olayları yorumlayabilme çabasıdır.” Yukarıdaki tanımlama aşağıdaki kavramlardan hangisine aittir?",
       "secenekler": [
-        "Sempati",
         "Empati",
-        "Uzmanlık",
-        "Samimiyet",
-        "Sen dili"
+        "Sempati",
+        "İnanç",
+        "Sen dili",
+        "Uzmanlık"
       ],
-      "cevap": 1,
+      "cevap": 0,
       "aciklama": "Bu tanım empatiye aittir. Sempati ise aynı duyguyu yaşamaktır ve anlama çabası içermez.",
       "onemli": [
         "10.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-02-11",
-      "soru": "İkili ilişkilerde, grup ve örgüt ilişkilerinde ve toplumsal ilişkilerde mekânı inceleyen disiplin hangisidir?",
+      "soru": "İkili ilişkilerde, grup ve örgüt ilişkilerinde, toplumsal ilişkilerde mekânı inceleyen bilim alanı aşağıdakilerden hangisidir?",
       "secenekler": [
         "Kinezik",
         "Sosyal psikoloji",
+        "Empati",
         "Proksemik",
-        "Fizyonomi",
-        "Retorik"
+        "Psikoloji"
       ],
-      "cevap": 2,
+      "cevap": 3,
       "aciklama": "Proksemik, ilişkilerde mekânı ve kişiler arası mesafeyi inceler.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-02-12",
@@ -254,7 +275,8 @@
       "aciklama": "Güven, karşımızdakinin kasıtlı olarak bize zarar vermeyeceğine olan inancımızdır. Kişinin kendine duyduğu güven ise öz güvendir.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-13",
@@ -270,7 +292,8 @@
       "aciklama": "Doruk'a göre güvenin anahtarı eylemdir, özellikle de taahhüttür: söz vermek ve sözü yerine getirmek.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-14",
@@ -286,7 +309,8 @@
       "aciklama": "Bu görüş Fukuyama'ya aittir.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-15",
@@ -302,7 +326,8 @@
       "aciklama": "Kramer'e göre en önemli uzlaşma noktası güvenin psikolojiyle ilişkili olmasıdır; güvensizlik önce insanın psikolojisini hedef alır.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-16",
@@ -318,7 +343,8 @@
       "aciklama": "Uzmanlık, kişinin bir konudaki bilgi birikimine duyulan güvendir. Doktorun teşhisine güvenmemiz bunun örneğidir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-17",
@@ -334,7 +360,8 @@
       "aciklama": "Tutarlılık, söylem ile eylemin çelişmemesidir. Doktorun sözü ile davranışı çeliştiği için tutarlılık zedelenmiştir.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-18",
@@ -350,7 +377,8 @@
       "aciklama": "Samimiyet doğruluk ve dürüstlükle ilişkilidir ve güven duymanın adımlarından biridir. Politikacılar seçimlerde bu kozu kullanır.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-19",
@@ -366,7 +394,8 @@
       "aciklama": "Bu görüş Hintli filozof Jiddu Krishnamurti'ye aittir.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-20",
@@ -382,7 +411,8 @@
       "aciklama": "Korku yönelimi olan, nesneye bağlı bir duygudur. Kaygı ise hep belirsizlik içerir ve nesnesi yoktur; temeli çoğunlukla çocuklukta atılır.",
       "onemli": [
         "3.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-21",
@@ -398,7 +428,8 @@
       "aciklama": "Bu tanım dedikoduya aittir. Dedikodunun yoğun olduğu ortamda güven oluşamaz.",
       "onemli": [
         "3.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-22",
@@ -414,7 +445,8 @@
       "aciklama": "Ön yargı, bilgi edinmeden yargıya varmaktır; bir tutum olarak görülür ve güveni olumsuz etkiler.",
       "onemli": [
         "3.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-23",
@@ -431,7 +463,8 @@
       "onemli": [
         "4.2",
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-24",
@@ -447,7 +480,8 @@
       "aciklama": "Bu görüş Derya Gül Ünlü'ye aittir; eşit olmayanlar arasındaki iletişimde mesaj hedefe ulaşmayabilir ya da istenen etkiyi yaratmayabilir.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-25",
@@ -463,7 +497,8 @@
       "aciklama": "Benzer değer, kod ve statüye sahip olmak kaynağın etkileme gücünü artırır; yüksek sosyal statü de inandırıcılıkta öne geçirir.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-26",
@@ -479,7 +514,8 @@
       "aciklama": "Bu davranışlar \"Ben de sizden biriyim\" demenin yollarıdır; insanlar kendilerine benzeyenlerin isteklerine uymaya eğilimlidir.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-27",
@@ -495,7 +531,8 @@
       "aciklama": "Kinezikte bakış, yüz, jest-mimikler, duruş ve renkler önemlidir. Mesafe proksemiğin konusudur.",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-28",
@@ -511,7 +548,8 @@
       "aciklama": "İlgi duyulan nesne ya da kişiye bakarken göz bebekleri dört katına kadar büyüyebilir ve kırpma hızı artar; küçülen göz bebeği ve kaçırılan bakış ilgisizliği gösterir.",
       "onemli": [
         "6.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-29",
@@ -527,7 +565,8 @@
       "aciklama": "Bu görüş Cooper'a aittir.",
       "onemli": [
         "6.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-30",
@@ -544,7 +583,8 @@
       "onemli": [
         "6.4",
         "6.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-31",
@@ -560,7 +600,8 @@
       "aciklama": "Dik duruşta baş ile boyun arasında 90 derece vardır. Altı öz güven düşüklüğü, üstü kibir olarak yorumlanır.",
       "onemli": [
         "6.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-32",
@@ -576,7 +617,8 @@
       "aciklama": "Düşünceler sözlü, duygular sözsüz iletişimle iletilir. İlk izlenim, beden dili sinyallerinin değerlendirilmesinden ibarettir.",
       "onemli": [
         "6.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-33",
@@ -592,7 +634,8 @@
       "aciklama": "Yeşil doğa ve güvenle ilişkilidir; bankalar güven için, hastaneler rahatlatıcı etkisi için kullanır.",
       "onemli": [
         "7.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-34",
@@ -608,7 +651,8 @@
       "aciklama": "Lacivert kozmik bir renktir; sonsuzluk, verimlilik ve otoriteyi simgeler, imaj açısından önemlidir.",
       "onemli": [
         "7.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-35",
@@ -624,7 +668,8 @@
       "aciklama": "Mavi huzur ve sakinliği temsil eder; Arap ülkelerinde kan akışını yavaşlattığına inanılır ve nazar boncuğu bu yüzden mavidir.",
       "onemli": [
         "7.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-36",
@@ -640,7 +685,8 @@
       "aciklama": "Kansas Üniversitesi'ndeki sergide kahverengi duvarlarda insanların daha hızlı hareket ettiği görülmüştür; kahverengi sistemli olmanın rengidir.",
       "onemli": [
         "7.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-37",
@@ -656,7 +702,8 @@
       "aciklama": "Beyaz temizlik ve saflığın simgesidir; siyasetçiler dürüstlük ve istikrar vurgusu nedeniyle sever.",
       "onemli": [
         "7.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-38",
@@ -672,7 +719,8 @@
       "aciklama": "Bizim gibi toplulukçu toplumlarda mesafeler kısadır; bireyselci toplumlarda daha geniş tutulur.",
       "onemli": [
         "8.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-39",
@@ -688,7 +736,8 @@
       "aciklama": "Kişisel alan 25–50 cm'dir. Dört alan: mahrem 0–25 cm, kişisel 25–50 cm, sosyal 50–100 cm, genel 1 m ve üzeri.",
       "onemli": [
         "8.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-40",
@@ -704,7 +753,8 @@
       "aciklama": "Genel alan (1 m ve üzeri) tanışıklığımız olmayan kişilerle korunan mesafedir.",
       "onemli": [
         "8.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-41",
@@ -720,7 +770,8 @@
       "aciklama": "Alan ihlali saldırganlık eğilimini ve sıkıntı-gerginliği artırır; Baltaş'a göre mahrem alanın aşılması adrenalin salgısını da artırır.",
       "onemli": [
         "8.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-42",
@@ -736,7 +787,8 @@
       "aciklama": "İletişim yalnızca kendini anlatmak değil, asıl olarak anlama çabasıdır; iletişim becerisi hem anlatma hem anlama becerisidir.",
       "onemli": [
         "9.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-43",
@@ -752,7 +804,8 @@
       "aciklama": "Birinci boyut kişinin kendini doğru ifade etmesi, ikinci boyut alıcıyı doğru analiz ederek en etkili iletişim tarzını oluşturmasıdır.",
       "onemli": [
         "9.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-02-44",
@@ -768,7 +821,8 @@
       "aciklama": "Sempati duygudaş olmak, yani aynı duyguyu yaşamaktır; empatiden farklı olarak anlama çabası içermez.",
       "onemli": [
         "10.2"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

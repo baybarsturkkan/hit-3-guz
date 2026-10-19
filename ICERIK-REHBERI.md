@@ -94,7 +94,7 @@ Kurallar:
 ### Sorular
 - **Her "Sınav için önemli" maddesi en az bir soruyla sınanır** ve soru `onemli` alanında o maddeyi gösterir. Bir soru birden fazla maddeyi sınayabilir (`["1.2", "1.3"]`). Kutu dışındaki önemli bilgiler için de soru yazılabilir (`onemli` boş/yok).
 - Sayı: en az 10; kutu maddeleri ne gerektiriyorsa o kadar (20–30 olabilir).
-- **Ünite sonu soruları** (varsa): sınadıkları bilginin hepsi havuza girer. Soru kökünü ve şıkları yeniden yaz, şık sırasını değiştir; kitabın sorusunu birebir koyma.
+- **Ünite sonu soruları** (varsa): sınadıkları bilginin hepsi havuza girer. Kitaptaki soru kökü ve şıklar birebir alınabilir; `tur: "unite-sonu"` ile işaretle.
 - AUZEF tarzı: tanım ("… aşağıdakilerden hangisidir?"), olumsuz kök ("… hangisi **değildir**?" — olumsuz kelimeyi `**…**` ile kalın yaz), eşleştirme ("Hangisi X kuramcısına aittir?"), "I, II, III" öncüllü sorular (öncülleri `\n` ile alt satıra al), boşluk doldurma.
 - Soru, şık, açıklama ve kart metinlerinde yalnızca `**kalın**` ve `\n` (yeni satır) biçimi çalışır; başka Markdown/HTML kullanma.
 - 5 şık; çeldiriciler aynı türden ve makul olsun (hepsi kuramcı adı, hepsi kavram…). "Hepsi/Hiçbiri" seyrek kullan.

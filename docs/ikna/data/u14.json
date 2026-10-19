@@ -73,7 +73,8 @@
       "aciklama": "Doğru cevap B: Stratejiler pratik ipuçları verir; kuramsal altyapıyla birlikte hareket edildiğinde ikna çabalarının başarı şansı yükselir.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-02",
@@ -89,11 +90,12 @@
       "aciklama": "Doğru cevap E: İkna; örgütsel davranış, psikoloji, reklam, pazarlama, halkla ilişkiler, endüstri ilişkileri, siyaset ve sosyoloji gibi insan odaklı disiplinlerin çalışma alanındadır.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-03",
-      "soru": "Aşağıdakilerden hangisi kitapta anlatılan ikna taktiklerinden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi ikna taktiklerinden biri değildir?",
       "secenekler": [
         "Sadece o değil taktiği",
         "Borca sokma taktiği",
@@ -105,23 +107,27 @@
       "aciklama": "Doğru cevap E: Kitaptaki on taktik kapıyı aralama, kapıyı kapama, gitgide artan ricalar, sadece o değil, evet-evet, acaba değil hangi, soruya soruyla yanıt verme, borca sokma, ne kadar az o kadar değerli ve herkes bunu yapıyor taktikleridir.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-14-04",
-      "soru": "Önce küçük bir destek verip daha büyük isteklerin önünü açma metoduna ne ad verilir?",
+      "soru": "Önce küçük destek verip, daha büyük isteklerin önünü açma metoduna ne ad verilir?",
       "secenekler": [
         "Borca sokma taktiği",
         "Gitgide artan ricalar taktiği",
-        "Kapıyı aralama taktiği",
         "Acaba değil hangi taktiği",
+        "Kapıyı aralama taktiği",
         "Sadece o değil taktiği"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Kapıyı aralama taktiğinde önce küçük istek kabul ettirilir, sonra büyük isteğe geçilir.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kapıyı aralama taktiğinde önce küçük istek kabul ettirilir, sonra büyük isteğe geçilir.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-14-05",
@@ -138,7 +144,8 @@
       "onemli": [
         "2.1",
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-06",
@@ -154,7 +161,8 @@
       "aciklama": "Doğru cevap B: Kapıyı aralama taktiği telefonla satışlarda ve ürün tanıtımlarında da kullanılır; pazarlamacılar, politikacılar, reklamcılar ve propaganda uzmanlarınca yaygın biçimde uygulanır.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-07",
@@ -170,7 +178,8 @@
       "aciklama": "Doğru cevap A: Kapıyı kapama taktiği kapıyı aralamanın tam tersidir; daha önce bir talebi reddeden kişi ikinci ricayı kabul etme eğilimindedir.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-08",
@@ -186,23 +195,26 @@
       "aciklama": "Doğru cevap B: İlk talebe kıyasla ikinci talep mütevazı görünür (algısal kontrast); reddeden kişi bencil görünme kaygısı yaşar; tavize tavizle karşılık verme eğilimi (karşılıklılık normu) vardır.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-09",
-      "soru": "Genellikle evde tanıtım yaparak satış yapmayı hedefleyen firmaların kullandığı, çok pahalı bir ürünü tanıtıp sonunda tanıdık isimleri istemek gibi \"küçük bir rica\" ile sonlanan taktik hangisidir?",
+      "soru": "Genellikle, evde tanıtım yaparak satış yapmayı hedefleyen firmaların sıkça kullandığı taktik aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Kapıyı aralama taktiği",
+        "Kapıyı kapama taktiği",
         "Sadece o değil taktiği",
         "Borca sokma taktiği",
-        "Soruya soruyla yanıt verme taktiği",
-        "Kapıyı kapama taktiği"
+        "Soruya soruyla cevap verme taktiği",
+        "Kapıyı aralama taktiği"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Çok pahalı ürünü tanıtmak için randevu alıp sonunda yalnızca birkaç isim istemek, büyük talepten küçük talebe inen kapıyı kapama taktiğidir; evde tanıtımla satış yapan firmalar bunu sık kullanır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Çok pahalı ürünü tanıtmak için randevu alıp sonunda yalnızca birkaç isim istemek, büyük talepten küçük talebe inen kapıyı kapama taktiğidir; evde tanıtımla satış yapan firmalar bunu sık kullanır.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-14-10",
@@ -219,11 +231,12 @@
       "onemli": [
         "2.3",
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-11",
-      "soru": "Hedeften hayır diyemeyeceği çok basit bir istekte bulunulup, bu öneri kabul edilince daha yapılmadan biraz daha büyük öneri getirilmesi ve hedeflenen düzeye gelene kadar devam edilmesi hangi taktiktir?",
+      "soru": "“Bu taktikte ikna edilmesi amaçlanan hedeften hayır diyemeyeceği çok basit bir istekte bulunulur. Bu öneri kabul edilip daha yapılmadan biraz daha büyük öneri getirilir ve bunun da kabul edilmesi durumunda öneriler arttırılarak hedeflenen seviyeye gelene kadar devam edilir?” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
         "Herkes bunu yapıyor taktiği",
         "Kapıyı aralama taktiği",
@@ -235,7 +248,9 @@
       "aciklama": "Doğru cevap C: Gitgide artan ricalar taktiğinde istekler adım adım artırılır; kişi tutarlı kalmak için sözünden dönmek istemez.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-14-12",
@@ -251,7 +266,8 @@
       "aciklama": "Doğru cevap B: Gitgide artan ricalar koşulunda deneklerin yüzde 56'sı (19/34), kontrol koşulunda yüzde 31'i (9/29) deneye katılmayı kabul etmiştir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-13",
@@ -267,11 +283,12 @@
       "aciklama": "Doğru cevap E: Sadece o değil taktiği satıcıların sık kullandığı ve karşılıklı ödüne dayanan bir taktiktir; \"Komisyonumdan vazgeçiyorum\" demek buna örnektir.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-14",
-      "soru": "\"1990'lı yıllarda gazetelerin kuponla verdiği promosyonlar yüzünden pek çok kişi ihtiyacı olmayan ürünleri aldı.\" Bu durum hangi taktiğe örnektir?",
+      "soru": "“1990’lı yıllarda ülkemiz medyasında yoğun bir şekilde yaşanan promosyon çalışmaları buna örnek olarak verilebilir. Pek çok kişi hiç ihtiyacı olmamasına rağmen sırf gazetedeki kuponla alabiliyorum diye çok sayıda ürün almıştır.” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
         "Herkes bunu yapıyor taktiği",
         "Kapıyı aralama taktiği",
@@ -283,7 +300,9 @@
       "aciklama": "Doğru cevap E: Promosyon kampanyaları sadece o değil taktiğine örnektir. Gazete tirajları suni biçimde yükselmiş, promosyon bitince eski düzeyin de altına düşmüştür.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-14-15",
@@ -299,7 +318,8 @@
       "aciklama": "Doğru cevap D: Bu taktikler çok uzun süre kullanıldığında hedefte etki yaratmamaya başlayabilir; gazete promosyonlarında tirajlar sonunda düşmüştür.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-16",
@@ -315,23 +335,26 @@
       "aciklama": "Doğru cevap A: Evet-evet taktiği politikacılar ve sigortacılar tarafından sık kullanılır; önceki sorulara evet diyen kişi son soruya da evet demeye zihinsel olarak programlanır.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-17",
-      "soru": "\"Bu taktikte art arda sorular sorularak kişinin ayrıntılı düşünmesine izin verilmez, zihinsel kısayolunu kullanarak karar vermesi sağlanır; merkezi yoldan karar verme sistemi bloke olur.\" Sözü edilen taktik hangisidir?",
+      "soru": "“Bu taktikte, art arda sorular sorularak hedefteki kişinin detaylı düşünmesine izin vermeden ve zihinsel kısayolunu kullanarak karar vermesi sağlanmaya çalışılır. Bu yöntemde hedefe yöneltilen sorular karşısında hızlı bir şekilde cevap beklenildiği için, kişinin merkezi yoldan karar verme sistemi bloke edilmiş olur.” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
         "Borca sokma taktiği",
-        "Evet-evet taktiği",
         "Kapıyı aralama taktiği",
         "Gitgide artan ricalar taktiği",
+        "Evet-evet taktiği",
         "Sadece o değil taktiği"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Evet-evet taktiğinde hızlı cevap beklendiği için kişi ayrıntılı düşünmeden zihinsel kısayolla karar verir.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Evet-evet taktiğinde hızlı cevap beklendiği için kişi ayrıntılı düşünmeden zihinsel kısayolla karar verir.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-14-18",
@@ -347,11 +370,12 @@
       "aciklama": "Doğru cevap C: Bu, evet-evet taktiğinin tipik bir kullanımıdır; sigortacılar da sosyal güvencenin önemini onaylattıktan sonra poliçeyi sunar.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-19",
-      "soru": "Hedefin cevaplarını beklentileri doğrultusunda yönlendirerek, iknacının belirlediği seçenekler arasından seçim yaptırmayı amaçlayan taktik hangisidir?",
+      "soru": "“Bu taktik, ikna eylemini hedefleyen kişinin, hedefteki kişinin cevaplarını beklentileri doğrultusunda yönlendirmeyi içermektedir. Bir anlamda hedef kişinin olumsuz cevap verme olasılığını bertaraf ederek kaynağın, belirlediği seçenekler arasından tercih yapmasını sağlanmaya çalışılmaktadır. Burada kişi reddedilme olasılığını ortadan kaldırır. Hedef kendisine sunulan seçeneklerden hangisini seçerse seçsin ikna eylemini hedefleyen kişinin isteği gerçekleşmiş olacaktır. Yani hedef isteyip istemediği sorulmadan istediği kabul edilir ve o yönde sorular yöneltilir.” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
         "Gitgide artan ricalar taktiği",
         "Borca sokma taktiği",
@@ -363,7 +387,9 @@
       "aciklama": "Doğru cevap C: Acaba değil hangi taktiğinde hedefe isteyip istemediği sorulmaz; seçenekler sınırlandırılır ve hangisini seçerse seçsin iknacının isteği gerçekleşir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-14-20",
@@ -379,7 +405,8 @@
       "aciklama": "Doğru cevap A: Seçenekler iknacı tarafından sınırlandırılmıştır ve iki seçenek arasında seçim yapmak her zaman daha kolaydır.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-21",
@@ -395,7 +422,8 @@
       "aciklama": "Doğru cevap D: Hedef cevaba odaklanırken kaynak kendini toparlama fırsatı bulur; \"Siz bu konuda ne düşünüyorsunuz?\", \"Anlamadım, tekrar eder misiniz?\" gibi cümleler örnektir.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-22",
@@ -411,7 +439,8 @@
       "aciklama": "Doğru cevap C: Bu taktikte iknacı karşı soru sorarak üste çıkmaya ve zaman kazanmaya çalışır.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-23",
@@ -427,11 +456,12 @@
       "aciklama": "Doğru cevap E: Borca sokma taktiğinde kişi, karşısındaki kendisi için çok emek harcadığında aradaki dengeyi telafi etmeye hazır hâle gelir.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-24",
-      "soru": "\"Hedef bir talepte bulunmadan iknacı onun için kendinden de ödün vererek çok çalışır; asıl olan ne kadar çaba harcadığını karşı tarafa göstermektir.\" Sözü edilen taktik hangisidir?",
+      "soru": "“Hedef bir talepte bulunmadan ikna eylemini gerçekleştirecek olan kişi, onun için kendinden de ödün vererek çok fazla çalışır, uğraşır ama asıl olan ne kadar çaba sarf ettiğini karşı tarafa da göstermektir.” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
         "Herkes bunu yapıyor taktiği",
         "Sadece o değil taktiği",
@@ -443,7 +473,9 @@
       "aciklama": "Doğru cevap C: Bu tanım borca sokma taktiğine aittir. Not: Kitabın cevap anahtarı bu soruda gitgide artan ricalar şıkkını göstermektedir; ancak metin açıkça borca sokma taktiğini anlattığı için kitap esas alınmıştır.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-14-25",
@@ -460,7 +492,8 @@
       "onemli": [
         "4.3",
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-26",
@@ -477,39 +510,44 @@
       "onemli": [
         "5.1",
         "5.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-27",
-      "soru": "Özellikle internet satışlarında belirli dönemler için yapılan indirimler, son kalan ürünler ve fırsat süresini gösteren zamanlayıcılar hangi taktiğe örnektir?",
+      "soru": "“Özellikle internet üzerinden yapılan satışlarda bu taktik çok uygulanmaktadır. Belirli dönemler, süreler için yapılan indirimler, son kalan ürünler, tüketicinin dikkatini çekmeye yönelik taktiklerdir.” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Herkes bunu yapıyor taktiği",
-        "Borca sokma taktiği",
-        "Kapıyı kapama taktiği",
-        "Acaba değil hangi taktiği",
-        "Ne kadar az o kadar değerli taktiği"
+        "Ne kadar az o kadar değerli taktiği",
+        "Gitgide artan ricalar taktiği",
+        "Evet-evet taktiği",
+        "Sadece o değil taktiği",
+        "Kapıyı aralama taktiği"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Bu uygulamalar müşteriye ne kadar acele etmesi gerektiğini hatırlatarak kıtlık ilkesinden yararlanır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Bu uygulamalar müşteriye ne kadar acele etmesi gerektiğini hatırlatarak kıtlık ilkesinden yararlanır.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-14-28",
-      "soru": "Kararsız kalan ya da çelişki yaşayan kişilerin diğer insanların benzer durumda nasıl davrandığına bakmasına dayanan, toplumsal kanıt göstermeyi öz alan taktik hangisidir?",
+      "soru": "“İnsanlar özellikle kararsız kaldıkları, çelişkiler yaşadıkları durumlarda diğer insanların benzer konularda nasıl hareket ettiklerine bakarlar. Bu taktiğin özünü toplumsal kanıt gösterme stratejisi oluşturur. Tavsiyeler, yorumlar ve kullanıcı onayları, ikna sürecinde kullanılabilecek toplumsal kanıt faktörlerini oluşturabilir.” Yukarıda sözü edilen ikna taktiği aşağıdakilerden hangisidir?",
       "secenekler": [
         "Gitgide artan ricalar taktiği",
-        "Evet-evet taktiği",
-        "Kapıyı aralama taktiği",
         "Herkes bunu yapıyor taktiği",
+        "Kapıyı aralama taktiği",
+        "Evet-evet taktiği",
         "Sadece o değil taktiği"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Herkes bunu yapıyor taktiğinin özü toplumsal kanıttır; tavsiyeler, yorumlar ve kullanıcı onayları örnektir.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Herkes bunu yapıyor taktiğinin özü toplumsal kanıttır; tavsiyeler, yorumlar ve kullanıcı onayları örnektir.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-14-29",
@@ -525,7 +563,8 @@
       "aciklama": "Doğru cevap D: Tavsiyeler, yorumlar ve kullanıcı onayları toplumsal kanıt faktörleridir; bunların içinde en değerlisi kullanım tecrübeleridir.",
       "onemli": [
         "5.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-30",
@@ -541,7 +580,8 @@
       "aciklama": "Doğru cevap A: Referans gruplarının olumlu düşünceleri ve kendine benzettiği kişilerin eğilimleri hedefin dikkatini çeker; buna çoğunluk etkisi denir.",
       "onemli": [
         "5.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-31",
@@ -558,7 +598,8 @@
       "onemli": [
         "3.1",
         "5.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-14-32",
@@ -576,7 +617,8 @@
         "2.1",
         "2.4",
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

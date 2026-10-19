@@ -61,84 +61,94 @@
   "sorular": [
     {
       "id": "ikna-04-01",
-      "soru": "Aristoteles'in \"artistik kanıtlar\" olarak adlandırdığı üç ikna kanıtı aşağıdakilerin hangisinde doğru verilmiştir?",
+      "soru": "Aristoteles'in artistik kanıtlar diye tanımladığı ikna eylemini gerçekleştirecek kişinin yaratım ve yönetim yeteneği ile ilgili bileşenler hangisidir?",
       "secenekler": [
-        "Ethos – Pathos – Logos",
-        "Ethos – Diyalektik – Logos",
-        "Logos – Söylev – Ethos",
-        "Retor – Pathos – Logos",
-        "Ethos – Pathos – Belagat"
+        "Ethos- Pathos -Logos",
+        "Ethos- Platon -Logos",
+        "Logos- Aristoteles- Ethos",
+        "Platon- Aristoteles- Ethos",
+        "Aristoteles- Logos- Pathos"
       ],
       "cevap": 0,
       "aciklama": "Aristoteles'in artistik kanıtları ethos (karakter), pathos (duygu) ve logos (mantık)tır.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-04-02",
-      "soru": "Aşağıdakilerden hangisi pathos (duygu) kapsamında yer **almaz**?",
+      "soru": "Aşağıdakilerden hangisi Pathos (Duygu) arasında sayılmaz?",
       "secenekler": [
         "Nefret",
-        "Sevgi",
         "Adalet",
+        "Sevgi",
         "Kıskançlık",
         "Hoşgörü"
       ],
-      "cevap": 2,
+      "cevap": 1,
       "aciklama": "Pathos kapsamında nefret, sevgi, kıskançlık, hoşgörü gibi duygular yer alır. Adalet bir erdemdir; pathos duygusu olarak sayılmaz.",
       "onemli": [
         "4.4",
         "6.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-04-03",
-      "soru": "Karizma aşağıdaki hangi iki bileşenden oluşur?",
+      "soru": "Karizma aşağıdaki hangi iki bileşenden oluşmaktadır?",
       "secenekler": [
-        "Güzellik + iletişim becerisi",
-        "Empati + zekâ",
-        "Dış görünüş + etkili iletişim",
-        "Bilişsel düzey (kognisyon) + iletişim yeteneği",
-        "Kognisyon + zekâ"
+        "Kognisyon (bilişsel düşünce) + Yüksek iletişim yeteneği",
+        "Empati + Zekâ",
+        "Güzellik + İletişim Becerisi",
+        "Dış görünüş + Etkili iletişim",
+        "Kognisyon (bilişsel düşünce) + Zekâ"
       ],
-      "cevap": 3,
+      "cevap": 0,
       "aciklama": "Kişinin bilişsel düzeyi ve iletişim yeteneği karizmasını oluşturur. Karizma fiziksel çekicilik değildir.",
       "onemli": [
         "5.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-04-04",
-      "soru": "Retoriği \"güzel konuşma sanatı\" olarak tanımlayan düşünür kimdir?",
+      "soru": "Retoriği “güzel konuşma sanatı şeklinde” tanımlayan düşünür kimdir?",
       "secenekler": [
         "Aristoteles",
-        "Platon",
-        "Cicero",
-        "Sokrates",
-        "Quintilianus"
+        "Freud",
+        "Çiçero",
+        "Quintilianus",
+        "Platon"
       ],
-      "cevap": 4,
+      "cevap": 3,
       "aciklama": "Quintilianus retoriği güzel konuşma sanatı olarak tanımlar. Platon manipülasyon, Cicero ikna için tasarlanan konuşma der.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-04-05",
-      "soru": "Aristoteles'in sözünü ettiği üç retorik türü aşağıdakilerin hangisinde doğru verilmiştir?",
+      "soru": "Aristoteles üç farklı türde retorikten bahsetmektedir. Bunlar aşağıdaki seçeneklerden hangisinde doğru olarak yer almaktadır?",
       "secenekler": [
-        "Politik – adli – suçlama",
-        "Politik – adli – epideiktik",
-        "Empati – adli – epideiktik",
-        "Nezaket – adli – epideiktik",
-        "Politik – adli – hoşgörü"
+        "Politik-Adli-Suçlama",
+        "Empati-Adli-Epideiktik",
+        "Nezaket-Adli-Epideiktik",
+        "Politik-Adli-Hoşgörü",
+        "Politik-Adli-Epideiktik"
       ],
-      "cevap": 1,
+      "cevap": 4,
       "aciklama": "Aristoteles'in üç retorik türü politik, adli ve epideiktik (törensel) retoriktir.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-04-06",
@@ -151,46 +161,52 @@
         "Epideiktik söylev"
       ],
       "cevap": 3,
-      "aciklama": "Üç söylev türü politik, adli ve törensel (epideiktik) söylevdir. İdari söylev diye bir tür yoktur.",
+      "aciklama": "Üç söylev türü politik, adli ve törensel (epideiktik) söylevdir. İdari söylev diye bir tür yoktur. (Not: Kitabın ünite sonundaki bu soruda Aristoteles'in söylev türlerinden ikisi — politik ve epideiktik — şıklarda yer aldığı için soru tek doğru cevaplı olacak biçimde uyarlanmıştır.)",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-04-07",
-      "soru": "Aristoteles'in retoriksel üçlemesindeki üç amaçtan biri aşağıdakilerden hangisidir?",
+      "soru": "Aşağıdakilerden hangisi Aristoteles’e göre retoriğin üç amacından biridir?",
       "secenekler": [
-        "Dinlemek",
         "İncelemek",
-        "Saptamak",
+        "Dinlemek",
         "Uyum göstermek",
+        "Saptamak",
         "Saygı duymak"
       ],
-      "cevap": 2,
+      "cevap": 3,
       "aciklama": "Retoriksel üçlemedeki üç amaç saptamak, tanıtmak ve kanıtlamaktır.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-04-08",
-      "soru": "Konuşmacının kişiliğini ve karakterini ifade eden iknanın teknik aracı hangisidir?",
+      "soru": "Konuşmacının kişiliğini ifade eden iknanın teknik aracı aşağıdakilerden hangisidir?",
       "secenekler": [
         "Logos",
+        "Psişe",
         "Pathos",
         "Ego",
-        "Psişe",
         "Ethos"
       ],
       "cevap": 4,
       "aciklama": "Ethos konuşmacının kişiliği/karakteridir. Pathos dinleyicinin duyguları, logos ise mantıktır.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-04-09",
-      "soru": "Aşağıdakilerden hangisi logos (mantık) kapsamında yer alır?",
+      "soru": "Aşağıdakilerden hangisi logos (mantık) arasında sayılır?",
       "secenekler": [
         "Kıyas",
         "Kişilik",
@@ -202,23 +218,27 @@
       "aciklama": "Kıyas, akıl yürütme, yargı ve soru-cevap logos kapsamındadır. Kişilik, ben imgesi ve erdem ethosa; nefret pathosa aittir.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-04-10",
-      "soru": "\"Bir adım sonrasını tahmin edebilmek, bugünden yarını görebilmek, kararların sonuçlarını öngörebilmek ve vizyon sahibi olmak\" hangi erdemin tanımıdır?",
+      "soru": "Bir adım sonrasını tahmin edebilmek, bugünden yarını görebilmek, kararlarının sonuçlarını görebilmek, vizyon sahibi olabilmektir. Yukarıdaki tanımlama aşağıdakilerden hangisine aittir?",
       "secenekler": [
         "Adalet",
-        "Sağduyu",
+        "Sağduyulu olmak",
         "Cesaret",
         "Cömertlik",
-        "Ölçülülük"
+        "Ölçülü olmak"
       ],
       "cevap": 1,
       "aciklama": "Bu tanım sağduyuya aittir. Adalet ise kanunlara ve kişi haklarına saygıdır.",
       "onemli": [
         "6.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-04-11",
@@ -234,7 +254,8 @@
       "aciklama": "Retor konuşmada başarılı kişidir; retorik onun sanatla yaptığı söylev anlamına gelir.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-12",
@@ -250,7 +271,8 @@
       "aciklama": "Retor sözcüğü klasik Yunan döneminden sonra \"güzel konuşma sanatı öğreticisi\" anlamında kullanılmıştır.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-13",
@@ -266,7 +288,8 @@
       "aciklama": "TDK retoriği hitabet sanatı ve söz sanatlarını inceleyen bilim dalı olan belagat olarak tanımlar.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-14",
@@ -282,7 +305,8 @@
       "aciklama": "Retoriğin özü ikna etmektir; güç, şiddet ya da gözdağı içermez. Çoğunlukla doğru düşünceleri benimsetmek için kullanılır.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-15",
@@ -298,7 +322,8 @@
       "aciklama": "Bu tanım Aristoteles'e aittir. Aristoteles'e göre retorik gerçeğe ulaşmanın aracı ve diyalektiğin eş anlamlısıdır.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-16",
@@ -314,7 +339,8 @@
       "aciklama": "Bu görüş Cicero'ya aittir.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-17",
@@ -330,7 +356,8 @@
       "aciklama": "Platon retoriği manipülasyon olarak görür ve felsefeden ayrılması gerektiğini savunur; Aristoteles ise retoriği gerçeğe ulaşmanın aracı sayar.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-18",
@@ -346,7 +373,8 @@
       "aciklama": "Retoriğin felsefeden ayrılması gerektiğini Platon savunur. Aristoteles retoriği felsefi olarak ele alır.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-19",
@@ -362,7 +390,8 @@
       "aciklama": "Adli retorik suçlama-savunmadır, geçmişe yöneliktir ve sonucu adalet-adaletsizliktir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-20",
@@ -378,7 +407,8 @@
       "aciklama": "Epideiktik (törensel) retorik övme-eleştirme bölümlerini içerir ve şimdiki zamana bakar.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-21",
@@ -394,7 +424,8 @@
       "aciklama": "Politik retorik cesaretlendirme-umut kırma bölümlerini içerir, geleceğe yöneliktir ve sonucu uygunluk-uygunsuzluktur.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-22",
@@ -410,7 +441,8 @@
       "aciklama": "Aristoteles inandırmayı (iknayı) bir gösteri olarak tanımlar.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-23",
@@ -426,7 +458,8 @@
       "aciklama": "Retorik üçgeni konuşmacı, konu ve dinleyiciden oluşur; bunlar sırasıyla ethos, logos ve pathos ile ilişkilidir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-24",
@@ -442,7 +475,8 @@
       "aciklama": "Aristoteles iletişimi ikna etme süreci olarak tanımlar.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-25",
@@ -458,7 +492,8 @@
       "aciklama": "Aristoteles'e göre hatibin inandırıcı olması için sağduyu, iyi ahlaki karakter ve iyi niyet gerekir.",
       "onemli": [
         "5.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-26",
@@ -474,7 +509,8 @@
       "aciklama": "Bu özelliklerin tümü Aristoteles tarafından ethos (karizma) olarak tanımlanır.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-27",
@@ -490,7 +526,8 @@
       "aciklama": "Ethos iki yönlüdür: değerler ve kişinin güvenilirliği/karakteri.",
       "onemli": [
         "5.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-28",
@@ -506,7 +543,8 @@
       "aciklama": "Güvenilirlik ile karakter farklıdır; bir kişi güvenilir olup iyi karaktere sahip olmayabilir ya da tersi geçerli olabilir.",
       "onemli": [
         "5.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-29",
@@ -522,7 +560,8 @@
       "aciklama": "Pathos duygularla bağlantılı ikinci artistik kanıttır; retorun duygulara seslenmesi bazen mantığa başvurmaktan daha etkili olabilir.",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-30",
@@ -538,7 +577,8 @@
       "aciklama": "Meyer'e göre ethos cevaplara, pathos ise soruların kaynağına vurgu yapar.",
       "onemli": [
         "6.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-31",
@@ -554,7 +594,8 @@
       "aciklama": "Bu tanım adalete aittir. Yarını görmek ve vizyon sahibi olmak ise sağduyudur.",
       "onemli": [
         "6.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-32",
@@ -570,7 +611,8 @@
       "aciklama": "Aristoteles cömertliği karşılıksız destek ve ümit olarak tanımlar; cömertlik yalnızca maddi değildir.",
       "onemli": [
         "6.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-33",
@@ -586,7 +628,8 @@
       "aciklama": "Ölçülülük kendini kontrol etmek ve ılımlı davranmaktır; ölçülü kişiler duygu ve tutkularını denetleyebilir.",
       "onemli": [
         "6.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-34",
@@ -602,7 +645,8 @@
       "aciklama": "Aristoteles nezaketi ılımlılık ve alçakgönüllülük gibi unsurlarla ilişkilendirir.",
       "onemli": [
         "6.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-35",
@@ -618,7 +662,8 @@
       "aciklama": "Aristoteles akıllı/bilge olma için ayrı bir tanım geliştirmemiştir; kavram bilgi ve zekânın yanında karakter ve yargı yeteneğiyle de ilişkilendirilir.",
       "onemli": [
         "6.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-36",
@@ -635,7 +680,8 @@
       "onemli": [
         "7.1",
         "7.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-37",
@@ -651,7 +697,8 @@
       "aciklama": "Aristoteles'in eserinde logosun yöntemleri tümdengelim (genelden özele) ve tümevarımdır (özelden genele).",
       "onemli": [
         "7.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-38",
@@ -667,7 +714,8 @@
       "aciklama": "Retorik söz, konuşma ve yazıyı kapsayan dille ilgili ve dil dışı bütün unsurları içerir; hem sözlü hem yazılı iletişimin aracıdır.",
       "onemli": [
         "8.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-39",
@@ -683,7 +731,8 @@
       "aciklama": "Baba'ya göre retoriğin amacı en iyi biçimde ikna etmektir; retorik yalnızca ikna edici bir sanattır.",
       "onemli": [
         "8.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-04-40",
@@ -699,7 +748,8 @@
       "aciklama": "Cangöz'e göre baskı ve zorlamanın olduğu yerde ikna yoktur; iknanın özü gönüllülük ve rızadır.",
       "onemli": [
         "8.3"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

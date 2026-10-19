@@ -73,7 +73,8 @@
       "aciklama": "Doğru cevap B: Kitap, kimsenin bisiklete binmeyi tarifle öğrenmediğini; habercilikte de yoğun pratik gerektiğini söyler.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-02",
@@ -89,39 +90,44 @@
       "aciklama": "Doğru cevap D: Diğer şıklar yoruma açık yakıştırmalardır ve trafik haberlerinde kullanılmaz.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-03",
-      "soru": "Haber dilinde trafik kazası için hangi fiil kullanılır?",
+      "soru": "Trafik kazası haberinde hangi fiil kullanılır?",
       "secenekler": [
         "Trafik kazası oluştu",
         "Trafik kazası oldu",
+        "Trafik kazası meydana geldi",
         "Trafik kazası gerçekleşti",
-        "Trafik kazası yapıldı",
-        "Trafik kazası meydana geldi"
+        "Trafik kazası yapıldı"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Haber dilinde trafik kazası olmaz, oluşmaz, gerçekleşmez; \"meydana gelir\".",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Haber dilinde trafik kazası olmaz, oluşmaz, gerçekleşmez; \"meydana gelir\".",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "yazim-10-04",
-      "soru": "Bir trafik kazası haberi yazılırken öncelikle hangi bilgi verilmelidir?",
+      "soru": "Bir trafik kazası haberi yazarken öncelikle neyi belirtmek gerekir?",
       "secenekler": [
-        "Kazada kaç kişinin öldüğü ya da yaralandığı",
-        "Araçlardaki hasar",
-        "Araçların markası",
-        "Araçların hızı",
-        "Araçların plakaları"
+        "Araçtaki hasar",
+        "Aracın markası",
+        "Aracın özellikleri",
+        "Aracın hızı",
+        "Söz konusu kazada kaç kişinin öldüğü ya da yaralandığı"
       ],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: Kaza duyulunca önce ölü ve yaralı sayısı merak edilir; araçlardaki hasar daha sonra ilgilenilen bir konudur.",
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kaza duyulunca önce ölü ve yaralı sayısı merak edilir; araçlardaki hasar daha sonra ilgilenilen bir konudur.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "yazim-10-05",
@@ -134,10 +140,12 @@
         "Doğrudur; yalnızca \"de\" bağlacı kaldırılmalıdır."
       ],
       "cevap": 1,
-      "aciklama": "Doğru cevap B: Ölmek ve yaralanmak iki ayrı eylemdir; her ikisinin eylem değerini hissettirmek için \"2 kişi öldü, 3 kişi yaralandı\" yazılır.",
+      "aciklama": "Doğru cevap B: Ölmek ve yaralanmak iki ayrı eylemdir; her ikisinin eylem değerini hissettirmek için \"2 kişi öldü, 3 kişi yaralandı\" yazılır. Not: Kitabın ünite sonundaki bu soru doğru/yanlış biçimindedir (iki şık); sitede beş şıklı biçime uyarlanmıştır.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "yazim-10-06",
@@ -153,7 +161,8 @@
       "aciklama": "Doğru cevap E: Kazanın nedenini haberci belirlememelidir; yetkililer, görgü tanıkları ya da araçtakiler kaynak gösterilir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-07",
@@ -169,7 +178,8 @@
       "aciklama": "Doğru cevap A: \"İlk belirlemelere göre\" ölü ya da yaralı sayılarının artabileceğini anlatır.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-08",
@@ -185,7 +195,8 @@
       "aciklama": "Doğru cevap D: Yaralılar hastaneye kaldırılır ve tedavi altına alınır; hastaneye götürülmez, yatırılmaz.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-09",
@@ -198,10 +209,12 @@
         "Yanlıştır; taburcu kelimesi haber dilinde hiç kullanılmaz."
       ],
       "cevap": 0,
-      "aciklama": "Doğru cevap A: Taburcu edilmek, hastanede belirli bir süre yatarak tedavi görmenin sonucudur; ayakta tedavi görenler taburcu olmaz.",
+      "aciklama": "Doğru cevap A: Taburcu edilmek, hastanede belirli bir süre yatarak tedavi görmenin sonucudur; ayakta tedavi görenler taburcu olmaz. Not: Kitabın ünite sonundaki bu soru doğru/yanlış biçimindedir (iki şık); sitede beş şıklı biçime uyarlanmıştır.",
       "onemli": [
         "2.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "yazim-10-10",
@@ -214,10 +227,12 @@
         "Meçhul bir şahıs"
       ],
       "cevap": 2,
-      "aciklama": "Doğru cevap C: \"Kimliksiz\" denmez; \"kimliği henüz belirlenemeyen\" denerek kimliğin daha sonra belirleneceği ima edilir.",
+      "aciklama": "Doğru cevap C: \"Kimliksiz\" denmez; \"kimliği henüz belirlenemeyen\" denerek kimliğin daha sonra belirleneceği ima edilir. Not: Kitabın ünite sonundaki bu soru doğru/yanlış biçimindedir (iki şık); sitede beş şıklı biçime uyarlanmıştır.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "yazim-10-11",
@@ -233,7 +248,8 @@
       "aciklama": "Doğru cevap B: Sayı çoksa \"…adları şöyle:\" ya da \"…şunlar:\" kalıbıyla liste verilir; sayı azsa adlar cümle içinde yazılır.",
       "onemli": [
         "2.10"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-12",
@@ -249,7 +265,8 @@
       "aciklama": "Doğru cevap D: Soruşturmanın başlatılması ya da sürmesi yasal işlemlerdir; habere eklemeye gerek yoktur.",
       "onemli": [
         "2.11"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-13",
@@ -265,39 +282,44 @@
       "aciklama": "Doğru cevap D: Haberci yorum yapmaz ve kazanın nedenini kendisi belirlemez. Diğer bilgiler kitapta sayılan ögelerdir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-14",
-      "soru": "Polis-adliye haberlerinde olayın sonucu ya da özeti, diğer haber türlerinde olduğu gibi nereye yerleştirilir?",
+      "soru": "Polis adliye haberlerinde de öteki haberlerde olduğu gibi olayın sonucu ya da özeti haberin neresinde verilir?",
       "secenekler": [
-        "Son cümlede",
         "İlk cümlede",
+        "Son cümlede",
         "Ortasında",
-        "Üçüncü paragrafta",
-        "Yalnızca başlıkta"
+        "4. Paragrafta",
+        "3. Paragrafta"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Sonuç ya da özet ilk cümlede verilir; ardından olay, önemine göre sıralanan bilgilerle anlatılır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Sonuç ya da özet ilk cümlede verilir; ardından olay, önemine göre sıralanan bilgilerle anlatılır.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "yazim-10-15",
-      "soru": "\"Bildirilen programlar ve gönderilen davetiyeler nedeniyle, toplantı ön haberleri birkaç gün önceden hatırlatma amacıyla yazılır.\" Bu açıklama hangi haber türüne aittir?",
+      "soru": "“Birçok kez, bildirilen programlar ve gönderilen davetiyeler nedeniyle, çeşitli toplantı ön haberleri birkaç gün önceden “hatırlatma” amacıyla yazılır. Eldeki veriler, toplantının adı, amacı, yeri, günü, katılacak kişiler ve ele alınacak konulara ilişkindir.” Hangi haber türünün tanımıdır?",
       "secenekler": [
-        "Polis-adliye haberi",
+        "Polis adliye haberi",
         "Trafik kazası haberi",
-        "Dış haber",
+        "Tören haberi",
         "İç haber",
-        "Tören haberi"
+        "Dış haber"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Bu tanım tören haberleri bölümünde yer alır; toplantı ön haberleri hatırlatma amacıyla yazılır.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu tanım tören haberleri bölümünde yer alır; toplantı ön haberleri hatırlatma amacıyla yazılır.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "yazim-10-16",
@@ -313,7 +335,8 @@
       "aciklama": "Doğru cevap C: Ön haber toplantıdan önce yazıldığı için alınacak kararlar henüz bilinmez. Veriler; ad, amaç, yer, gün, katılanlar ve konulardır.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-17",
@@ -329,7 +352,8 @@
       "aciklama": "Doğru cevap A: Bu örnekler, hiçbir haberin tek bir yazılış biçimi olmadığının somut kanıtı olarak verilmiştir.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-18",
@@ -342,10 +366,12 @@
         "Açılış haberleri edilgen cümleyle yazılmaz."
       ],
       "cevap": 2,
-      "aciklama": "Doğru cevap C: Törenlerde açılış saati kesin olarak verilir; \"sıralarında\" kullanılmaz. Ayrıca kitap \"yapılan\" değil \"düzenlenen\" törenle der.",
+      "aciklama": "Doğru cevap C: Törenlerde açılış saati kesin olarak verilir; \"sıralarında\" kullanılmaz. Ayrıca kitap \"yapılan\" değil \"düzenlenen\" törenle der. Not: Kitabın ünite sonundaki bu soru doğru/yanlış biçimindedir (iki şık); sitede beş şıklı biçime uyarlanmıştır.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "yazim-10-19",
@@ -361,7 +387,8 @@
       "aciklama": "Doğru cevap E: Kitap \"açılış konuşmasında\" ya da \"konuşmasında\" yerine \"törende yaptığı konuşmada\"; \"telgraf\" yerine \"kutlama mesajı\"; \"çeşitli bakanlar\" yerine \"çok sayıda bakan\"; \"çelenk\" yerine \"çiçek\" der.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-20",
@@ -377,7 +404,8 @@
       "aciklama": "Doğru cevap C: Kitapta tabutun camiye \"getirildiği\" yazılır; götürülmez, gönderilmez. Cenaze ise toprağa verilir (defnedilir).",
       "onemli": [
         "4.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-21",
@@ -393,23 +421,26 @@
       "aciklama": "Doğru cevap B: Parantez içindeki eşanlamlı ve yakın anlamlı seçenekler, haberin tekrardan kurtarılması için kullanılabilecek kelime zenginliğini gösterir.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-10-22",
-      "soru": "Türkiye'de dış haberlerin kaynağı genellikle hangisidir?",
+      "soru": "Ülkemizde genellikle dış haberlerin kaynagı hangisidir?",
       "secenekler": [
+        "Anadolu Ajansının Uluslararası haber ajanslarından yaptığı çeviriler",
         "Görgü tanıkları",
-        "Yerel radyolar",
-        "Dergiler",
-        "AP, AFP, Reuters gibi uluslararası ajansların bültenlerinin Anadolu Ajansınca yapılan çevirileri",
-        "Yabancı büyükelçiliklerin web siteleri"
+        "Televizyon",
+        "Radyo",
+        "Dergiler"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Dış haberlerin kaynağı büyük oranda uluslararası ajans bültenleridir; bunlar genellikle Anadolu Ajansı çevirmenlerince Türkçeleştirilir.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Dış haberlerin kaynağı büyük oranda uluslararası ajans bültenleridir; bunlar genellikle Anadolu Ajansı çevirmenlerince Türkçeleştirilir.",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "yazim-10-23",
@@ -422,10 +453,12 @@
         "Çeviri sırasında hiçbir biçim farkı oluşmaz."
       ],
       "cevap": 0,
-      "aciklama": "Doğru cevap A: İngilizce ve Fransızca ağırlıklı bültenler Türkçeleştirilip Türkçe haber formatına uyarlanır; ancak cümle kurgusu farkı bazı haberlerde kendini gösterir.",
+      "aciklama": "Doğru cevap A: İngilizce ve Fransızca ağırlıklı bültenler Türkçeleştirilip Türkçe haber formatına uyarlanır; ancak cümle kurgusu farkı bazı haberlerde kendini gösterir. Not: Kitabın ünite sonundaki bu soru doğru/yanlış biçimindedir (iki şık); sitede beş şıklı biçime uyarlanmıştır.",
       "onemli": [
         "6.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "yazim-10-24",
@@ -439,7 +472,8 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Kitap bu kalıpların \"giden, gelen\" ya da \"kullanan\" kelimelerini yinelememek, yani tekrara düşmemek için kullanıldığını belirtir.",
-      "onemli": []
+      "onemli": [],
+      "tur": "yz"
     }
   ]
 }

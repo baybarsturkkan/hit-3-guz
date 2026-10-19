@@ -2,7 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue'
 import { withBase } from 'vitepress'
 import { cevapKaydet, durum, yukle } from '../store'
-import { HARFLER, bicimle, uniteVarMi, type KonumluSoru } from '../veri'
+import { HARFLER, KAYNAK_ADI, bicimle, soruKaynagi, uniteVarMi, type KonumluSoru } from '../veri'
 import { dersBul, iki } from '../../dersler'
 
 const props = withDefaults(
@@ -203,7 +203,7 @@ const etiket = (s: KonumluSoru) =>
   [
     dersBul(s.ders)?.kisa ?? s.ders,
     s.unite ? `Ünite ${s.unite}` : '',
-    s.kaynak ? (sinavlar(s).length ? 'Çıkmış soru' : 'Ek soru') : '',
+    KAYNAK_ADI[soruKaynagi(s)],
   ]
     .filter(Boolean)
     .join(' · ')
@@ -389,7 +389,7 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
           <p class="aciklama"><span class="sr-only">Açıklama: </span><span v-html="bicimle(x.s.aciklama)" /></p>
           <p v-if="x.s.kaynak?.length" class="not kaynak-notu">
             <template v-if="sinavlar(x.s).length">Çıktığı sınav: {{ sinavlar(x.s).join(', ') }}</template>
-            <template v-else>Ek soru: çıkmış soru bulunmayan bir konu için kitaptan hazırlandı.</template>
+            <template v-else>Çıkmış soru bulunmayan bir konu için kitaptan yapay zekâ ile hazırlandı.</template>
             <span v-if="x.s.guncel === false"> · Bu konu güncel e-kitapta yer almıyor (eski müfredat).</span>
           </p>
         </li>

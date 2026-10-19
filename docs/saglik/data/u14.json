@@ -61,19 +61,21 @@
   "sorular": [
     {
       "id": "saglik-14-01",
-      "soru": "Biyoetik terimi hangi anlama gelir ve sağlık hizmetleriyle ilgili etik kararlarda nasıl anılır?",
+      "soru": "Biyoetik ile ilgili ifadelerden hangisi doğrudur?",
       "secenekler": [
-        "Hukuk kuralları; yasal değerler",
-        "Ekonomik değerler; piyasa değerleri",
-        "Dinî değerler; ibadet kuralları",
-        "Yaşamın etik değerleri; biyoetik ve/veya tıbbi etik değerler",
-        "Siyasal değerler; parti programları"
+        "Tüm bir yaşamı değil ama yaşamın bazı bölümlerini konu edinir.",
+        "Tıpta ve biyolojide meydana gelen gelişmelerle ilgilenmez.",
+        "Canlı etiğinden ayrı bir alan olarak incelenir.",
+        "Tıbbi etik değerler anlamına gelir.",
+        "Yaşamın etik değerlerini kapsamaz."
       ],
       "cevap": 3,
-      "aciklama": "Biyoetik, yaşamın etik değerleri anlamına gelir ve sağlık hizmetleriyle ilgili etik kararlarda biyoetik ve/veya tıbbi etik değerler olarak ifade edilir.",
+      "aciklama": "Biyoetik yaşamın etik değerleri anlamına gelir ve sağlık hizmetleriyle ilgili etik kararlarda biyoetik ve/veya tıbbi etik değerler olarak anılır. Kelime anlamı canlı etiğidir ve yaşamın yalnızca bazı bölümlerini değil, tüm bir yaşamı konu edinir.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "saglik-14-02",
@@ -89,23 +91,26 @@
       "aciklama": "Biyoetik tıp ve biyolojideki gelişmelerin etik düzlemde doğurduğu sorunları irdeler; kelime anlamı \"canlı etiği\"dir ve tüm bir yaşamı konu edinen etik tartışmadır.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-03",
-      "soru": "Biyoetikle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık iletişiminde etik yaklaşıma ilişkin hangi ifade doğru değildir?",
       "secenekler": [
-        "Disiplinlerarası bir niteliği vardır.",
-        "Teknoloji, siyaset ve ahlaki meseleleri içerir.",
-        "20. yüzyıl sonlarından beri felsefenin önemli sorunlarından biridir.",
-        "Disiplinlerarası bir niteliği yoktur; kendi başına tek bir disiplindir.",
-        "Biyoloji ve canlı bilimlerindeki gelişmelerin doğurduğu sorunlardan doğmuştur."
+        "Disiplinler arası bir niteliği vardır.",
+        "Disiplinler arası bir niteliği yoktur, kendi başına bir disiplindir.",
+        "Teknoloji meselelerini içerir.",
+        "Politik meseleleri içerir.",
+        "Ahlaki meseleleri içerir."
       ],
-      "cevap": 3,
+      "cevap": 1,
       "aciklama": "Biyoetik yüzyıllardır süren etik tartışmaların disiplinlerarası bir nitelik kazanmasıdır; teknoloji, siyaset ve ahlaki meseleleri içerir.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-14-04",
@@ -121,7 +126,8 @@
       "aciklama": "Hasta olmama hâli, bedensel, sosyal ve psikolojik pek çok etmenin işlevsel olmasına bağlıdır; biyoetikteki etik sözcüğü bu etmenlerin işleyişinin ve ilişkilerinin göz ardı edilmemesi zorunluluğunu anlatır.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-05",
@@ -137,7 +143,8 @@
       "aciklama": "Yeni etik değerler 1965 ve 1970 yılları arasında ortaya atılmıştır; bu yıllarda hasta–doktor ilişkisinin biçimi değişmiştir.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-06",
@@ -153,7 +160,8 @@
       "aciklama": "Geleneksel \"en çok fayda yaklaşımı\" yerine hasta ile doktorun birlikte karar verdiği anlayış gelmiş; günümüzde \"razı olma\" yerine \"işbirliği ve bağlılık\" terimleri kullanılmaktadır.",
       "onemli": [
         "1.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-07",
@@ -169,7 +177,8 @@
       "aciklama": "Değişim, neoliberal politikalar gereği sağlığın talep alanı olarak yeniden konumlandırılmasıyla ilgilidir; hastalara müşteri olarak önem verilir ve \"işbirliği, bağlılık\" gibi terimler yeni güç dengelerinin sorgulanmasını önler ya da geciktirir.",
       "onemli": [
         "1.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-08",
@@ -185,23 +194,26 @@
       "aciklama": "Sağlıktaki kaygıların nedeni yalnızca neoliberal yeniden yapılanma değil, teknolojik gelişmelerin ivmesidir; hekim sayısının azalması bu bağlamda sayılmaz.",
       "onemli": [
         "1.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-09",
-      "soru": "Küreselleşmeyle kazanılan olumlu gelişmeler arasında aşağıdakilerden hangisi **yoktur**?",
+      "soru": "Hangisi sağlık iletişiminde etikle ilgili olarak küreselleşme süreci ile kazanılan olumlu gelişmelerden değildir?",
       "secenekler": [
-        "İnsanların sağlık konusundaki ilgilerinin artması",
-        "İnsanların sağlık konusunda geçmişe göre daha bilinçli olması",
-        "İnsanların sağlıktan ve hizmetlerden beklentilerinin genişlemesi",
-        "İnsanların sağlık alanında daha sorgulayıcı olması",
-        "İnsanların sağlıktan ve sağlık hizmetlerinden beklentilerinin azalması"
+        "İnsanların sağlık konusundaki ilgilerinin artmış olması",
+        "Sağlık konusunda insanların geçmişe göre daha bilinçli olması",
+        "İnsanların sağlıktan ve sağlık hizmetlerinden beklentilerinin azalmış olması",
+        "İnsanların sağlıktan ve sağlık hizmetlerinden beklentilerinin genişlemiş olması",
+        "İnsanların sağlık alanında daha sorgulayıcı olmaları"
       ],
-      "cevap": 4,
+      "cevap": 2,
       "aciklama": "İletişim ve ulaşım olanakları bireyleri daha bilinçli kılmış, sağlığa ilgiyi artırmış ve beklentileri değiştirip genişletmiştir; beklentilerin azalması söz konusu değildir.",
       "onemli": [
         "1.9"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "saglik-14-10",
@@ -217,7 +229,8 @@
       "aciklama": "Sağlık hizmeti alanlar teknolojiye ulaşmak için prosedür zahmeti, mali külfet ve yer değiştirmenin getirdiği zaman, mali ve biyolojik enerji kaybına katlanır; bu, hizmeti tedavi kalitesi dışında da sorgulama hakkı verir.",
       "onemli": [
         "1.10"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-11",
@@ -233,7 +246,8 @@
       "aciklama": "Sağlık özgül bilgi gerektirdiği için talep edenler doktor ve tedavi kalitesine ilişkin sorgulamanın ana hatlarını uygun çizemez; sorun özellikle bağımlı kapitalist ülkelerde artar ve Türkiye'de doktorlara yönelik şiddet olayları bu sonuçlardan biridir.",
       "onemli": [
         "1.11"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-12",
@@ -249,24 +263,27 @@
       "aciklama": "Üç başlık: günlük yaşamın giderek tıbbileştirilmesi, sınıflar arası sosyoekonomik farkların artması ve medyanın tıbbileştirilen yaşama ve hızla büyüyen sağlıklı yaşam endüstrisine desteği.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-13",
-      "soru": "İletişim ve tıbbi etik değerlere ilişkin sorunlarla ilgili aşağıdakilerden hangisi **doğru değildir**?",
+      "soru": "İletişim ve tıbbi etik değerlere ilişkin yaşanan sorunlar konusunda hangisi doğru değildir?",
       "secenekler": [
-        "Gündelik yaşamda daha fazla alan tıbbileştirilir.",
-        "Sağlıkla ilgisiz konular sağlık kapsamına alınarak tartışılır.",
-        "Bireylerin sağlık endişeleri artar.",
-        "Bireyler bireyselleştirilen sağlık önerilerini sorgulamadan kabul eder.",
-        "Medya sağlıklı yaşam endüstrisine destek vermez."
+        "Sorunlardan birisi, gündelik yaşamda daha fazla alanın gün geçtikçe tıbbileştirilmesidir.",
+        "Sorunlardan birisi, sağlıkla ilgili olmayan konuların sağlık kapsamına alınarak tartışılmasıdır.",
+        "Sorunlardan birisi, bireyselleştirilen sağlık anlayışına dayalı olarak bireylerin kendilerine sunulan sağlık önerilerini sorgulamadan kabul etmeleridir.",
+        "Sorunlardan birisi, tıbbileştirilen yaşamda bireylerin sağlıkla ilgili endişelerinin giderek artmasıdır.",
+        "Sorunlardan birisi, medyanın sağlıklı yaşam endüstrisine destek vermemesidir."
       ],
       "cevap": 4,
       "aciklama": "Sorunlardan biri medyanın tıbbileştirilen yaşama ve sağlıklı yaşam endüstrisine destek vermesidir; vermediği söylenemez.",
       "onemli": [
         "2.2",
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-14-14",
@@ -282,7 +299,8 @@
       "aciklama": "Tıbbileştirme sağlık alanını özgül dünyası dışına çıkararak bulanıklaştırır; bu hem neoliberal yapılanmanın gereğidir hem de bu yapılanmayı gizler.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-15",
@@ -298,7 +316,8 @@
       "aciklama": "İnsanların kalıtsal özellikleri ve yaşam koşulları aynıymış gibi bilgiler sunulması, modern tıbbın \"tıpta hastalık yoktur, hasta vardır\" yaklaşımına ters düşer; standartlar dışındakiler dışlanır.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-16",
@@ -314,7 +333,8 @@
       "aciklama": "Orta sınıfın azalıp uçlaşan sınıf yapısında sağlık hizmetine herkes aynı biçimde ulaşamaz, maliyet artar ve özel sağlık belli sosyoekonomik kesimlerin sektörü olur; bu, etik olarak sağlıkta eşitsizlik konusunu tartışmaya açar.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-17",
@@ -330,7 +350,8 @@
       "aciklama": "Denetim mekanizmaları demokrasinin en önemli aracıdır; hareketsiz kaldıklarında sorunlar ortaya çıkar ve sorun çıkmadan önce fiilen var olmaları gerekir.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-18",
@@ -346,7 +367,8 @@
       "aciklama": "Prensipler ve yeminler uzmanlara yardım etmek ve meslekleri açıklanabilir kılmak için geliştirilir, uzmanı ihlalden korur; ancak güncel prensiplerin ve yeminlerin uygulama bakımından yeterli olmadığı görülür.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-19",
@@ -362,7 +384,8 @@
       "aciklama": "İki merkezî etik zorunluluk faydalı olma ve zarar vermemedir; adalet, anlaşılırlık, dâhil etme ve gizlilik ise bütünleyici ilkelerdir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-20",
@@ -378,7 +401,8 @@
       "aciklama": "Faydalı olma, kişinin sağlığını iyileştirmek ve potansiyel sağlık risklerinden kişileri korumaya yardımcı olmaktır.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-21",
@@ -394,23 +418,26 @@
       "aciklama": "Zarar vermeme, Hipokrat günlerinden beri sağlık uzmanları için en önemli etik zorunluluk sayılır ve zararın psikolojik, fizyolojik, sosyal ve kültürel yönlerini içerir.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-22",
-      "soru": "Aşağıdakilerden hangisi sağlık iletişiminde etik yaklaşımın bütünleyici ilkelerinden biri **değildir**?",
+      "soru": "Hangisi sağlık iletişiminde etik yaklaşımda bütünleyici ilkelerden değildir?",
       "secenekler": [
+        "Hariç tutma ilkesi",
         "Adalet fikri",
-        "Anlaşılırlık ilkesi",
         "Dâhil etme ilkesi",
-        "Gizlilik ilkesi",
-        "Hariç tutma ilkesi"
+        "Anlaşılırlık ilkesi",
+        "Gizlilik ilkesi"
       ],
-      "cevap": 4,
+      "cevap": 0,
       "aciklama": "Dört bütünleyici ilke adalet, anlaşılırlık, dâhil etme ve gizliliktir; \"hariç tutma ilkesi\" yoktur.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-14-23",
@@ -426,7 +453,8 @@
       "aciklama": "Adalet fikri, iyi sağlığa eşit ulaşmayı ve risk oluşturan etkenlere yakalanmaya yol açan engellerin azaltılmasını anlatır; adil iyileştirme ancak eşitlikle sağlanır ve kaynaklar, olanaklar, faydalar ve riskler eşit dağıtılmalıdır.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-24",
@@ -442,7 +470,8 @@
       "aciklama": "Anlaşılırlık ilkesi, hedef kitlenin sağlık mesajlarındaki bilgiyi, önerileri ve iddiaları anlamasını amaçlar.",
       "onemli": [
         "3.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-25",
@@ -458,7 +487,8 @@
       "aciklama": "Dâhil etme ilkesi kişilerin özgürlüklerine ve özgür iradelerine saygıyı etik zorunluluk sayar.",
       "onemli": [
         "3.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-26",
@@ -474,23 +504,26 @@
       "aciklama": "Gizlilik ilkesi özel yaşam hakkını vurgular; bilgisayarlar, kayıt ortamları ve bakımı yürüten sağlık çalışanları gibi gizliliği bozabilecek etmenlere dikkat çeker.",
       "onemli": [
         "3.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-27",
-      "soru": "Biyoetik aşağıdakilerden hangileriyle de ilgilidir?\nI. Yaşama ve ölme hakkı\nII. Adalet\nIII. Yaşam için saygı\nIV. Başkaları için bakım ve ilgi",
+      "soru": "Sağlık iletişiminde etik yaklaşım için verilen ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Yalnız I",
-        "I ve II",
-        "I, II ve III",
-        "II, III ve IV",
-        "I, II, III ve IV"
+        "Sağlık iletişiminde etik yaklaşım, yaşama ve ölme hakkı ile ilgilenir.",
+        "Sağlık iletişiminde etik yaklaşım, yaşam için saygı ile ilgilenir.",
+        "Sağlık iletişiminde etik yaklaşım, başkaları için bakım ve ilgi ile ilgilenir.",
+        "Sağlık iletişiminde etik yaklaşıma göre faydalı olmak etik bir zorunluluktur.",
+        "Sağlık iletişiminde etik yaklaşıma göre faydalı olmak etik bir zorunluluk değildir."
       ],
       "cevap": 4,
-      "aciklama": "Biyoetik, bütünleyici ilkelere ek olarak yaşama ve ölme hakkı, adalet, yaşama saygı ve başkalarına özen ve ilgiyle de ilgilenir.",
+      "aciklama": "Kitaba göre faydalı olma ve zarar vermeme biyoetikte özenle uygulanmaya çalışılan iki merkezî etik zorunluluktur; faydalı olmanın zorunluluk olmadığını söylemek yanlıştır. Etik yaklaşım ayrıca yaşama ve ölme hakkı, adalet, yaşama saygı ve başkalarına bakım ve ilgiyle de ilgilenir.",
       "onemli": [
         "3.10"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "saglik-14-28",
@@ -506,23 +539,26 @@
       "aciklama": "Bilgilendirilmiş onay, 1960'larda insani konularla ilişkili tıbbi deneylere tepki olarak 1972'de ortaya çıkmıştır.",
       "onemli": [
         "3.11"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-29",
-      "soru": "Bilgilendirilmiş onay ilkesiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Hangisi sağlık iletişiminde etik yaklaşımda bütünleyici ilkelerden olan “bilgilendirilmiş onay” ile ilgili yanlış bir ifadedir?",
       "secenekler": [
-        "Açıklık ve özgürlük haklarıyla ilgilidir.",
-        "Sağlık okuryazarlığı yetersiz bireyleri konu edinir.",
-        "Karmaşık ve istatistiki bilgiyi okuma zorluğu onunla ilişkili bir konu değildir.",
-        "Zor bilgilerin ve kötü haberlerin doğru açıklanabilmesini amaçlar.",
-        "1972'de ortaya çıkmıştır."
+        "Sağlık okuryazarlığı yetersiz olanlar konu edinilir.",
+        "Karmaşık ve istatistiki bilgiye okuma zorluğu, “bilgilendirilmiş onay”ın ilişkili olduğu bir konu değildir.",
+        "Karmaşık ve istatistiki bilgiyi okuma zorluğu konu edinilir.",
+        "Sağlıkla ilgili zor bilgilerin doğru bir şekilde açıklanabilmesi amacı taşır.",
+        "Açıklık ve özgürlük haklarına ilişkindir."
       ],
-      "cevap": 2,
+      "cevap": 1,
       "aciklama": "Bilgilendirilmiş onay, sağlık okuryazarlığı yetersiz bireylerin karmaşık ve istatistiki bilgiyi okumasının zorluğunu da düşünerek geliştirilmiştir; bu zorluk onunla ilişkilidir.",
       "onemli": [
         "3.11"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "saglik-14-30",
@@ -538,7 +574,8 @@
       "aciklama": "Doğru açıklama hastaya ve yakınlarına açık olmayı ifade eder; hastanın doğru bilgiyi öğrenmek istememesi ya da öğrenirse zarar göreceği olasılığı hizmeti sunanlar arasında farklı anlayışlara yol açar.",
       "onemli": [
         "3.12"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-31",
@@ -554,7 +591,8 @@
       "aciklama": "Kanser teşhisi 1960'lı yıllarda onkologlarca hastalara %10 gibi bir oranda açıklanırken, günümüzde karşıt yönde bir eğilim vardır.",
       "onemli": [
         "3.13"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-32",
@@ -570,7 +608,8 @@
       "aciklama": "İletişimle doğrudan ilişkisi nedeniyle sağlık iletişiminde biyoetiğin önemi özellikle doktor ve hasta arasında yaşanan iletişim sürecinde etik değerler ve uygulanma biçimi bakımından anlaşılır.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-33",
@@ -586,7 +625,8 @@
       "aciklama": "Etik, amaçların oluşturulmasından sonuçların değerlendirilmesine kadar müdahalenin her aşamasında önemlidir; yalnızca sonda önem taşıdığı söylenemez.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-34",
@@ -602,23 +642,26 @@
       "aciklama": "Toplum sağlığı için kurulan iletişim faaliyetleri iyi niyetli olsa bile sağlık önerileri doğrultusunda insanların yaşamında değişiklik yaratmaya çalışan planlı çabalar olduğundan etik çerçevesinin kurulması gerekir.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-35",
-      "soru": "Sağlık iletişimcilerinden etik olarak beklenen davranış aşağıdakilerden hangisidir?",
+      "soru": "Sağlık iletişiminde hangisi etik olarak tercih edilen bir durumdur?",
       "secenekler": [
-        "Yönlendirici taktikler kullanmak",
-        "Kişileri riske sokabilecek davranışlar önermek",
-        "Yönlendirici taktiklerden ve riske sokabilecek davranışlardan kaçınmak; risk içeren davranış gerekliyse bilgilendirilmiş seçim yapma olanağı sağlamak",
-        "Yalnızca hekime uymayı salık vermek",
-        "Hedef kitleyi bilgilendirmemek"
+        "Sağlık iletişimi aktivitesinin etik sorunlar taşıması",
+        "Sağlık iletişimi amaçlarının oluşturulmasında etik sorunların varlığı",
+        "Sağlık iletişimi sonuçlarının değerlendirilmesinde etik sorunların varlığı",
+        "Sağlık iletişimi faaliyetinin yönlendirici taktikler içermesi",
+        "Sağlık iletişimi faaliyetinin kişiyi riske sokabilecek davranışları önermemesi"
       ],
-      "cevap": 2,
-      "aciklama": "Sağlık iletişimcileri yönlendirici taktiklerden ve kişileri riske sokabilecek davranışlardan kaçınmalı; risk içeren davranışlar gerekliyse bireylere bilgilendirilmiş seçimler yapma olanağı sağlamalıdır.",
+      "cevap": 4,
+      "aciklama": "Sağlık iletişimcileri yönlendirici taktiklerden ve kişileri riske sokabilecek davranışlardan kaçınmalıdır; risk içeren bir davranış gerekliyse bireylere bilgilendirilmiş seçim yapma olanağı sağlanmalıdır. Etkinliğin, amaçların ya da sonuçların değerlendirilmesinin etik sorun taşıması tercih edilen bir durum değildir.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "saglik-14-36",
@@ -634,7 +677,8 @@
       "aciklama": "Etik duyarlılık bireyden çok kamu sağlığı etkilendiğinde oluşur ya da artar.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-37",
@@ -650,23 +694,26 @@
       "aciklama": "Sağlıkta eşitlik yapısal nedenlerle olanaklı olmadığından sağlık iletişimi faaliyetleri fırsat eşitsizliği nedeniyle eşitsizlikleri güçlendirebilir; örneğin önerilen uygulamayı yalnızca sosyoekonomik düzeyi yüksek kişiler uygulayabilir.",
       "onemli": [
         "4.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-38",
-      "soru": "Sağlık iletişimi alanında etik konusu için aşağıdakilerden hangisi doğrudur?",
+      "soru": "Biyoetik konusuna ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Çok fazla araştırılmaktadır.",
-        "Pek az araştırılmaktadır; iletişim akademisyenlerince biyoetik doğrudan değil dolaylı olarak araştırılan bir konudur.",
-        "Hiç önemli değildir.",
-        "Yalnızca hekimlerce araştırılır.",
-        "Yalnızca hukukçularca araştırılır."
+        "İletişim akademisyenlerce biyoetik dolaylı olarak araştırılan bir konudur.",
+        "Yaşlanan nüfus ve yeni tıbbi teknolojiler biyoetik konusunda araştırmaları zorunlu hale getirmektedir.",
+        "Müşteri odaklı sağlık yaklaşımı biyoetik konusunda araştırmaları zorunlu hale getirmektedir.",
+        "Sağlık iletişimi alanında etik konusu oldukça fazla araştırılmaktadır.",
+        "Sağlık iletişimi alanında etik konusu oldukça az araştırılmaktadır."
       ],
-      "cevap": 1,
-      "aciklama": "Sağlık iletişimi alanında etik konusu pek az araştırılmaktadır; Jackson ve Duffy'ye göre iletişim akademisyenlerince biyoetik dolaylı olarak araştırılır.",
+      "cevap": 3,
+      "aciklama": "Sağlık iletişimi alanında etik konusu oldukça fazla değil, pek az araştırılmaktadır; Jackson ve Duffy'ye göre iletişim akademisyenlerince biyoetik dolaylı olarak araştırılır.",
       "onemli": [
         "4.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "saglik-14-39",
@@ -683,7 +730,8 @@
       "onemli": [
         "5.1",
         "5.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-40",
@@ -699,7 +747,8 @@
       "aciklama": "Kişisel sorumluluk yükleyen iletiler sağlığa ilişkin korku alanları oluşturur; yapısal faktörler görünmez kılındığı için korku tek başına çözülmesi gerekeceğinden büyür ve çözümsüz kalır.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-41",
@@ -715,7 +764,8 @@
       "aciklama": "Medya sağlık ürün ve hizmetleri sunan kurumların bazılarını öne çıkarır; bu nedenle birey yanlı veya tek tür bilgi alır ve etik dışı bir yaklaşımla medya ve iletileri aracılığıyla zarar görebilir.",
       "onemli": [
         "5.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-42",
@@ -731,7 +781,8 @@
       "aciklama": "Sağlık bireyde merkezî bir konu hâline geldikçe sağlıklı yaşam endüstrisinin bireyleri daha çok etkisi altına almasının ve onlara daha çok zarar vermesinin koşulları yaratılır.",
       "onemli": [
         "5.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-43",
@@ -747,7 +798,8 @@
       "aciklama": "Medya ve biyoetik konusundaki sorunlar esasen bu konuya ilişkin bir denetim sisteminin olmamasından kaynaklanır; yaşam alanı tıbbileştirilmeye ve sağlık bireysel sorun olarak kodlanmaya devam eder.",
       "onemli": [
         "5.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-44",
@@ -763,7 +815,8 @@
       "aciklama": "Yaşlanan nüfus, yeni tıbbi teknolojiler ve müşteri odaklı sağlık yaklaşımı biyoetik araştırmalarını zorunlu kılan başlıklardır; çocuk nüfusun azalması sayılmaz.",
       "onemli": [
         "5.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-45",
@@ -779,7 +832,8 @@
       "aciklama": "Tüm sorun alanlarında esasen sağlık sorumluluğunun bireyselleştirilmesi vardır.",
       "onemli": [
         "5.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-14-46",
@@ -796,7 +850,26 @@
       "onemli": [
         "5.6",
         "5.8"
-      ]
+      ],
+      "tur": "yz"
+    },
+    {
+      "id": "saglik-14-47",
+      "soru": "Hangisi medyanın biyoetik konusunda gösterdiği yanlış tutumlardan değildir?",
+      "secenekler": [
+        "Kamu sağlığına ilişkin sağlık iletileri",
+        "Sağlıklı olmama halinin kişisel başarısızlıklardan oluştuğunu doğrudan ya da dolaylı olarak iletmesi",
+        "Sağlık ürün ve hizmetleri sunan kurumların bazılarını öne çıkarması",
+        "Kişisel sorumluluk yükleyen sağlık iletileri",
+        "Sağlık iletilerinin sağlığa ilişkin korku alanları oluşturması"
+      ],
+      "cevap": 0,
+      "aciklama": "Kamu sağlığına ilişkin iletiler kendi başına yanlış bir tutum değildir. Kitapta eleştirilen tutumlar; kişisel sorumluluk yükleyen iletiler, sağlıksız olmayı kişisel başarısızlık gibi gösterme, sağlığa ilişkin korku alanları oluşturma ve sağlık ürün ve hizmeti sunan bazı kurumları öne çıkarmadır.",
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     }
   ]
 }

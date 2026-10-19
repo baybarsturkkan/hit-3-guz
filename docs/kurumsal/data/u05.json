@@ -1,18 +1,54 @@
 {
   "unite": 5,
   "kartlar": [
-    { "on": "Kurumsal felsefe", "arka": "Kurumun varlık nedeni, temel değerleri, etik ilkeleri ve vizyonu; tüm iletişimin meşruiyet kaynağı." },
-    { "on": "Kurumsal kimlik", "arka": "Kurumun öz değerlendirmesi ve kendini paydaşlara stratejik olarak sunma biçimi; süreklilik ister." },
-    { "on": "Dışavurum mecraları", "arka": "Kurumsal davranış (eylem), kurumsal dizayn (görsellik), kurumsal iletişim (söylem). Sonuç: kurumsal imaj." },
-    { "on": "Paydaş odaklı uluslararası girişimler", "arka": "UN Global Compact, GRI, Dünya Bankası Kalkınma İçin İş Ortaklıkları, OECD Çok Uluslu Şirketler Rehberi." },
-    { "on": "Freeman (1984)", "arka": "Modern paydaş kuramı: kurum geniş bir toplumsal, ekonomik ve ekolojik ağın parçasıdır." },
-    { "on": "Kurumsal ikiyüzlülük", "arka": "Söylem ile eylem arasındaki tutarsızlığın paydaşlarca fark edilmesi; itibar krizine yol açar." },
-    { "on": "Kurumsal dizaynın kapsamı", "arka": "Logo, renk paleti, tipografi, mimari, kıyafet, ambalaj, UI/UX." },
-    { "on": "Olins'e göre dizaynın amacı", "arka": "Zahmetsiz, hızlı, tutarlı ve kalıcı bir görsel algı ve tanınabilirlik." },
-    { "on": "Kimlik ve imaj farkı", "arka": "Kimlik: kurumun kendini nasıl sunduğu.\nİmaj: paydaşların onu nasıl algıladığı (kurumun kontrolünde değil)." },
-    { "on": "Kültür ve iklim farkı", "arka": "Kültür: derin, tarihsel, yavaş değişen.\nİklim: anlık algılanan, kısa sürede değişebilen çalışma ortamı." },
-    { "on": "Psikolojik güven (psychological safety)", "arka": "Şeffaf ve katılımcı, çalışanların korkmadan konuşabildiği iklim." },
-    { "on": "İletişim engellerinin üç grubu", "arka": "Kişisel-psikolojik (ön yargı, empati eksikliği), yapısal-yönetsel (aşırı hiyerarşi, yetki karmaşası), çevresel-fiziksel (gürültü, bilgi yüklemesi)." }
+    {
+      "on": "Kurumsal felsefe",
+      "arka": "Kurumun varlık nedeni, temel değerleri, etik ilkeleri ve vizyonu; tüm iletişimin meşruiyet kaynağı."
+    },
+    {
+      "on": "Kurumsal kimlik",
+      "arka": "Kurumun öz değerlendirmesi ve kendini paydaşlara stratejik olarak sunma biçimi; süreklilik ister."
+    },
+    {
+      "on": "Dışavurum mecraları",
+      "arka": "Kurumsal davranış (eylem), kurumsal dizayn (görsellik), kurumsal iletişim (söylem). Sonuç: kurumsal imaj."
+    },
+    {
+      "on": "Paydaş odaklı uluslararası girişimler",
+      "arka": "UN Global Compact, GRI, Dünya Bankası Kalkınma İçin İş Ortaklıkları, OECD Çok Uluslu Şirketler Rehberi."
+    },
+    {
+      "on": "Freeman (1984)",
+      "arka": "Modern paydaş kuramı: kurum geniş bir toplumsal, ekonomik ve ekolojik ağın parçasıdır."
+    },
+    {
+      "on": "Kurumsal ikiyüzlülük",
+      "arka": "Söylem ile eylem arasındaki tutarsızlığın paydaşlarca fark edilmesi; itibar krizine yol açar."
+    },
+    {
+      "on": "Kurumsal dizaynın kapsamı",
+      "arka": "Logo, renk paleti, tipografi, mimari, kıyafet, ambalaj, UI/UX."
+    },
+    {
+      "on": "Olins'e göre dizaynın amacı",
+      "arka": "Zahmetsiz, hızlı, tutarlı ve kalıcı bir görsel algı ve tanınabilirlik."
+    },
+    {
+      "on": "Kimlik ve imaj farkı",
+      "arka": "Kimlik: kurumun kendini nasıl sunduğu.\nİmaj: paydaşların onu nasıl algıladığı (kurumun kontrolünde değil)."
+    },
+    {
+      "on": "Kültür ve iklim farkı",
+      "arka": "Kültür: derin, tarihsel, yavaş değişen.\nİklim: anlık algılanan, kısa sürede değişebilen çalışma ortamı."
+    },
+    {
+      "on": "Psikolojik güven (psychological safety)",
+      "arka": "Şeffaf ve katılımcı, çalışanların korkmadan konuşabildiği iklim."
+    },
+    {
+      "on": "İletişim engellerinin üç grubu",
+      "arka": "Kişisel-psikolojik (ön yargı, empati eksikliği), yapısal-yönetsel (aşırı hiyerarşi, yetki karmaşası), çevresel-fiziksel (gürültü, bilgi yüklemesi)."
+    }
   ],
   "sorular": [
     {
@@ -20,14 +56,18 @@
       "soru": "Kurumsal felsefenin temel işlevi aşağıdakilerden hangisidir?",
       "secenekler": [
         "Kurumun yalnızca görsel kimliğini belirlemek",
-        "Çalışanların günlük performansını ölçmek",
-        "Medyada çıkan haberleri takip etmek",
         "Kurumun varlık nedenini, temel değerlerini, etik ilkelerini ve vizyonunu belirlemek",
+        "Çalışanların günlük performansını ölçmek",
+        "Medyada kurum hakkında çıkan haberleri takip etmek",
         "Kurumun yalnızca finansal hedeflerini belirlemek"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Kurumsal felsefe kurumun düşünsel zeminidir ve tüm iletişimin meşruiyet kaynağıdır. Not: Kitabın ünite sonu cevap anahtarı bu soruda \"günlük performansı ölçmek\" der; bu, kitabın kendi tanımıyla çelişir. Metin esas alınmıştır.",
-      "onemli": ["1.1"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kurumsal felsefe kurumun düşünsel zeminidir ve tüm iletişimin meşruiyet kaynağıdır. Not: Kitabın ünite sonu cevap anahtarı C şıkkını (\"Çalışanların günlük performansını ölçmek\") gösteriyor; kitabın metnine göre doğrusu B şıkkıdır. Metin esas alınmıştır.",
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "kurumsal-05-02",
@@ -41,35 +81,46 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Bu üç soru kurumsal felsefenin hem felsefi/ontolojik hem politik/sosyal yanıtlarını oluşturur.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-03",
       "soru": "Kurumsal kimlik aşağıdakilerden hangisini ifade eder?",
       "secenekler": [
-        "Kurumun kendisini nasıl tanımladığını ve paydaşlara nasıl sunmak istediğini",
-        "Paydaşların kurumla ilgili kişisel yargılarını",
-        "Çalışanların bugünkü iş ortamını nasıl hissettiğini",
-        "Sadece logo ile renklerden ibaret görünüşünü",
-        "Rakip şirketler hakkındaki görüşlerini"
+        "Paydaşların kurum hakkındaki öznel değerlendirmelerini",
+        "Çalışanların mevcut çalışma ortamına ilişkin algılarını",
+        "Kurumun kendisini nasıl tanımladığı ve paydaşlara nasıl sunmak istediğini",
+        "Kurumun yalnızca logo ve renklerinden oluşan görsel yapısını",
+        "Kurumun rakipleri hakkındaki değerlendirmelerini"
       ],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: Kimlik kurumun öz değerlendirmesi ve stratejik kendini sunuşudur. B imaj, C iklim, D ise yalnızca dizayndır.",
-      "onemli": ["1.3"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kimlik kurumun öz değerlendirmesi ve stratejik kendini sunuşudur. A imaj, B iklim, D ise yalnızca dizayndır.",
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "kurumsal-05-04",
-      "soru": "Aşağıdakilerden hangisi kurumsal felsefe, kimlik ve kültürün dışavurum mecralarından biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi kurumsal felsefe, kimlik ve kültürün dışa vurum mecralarından biri değildir?",
       "secenekler": [
         "Kurumsal davranış",
         "Kurumsal dizayn",
         "Kurumsal iletişim",
-        "Kurumsal söylemler",
-        "Kişisel tüketim tercihleri"
+        "Kişisel tüketim tercihleri",
+        "Kurumsal söylemler"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Dışavurum mecraları kurumsal davranış (eylemler), kurumsal dizayn (görsellik) ve kurumsal iletişimdir (söylemler).",
-      "onemli": ["1.4"]
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Dışavurum mecraları kurumsal davranış (eylemler), kurumsal dizayn (görsellik) ve kurumsal iletişimdir (söylemler).",
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 12
     },
     {
       "id": "kurumsal-05-05",
@@ -83,21 +134,28 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Şemanın en altında, dışavurum mecralarının sonucu olarak kurumsal imaj (dış algı/yansıma) yer alır.",
-      "onemli": ["1.4"]
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-06",
       "soru": "Aşağıdakilerden hangisi paydaş odaklı kurumsal sorumluluk anlayışını destekleyen uluslararası girişimlerden biridir?",
       "secenekler": [
+        "OECD Çok Uluslu Şirketler Rehberi",
         "Fordist Üretim Sistemi",
         "Bilimsel Yönetim İlkeleri",
-        "OECD Çok Uluslu Şirketler Rehberi",
         "Taylorizm",
         "Bürokratik Yönetim Modeli"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Kitapta OECD Rehberi, UN Global Compact, GRI ve Dünya Bankası Kalkınma İçin İş Ortaklıkları sayılır.",
-      "onemli": ["2.1"]
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitapta OECD Rehberi, UN Global Compact, GRI ve Dünya Bankası Kalkınma İçin İş Ortaklıkları sayılır.",
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 11
     },
     {
       "id": "kurumsal-05-07",
@@ -111,7 +169,10 @@
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Hofstede'in boyutları bir kültür karşılaştırma kuramıdır, paydaş sorumluluğu girişimi değildir.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-08",
@@ -125,7 +186,10 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Bu girişimler yalnızca shareholders değil tüm stakeholders'a karşı sorumluluğu vurgular (Cornelissen, 2020).",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-09",
@@ -139,35 +203,46 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Modern paydaş kuramı Freeman'a (1984) aittir ve hissedar odaklı yaklaşımdan paradigma değişimini temsil eder.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-10",
       "soru": "Stratejik bir zorunluluk olarak paydaş yönetiminin temel amacı aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Kurumu yalnızca hissedarların beklentilerine göre yönetmek",
-        "Dış paydaşlarla iletişimi tamamen sınırlandırmak",
-        "İletişimi yalnızca kriz dönemlerinde kullanmak",
-        "Paydaş taleplerini yalnızca reklam kampanyalarıyla yönetmek",
-        "Paydaşların beklentilerini analiz ederek karar alma ve iletişim süreçlerine dâhil etmek"
+        "Kurumun yalnızca hissedarların beklentilerine göre yönetilmesini sağlamak",
+        "Paydaşların beklentilerini analiz ederek kurumsal karar alma ve iletişim süreçlerine dâhil etmek",
+        "Kurumun dış paydaşlarla iletişimini tamamen sınırlandırmak",
+        "Kurumsal iletişimi yalnızca kriz dönemlerinde kullanmak",
+        "Paydaş taleplerini yalnızca reklam kampanyalarıyla yönetmek"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Hakiki paydaş yönetimi paydaş beklentilerini karar mekanizmalarına ve stratejik hedeflere doğrudan entegre eder; bir retorik perdesi ya da yeşil aklama aracı olmamalıdır.",
-      "onemli": ["2.4"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Hakiki paydaş yönetimi paydaş beklentilerini karar mekanizmalarına ve stratejik hedeflere doğrudan entegre eder; bir retorik perdesi ya da yeşil aklama aracı olmamalıdır.",
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "kurumsal-05-11",
-      "soru": "Bir kurumun söyledikleri ile gerçekte yaptıkları birbirini tutmazsa hangi sonuç ortaya çıkabilir?",
+      "soru": "Kurumsal davranış açısından, kurumun söylemleri ile fiili eylemleri arasındaki tutarsızlık aşağıdakilerden hangisine yol açabilir?",
       "secenekler": [
         "Kurumsal şeffaflığın artmasına",
         "Çalışan bağlılığının güçlenmesine",
-        "Kurumsal kimliğin kendiliğinden güçlenmesine",
         "Kurumsal ikiyüzlülük algısına ve itibar kaybına",
-        "Paydaş güveninin artmasına"
+        "Kurumsal kimliğin otomatik olarak güçlenmesine",
+        "Paydaşların kuruma duyduğu güvenin artmasına"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Dijital ve şeffaf ortamda en küçük söylem–eylem sapması bile kurumsal ikiyüzlülük (corporate hypocrisy) olarak algılanır.",
-      "onemli": ["3.2"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Dijital ve şeffaf ortamda en küçük söylem–eylem sapması bile kurumsal ikiyüzlülük (corporate hypocrisy) olarak algılanır.",
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "kurumsal-05-12",
@@ -181,21 +256,28 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Kurumsal davranış iç ve dış süreçlerdeki fiili eylemlerdir; süslü beyanlarla değil krizdeki gerçek kararlarla ölçülür.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-13",
-      "soru": "Aşağıdakilerden hangisi kurumsal dizaynın doğrudan unsurlarından biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi kurumsal dizaynın doğrudan unsurlarından biri değildir?",
       "secenekler": [
         "Logo",
         "Tipografi",
         "Renk paleti",
-        "Çalışanların kişisel siyasi görüşleri",
-        "Kurumsal mimari"
+        "Kurumsal mimari",
+        "Çalışanların kişisel siyasi görüşleri"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Dizayn; logo, renk paleti, tipografi, mimari, kıyafet, ambalaj ve UI/UX gibi görsel-mekânsal simgeleri kapsar.",
-      "onemli": ["3.3"]
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Dizayn; logo, renk paleti, tipografi, mimari, kıyafet, ambalaj ve UI/UX gibi görsel-mekânsal simgeleri kapsar.",
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "kurumsal-05-14",
@@ -209,7 +291,10 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Olins'e göre amaç zahmetsiz, hızlı, tutarlı ve kalıcı tanınabilirliktir; bunun için görsel aşırı yükleme önlenmeli, sadelik ile yaratıcılık birleşmelidir.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-15",
@@ -223,21 +308,28 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Baudrillard'ın gösterge ekonomisi bağlamında görsel kimlik ilk arayüzdür; ama kültür ve etik davranış yoksa güçlü dizayn bile boş bir ambalajdır.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-16",
       "soru": "Kurumsal kimlik ile kurumsal imaj arasındaki temel fark aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Kimlik paydaşların algısı, imaj ise kurumun kendini nasıl tanımladığıdır.",
-        "Kimlik yalnızca görsel unsurlardan, imaj yalnızca ekonomik sonuçlardan oluşur.",
+        "Kimlik paydaşların algısıdır, imaj ise kurumun kendisini nasıl tanımladığıdır.",
+        "Kimlik yalnızca görsel unsurlardan oluşur, imaj yalnızca ekonomik sonuçlardan oluşur.",
+        "Kimlik kurumun kendisini nasıl sunduğuyla, imaj ise paydaşların kurumu nasıl algıladığıyla ilgilidir.",
         "Kimlik ve imaj tamamen aynı kavramlardır.",
-        "İmaj kurum tarafından tamamen kontrol edilebilir, kimliği ise paydaşlar oluşturur.",
-        "Kimlik kurumun kendini nasıl sunduğuyla, imaj ise paydaşların kurumu nasıl algıladığıyla ilgilidir."
+        "İmaj kurum tarafından tamamen kontrol edilebilirken kimlik paydaşlar tarafından oluşturulur."
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Kimlik kurumun kendini sunuşu, imaj paydaşların algısıdır. İmaj kurumun kontrolünde değildir; D seçeneği bu yüzden yanlıştır.",
-      "onemli": ["3.6"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kimlik kurumun kendini sunuşu, imaj paydaşların algısıdır. İmaj kurumun kontrolünde değildir; E seçeneği bu yüzden yanlıştır.",
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "kurumsal-05-17",
@@ -251,7 +343,10 @@
       ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Kitaba göre imaj yönetimi manipülasyon değil, şeffaf, tutarlı ve gerçekçi kimlik sunumuyla paydaş algısını besleme sürecidir.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-18",
@@ -265,7 +360,10 @@
       ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Klasik anlatılar kurumsal kültürü görünmeyen ruh ve örgütün çimentosu olarak tanımlar; kitap bunu eksik bulur ve kültürün maddi yanını da vurgular.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-19",
@@ -279,21 +377,28 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Bu geleneğe göre kültür yalnızca zihinsel değil maddi, gündelik ve pratik bir süreçtir.",
-      "onemli": ["4.2"]
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-20",
-      "soru": "Schein'ın modelinde kültürün en derinde yer alan ve değiştirilmesi en güç katmanı hangisidir?",
+      "soru": "Schein’ın kurum kültürü yaklaşımına göre aşağıdakilerden hangisi kültürün en derin ve değişimi en zor katmanını ifade eder?",
       "secenekler": [
-        "Gözlemlenebilir göstergeler (artifacts)",
+        "Gözlemlenebilir göstergeler (Artifacts)",
         "Kurumsal logo ve görsel kimlik",
+        "Temel sayıltılar (Basic Underlying Assumptions)",
         "Kurumsal iletişim kanalları",
-        "Resmî vizyon ve misyon metinleri",
-        "Temel sayıltılar (basic underlying assumptions)"
+        "Resmî vizyon ve misyon metinleri"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Temel sayıltılar en derin, bilinçdışı ve değişmesi en zor katmandır; katmanlı yapı analiz edilmeden iç iletişim kalıcı olamaz.",
-      "onemli": ["4.3"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Temel sayıltılar en derin, bilinçdışı ve değişmesi en zor katmandır; katmanlı yapı analiz edilmeden iç iletişim kalıcı olamaz.",
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "kurumsal-05-21",
@@ -307,21 +412,28 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Bu, kurumsal iklimin tanımıdır.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-22",
       "soru": "Kurumsal kültür ile kurumsal iklim arasındaki temel fark aşağıdakilerden hangisidir?",
       "secenekler": [
         "Kültür yalnızca yöneticileri, iklim ise yalnızca müşterileri ilgilendirir.",
+        "Kültür daha derin ve tarihsel bir yapı iken iklim çalışanların mevcut çalışma ortamına ilişkin algılarını ifade eder.",
         "Kültür kısa vadede, iklim ise uzun vadede değişir.",
-        "Kültür daha derin ve tarihsel bir yapıdır; iklim ise çalışanların mevcut çalışma ortamına ilişkin algısıdır.",
-        "Kültür yalnızca görsel sembollerden, iklim ise ekonomik göstergelerden oluşur.",
-        "İki kavram arasında anlamlı bir fark yoktur."
+        "Kültür yalnızca görsel sembollerden, iklim ise yalnızca ekonomik göstergelerden oluşur.",
+        "İki kavram arasında hiçbir anlamlı farklılık yoktur."
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Kültür tarihsel birikimle oluşur ve yavaş değişir; iklim yönetimin dönemsel tutumlarına göre kısa sürede dalgalanabilir. B seçeneği tersini söyler.",
-      "onemli": ["4.5"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kültür tarihsel birikimle oluşur ve yavaş değişir; iklim yönetimin dönemsel tutumlarına göre kısa sürede dalgalanabilir. C seçeneği tersini söyler.",
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "kurumsal-05-23",
@@ -335,7 +447,10 @@
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: İklimi adalet algısı, güven, baskı-stres düzeyi, açık iletişime izin ve yöneticilerin yaklaşılabilirliği belirler. Sağlıksız iklim güçlü kültürü bile aşındırabilir.",
-      "onemli": ["4.6"]
+      "onemli": [
+        "4.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-24",
@@ -349,7 +464,10 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Kurumsal iletişim örgütsel sessizlik ve tükenmişlik sinyallerini erken fark edip psikolojik güven ortamı kurmalıdır.",
-      "onemli": ["4.7"]
+      "onemli": [
+        "4.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-05-25",
@@ -357,27 +475,37 @@
       "secenekler": [
         "Empati eksikliği",
         "Algıda seçicilik",
-        "Aşırı hiyerarşik organizasyon yapısı",
         "Çalışma ortamındaki fiziksel gürültü",
-        "Dinleme becerisinin yetersizliği"
+        "Aşırı hiyerarşik organizasyon yapısı",
+        "Bireysel dinleme becerisinin yetersizliği"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Aşırı hiyerarşi, katı bürokrasi, uzun dikey kanallar, yetki karmaşası ve açık kapı politikasının olmaması yapısal-yönetsel engellerdir. A, B, E kişisel; D çevreseldir.",
-      "onemli": ["5.1", "5.3"]
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Aşırı hiyerarşi, katı bürokrasi, uzun dikey kanallar, yetki karmaşası ve açık kapı politikasının olmaması yapısal-yönetsel engellerdir. A, B, E kişisel; C çevreseldir.",
+      "onemli": [
+        "5.1",
+        "5.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "kurumsal-05-26",
       "soru": "Aşağıdakilerden hangisi kurumsal iletişimi engelleyen çevresel ve fiziksel faktörlerden biridir?",
       "secenekler": [
-        "Statü koruma kaygısı",
         "Bilgi yüklemesi ve teknolojik altyapı yetersizlikleri",
+        "Statü koruma kaygısı",
         "Ön yargı",
         "Empati eksikliği",
         "Yetki karmaşası"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Gürültü, dağınık birimler, uygun olmayan araç, bilgi yüklemesi ve altyapı yetersizliği çevresel-fiziksel engellerdir. E yapısal, diğerleri kişisel engeldir.",
-      "onemli": ["5.1", "5.4"]
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Gürültü, dağınık birimler, uygun olmayan araç, bilgi yüklemesi ve altyapı yetersizliği çevresel-fiziksel engellerdir. E yapısal, diğerleri kişisel engeldir.",
+      "onemli": [
+        "5.1",
+        "5.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "kurumsal-05-27",
@@ -391,7 +519,10 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Algıda seçicilik, ön yargı, dinleme ve empati eksikliği, aşırı duygusallık ve statü koruma kaygısı kişisel-psikolojik engellerdir.",
-      "onemli": ["5.2"]
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "yz"
     }
   ]
 }

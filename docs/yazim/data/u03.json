@@ -1,494 +1,1080 @@
 {
   "unite": 3,
   "kartlar": [
-    { "on": "Haberciliğin unsurları", "arka": "Yalın dil, açık ve kesin biçim, taraflılıktan kaçınma (nesnellik) ve hızlı yayım." },
-    { "on": "Habercilikte üç yaklaşım", "arka": "1. Ekonomik yapı.\n2. Gazetecinin özerkliği.\n3. Kültür ve simge düzeni." },
-    { "on": "Haber kim için yazılır?", "arka": "Hedef kitlenin en az eğitimli kesimi için; ilköğretim mezununun anlayacağı biçimde." },
-    { "on": "Clémenceau'nun öğüdü", "arka": "Cümlede bir özne, bir tümleç, bir fiil; sıfat için önce izin al. (La Justice)" },
-    { "on": "Açık ve kesin biçim", "arka": "Yazılan, söylenen ya da gösterilen hiçbir şey yanlış anlamaya, farklı yoruma, tereddüt ve şüpheye yol açmamalı." },
-    { "on": "Nesnellik (objektiflik)", "arka": "Bireylerin, kitlelerin, kamunun olguları en doğru biçimde tanıma gereksinimini karşılamak. Tam olarak ulaşılamaz." },
-    { "on": "Nesnellik yerine neye odaklanılmalı?", "arka": "Doğruluk, kesinlik ve denge." },
-    { "on": "La Gazette", "arka": "Modern anlamda ilk gazete; Dr. Théophraste Renaudot, 1631, Paris." },
-    { "on": "Leipzig Üniversitesi", "arka": "Gazetecilikte ilk dersler 1672'de, ilk doktora 1690'da." },
-    { "on": "Türkiye'de ilk gazetecilik okulu", "arka": "İstanbul Özel Gazetecilik Okulu, 1948, Müderris Fehmi Yahya." },
-    { "on": "İÜ Gazetecilik Enstitüsü", "arka": "Sedat Simavi'nin 1947 mektubuyla başladı; 1950'de 479 öğrenciyle açıldı. 1992'de İletişim Fakültesi." },
-    { "on": "1472 ve 2908 sayılı yasalar", "arka": "1472 (1971): özel yüksekokulları devletleştirdi.\n2908 (1983): tüm okulları üniversite çatısına aldı." },
-    { "on": "Evrensel (küresel) köy", "arka": "McLuhan'ın deyimi; gazeteci uluslararası gelişmeleri bir diplomat dikkatiyle izlemeli." },
-    { "on": "\"Kalemini kır, ama satma...\"", "arka": "Hürriyet'in kurucusu Sedat Simavi'nin öğüdü (özel amaca hizmet etmemek)." },
-    { "on": "Haberin sunuluşunda yanlılık", "arka": "Sunuluş, süre, sıra ve tekrar aşamalarında haber taraflandırılabilir." }
+    {
+      "on": "Haberciliğin unsurları",
+      "arka": "Yalın dil, açık ve kesin biçim, taraflılıktan kaçınma (nesnellik) ve hızlı yayım."
+    },
+    {
+      "on": "Habercilikte üç yaklaşım",
+      "arka": "1. Ekonomik yapı.\n2. Gazetecinin özerkliği.\n3. Kültür ve simge düzeni."
+    },
+    {
+      "on": "Haber kim için yazılır?",
+      "arka": "Hedef kitlenin en az eğitimli kesimi için; ilköğretim mezununun anlayacağı biçimde."
+    },
+    {
+      "on": "Clémenceau'nun öğüdü",
+      "arka": "Cümlede bir özne, bir tümleç, bir fiil; sıfat için önce izin al. (La Justice)"
+    },
+    {
+      "on": "Açık ve kesin biçim",
+      "arka": "Yazılan, söylenen ya da gösterilen hiçbir şey yanlış anlamaya, farklı yoruma, tereddüt ve şüpheye yol açmamalı."
+    },
+    {
+      "on": "Nesnellik (objektiflik)",
+      "arka": "Bireylerin, kitlelerin, kamunun olguları en doğru biçimde tanıma gereksinimini karşılamak. Tam olarak ulaşılamaz."
+    },
+    {
+      "on": "Nesnellik yerine neye odaklanılmalı?",
+      "arka": "Doğruluk, kesinlik ve denge."
+    },
+    {
+      "on": "La Gazette",
+      "arka": "Modern anlamda ilk gazete; Dr. Théophraste Renaudot, 1631, Paris."
+    },
+    {
+      "on": "Leipzig Üniversitesi",
+      "arka": "Gazetecilikte ilk dersler 1672'de, ilk doktora 1690'da."
+    },
+    {
+      "on": "Türkiye'de ilk gazetecilik okulu",
+      "arka": "İstanbul Özel Gazetecilik Okulu, 1948, Müderris Fehmi Yahya."
+    },
+    {
+      "on": "İÜ Gazetecilik Enstitüsü",
+      "arka": "Sedat Simavi'nin 1947 mektubuyla başladı; 1950'de 479 öğrenciyle açıldı. 1992'de İletişim Fakültesi."
+    },
+    {
+      "on": "1472 ve 2908 sayılı yasalar",
+      "arka": "1472 (1971): özel yüksekokulları devletleştirdi.\n2908 (1983): tüm okulları üniversite çatısına aldı."
+    },
+    {
+      "on": "Evrensel (küresel) köy",
+      "arka": "McLuhan'ın deyimi; gazeteci uluslararası gelişmeleri bir diplomat dikkatiyle izlemeli."
+    },
+    {
+      "on": "\"Kalemini kır, ama satma...\"",
+      "arka": "Hürriyet'in kurucusu Sedat Simavi'nin öğüdü (özel amaca hizmet etmemek)."
+    },
+    {
+      "on": "Haberin sunuluşunda yanlılık",
+      "arka": "Sunuluş, süre, sıra ve tekrar aşamalarında haber taraflandırılabilir."
+    }
   ],
   "sorular": [
     {
       "id": "yazim-03-01",
-      "soru": "Aşağıdakilerden hangisi haberciliğin unsurlarından biri **değildir**?",
-      "secenekler": ["Yalın dil", "Açık ve kesin biçim", "Kitle iletişim araçlarında yanlılık", "Taraflılıktan kaçınma", "Hızla yayımlama"],
-      "cevap": 2,
+      "soru": "Hangisi habercilik’in unsurlarından biri değildir?",
+      "secenekler": [
+        "Yalın Dil",
+        "Kitle iletişim araçlarında yanlılık",
+        "Açık ve kesin biçim",
+        "Tarafsızlık, objektiflik, nesnellik",
+        "Taraflılıktan kaçınma"
+      ],
+      "cevap": 1,
       "aciklama": "Habercilik; yalın dil, açık ve kesin biçim, taraflılıktan kaçınma ve hızlı yayımdan oluşur. Kitle iletişim araçlarındaki yanlılık ünitenin ayrı bir konusudur, habercilik unsuru değildir.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "yazim-03-02",
       "soru": "Ünitedeki bir tanıma göre habercilik, genelde hangi olayların aktarılmasıdır?",
-      "secenekler": ["Yalnızca resmî açıklamaların", "Statüko değişikliğini, istisna olarak da statükonun devamını içeren olayların", "Yalnızca felaket ve kazaların", "Yalnızca ünlülerle ilgili olayların", "Geçmişte kalmış olayların"],
+      "secenekler": [
+        "Yalnızca resmî açıklamaların",
+        "Statüko değişikliğini, istisna olarak da statükonun devamını içeren olayların",
+        "Yalnızca felaket ve kazaların",
+        "Yalnızca ünlülerle ilgili olayların",
+        "Geçmişte kalmış olayların"
+      ],
       "cevap": 1,
       "aciklama": "Bu tanıma göre habercilik genelde statüko değişikliğini, istisna olarak statükonun devamını içeren eylem ya da söylemlerin haberciler tarafından aktarılmasıdır.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-03",
       "soru": "Habercilikle ilgili yaklaşımlardan hangisi kültürün etkilerini, özellikle simge düzenini dikkate alır?",
-      "secenekler": ["Birinci yaklaşım", "İkinci yaklaşım", "Ekonomik yaklaşım", "Üçüncü yaklaşım", "İşlevselci yaklaşım"],
+      "secenekler": [
+        "Birinci yaklaşım",
+        "İkinci yaklaşım",
+        "Ekonomik yaklaşım",
+        "Üçüncü yaklaşım",
+        "İşlevselci yaklaşım"
+      ],
       "cevap": 3,
       "aciklama": "Birinci yaklaşım ekonomik yapıya, ikinci yaklaşım gazetecinin özerkliğine, üçüncü yaklaşım kültür ve simge düzenine odaklanır.",
-      "onemli": ["1.3"]
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-04",
       "soru": "Habercilikle ilgili üç yaklaşımın ortak eksikliği olarak ünitede ne gösterilir?",
-      "secenekler": ["Kitle iletişim araçlarının toplumsal işlevlerini pek dikkate almamaları", "Ekonomik yapıyı hiç incelememeleri", "Gazetecinin özerkliğini yok saymaları", "Yalnızca televizyonu incelemeleri", "Kültürü fazla önemsemeleri"],
+      "secenekler": [
+        "Kitle iletişim araçlarının toplumsal işlevlerini pek dikkate almamaları",
+        "Ekonomik yapıyı hiç incelememeleri",
+        "Gazetecinin özerkliğini yok saymaları",
+        "Yalnızca televizyonu incelemeleri",
+        "Kültürü fazla önemsemeleri"
+      ],
       "cevap": 0,
       "aciklama": "Üç yaklaşım da haber yapımını anlamayı kolaylaştırır, ama kitle iletişim araçlarının toplumsal işlevlerini pek hesaba katmaz.",
-      "onemli": ["1.4"]
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-05",
       "soru": "Bir ulusun yönetimi kendisine verilse ilk iş olarak o ulusun dilini düzelteceğini söyleyen düşünür kimdir?",
-      "secenekler": ["Aristo", "George Orwell", "Konfüçyüs", "Mevlana", "Doğan Aksan"],
+      "secenekler": [
+        "Aristo",
+        "George Orwell",
+        "Konfüçyüs",
+        "Mevlana",
+        "Doğan Aksan"
+      ],
       "cevap": 2,
       "aciklama": "Konfüçyüs'e göre dil kusurlu olursa düşünce anlatılamaz, görevler yapılamaz, töre ve adalet bozulur; bu yüzden hiçbir şey dil kadar önemli değildir.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-06",
       "soru": "George Orwell'in \"1984\" romanında diktatörlüğün insanların düşünmesini olanaksız kılmak için sözcük sayısını indirmeyi planladığı sayı yaklaşık kaçtır?",
-      "secenekler": ["500", "1.000", "5.000", "2.000", "10.000"],
+      "secenekler": [
+        "500",
+        "1.000",
+        "5.000",
+        "2.000",
+        "10.000"
+      ],
       "cevap": 3,
       "aciklama": "1949'da yayımlanan romanda Oceania diktatörlüğü sözcük sayısını yaklaşık 2.000'e düşürmeyi ve sözcük türleri arasındaki ayrımı kaldırmayı planlar.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-07",
       "soru": "Ünitede haberin, herkesin anlayabilmesi için hedef kitlenin hangi kesimine göre yazılması gerektiği belirtilir?",
-      "secenekler": ["En çok okuyan kesimine", "Üniversite mezunlarına", "Uzmanlara", "Yöneticilere", "En az eğitimli kesimine (ilköğretim mezunu düzeyi)"],
+      "secenekler": [
+        "En çok okuyan kesimine",
+        "Üniversite mezunlarına",
+        "Uzmanlara",
+        "Yöneticilere",
+        "En az eğitimli kesimine (ilköğretim mezunu düzeyi)"
+      ],
       "cevap": 4,
       "aciklama": "Haber dili basit olmalıdır; haber hedef kitlenin en az eğitimli bölümü, yani ilköğretim mezunu birinin anlayacağı biçimde yazılır.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-08",
       "soru": "Genç gazetecilere \"Cümlede bir özne, bir tümleç ve bir fiil kullan; sıfat kullanmak istersen önce benden izin al.\" öğüdünü veren La Justice yazı işleri müdürü kimdir?",
-      "secenekler": ["Joseph Pulitzer", "Georges Clémenceau", "Théophraste Renaudot", "John Hohenberg", "Paul Verschave"],
+      "secenekler": [
+        "Joseph Pulitzer",
+        "Georges Clémenceau",
+        "Théophraste Renaudot",
+        "John Hohenberg",
+        "Paul Verschave"
+      ],
       "cevap": 1,
       "aciklama": "Bu öğüt, Fransa'da başbakanlık ve dışişleri bakanlığı da yapmış gazeteci Georges Clémenceau'ya (1841–1929) aittir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-09",
       "soru": "Ünitede yazılan bir haberin ikinci kez sesli okunmasının amacı nedir?",
-      "secenekler": ["Kulağa hoş gelmeyen sözcükleri atmak ya da değiştirmek", "Haberi uzatmak", "Habere yorum eklemek", "Başlığı belirlemek", "Kaynakları değiştirmek"],
+      "secenekler": [
+        "Kulağa hoş gelmeyen sözcükleri atmak ya da değiştirmek",
+        "Haberi uzatmak",
+        "Habere yorum eklemek",
+        "Başlığı belirlemek",
+        "Kaynakları değiştirmek"
+      ],
       "cevap": 0,
       "aciklama": "İlk okumada anlamı bozmayan gereksiz sözcükler (sıfat, zarf, edat) atılır; ikinci, sesli okumada kulağa hoş gelmeyen sözcükler atılır ya da değiştirilir.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-10",
       "soru": "Aşağıdakilerden hangisi habercinin sözlük bilgisini genişletmek için yapması önerilenler arasında **yoktur**?",
-      "secenekler": ["Yeni bir sözcüğün anlamını sözlükten kendisi bulmak", "Karşısındakinin kullandığı bilmediği sözcüğü sormaktan çekinmemek", "Argo yerine anlamlı ve kesin sözcükler kullanmak", "Bilmediği sözcükleri haberinde deneme amacıyla kullanmak", "Kesin \"evet\" diyemiyorsa dağarcığının sınırlı olduğunu kabul etmek"],
+      "secenekler": [
+        "Yeni bir sözcüğün anlamını sözlükten kendisi bulmak",
+        "Karşısındakinin kullandığı bilmediği sözcüğü sormaktan çekinmemek",
+        "Argo yerine anlamlı ve kesin sözcükler kullanmak",
+        "Bilmediği sözcükleri haberinde deneme amacıyla kullanmak",
+        "Kesin \"evet\" diyemiyorsa dağarcığının sınırlı olduğunu kabul etmek"
+      ],
       "cevap": 3,
       "aciklama": "Öneriler sözlükten kendisi bulmak, sormaktan çekinmemek ve argo yerine kesin sözcük kullanmaktır. Bilinmeyen sözcüğü haberde kullanmak anlaşılırlık kuralına aykırıdır.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-11",
       "soru": "Toplum içindeki bir kesimin ya da grubun, kendi aralarında farklı biçimde anlaşmak için oluşturduğu özel dile ne ad verilir?",
-      "secenekler": ["Lehçe", "Şive", "Jargon", "Ağız", "Argo"],
+      "secenekler": [
+        "Lehçe",
+        "Şive",
+        "Jargon",
+        "Ağız",
+        "Argo"
+      ],
       "cevap": 4,
       "aciklama": "Bu tanım argoya aittir. Argo, ortak dildeki sözcüklere özel anlam yükleyerek, sözcükleri değiştirerek, eski ögelerden, lehçelerden ve yabancı ögelerden yararlanarak oluşur.",
-      "onemli": ["2.7"]
+      "onemli": [
+        "2.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-12",
-      "soru": "Haberin unsurlarından \"açık ve kesin biçim\" ile anlatılmak istenen nedir?",
-      "secenekler": ["Kullanılan dilin basit olması", "Olguların en doğru biçimde tanınması gereksiniminin karşılanması", "Habercinin yazdıkları, söyledikleri ya da gösterdiklerinin kimsede yanlış anlamaya, farklı yoruma, tereddüt ve şüpheye yol açmaması", "Haberde bol sıfat kullanılması", "Haberde dolaylı anlatımlara yer verilmesi"],
-      "cevap": 2,
-      "aciklama": "Açık ve kesin biçim, mesajın hedef kitleye verildiği biçim ve içerikle, yanlış anlamaya yer bırakmadan ulaşmasıdır. B şıkkı nesnelliğin, A şıkkı yalın dilin tanımıdır.",
-      "onemli": ["3.1"]
+      "soru": "Haberin unsurlarından “açık ve kesin biçim”le anlatılmak istenen nedir?",
+      "secenekler": [
+        "Bireylerin, kitlelerin, kamunun, olguları en yoğun ölçüde doğru tanıma gereksinimini karşılamaktır.",
+        "Kullanılacak dil basit olmalıdır.",
+        "Dolaylı anlatımlara haberde yer verilmelidir.",
+        "Haberde çok fazla sıfat yazarak haber anlaşılır kılınmalıdır.",
+        "Habercinin yazdıkları, söyledikleri ya da gösterdikleri kimsede yanlış anlamaya, değişik biçimde değerlendirmeye, çeşitli yorumlara, tereddüde, şüpheye neden olmamalıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Açık ve kesin biçim, mesajın hedef kitleye verildiği biçim ve içerikle, yanlış anlamaya yer bırakmadan ulaşmasıdır. A şıkkı nesnelliğin, B şıkkı yalın dilin tanımıdır.",
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "yazim-03-13",
       "soru": "Sözlü anlatımda uygulanan ve haber hazırlarken de göz önünde tutulması gereken iki ilke hangisinde doğru verilmiştir?",
-      "secenekler": ["Anlatıyı uzatmak ve yorum katmak", "Anlatıyı gereksiz bilgiyle doldurmamak ve anlatı bitince soru kalmamasını sağlamak", "Teknik terim kullanmak ve devrik cümle kurmak", "Önce sonucu gizlemek ve merak uyandırmak", "Yalnızca resmî kaynakları kullanmak ve sıfat eklemek"],
+      "secenekler": [
+        "Anlatıyı uzatmak ve yorum katmak",
+        "Anlatıyı gereksiz bilgiyle doldurmamak ve anlatı bitince soru kalmamasını sağlamak",
+        "Teknik terim kullanmak ve devrik cümle kurmak",
+        "Önce sonucu gizlemek ve merak uyandırmak",
+        "Yalnızca resmî kaynakları kullanmak ve sıfat eklemek"
+      ],
       "cevap": 1,
       "aciklama": "Birinci ilke ilgiyi azaltacak gereksiz bilgi ve sözcüklerden kaçınmak, ikinci ilke anlatı bitince dinleyenin soru sormasına gerek bırakmamaktır.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-14",
       "soru": "Ünitede tarafsızlık için aşağıdakilerden hangisi söylenir?",
-      "secenekler": ["Tartışmasız ve mutlak bir kavramdır.", "Yalnızca televizyon için geçerlidir.", "Göreceli bir kavramdır, ama tüm basın ahlak yasalarında yer alan temel ilkedir.", "Basın ahlak yasalarında hiç yer almaz.", "Yalnızca köşe yazarlarını bağlar."],
+      "secenekler": [
+        "Tartışmasız ve mutlak bir kavramdır.",
+        "Yalnızca televizyon için geçerlidir.",
+        "Göreceli bir kavramdır, ama tüm basın ahlak yasalarında yer alan temel ilkedir.",
+        "Basın ahlak yasalarında hiç yer almaz.",
+        "Yalnızca köşe yazarlarını bağlar."
+      ],
       "cevap": 2,
       "aciklama": "Tarafsızlık koşula, zamana ve kişiye göre değişen göreceli bir kavramdır; yine de tüm basın ahlak yasalarının temel ilkesidir.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-15",
       "soru": "Aşağıdakilerden hangisi nesnelliğin (objektifliğin) tanımıdır?",
-      "secenekler": ["Bireylerin, kitlelerin, kamunun olguları en yoğun ölçüde doğru tanıma gereksinimini karşılamak", "Haberi en az eğitimli okura göre yazmak", "Haberde yorum ile reklamı ayırmak", "Haberi hızla yayımlamak", "Haberde sıfat kullanmamak"],
-      "cevap": 0,
+      "secenekler": [
+        "Kullanılacak dil basit olmalıdır.",
+        "Bireylerin, kitlelerin, kamunun, olguları en yoğun ölçüde doğru tanıma gereksinimini karşılamaktır.",
+        "Dolaylı anlatımlara haberde yer verilmelidir.",
+        "Haberde çok fazla sıfat yazarak haber anlaşılır kılınmalıdır.",
+        "Habercinin yazdıkları, söyledikleri ya da gösterdikleri kimsede yanlış anlamaya, değişik biçimde değerlendirmeye, çeşitli yorumlara, tereddüde, şüpheye neden olmamalıdır."
+      ],
+      "cevap": 1,
       "aciklama": "Nesnellik ya da taraflılıktan kaçınma, kamunun olguları olabildiğince doğru tanıma gereksinimini karşılamaktır.",
-      "onemli": ["4.2"]
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "yazim-03-16",
       "soru": "Ünitede haber üretiminin tüm aşamalarında sorgulanması gereken ilk şey olarak ne gösterilir?",
-      "secenekler": ["Bütçe", "Amaç", "Kaynak", "Süre", "Başlık"],
+      "secenekler": [
+        "Bütçe",
+        "Amaç",
+        "Kaynak",
+        "Süre",
+        "Başlık"
+      ],
       "cevap": 1,
       "aciklama": "Sorgulanması gereken ilk şey amaçtır: Gazeteci en nesnel haberi üretebilir mi, yoksa süreci saptıran yapısal sınırlamalar mı vardır?",
-      "onemli": ["4.3"]
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-17",
       "soru": "Ünitede haberlerde tam bir nesnellikten söz edilemeyeceği belirtilir. Bunun gerekçesi aşağıdakilerden hangisidir?",
-      "secenekler": ["Gazetecilerin eğitimsiz olması", "Haberlerin çok kısa olması", "Okurların ilgisiz olması", "İletişimin bütününde bir ikna boyutu bulunması ve herkesin olayları kendi değerleriyle algılaması", "Ajansların yanlış bilgi vermesi"],
+      "secenekler": [
+        "Gazetecilerin eğitimsiz olması",
+        "Haberlerin çok kısa olması",
+        "Okurların ilgisiz olması",
+        "İletişimin bütününde bir ikna boyutu bulunması ve herkesin olayları kendi değerleriyle algılaması",
+        "Ajansların yanlış bilgi vermesi"
+      ],
       "cevap": 3,
       "aciklama": "İletişimde ikna boyutu vardır ve her birey olayları kendi inanç ve değerleriyle algılar; bu yüzden gerçek ancak göreceli olabilir.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-18",
       "soru": "Haber seçiminde çoğunlukla **bilinçli** karar verme sürecine dâhil olanlar ünitede nasıl sıralanır?",
-      "secenekler": ["Okurlar, dinleyiciler, izleyiciler", "Görgü tanıkları ve kaynaklar", "Stajyer muhabirler", "Dizgiciler ve teknisyenler", "Üst yönetim, reklamcılar, devlet yetkilileri"],
+      "secenekler": [
+        "Okurlar, dinleyiciler, izleyiciler",
+        "Görgü tanıkları ve kaynaklar",
+        "Stajyer muhabirler",
+        "Dizgiciler ve teknisyenler",
+        "Üst yönetim, reklamcılar, devlet yetkilileri"
+      ],
       "cevap": 4,
       "aciklama": "Üst yönetim, reklamcılar ve devlet yetkilileri çoğunlukla bilinçli karar sürecine katılır; kişisel ve mesleki değerler ise bilinçaltı seçimlerde rol oynar.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-19",
       "soru": "Ünitede nesnellikten uzaklaşmanın en çok yoğunlaştığı haberler hangileridir?",
-      "secenekler": ["Spor haberleri", "Hava durumu haberleri", "Ulusal sorunlar ve uluslararası ilişkilerle ilgili haberler", "Magazin haberleri", "Kültür–sanat haberleri"],
+      "secenekler": [
+        "Spor haberleri",
+        "Hava durumu haberleri",
+        "Ulusal sorunlar ve uluslararası ilişkilerle ilgili haberler",
+        "Magazin haberleri",
+        "Kültür–sanat haberleri"
+      ],
       "cevap": 2,
       "aciklama": "Ulusal sorunlar ve uluslararası ilişkilerle ilgili haberlerde ülke çıkarları ve ulusal kimlik devreye girer; nesnellikten uzaklaşma burada yoğunlaşır.",
-      "onemli": ["4.6"]
+      "onemli": [
+        "4.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-20",
       "soru": "Ünitede, ulaşılamayacağı bilinen nesnellikle uğraşmak yerine haberde hangi ögeler üzerinde yoğunlaşmak önerilir?",
-      "secenekler": ["Doğruluk, kesinlik ve denge", "İlginçlik, hız ve tiraj", "Sansasyon, dram ve duygu", "Reklam, sponsor ve reyting", "Yorum, eleştiri ve görüş"],
+      "secenekler": [
+        "Doğruluk, kesinlik ve denge",
+        "İlginçlik, hız ve tiraj",
+        "Sansasyon, dram ve duygu",
+        "Reklam, sponsor ve reyting",
+        "Yorum, eleştiri ve görüş"
+      ],
       "cevap": 0,
       "aciklama": "Nesnellik varılamayacak bir hedef olduğu için doğruluk, kesinlik ve denge üzerinde durmak daha mantıklıdır.",
-      "onemli": ["4.7"]
+      "onemli": [
+        "4.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-21",
-      "soru": "Aşağıdakilerden hangisi taraflılıktan kaçınma ilkeleri arasında **sayılamaz**?",
-      "secenekler": ["Belirli düzeyde ve çağdaş biçimde eğitilmiş olmak", "Yetkin bir kültür düzeyine sahip bulunmak", "Yakın çevreyle ilgili olmak", "Olaya duyguları katmak", "Ülkenin sorunlarını bilmek"],
+      "soru": "Hangisi taraflılıktan kaçınma ilkeleri arasında sayılamaz?",
+      "secenekler": [
+        "Belirli düzeyde ve çağdaş biçimde eğitilmiş olmak.",
+        "Yetkin bir kültür düzeyine sahip bulunmak.",
+        "Yakın çevreyle ilgili olmak.",
+        "Olaya duyguları katmak.",
+        "Ülke sorunlarını bilmek."
+      ],
       "cevap": 3,
       "aciklama": "İlke olaya duyguları katmak değil, katmamaktır. Diğer şıklar 15 kural arasında yer alır.",
-      "onemli": ["5.1"]
+      "onemli": [
+        "5.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "yazim-03-22",
       "soru": "Eğitimi \"bir üretim faktörü olan emeğin niteliğini geliştirerek üretimde daha verimli hâle getirme çabası\" olarak tanımlayan bakış açısı hangisidir?",
-      "secenekler": ["Sosyolojik", "Ekonomik", "Psikolojik", "Eğitim bilimi", "Felsefi"],
+      "secenekler": [
+        "Sosyolojik",
+        "Ekonomik",
+        "Psikolojik",
+        "Eğitim bilimi",
+        "Felsefi"
+      ],
       "cevap": 1,
       "aciklama": "Bu tanım ekonomik bakış açısına aittir. Eğitim bilimi ise eğitimi, bireyin yaşantısı yoluyla kasıtlı olarak istendik davranış oluşturma çabası olarak tanımlar.",
-      "onemli": ["5.2"]
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-23",
       "soru": "Eğitim ve öğretim kavramlarıyla ilgili aşağıdakilerden hangisi doğrudur?",
-      "secenekler": ["Öğretim, eğitimi kapsar.", "İkisi tamamen aynı anlama gelir.", "Eğitim öğretimi kapsar; öğretim belirli amaç ve planla davranış değiştirme sürecidir.", "Eğitim yalnızca okulda yapılır.", "Öğretim zaman ve mekân bakımından sınırsızdır."],
+      "secenekler": [
+        "Öğretim, eğitimi kapsar.",
+        "İkisi tamamen aynı anlama gelir.",
+        "Eğitim öğretimi kapsar; öğretim belirli amaç ve planla davranış değiştirme sürecidir.",
+        "Eğitim yalnızca okulda yapılır.",
+        "Öğretim zaman ve mekân bakımından sınırsızdır."
+      ],
       "cevap": 2,
       "aciklama": "Eğitim daha kapsamlıdır ve öğretimi içerir. Öğretim, belirli amaç ve planla uygun bir ortamda davranış değiştirme sürecidir.",
-      "onemli": ["5.3"]
+      "onemli": [
+        "5.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-24",
       "soru": "Modern anlamda ilk gazete sayılan \"La Gazette\" kim tarafından, nerede ve ne zaman yayımlanmıştır?",
-      "secenekler": ["Joseph Pulitzer – New York – 1908", "Paul Verschave – Lille – 1924", "Georges Clémenceau – Paris – 1880", "Dr. Théophraste Renaudot – Paris – 1631", "Jacques Leaute – Strasbourg – 1962"],
+      "secenekler": [
+        "Joseph Pulitzer – New York – 1908",
+        "Paul Verschave – Lille – 1924",
+        "Georges Clémenceau – Paris – 1880",
+        "Dr. Théophraste Renaudot – Paris – 1631",
+        "Jacques Leaute – Strasbourg – 1962"
+      ],
       "cevap": 3,
       "aciklama": "La Gazette, 1631'de Paris'te Dr. Théophraste Renaudot tarafından yayımlanmıştır.",
-      "onemli": ["5.4"]
+      "onemli": [
+        "5.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-25",
       "soru": "Dünyada gazetecilik alanında ilk dersler hangi üniversitede verilmiştir?",
-      "secenekler": ["Leeds Üniversitesi", "Paris Üniversitesi", "Harvard Üniversitesi", "Perugia Üniversitesi", "Leipzig Üniversitesi"],
+      "secenekler": [
+        "Leeds Üniversitesi",
+        "Paris Üniversitesi",
+        "Harvard Üniversitesi",
+        "Perugia Üniversitesi",
+        "Leipzig Üniversitesi"
+      ],
       "cevap": 4,
       "aciklama": "Gazetecilikte ilk dersler 1672'de, ilk doktora savunması da 1690'da Leipzig Üniversitesi'nde yapılmıştır.",
-      "onemli": ["5.5"]
+      "onemli": [
+        "5.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "yazim-03-26",
       "soru": "ABD'de ilk gazetecilik okulu nerede ve ne zaman kurulmuştur?",
-      "secenekler": ["1908'de Missouri'de", "1917'de Columbia'da", "1690'da Boston'da", "1924'te Chicago'da", "1950'de New York'ta"],
+      "secenekler": [
+        "1908'de Missouri'de",
+        "1917'de Columbia'da",
+        "1690'da Boston'da",
+        "1924'te Chicago'da",
+        "1950'de New York'ta"
+      ],
       "cevap": 0,
       "aciklama": "ABD'deki ilk gazetecilik okulu 1908'de Missouri'de kuruldu; ardından Columbia Üniversitesi'nde Joseph Pulitzer'in finanse ettiği okul açıldı.",
-      "onemli": ["5.6"]
+      "onemli": [
+        "5.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-27",
       "soru": "Türkiye'de gazetecilerin eğitimi konusunu ilk kez 1920'li yıllarda ele alan ve gazetecilik okulunu gazetecilerin açması gerektiğini savunan kimdir?",
-      "secenekler": ["Sedat Simavi", "Ahmet Rasim", "Peyami Safa", "Necdet Evliyagil", "Fehmi Yahya"],
+      "secenekler": [
+        "Sedat Simavi",
+        "Ahmet Rasim",
+        "Peyami Safa",
+        "Necdet Evliyagil",
+        "Fehmi Yahya"
+      ],
       "cevap": 1,
       "aciklama": "Ahmet Rasim 1920'lerde bir gazetecilik okulu açılmasını, bunu da gazetecilerin yapmasını savunmuştur.",
-      "onemli": ["5.7"]
+      "onemli": [
+        "5.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-28",
       "soru": "Gazete sahipleri ve başyazarlar için yüksekokul ya da lise mezuniyeti şartı getiren, ancak 1933'teki değişiklikle bu şartı çalışanlar için kaldırılan yasa hangisidir?",
-      "secenekler": ["1938 Basın Birliği Kanunu", "1952 tarihli 5953 Sayılı Kanun", "1931 Basın Yasası", "1965 tarihli 625 Sayılı Kanun", "1983 tarihli 2908 Sayılı Kanun"],
+      "secenekler": [
+        "1938 Basın Birliği Kanunu",
+        "1952 tarihli 5953 Sayılı Kanun",
+        "1931 Basın Yasası",
+        "1965 tarihli 625 Sayılı Kanun",
+        "1983 tarihli 2908 Sayılı Kanun"
+      ],
       "cevap": 2,
       "aciklama": "1931 Basın Yasası'nın 12. ve 15. maddeleri öğrenim şartı getirdi; 8 Haziran 1933'teki değişiklikle çalışanlar muaf tutulunca Darülfünun'un gazetecilik okulu girişimi de sonuçsuz kaldı.",
-      "onemli": ["5.8"]
+      "onemli": [
+        "5.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-29",
-      "soru": "Türkiye'de gazetecilik alanında eğitim veren ilk kurum aşağıdakilerden hangisidir?",
-      "secenekler": ["Ankara Üniversitesi SBF Basın-Yayın Yüksekokulu", "İstanbul Üniversitesi İktisat Fakültesi Gazetecilik Enstitüsü", "İstanbul Özel Gazetecilik Yüksekokulu", "Anadolu Üniversitesi İletişim Bilimleri Fakültesi", "İstanbul Özel Gazetecilik Okulu"],
-      "cevap": 4,
+      "soru": "Aşağıdakilerden hangisinde ilk kez gazetecilik eğitimi başlamıştır?",
+      "secenekler": [
+        "Ankara Üniversitesi SBF Basın Yayın Yüksek Okulu",
+        "İstanbul Üniversitesi İktisat Fakültesi Gazetecilik Enstitüsü",
+        "İstanbul Özel Gazetecilik Okulu",
+        "İstanbul Özel Gazetecilik Yüksek Okulu",
+        "Anadolu Üniversitesi İletişim Bilimleri Fakültesi"
+      ],
+      "cevap": 2,
       "aciklama": "İlk kurum, 1948'de Müderris Fehmi Yahya'nın kurduğu İstanbul Özel Gazetecilik Okulu'dur. İÜ Gazetecilik Enstitüsü 1950'de, Ankara BYYO 1965'te, İstanbul Özel Gazetecilik Yüksekokulu 1966'da açılmıştır.",
-      "onemli": ["5.9"]
+      "onemli": [
+        "5.9"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "yazim-03-30",
       "soru": "1947'de İstanbul Üniversitesi Rektörlüğü'ne mektup yazarak üniversitede gazetecilik eğitiminin zorunlu hâle geldiğini belirten İstanbul Gazeteciler Cemiyeti başkanı kimdir?",
-      "secenekler": ["Sedat Simavi", "Şükrü Baban", "Ahmet Rasim", "Refii Şükrü Suvla", "Sıddık Sami Onar"],
+      "secenekler": [
+        "Sedat Simavi",
+        "Şükrü Baban",
+        "Ahmet Rasim",
+        "Refii Şükrü Suvla",
+        "Sıddık Sami Onar"
+      ],
       "cevap": 0,
       "aciklama": "Sedat Simavi'nin mektubu, gazetecilik eğitimi ihtiyacının sektörden geldiğinin en önemli kanıtıdır. Enstitü 1950'de 479 öğrenciyle açıldı.",
-      "onemli": ["5.10"]
+      "onemli": [
+        "5.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-31",
       "soru": "İstanbul Üniversitesi İktisat Fakültesi Gazetecilik Enstitüsü 1992 yılında hangi adı almıştır?",
-      "secenekler": ["Gazetecilik ve Halkla İlişkiler Enstitüsü", "Basın Yayın Yüksekokulu", "Gazetecilik ve Halkla İlişkiler Yüksekokulu", "İletişim Fakültesi", "Sinema Televizyon Yüksekokulu"],
+      "secenekler": [
+        "Gazetecilik ve Halkla İlişkiler Enstitüsü",
+        "Basın Yayın Yüksekokulu",
+        "Gazetecilik ve Halkla İlişkiler Yüksekokulu",
+        "İletişim Fakültesi",
+        "Sinema Televizyon Yüksekokulu"
+      ],
       "cevap": 3,
       "aciklama": "Ad sırası: Gazetecilik Enstitüsü → Gazetecilik ve Halkla İlişkiler Enstitüsü (1975) → Gazetecilik ve Halkla İlişkiler Yüksekokulu (1980–82) → Basın Yayın Yüksekokulu (1982) → İletişim Fakültesi (1992).",
-      "onemli": ["5.10"]
+      "onemli": [
+        "5.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-32",
       "soru": "Ankara Üniversitesi Siyasal Bilgiler Fakültesi Basın-Yayın Yüksekokulu'nun açılmasına katkıda bulunan uluslararası kuruluş ve açılış yılı hangisidir?",
-      "secenekler": ["UNICEF – 1950", "UNESCO – 1965", "FAO – 1962", "OPEC – 1971", "WHO – 1966"],
+      "secenekler": [
+        "UNICEF – 1950",
+        "UNESCO – 1965",
+        "FAO – 1962",
+        "OPEC – 1971",
+        "WHO – 1966"
+      ],
       "cevap": 1,
       "aciklama": "Girişimler 1962'de UNESCO'nun katkısıyla başladı; 4 yıllık yüksekokul 1965'te açıldı. İlk özel gazetecilik yüksekokulu ise 1966'da İstanbul'da kuruldu.",
-      "onemli": ["5.11"]
+      "onemli": [
+        "5.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-33",
       "soru": "Özel yüksekokulların devletleştirilmesini sağlayan yasa ve yılı aşağıdakilerden hangisidir?",
-      "secenekler": ["625 sayılı yasa – 1965", "2547 sayılı yasa – 1981", "1472 sayılı yasa – 1971", "2908 sayılı yasa – 1983", "212 sayılı yasa – 1961"],
+      "secenekler": [
+        "625 sayılı yasa – 1965",
+        "2547 sayılı yasa – 1981",
+        "1472 sayılı yasa – 1971",
+        "2908 sayılı yasa – 1983",
+        "212 sayılı yasa – 1961"
+      ],
       "cevap": 2,
       "aciklama": "1472 sayılı yasa (25 Ağustos 1971) ile özel yüksekokullar devletleştirilip İktisadi ve Ticari İlimler Akademilerine bağlandı.",
-      "onemli": ["5.12"]
+      "onemli": [
+        "5.12"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-34",
       "soru": "Gazetecilik eğitimi veren okulların tümünü üniversite çatısı altında toplayan düzenleme hangisidir?",
-      "secenekler": ["1931 Basın Yasası", "1472 sayılı yasa", "625 sayılı Özel Öğretim Kurumları Kanunu", "5953 sayılı Kanun", "2908 sayılı Yükseköğretim Kurumları Kanunu"],
+      "secenekler": [
+        "1931 Basın Yasası",
+        "1472 sayılı yasa",
+        "625 sayılı Özel Öğretim Kurumları Kanunu",
+        "5953 sayılı Kanun",
+        "2908 sayılı Yükseköğretim Kurumları Kanunu"
+      ],
       "cevap": 4,
       "aciklama": "1983'te yayımlanan 2908 sayılı Yükseköğretim Kurumları Kanunu ile tüm gazetecilik okulları üniversitelere bağlandı; 1992'de Basın-Yayın Yüksekokulları İletişim Fakültesi oldu.",
-      "onemli": ["5.13"]
+      "onemli": [
+        "5.13"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-35",
       "soru": "Haber kaynaklarının kendi çıkarları için bilgi saklayarak, eksik ya da yanlış bilgi vererek gazeteciyi uğratmaya çalıştığı duruma ne denir ve gazeteci bundan nasıl kurtulur?",
-      "secenekler": ["Sansasyon – hızlı yayınla", "Dezenformasyon – geniş bilgi dağarcığıyla", "Emir tekrarı – tekrar sorarak", "Yapay gündem – reklamla", "Atlatma – arşivi kapatarak"],
+      "secenekler": [
+        "Sansasyon – hızlı yayınla",
+        "Dezenformasyon – geniş bilgi dağarcığıyla",
+        "Emir tekrarı – tekrar sorarak",
+        "Yapay gündem – reklamla",
+        "Atlatma – arşivi kapatarak"
+      ],
       "cevap": 1,
       "aciklama": "Eksik, yanlış, yanlı bilgilendirmeye dezenformasyon denir; gazeteci bu tuzaktan ancak geniş bilgi dağarcığıyla, yani eğitimle kurtulur.",
-      "onemli": ["5.14"]
+      "onemli": [
+        "5.14"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-36",
       "soru": "Ünitede gazetecinin birikim sahibi olması gereken konular arasında aşağıdakilerden hangisi **yoktur**?",
-      "secenekler": ["Bilginin nasıl bulunacağı", "Bilginin nasıl analiz edilip değerlendirileceği", "Bilginin ihtiyaç duyanlara nasıl iletileceği", "Bilginin nasıl gizleneceği", "Bilginin aşırı yükten arındırılıp etkileyici hâle getirilmesi"],
+      "secenekler": [
+        "Bilginin nasıl bulunacağı",
+        "Bilginin nasıl analiz edilip değerlendirileceği",
+        "Bilginin ihtiyaç duyanlara nasıl iletileceği",
+        "Bilginin nasıl gizleneceği",
+        "Bilginin aşırı yükten arındırılıp etkileyici hâle getirilmesi"
+      ],
       "cevap": 3,
       "aciklama": "Gazeteci bilginin bulunması, analiz edilip değerlendirilmesi ve etkileyici biçimde iletilmesi konularında birikim sahibi olmalıdır; bilgiyi gizlemek bunlardan biri değildir.",
-      "onemli": ["6.1"]
+      "onemli": [
+        "6.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-37",
       "soru": "Gazetecinin merak ve gözlem yetisini önce yakın çevresi için kullanması onu hangi tutumdan uzaklaştırır?",
-      "secenekler": ["Neme lazımcılık", "Önyargı", "Sansasyon", "Dezenformasyon", "Yorumculuk"],
+      "secenekler": [
+        "Neme lazımcılık",
+        "Önyargı",
+        "Sansasyon",
+        "Dezenformasyon",
+        "Yorumculuk"
+      ],
       "cevap": 0,
       "aciklama": "Yakın çevreyle ilgilenmek ve sorunlara çözüm üretmeye çalışmak, gazeteciyi neme lazımcılıktan uzaklaştıran en geçerli yöntemdir.",
-      "onemli": ["6.2"]
+      "onemli": [
+        "6.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-38",
       "soru": "\"Ülkenin sorunlarını bilmek\" kuralı gereği gazeteci 1K+5N kuralına hangi soruyu eklemelidir?",
-      "secenekler": ["Ne zaman?", "Kim?", "Nereden?", "Niçin?", "Nasıl?"],
+      "secenekler": [
+        "Ne zaman?",
+        "Kim?",
+        "Nereden?",
+        "Niçin?",
+        "Nasıl?"
+      ],
       "cevap": 2,
       "aciklama": "Gazeteci güncel sorunların köklerini inceleyebilmek için 1K+5N'ye bir \"N\" (Nereden?) daha ekleyip bunu haberini yazmadığı gelişmelere de uygulamalıdır.",
-      "onemli": ["6.3"]
+      "onemli": [
+        "6.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-39",
-      "soru": "\"Küresel (evrensel) köy\" kavramı kime aittir?",
-      "secenekler": ["Harold D. Lasswell", "Umberto Eco", "Van Dijk", "Marshall McLuhan", "Noam Chomsky"],
-      "cevap": 3,
+      "soru": "“Küresel köy” kavramı kime aittir?",
+      "secenekler": [
+        "Mc Luhan",
+        "Harold D. Lasswell",
+        "Umberto Eco",
+        "Van Dijk",
+        "Noam Chomsky"
+      ],
+      "cevap": 0,
       "aciklama": "Kitapta \"evrensel köy\" olarak geçen bu deyim McLuhan'a aittir; kitle iletişim araçları küreselleşmeyi yaklaşık 150 yıldır körüklemektedir.",
-      "onemli": ["6.4"]
+      "onemli": [
+        "6.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "yazim-03-40",
       "soru": "Ünitede günümüz gazetecisinin uluslararası gelişmeleri nasıl izlemesi gerektiği söylenir?",
-      "secenekler": ["Yalnızca ajanslardan", "Bir turist merakıyla", "Bir diplomat dikkatiyle", "Yalnızca uzmanlık alanıyla sınırlı olarak", "Yalnızca kriz dönemlerinde"],
+      "secenekler": [
+        "Yalnızca ajanslardan",
+        "Bir turist merakıyla",
+        "Bir diplomat dikkatiyle",
+        "Yalnızca uzmanlık alanıyla sınırlı olarak",
+        "Yalnızca kriz dönemlerinde"
+      ],
       "cevap": 2,
       "aciklama": "Gazeteci uluslararası gelişmeleri bir diplomat dikkatiyle izlemelidir. Ayrıca sağlıklı bilgilendirmenin temel kuralı sağlıklı bilgilenmedir.",
-      "onemli": ["6.5"]
+      "onemli": [
+        "6.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-41",
       "soru": "\"Vicdani ve toplumsal değerlere sahip bulunmak\" kuralına göre aşağıdakilerden hangisi doğrudur?",
-      "secenekler": ["Gazeteci patronun her talebini yerine getirmek zorundadır.", "Gazeteci vicdanına ve inançlarına aykırı görevi kabul etmez ve buna zorlanamaz.", "Bu ilke yalnızca toplu sözleşmelerde yer alır.", "Gazeteci kendi görüşünü habere katmalıdır.", "Bu ilke yalnızca yöneticileri bağlar."],
+      "secenekler": [
+        "Gazeteci patronun her talebini yerine getirmek zorundadır.",
+        "Gazeteci vicdanına ve inançlarına aykırı görevi kabul etmez ve buna zorlanamaz.",
+        "Bu ilke yalnızca toplu sözleşmelerde yer alır.",
+        "Gazeteci kendi görüşünü habere katmalıdır.",
+        "Bu ilke yalnızca yöneticileri bağlar."
+      ],
       "cevap": 1,
       "aciklama": "Gazetecinin vicdanına ve inançlarına aykırı görev kabul etmemesi örgüt tüzüklerinde, toplu sözleşmelerde ve basın ahlak yasalarında yer alır.",
-      "onemli": ["6.6"]
+      "onemli": [
+        "6.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-42",
       "soru": "Gazeteciliği bir bilim, donanımlı ve sorumlu gazeteciyi de uygulamacı bir bilim insanı olarak gören görüş kime aittir?",
-      "secenekler": ["Lawrence Cronberg", "John Hohenberg", "Benoit Delépine", "Ryszard Kapuscinski", "George Orwell"],
+      "secenekler": [
+        "Lawrence Cronberg",
+        "John Hohenberg",
+        "Benoit Delépine",
+        "Ryszard Kapuscinski",
+        "George Orwell"
+      ],
       "cevap": 0,
       "aciklama": "Bu görüş \"Gerçeği belgelemek\" kuralının başında yer alan Lawrence Cronberg'e aittir.",
-      "onemli": ["6.7"]
+      "onemli": [
+        "6.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-43",
       "soru": "\"Gerçeği belgelemek\" kuralıyla ilgili aşağıdakilerden hangisi **yanlıştır**?",
-      "secenekler": ["Tartışmalı konularda tüm tarafların görüşüne yer verilmelidir.", "Araştırılması gereken haber tek bir kaynağa dayandırılmamalıdır.", "Taraflar arasında denge haberin önemli ölçütlerindendir.", "İnandırıcılık gerçek verilerle sağlanır.", "Çarpıcı bir giriş cümlesi inandırıcılık için tek başına yeterlidir."],
+      "secenekler": [
+        "Tartışmalı konularda tüm tarafların görüşüne yer verilmelidir.",
+        "Araştırılması gereken haber tek bir kaynağa dayandırılmamalıdır.",
+        "Taraflar arasında denge haberin önemli ölçütlerindendir.",
+        "İnandırıcılık gerçek verilerle sağlanır.",
+        "Çarpıcı bir giriş cümlesi inandırıcılık için tek başına yeterlidir."
+      ],
       "cevap": 4,
       "aciklama": "Teknik uygulamalar (çarpıcı giriş, kısa cümle, ara başlık) yetmez; haber inandırıcı olmalıdır ve inandırıcılık gerçek verilerle sağlanır.",
-      "onemli": ["6.8"]
+      "onemli": [
+        "6.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-44",
       "soru": "Çevrenin getirdiği, bilinci etkileyen ve insanı belirli yargı ve seçimlere yönelten toplumsal etkenlere ne ad verilir?",
-      "secenekler": ["Haberin dekoru", "Toplumsal Belirlemeler", "Teamüller", "Simge düzeni", "Statüko"],
+      "secenekler": [
+        "Haberin dekoru",
+        "Toplumsal Belirlemeler",
+        "Teamüller",
+        "Simge düzeni",
+        "Statüko"
+      ],
       "cevap": 1,
       "aciklama": "Bu etkenlere \"Toplumsal Belirlemeler\" denir; gazeteci bunları elden geldiğince göz ardı etme cesaret ve çabasını göstermelidir.",
-      "onemli": ["7.1"]
+      "onemli": [
+        "7.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-45",
       "soru": "\"Olaya politik ya da ekonomik görüşler katmamak\" kuralına göre aşağıdakilerden hangisi doğrudur?",
-      "secenekler": ["Gazetecinin hiçbir siyasal görüşü olmamalıdır.", "\"Ne sağcıyım ne solcu\" tutumu gazetecinin idealidir.", "Gazeteci görüşünü haberin biçimine yansıtabilir.", "Gazetecinin dünya görüşü olabilir, ama bu görüş haberin içeriğini ve biçimini etkilememelidir.", "Gazeteci yalnızca ekonomik görüşlerini habere katabilir."],
+      "secenekler": [
+        "Gazetecinin hiçbir siyasal görüşü olmamalıdır.",
+        "\"Ne sağcıyım ne solcu\" tutumu gazetecinin idealidir.",
+        "Gazeteci görüşünü haberin biçimine yansıtabilir.",
+        "Gazetecinin dünya görüşü olabilir, ama bu görüş haberin içeriğini ve biçimini etkilememelidir.",
+        "Gazeteci yalnızca ekonomik görüşlerini habere katabilir."
+      ],
       "cevap": 3,
       "aciklama": "Günümüz bireyinin siyasal ve ekonomik görüşleri olmalıdır; ama haber yazarken bunlar unutulmaya çalışılmalı, haberin içeriğine ve biçimine yansımamalıdır.",
-      "onemli": ["7.2"]
+      "onemli": [
+        "7.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-46",
       "soru": "Basın Meslek İlkelerine göre haberleri verirken bazı noktaları atlayarak \"hasıraltı etmek\", taraflılıktan kaçınma kurallarından hangisine aykırıdır?",
-      "secenekler": ["Olayı abartmamak", "Yorum yapmamak", "Olayı küçültmemek", "Yakın çevreyle ilgili olmak", "Uluslararası gelişmelerden haberdar olmak"],
+      "secenekler": [
+        "Olayı abartmamak",
+        "Yorum yapmamak",
+        "Olayı küçültmemek",
+        "Yakın çevreyle ilgili olmak",
+        "Uluslararası gelişmelerden haberdar olmak"
+      ],
       "cevap": 2,
       "aciklama": "Haberde bazı noktaları hasıraltı etmek ya da belgeleri tahrif etmek \"olayı küçültmemek\" kuralına aykırıdır.",
-      "onemli": ["7.3"]
+      "onemli": [
+        "7.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-47",
       "soru": "Ünlü kişileri önemsiz olaylarla gündemde tutarak yapay gündem oluşturmak ve felaket haberlerinde duygu sömürüsü yapmak hangi kurala aykırıdır ve ünitede bunun nedenleri arasında ne sayılır?",
-      "secenekler": ["Olayı abartmamak – politik çıkar ve tiraj/reyting kaygısı", "Olayı küçültmemek – okur talebi", "Yorum yapmamak – yazım hatası", "Ülke sorunlarını bilmek – eğitim eksikliği", "Önyargısız olmak – teknik yetersizlik"],
+      "secenekler": [
+        "Olayı abartmamak – politik çıkar ve tiraj/reyting kaygısı",
+        "Olayı küçültmemek – okur talebi",
+        "Yorum yapmamak – yazım hatası",
+        "Ülke sorunlarını bilmek – eğitim eksikliği",
+        "Önyargısız olmak – teknik yetersizlik"
+      ],
       "cevap": 0,
       "aciklama": "Sansasyon ve yapay gündem \"olayı abartmamak\" kuralına aykırıdır; bunların bir bölümü politik çıkar, önemli bir bölümü tiraj ve reyting kaygısıyla yapılır.",
-      "onemli": ["7.4"]
+      "onemli": [
+        "7.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-48",
-      "soru": "\"Kalemini kır, ama satma...\" sözü kime aittir?",
-      "secenekler": ["Nezih Demirkent", "Doğan Hızlan", "Oktay Ekşi", "Necati Zincirkıran", "Sedat Simavi"],
-      "cevap": 4,
+      "soru": "“Kalemini kır ama satma” sözü kime aittir?",
+      "secenekler": [
+        "Nezih Demirkent",
+        "Sedat Simavi",
+        "Doğan Hızlan",
+        "Oktay Ekşi",
+        "Necati Zincirkıran"
+      ],
+      "cevap": 1,
       "aciklama": "Söz, Hürriyet gazetesinin kurucusu Sedat Simavi'nin gazetecilere öğüdüdür ve \"özel bir amaca hizmet etmemek\" kuralıyla ilgilidir.",
-      "onemli": ["7.5"]
+      "onemli": [
+        "7.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "yazim-03-49",
       "soru": "\"Yorum virgülle başlar, küfürle sonuçlanır.\" sözüyle vurgulanan ilke hangisidir?",
-      "secenekler": ["Gazetecinin görevi tanık olduğunu yalın biçimde aktarmaktır, yorumlamak değil.", "Haberde virgül hiç kullanılmamalıdır.", "Yorum yazıları yalnızca virgülle ayrılmalıdır.", "Haberde küfür içeren alıntılar yasaktır.", "Gazeteci her habere kendi yorumunu eklemelidir."],
+      "secenekler": [
+        "Gazetecinin görevi tanık olduğunu yalın biçimde aktarmaktır, yorumlamak değil.",
+        "Haberde virgül hiç kullanılmamalıdır.",
+        "Yorum yazıları yalnızca virgülle ayrılmalıdır.",
+        "Haberde küfür içeren alıntılar yasaktır.",
+        "Gazeteci her habere kendi yorumunu eklemelidir."
+      ],
       "cevap": 0,
       "aciklama": "Söz, yoruma kapı açan her uygulamadan kaçınılması gerektiğini anlatır. Kitaptaki \"yaşlı adam\" örneğinde de gazeteciden yaşı yazması, sınıflandırma yapmaması istenir.",
-      "onemli": ["7.6"]
+      "onemli": [
+        "7.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-50",
       "soru": "\"Gazetecinin Doğru Davranış Kuralları\"na göre haberde hangi ayrımların açıkça yapılması gerekir?",
-      "secenekler": ["Yerel ve ulusal haber ayrımı", "Haber ile yorum ve haber/yorum ile ilan–reklam ayrımı", "Sabah ve akşam baskısı ayrımı", "Muhabir ve editör ayrımı", "Yazılı ve görüntülü haber ayrımı"],
+      "secenekler": [
+        "Yerel ve ulusal haber ayrımı",
+        "Haber ile yorum ve haber/yorum ile ilan–reklam ayrımı",
+        "Sabah ve akşam baskısı ayrımı",
+        "Muhabir ve editör ayrımı",
+        "Yazılı ve görüntülü haber ayrımı"
+      ],
       "cevap": 1,
       "aciklama": "Okur neyin haber neyin yorum olduğunu kolayca seçebilmeli; haber ve yorumla ilan–reklam metinleri de karışıklığa yer bırakmadan ayrılmalıdır.",
-      "onemli": ["7.7"]
+      "onemli": [
+        "7.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-51",
       "soru": "Bir gazeteci \"tarafsız olmamak\" suçlamasına karşı kendini savunmak için aşağıdakilerden hangisini uygulayabilir?",
-      "secenekler": ["Kaynağın sözlerini kendi cümlesiymiş gibi yazmak", "Haberden adları ve sayıları çıkarmak", "Kaynağın sözlerini tırnak içinde vermek ve her yeni görüşte bir doğrudan, iki dolaylı alıntı kullanmak", "Alıntıları özetleyip değiştirmek", "Haberi tek kaynağa dayandırmak"],
+      "secenekler": [
+        "Kaynağın sözlerini kendi cümlesiymiş gibi yazmak",
+        "Haberden adları ve sayıları çıkarmak",
+        "Kaynağın sözlerini tırnak içinde vermek ve her yeni görüşte bir doğrudan, iki dolaylı alıntı kullanmak",
+        "Alıntıları özetleyip değiştirmek",
+        "Haberi tek kaynağa dayandırmak"
+      ],
       "cevap": 2,
       "aciklama": "Tırnak içinde doğru alıntı ve \"haberin dekoru\" olan adlar, unvanlar, sayılara yer vermek gazetecinin kendini savunma yöntemleridir.",
-      "onemli": ["7.8"]
+      "onemli": [
+        "7.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-52",
       "soru": "Ünitede haberdeki adlar, unvanlar ve sayılar gibi maddi gerçekler için hangi ifade kullanılır?",
-      "secenekler": ["Haberin süsü", "Haberin dekoru", "Haberin perde arkası", "Haberin gövdesi", "Haberin yorumu"],
+      "secenekler": [
+        "Haberin süsü",
+        "Haberin dekoru",
+        "Haberin perde arkası",
+        "Haberin gövdesi",
+        "Haberin yorumu"
+      ],
       "cevap": 1,
       "aciklama": "Adlar, unvanlar ve sayılar \"haberin dekoru\" sayılır; kıyaslanarak verildiklerinde anlaşılırlığı ve etkiyi artırırlar.",
-      "onemli": ["7.8"]
+      "onemli": [
+        "7.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-53",
       "soru": "Ünitede kitle iletişim araçlarındaki yanlılığın ne zaman başladığı söylenir?",
-      "secenekler": ["Haber yazılırken", "Haber düzeltilirken", "Haber arşivlenirken", "Yayın ya da yayımla birlikte", "Okur geri bildirim verdiğinde"],
+      "secenekler": [
+        "Haber yazılırken",
+        "Haber düzeltilirken",
+        "Haber arşivlenirken",
+        "Yayın ya da yayımla birlikte",
+        "Okur geri bildirim verdiğinde"
+      ],
       "cevap": 3,
       "aciklama": "Yanlılık yayınla başlar: Bir yayın \"beni dinle, izle, oku\" der; bunun bilinçaltındaki karşılığı \"başkalarını dinleme, izleme, okuma\"dır.",
-      "onemli": ["8.1"]
+      "onemli": [
+        "8.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-54",
-      "soru": "Aşağıdakilerden hangisi haberin sunuluşunda yanlılığa yol açabilecek etkenlerden biri **değildir**?",
-      "secenekler": ["Sunuluşu", "Süresi", "Sırası", "Tekrarı", "Yorum yapmamak"],
-      "cevap": 4,
+      "soru": "Hangisi haberin sunuluşunda yanlılığa yol açabilecek etkenlerden biri değildir?",
+      "secenekler": [
+        "Yorum yapmamak",
+        "Sunuluşu",
+        "Süresi",
+        "Sırası",
+        "Tekrarı"
+      ],
+      "cevap": 0,
       "aciklama": "Haber sunuluş, süre, sıra ve tekrar aşamalarında taraflandırılabilir. \"Yorum yapmamak\" taraflılıktan kaçınma kuralıdır.",
-      "onemli": ["8.2"]
+      "onemli": [
+        "8.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "yazim-03-55",
       "soru": "Beklenmeyen, hoş olmayan haberlerin kamuoyunda yer etmesi için bıkmadan defalarca tekrarlanması gerektiğini söyleyen ABD'li gazeteci kimdir?",
-      "secenekler": ["John Bogart", "Joseph Pulitzer", "John Hohenberg", "Lawrence Cronberg", "Donna Skattum"],
+      "secenekler": [
+        "John Bogart",
+        "Joseph Pulitzer",
+        "John Hohenberg",
+        "Lawrence Cronberg",
+        "Donna Skattum"
+      ],
       "cevap": 2,
       "aciklama": "John Hohenberg'e göre halk duymak, görmek ve okumak istediğini kabule şartlanmıştır; bu yüzden beklenmeyen haberler defalarca tekrarlanmalıdır.",
-      "onemli": ["8.3"]
+      "onemli": [
+        "8.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-56",
       "soru": "Ünitede özgürlükçü demokrasinin temel ögelerinden biri olarak hangi kitle iletişim araçları gösterilir?",
-      "secenekler": ["Devlet tarafından güdülmeyen, sansüre tabi tutulmayan araçlar", "Devletten maddi destek alan araçlar", "Yalnızca kamu yayıncıları", "Reklam almayan araçlar", "Yalnızca uluslararası yayıncılar"],
+      "secenekler": [
+        "Devlet tarafından güdülmeyen, sansüre tabi tutulmayan araçlar",
+        "Devletten maddi destek alan araçlar",
+        "Yalnızca kamu yayıncıları",
+        "Reklam almayan araçlar",
+        "Yalnızca uluslararası yayıncılar"
+      ],
       "cevap": 0,
       "aciklama": "Devlet güdümünde olmayan ve sansüre tabi tutulmayan araçlar özgürlükçü demokrasinin temel ögesidir; maddi destek alanların bağımsızlığından söz edilemez.",
-      "onemli": ["8.4"]
+      "onemli": [
+        "8.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-57",
       "soru": "\"Parayı veren düdüğü çalar.\" sözü bağlamında, çıkan sesin ölçüsünü belirleyen etkenler arasında aşağıdakilerden hangisi **yoktur**?",
-      "secenekler": ["Anayasa'daki koruyucu maddeler", "Yasalar", "Tüzük ve yönetmelikler", "Reklam verenlerin talepleri", "Yöneticilerin kişilikleri ve tutumları"],
+      "secenekler": [
+        "Anayasa'daki koruyucu maddeler",
+        "Yasalar",
+        "Tüzük ve yönetmelikler",
+        "Reklam verenlerin talepleri",
+        "Yöneticilerin kişilikleri ve tutumları"
+      ],
       "cevap": 3,
       "aciklama": "Beş etken Anayasa, yasalar, tüzük–yönetmelikler, teamüller ve yöneticilerin kişilikleridir. Reklam verenler araçların bağımlı olduğu güçlerdendir, ölçü etkeni değildir.",
-      "onemli": ["8.5"]
+      "onemli": [
+        "8.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-03-58",
-      "soru": "Aşağıdakilerden hangisi kitle iletişim araçlarının bağımlı oldukları arasında **sayılamaz**?",
-      "secenekler": ["Yayımlandıkları ülkenin genel çıkarları", "Patron", "Patronun ilişkileri ve çıkarları", "Yayın meslek ilkeleri", "Sermaye"],
+      "soru": "Aşağıdakilerden hangisi kitle iletişim araçlarında yanlılığına sebep olan kitle iletişim araçlarının bağımlı oldukları arasında sayılamaz?",
+      "secenekler": [
+        "Yayımlandıkları ülkenin genel çıkarları",
+        "Patron",
+        "Patronun ilişkiler ve çıkarları",
+        "Yayın meslek ilkeleri",
+        "Sermaye"
+      ],
       "cevap": 3,
       "aciklama": "Araçlar ülke çıkarlarına, patrona ve çevresine, yöneticilere, sermayeye ve baskı gruplarına bağımlıdır. Yayın meslek ilkeleri bu bağımlılıklar arasında sayılmaz.",
-      "onemli": ["8.6"]
+      "onemli": [
+        "8.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "yazim-03-59",
       "soru": "Ünitede bu kadar dengeyi gözeten bir yayının genel anlamda bağımsızlıktan söz etmesi nasıl nitelendirilir?",
-      "secenekler": ["Bir zorunluluk", "Bir \"yutturmaca\"; ancak göreceli ve dereceli bağımsızlık vardır", "Tam bir gerçek", "Yasal bir hak", "Bir reklam stratejisi"],
+      "secenekler": [
+        "Bir zorunluluk",
+        "Bir \"yutturmaca\"; ancak göreceli ve dereceli bağımsızlık vardır",
+        "Tam bir gerçek",
+        "Yasal bir hak",
+        "Bir reklam stratejisi"
+      ],
       "cevap": 1,
       "aciklama": "Tam bağımsızlık iddiası bir yutturmacadır; söz konusu olan yalnızca göreceli ve dereceli bir bağımsızlıktır.",
-      "onemli": ["8.7"]
+      "onemli": [
+        "8.7"
+      ],
+      "tur": "yz"
     }
   ]
 }

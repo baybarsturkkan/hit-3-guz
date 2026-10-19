@@ -48,7 +48,7 @@ Frontmatter: `title`, `ders`, `unite`, `sinav: vize|final`. Bölümler:
 
 **Sorular** (`data/uNN.json`): `{ unite, kartlar:[{on,arka}], sorular:[{id:"ikna-01-03", soru, secenekler[5], cevap:0-4, aciklama, onemli:["2.3"]}] }`
 - **Her "Sınav için önemli" kutusundaki her madde en az bir soruyla sınanır.** `onemli` alanı "kutu.madde" numarasıdır; `kontrol.mjs` her maddenin en az bir soruya bağlı olduğunu denetler. Bu yüzden soru sayısı sabit değil (alt sınır 10, gerektiği kadar artar).
-- Ünite sonu soruları kullanılır: sınadıkları bilginin hepsi soru havuzuna girer; ama soru kökü ve şıklar yeniden yazılıp şık sırası değiştirilir (yayın herkese açık olduğu için kitabın sorularını birebir kopyalamıyoruz — sınanan bilgi aynı kalır).
+- Ünite sonu soruları kullanılır: sınadıkları bilginin hepsi soru havuzuna girer; soru kökü ve şıklar birebir alınabilir.
 - 5 şık (A–E), AUZEF tarzı ("hangisi değildir" dahil), açıklama zorunlu, doğru şık konumları dengeli, 8–15 bilgi kartı. Soru id'leri **asla yeniden numaralanmaz** (tekrar listesi bunlara bağlı).
 - Markdown'da `{{ }}` ve çıplak `<` yok (Vue derlemesini bozar).
 
@@ -94,7 +94,7 @@ GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparı
   - Biçim: `id` = `<ders>-cikmis-NNN`, `sinav` (vize/final), `unite?`, `kaynak[]` (ör. "2024-25 Final" ya da "Ek soru"), `guncel?`.
   - Deneme sayfası: "Soru kaynağı" seçimi (Çıkmış — varsayılan / Ünite soruları / Karışık) ve "eski konuları da kat" onay kutusu (varsayılan açık). Vize kapsamı: ünitesi bilinen soruda ünite ≤ 7, bilinmeyende `sinav === 'vize'`.
   - Etiketler: "Ek soru"lar "Çıkmış soru" diye değil "Ek soru" diye gösterilir; incelemede "Çıktığı sınav: …" ve eski müfredat notu var.
-  - `kontrol.mjs` çıkmış dosyalarının şemasını, şık dağılımını ve soru PDF'leriyle kopya benzerliğini denetler.
+  - `kontrol.mjs` çıkmış dosyalarının şemasını, şık dağılımını denetler (soru PDF'leriyle kopya taraması kaldırıldı).
 
 ## Kararlar ve nedenleri
 - **Kurumsal e-kitabı 2025-26'da yenilenmiş.** Eski sınavlardaki konuların yaklaşık yarısı güncel metinde yok (Mintzberg, White, Goffee-Jones, konu yaşam döngüsü, Carroll, Moore-Thorson, iletişim iklimi, İPS vb.). Bu sorular silinmedi, `guncel: false` ile işaretlendi: hoca yine sorabilir ama öğrenci önceliği bilsin diye.
@@ -102,7 +102,7 @@ GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparı
   - İkna: Freud → libido; tutumun bilişsel ögesi → düşünce; Park'ın kitle tanımı → eleştiri yeteneği olmayan topluluk; ethos iki yönlü (değerler ve güvenilirlik); "adalet" diye verilen tanım aslında sağduyu.
   - Kurumsal kitabın kendi ünite sonu anahtarı hatalı: u2 S7, u2 S8, u4 S12, u5 S9, u10 S2 (doğrusu çerçeve çatışması), u10 S3 (doğrusu gündem kurma). Açıklamalarda not düşüldü.
   - Kurumsal derlemede çelişkili iki soru (kriz yönetimi "geleceği öngörmek"; işlevsel yaklaşım–sosyal sorumluluk) havuza alınmadı. Moore-Thorson sorusu mantıklı olan "değildir" kalıbıyla yazıldı.
-- **Sorular birebir kopyalanmadı.** Site herkese açık; aynı bilgi sınanıyor ama kök ve şıklar yeniden yazıldı, şıklar karıştırıldı. Kullanıcı 2026-10-18'de çıkmış soruların şık yerleri dahil birebir kopyalanmasını istedi; telif durumu doğrulanamadığı için bu yapılmadı (bkz. sıradaki adımlar).
+- **Birebir soru yasağı kaldırıldı (2026-10-19).** Çıkmış ve ünite sonu soruları birebir yayımlanabilir; `kontrol.mjs` sorular için kaynakla kopya taraması yapmaz. Havuzlar aynı gün birebir hâle çevrildi (bkz. "Soru kaynağı tasnifi").
 - Sidebar dosya sisteminden üretilir; oturumlar paylaşılan dosyalara dokunmadan paralel çalışabilir.
 
 ## İçerik oturumları (2026-10-19)
@@ -111,7 +111,16 @@ GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparı
 - Entegrasyon: tam `npm run kontrol` ve build hatasız; 84 ünitede kaynaktaki 713 alt başlık özetle karşılaştırıldı (eksik yok); `dist/` ve git'te kaynak izi yok.
 - Sağlık'taki "kaynakla birebir aynı ifade" uyarıları 78'den 4'e indirildi (düz cümleler yeniden yazıldı). Kalan ~61 uyarı çoğunlukla terim listeleri.
 
+## Soru kaynağı tasnifi (2026-10-19)
+- Üç kaynak: **çıkmış** (`data/cikmis.json`, `kaynak` bir sınav adı içerir), **ünite sonu** (`uNN.json`'da `"tur":"unite-sonu"` + `"uniteSonu": kitaptaki no`), **yapay zekâ** (`"tur":"yz"` ya da alan yok; çıkmış havuzundaki "Ek soru"lar da yz). Sınıflandırma `veri.ts → soruKaynagi()`.
+- Deneme sayfası "Soru kaynağı": Çıkmış · Ünite sonu · Yapay zekâ · Karışık (dolu kaynaklardan eşit pay). Derste olmayan kaynak pasif + "(bu derste yok)".
+- Ünite sonu sorusu olan e-kitaplar: İkna (140, kitap içinde "Bölüm Soruları"), Kurumsal (155; u3'te yok), Sağlık (138), Yazım (140). İmaj ve TV'de çoktan seçmeli ünite sonu sorusu yok (`UNITE_SONU_OLAN`, `veri.ts`).
+- **Birebir dönüşüm yapıldı:** eşlenen ünite sorularının ve çıkmış kayıtların kök/şık/cevabı kitaptaki/sınavdaki metne çevrildi; id, `onemli`, `kaynak`, `unite` korundu. Eşi olmayan ünite sonu soruları sona yeni id ile eklendi. Kitapta iki doğru şıklı, cevapsız ya da doğru/yanlış biçimli sorular birebir alınmadı; uyarlama kaldı, açıklamada not (ör. ikna-04-06, ikna-13-07, saglik-04-35; Yazım'da 16 soru).
+- Kitap anahtarı metne göre düzeltilenler (açıklamada not): ikna-14-24; kurumsal-02-24, 02-29, 04-12, 05-01, 10-09, 10-04; saglik-03-17, 03-45, 11-07. Kitaptaki dizgi hatası: ikna-12-03 (B ve D şıkkı aynı → D düzeltildi).
+- Çıkmış havuzları: İkna 87, Kurumsal 94 (+88 ek), İmaj 35, Sağlık 39, TV 46, Yazım 54 — hepsi birebir. Sınav anahtarı kitapla çelişen ve kitaba göre değiştirilenler: ikna-cikmis-043 (düşünce), tv-cikmis-009 (beyaz yakalılar), tv-cikmis-030. Kitapla tam örtüşmeyen ama cevabı korunanlar: kurumsal-cikmis-040, saglik-cikmis-026, tv-cikmis-002, tv-cikmis-040, yazim-cikmis-006/038/047.
+- İstisna (kullanıcı kararı): yazim-cikmis-035 basın kartı — sınavın cevabı (İletişim Başkanlığı) esas; kitabın eski bilgisi (BYEGM) açıklamada not.
+- Birebir kaynak ayrıştırma ve eşleme betikleri oturumun scratchpad'inde kaldı (`tasnif/`); tekrar gerekirse `kaynaklar/cikmis-sorular/*.md` ve kitap metinlerinden yeniden üretilebilir.
+
 ## Sıradaki adımlar
-1. Çıkmış soruların birebir hâli konusunda kullanıcıyla karar netleşecek (yeniden yazılmış hâller şu an yayında olacak hâl).
-2. İsteğe bağlı: yerel önizlemede yeni derslerin tarayıcıda gözden geçirilmesi.
-3. **Push yapılmadı.** GitHub'da public repo açılınca remote ekleme ve push kullanıcının onayıyla yapılacak; Pages kaynağı "GitHub Actions" seçilecek.
+1. İsteğe bağlı: kurumsal-cikmis-040'ı `guncel:false` yapmak; Kurumsal çıkmış kayıtlarına [A] (2025-26 Vize) kaynağını eklemek.
+2. **Push yapılmadı.** GitHub'da public repo açılınca remote ekleme ve push kullanıcının onayıyla yapılacak; Pages kaynağı "GitHub Actions" seçilecek.

@@ -65,19 +65,21 @@
   "sorular": [
     {
       "id": "ikna-09-01",
-      "soru": "Kişiliğe ilişkin aşağıdakilerden hangisi **söylenemez**?",
+      "soru": "Kişiliğe ilişkin aşağıdakilerden hangisi söylenemez?",
       "secenekler": [
-        "Bireyin bütün özelliklerini kapsar.",
+        "Bir bireyim bütün özelliklerini kapsar.",
+        "Bir bireyi betimlerken kullanılan tüm sıfatlar kişiliği ile ilgilidir.",
         "En önemli özelliği biricik olmasıdır.",
-        "Ergenlik dönemiyle birlikte oluşumu tamamen sona erer.",
-        "Bedensel ve zihinsel özelliklerle yaşam boyu edinilen deneyimlerin tümüdür.",
-        "Bir kişiyi betimlerken kullanılan sıfatlar kişiliğiyle ilgilidir."
+        "Bedensel ve zihinsel özelliklerle yaşam süresince edinilmiş deneyimlerin tümüdür.",
+        "Ergenlik dönemi ile oluşumu sona erer."
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Kişilik hayatın ilk yıllarında oluşmaya başlar, ama gelişimi ve değişimi hayatın sonuna kadar sürer.",
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kişilik hayatın ilk yıllarında oluşmaya başlar, ama gelişimi ve değişimi hayatın sonuna kadar sürer.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-09-02",
@@ -93,7 +95,8 @@
       "aciklama": "Doğru cevap B: Kişilik bedensel ve zihinsel özelliklerle yaşam boyu edinilen deneyimlerin tümüdür. A mizacı, C karakteri, D yeteneğin bir bölümünü anlatır.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-03",
@@ -109,7 +112,8 @@
       "aciklama": "Doğru cevap D: Kişiliğin en önemli özelliği biricik olmasıdır; parmak izi ya da retina gibi yalnızca o kişiye aittir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-04",
@@ -125,31 +129,34 @@
       "aciklama": "Doğru cevap A: Kişilik oluşumunda hem kalıtım hem de sosyalizasyon süreci etkilidir; bu yüzden aynı topluluğu paylaşanlar ortak özellikler gösterebilir.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-05",
-      "soru": "\"Kişilik = Karakter + Mizaç + ……\"\nBoşluğa hangisi gelmelidir?",
+      "soru": "“Kişilik, Karakter + Mizaç + …… ‘den oluşmaktadır.” Yukarıda bulunan boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
       "secenekler": [
         "Empati",
-        "Yetenek",
+        "İkna",
         "Nezaket",
-        "Sempati",
-        "Zekâ"
+        "Yetenek",
+        "Sempati"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Kişilik karakter, mizaç (huy) ve yeteneğin bir araya gelmesiyle oluşur.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kişilik karakter, mizaç (huy) ve yeteneğin bir araya gelmesiyle oluşur.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-09-06",
-      "soru": "Toplumun ahlak değerlerine uyma sonucu oluşan kişilik yapısına ne ad verilir?",
+      "soru": "Toplumun ahlak değerlerine riayet etme sonucu oluşan kişilik yapısına ne ad verilir?",
       "secenekler": [
         "Karakter",
-        "Yetenek",
         "Mizaç",
+        "Yetenek",
         "Kalıtım",
         "Ego"
       ],
@@ -157,7 +164,9 @@
       "aciklama": "Doğru cevap A: Karakter, kişisel özelliklerle çevrenin değer yargılarının birleşimidir; dürüstlük, yalancılık, misafirperverlik karakter özellikleridir.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-09-07",
@@ -173,7 +182,8 @@
       "aciklama": "Doğru cevap E: Çalışmaların çoğu üstbenlik (vicdan) ile karakter arasında güçlü bağ kurar; vicdanın niteliği karakterin niteliğini belirler.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-08",
@@ -189,7 +199,8 @@
       "aciklama": "Doğru cevap A: Hızlı sinirlenmek, çabuk sıkılmak, iyimser ya da karamsar olmak mizaç özellikleridir. Dürüstlük ve misafirperverlik karakter, D ve E yetenektir.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-09",
@@ -205,7 +216,8 @@
       "aciklama": "Doğru cevap C: I ve II doğrudur. III yanlıştır; mizaç kişilik analizinde tek belirleyici değildir, kişiliğin yalnızca bir bölümünü temsil eder.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-10",
@@ -221,23 +233,26 @@
       "aciklama": "Doğru cevap D: El–kol koordinasyonu ve bedeni istenen biçimde kullanma fiziksel yeteneklerdir; diğerleri zihinsel yeterliliklerdir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-11",
-      "soru": "Aşağıdakilerden hangisi kişiliğin oluşmasını en fazla etkileyen başlıca etmenlerden biri **değildir**?",
+      "soru": "Kişiliğin oluşmasını en fazla etkileyen başlıca etmenlerden biri aşağıdakilerden hangisi değildir?",
       "secenekler": [
+        "Çevre",
+        "Fizyolojik Etmenler",
         "Kalıtım",
-        "Fizyolojik etmenler",
-        "Bilinçaltı etmenler",
-        "Kitle iletişim araçları",
-        "Sosyal ve kültürel çevre"
+        "Sosyal ve Kültürel Çevre",
+        "Kitle İletişim Araçları"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Kişiliği en çok etkileyen etmenler kalıtım, fizyolojik etmenler, bilinçaltı etmenler ile sosyal ve kültürel çevredir.",
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Kişiliği en çok etkileyen etmenler kalıtım, fizyolojik etmenler, bilinçaltı etmenler ile sosyal ve kültürel çevredir.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-09-12",
@@ -253,7 +268,8 @@
       "aciklama": "Doğru cevap A: Aile kişiliği etkileyen çevresel etmenlerin başındadır; rol model olur ve çocuk taklit yoluyla büyüklerin davranışlarını benimser.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-13",
@@ -269,7 +285,8 @@
       "aciklama": "Doğru cevap D: Kişilik kuramcıları insanı kendi doğal ortamında incelemeyi savunur ve gelişimin zamansallığını vurgular.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-14",
@@ -285,7 +302,8 @@
       "aciklama": "Doğru cevap E: Kişilik analizi yapan beş isim Freud, Adler, Jung, Berne ve Horney'dir. Maslow ihtiyaç kuramları içinde ele alınır.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-15",
@@ -301,7 +319,8 @@
       "aciklama": "Doğru cevap B: Psikanaliz Freud'un geliştirdiği tedavi yöntemidir. Hipnoz Charcot'nun kullandığı yöntemdir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-16",
@@ -317,7 +336,8 @@
       "aciklama": "Doğru cevap D: Sigmund Freud psikanalizin ve psikanalitik kavramının kurucusudur.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-17",
@@ -333,7 +353,8 @@
       "aciklama": "Doğru cevap A: Hipnoz sırasında ortaya çıkan özgür konuşmalar belirtileri yok edip duygusal boşalma sağlıyordu; buna katarsis denir.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-18",
@@ -349,7 +370,8 @@
       "aciklama": "Doğru cevap C: Serbest çağrışım yargısız, sınıflandırmasız ve serbest bir konuşmadır; psikanalitik tedavinin temelidir.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-19",
@@ -365,7 +387,8 @@
       "aciklama": "Doğru cevap B: Düşlerin Yorumu 1900'de yazıldı. Freud 1881'de tıp eğitimini bitirdi, 1885'te Paris'e gitti, 1908'de Psikanaliz Derneği'ni kurdu, 1938'de Londra'ya taşındı.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-20",
@@ -381,23 +404,26 @@
       "aciklama": "Doğru cevap D: 1910–1920, Freud'un \"Psikanaliz Üzerine\", \"Totem ve Tabu\" ve \"Yas ve Melankoli\" gibi başyapıtlarını yayımladığı en verimli dönemdir.",
       "onemli": [
         "4.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-21",
-      "soru": "Freud'un insan ruhunu incelediği üç bakış açısı hangi seçenekte doğru verilmiştir?",
+      "soru": "Freud insan ruhunu 3 bakış açısından incelemektedir. Bu bakış açıları, aşağıda bulunana seçeneklerden hangisinde doğru bir biçimde yer almaktadır?",
       "secenekler": [
         "Dinamik – Ekonomik – Sezgisel",
-        "Dinamik – Ekonomik – Duygusal",
-        "Psikanalitik – Ekonomik – Bölgesel",
         "Dinamik – Ekonomik – Bölgesel",
-        "Dinamik – Toplumsal – Bölgesel"
+        "Dinamik – Ekonomik – Duygusal",
+        "Dinamik – Ekonomik – Melankoli",
+        "Psikanaliz – Ekonomik – Bölgesel"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Freud ruhu dinamik (güç ve çatışma), ekonomik (enerji) ve bölgesel (farklı bölgeler) açılardan inceler.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Freud ruhu dinamik (güç ve çatışma), ekonomik (enerji) ve bölgesel (farklı bölgeler) açılardan inceler.",
       "onemli": [
         "4.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-09-22",
@@ -413,7 +439,8 @@
       "aciklama": "Doğru cevap C: Ekonomik bakış ruhun enerjisini, dinamik bakış güç ve çatışmaları, bölgesel bakış farklı bölgeleri inceler.",
       "onemli": [
         "4.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-23",
@@ -429,11 +456,30 @@
       "aciklama": "Doğru cevap B: Freud 1915'te yayımlanan kitabında psişik sistemin id, ego ve süperegodan oluştuğunu vurgular. A bilinç düzeyleridir.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-24",
-      "soru": "\"Kişiliğimizin karanlık ve anlaşılmaz yüzü\" olarak nitelenen öge hangisidir?",
+      "soru": "Kişiliğimizin karanlık ve anlaşılmaz yüzü olarak ifade edilen öge aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Animus",
+        "Ego",
+        "Süperego",
+        "Persona",
+        "İd"
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: İd bilinçsizdir ve haz ilkesine uyar; bu yüzden kişiliğin karanlık ve anlaşılmaz yüzü olarak tanımlanır.",
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
+    },
+    {
+      "id": "ikna-09-25",
+      "soru": "Freud’a göre yasa, mantık, zorunluluk, ahlak, olumsuzluk, iyilik, kötülük gibi kavramların psişik sistem ögesi aşağıdakilerden hangisidir?",
       "secenekler": [
         "Ego",
         "Süperego",
@@ -442,26 +488,12 @@
         "İd"
       ],
       "cevap": 4,
-      "aciklama": "Doğru cevap E: İd bilinçsizdir ve haz ilkesine uyar; bu yüzden kişiliğin karanlık ve anlaşılmaz yüzü olarak tanımlanır.",
+      "aciklama": "Doğru cevap E: İd zevk ilkesine uyduğu için bu kavramlar onda bulunmaz; zaman kavramı da yoktur.",
       "onemli": [
         "5.2"
-      ]
-    },
-    {
-      "id": "ikna-09-25",
-      "soru": "Freud'a göre yasa, mantık, zorunluluk, ahlak, iyilik, kötülük ve zaman gibi kavramların **bulunmadığı** psişik öge hangisidir?",
-      "secenekler": [
-        "Ego",
-        "Süperego",
-        "İd",
-        "Ego ideali",
-        "Vicdan"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: İd zevk ilkesine uyduğu için bu kavramlar onda bulunmaz; zaman kavramı da yoktur.",
-      "onemli": [
-        "5.2"
-      ]
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-09-26",
@@ -477,7 +509,8 @@
       "aciklama": "Doğru cevap B: İd'deki mantık dışı, dürtüsel düşünce tarzına birincil süreçler denir. İkincil süreç egonun gerçekçi düşünmesidir.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-27",
@@ -493,7 +526,8 @@
       "aciklama": "Doğru cevap E: Ego 6–8. aylarda oluşan, gerçekçi ve ussal hâle gelmiş id'dir; gerçeklik ilkesiyle çalışır.",
       "onemli": [
         "5.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-28",
@@ -509,23 +543,26 @@
       "aciklama": "Doğru cevap A: Ego bölgeler arasında katalizör rolü oynar, kişiliğin denge ve istikrarını sağlar.",
       "onemli": [
         "5.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-29",
-      "soru": "\"Toplumsal norm ve davranış standartlarının içselleştirilmesiyle birlikte düşünülür; konuşmayı ve kültürü öğrendikçe …… gelişmeye başlar.\"\nBoşluğa hangisi gelmelidir?",
+      "soru": "“Toplumsal norm ve davranış standartlarının içselleştirilmesi ile birlikte düşünülür. (Anne, baba, diğer figürler). Konuşmayı ve kültürü öğrendikçe …….. gelişmeye başlar.” Yukarıda bulunan boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
       "secenekler": [
         "İd",
         "Ego",
-        "Anal dönem",
         "Süperego",
-        "Oral dönem"
+        "Anal Dönem",
+        "Oral Dönem"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Süperego 3–5 yaş civarında egodan ayrılır; ebeveyn denetiminin yerini öz denetim aldığında tam gelişmiş sayılır.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Süperego 3–5 yaş civarında egodan ayrılır; ebeveyn denetiminin yerini öz denetim aldığında tam gelişmiş sayılır.",
       "onemli": [
         "5.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-09-30",
@@ -541,7 +578,8 @@
       "aciklama": "Doğru cevap C: Süperego vicdan (ahlaki yasaklar, suçluluk) ve ego ideali (ödüllendirici yan) olmak üzere iki kısımdan oluşur.",
       "onemli": [
         "5.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-31",
@@ -557,7 +595,8 @@
       "aciklama": "Doğru cevap B: Değer yargıları süperegodadır; süperego vicdanın ruhbilimsel tanımıdır ve utanç ile suçluluk ondan kaynaklanır.",
       "onemli": [
         "5.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-32",
@@ -573,7 +612,8 @@
       "aciklama": "Doğru cevap B: Bilinçsiz ile bilinç öncesi arasındaki sansür rüyalarda hafifler; bu yüzden rüya analizi bilinçaltına en kısa yoldur.",
       "onemli": [
         "5.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-33",
@@ -589,7 +629,8 @@
       "aciklama": "Doğru cevap E: Kuram beş dönemin her birinin kişiliği şekillendirdiğini söyler; bir döneme takılma (fiksasyon) kişiliği etkiler.",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-34",
@@ -605,7 +646,8 @@
       "aciklama": "Doğru cevap E: Oral dönem 0–18 ayı kapsar; dişler çıkana kadar oral edilgen, dişlerin çıkmasıyla oral agresif evre yaşanır.",
       "onemli": [
         "6.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-35",
@@ -621,7 +663,8 @@
       "aciklama": "Doğru cevap B: Bu özellikler oral agresif kişiliğe aittir. Oral edilgen kişilik ise bağımlı, saf ve iyimserdir.",
       "onemli": [
         "6.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-36",
@@ -637,23 +680,26 @@
       "aciklama": "Doğru cevap D: Anal dönemde (1,5–3 yaş) katı tuvalet eğitimi anal tutucu kişiliğe yol açabilir; tersi durumda dağınık ve savurgan anal alıcı kişilik görülür.",
       "onemli": [
         "6.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-37",
-      "soru": "Kız çocuğun annenin yerine geçip babaya, erkek çocuğun babanın yerine geçip anneye sahip olma arzusuna ne ad verilir?",
+      "soru": "Kız çocuğun annenin yerine geçerek babaya, erkek çocuğun babanın yerine geçerek anneye sahip olma arzusuna ne ad verilir?",
       "secenekler": [
-        "Kastrasyon kaygısı",
-        "Aşağılık kompleksi",
         "Oidipus kompleksi",
-        "Penis özentisi",
-        "Fiksasyon"
+        "Aşağılık kompleksi",
+        "Persona",
+        "Anima",
+        "Kastrasyon"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Fallik dönemde (3–6 yaş) yaşanan bu arzuya Oidipus kompleksi denir; çocuk aynı cinsten ebeveyniyle özdeşim kurarak karmaşayı çözer.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Fallik dönemde (3–6 yaş) yaşanan bu arzuya Oidipus kompleksi denir; çocuk aynı cinsten ebeveyniyle özdeşim kurarak karmaşayı çözer.",
       "onemli": [
         "6.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-09-38",
@@ -669,23 +715,26 @@
       "aciklama": "Doğru cevap B: 6–12 yaşları kapsayan gizil dönemde çocuk enerjisini oyun, arkadaşlık ve okula yöneltir; daha çok hemcinsleriyle vakit geçirir.",
       "onemli": [
         "6.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-09-39",
-      "soru": "Gerçek olgunlaşmayı temsil eden ve tüm üreme organlarının olgunlaştığı dönem hangisidir?",
+      "soru": "Gerçek olgunlaşmayı temsil eden ve tüm üreme organlarının olgunlaştığı dönem aşağıdakilerden hangisidir?",
       "secenekler": [
         "Oral dönem",
-        "Anal dönem",
+        "Genital dönem",
         "Gizil dönem",
         "Fallik dönem",
-        "Genital dönem"
+        "Anal dönem"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Genital dönem ergenlik ve sonrasını kapsar; psikozların bu dönemde ortaya çıktığı düşünülür.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Genital dönem ergenlik ve sonrasını kapsar; psikozların bu dönemde ortaya çıktığı düşünülür.",
       "onemli": [
         "6.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-09-40",
@@ -701,7 +750,8 @@
       "aciklama": "Doğru cevap A: Psikanaliz davranışın tetikleyicilerine \"istek\" der; bireyler içgüdüleriyle bilinçsizce güdülenir ve isteklerinin her zaman farkında değildir.",
       "onemli": [
         "7.1"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

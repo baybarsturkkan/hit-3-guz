@@ -1,0 +1,708 @@
+{
+  "aciklama": "Önceki yılların AUZEF Sağlık Yönetiminde İletişim sınav sorularıdır (soru ve şıklar sınavdaki gibi). Cevap anahtarı kitapla çelişen sorularda kitap esas alınmış ve açıklamada belirtilmiştir.",
+  "sorular": [
+    {
+      "id": "saglik-cikmis-001",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Sağlık kaynaklarının dağıtımında bölgelerin sağlık gereksinimlerinin göz önünde tutulması\nII. Sağlık kaynaklarının dağıtımında bölgelerin doğasına ilişkin koşullarının göz önünde tutulması\nIII. Sağlık kaynaklarının dağıtımında bölgelerin nüfusundan bağımsız hareket edilmesi\nSağlık hizmetlerinde eşitliğin sağlanmasında yukarıdakilerden hangisi veya hangileri olumlu sonuç verir?",
+      "secenekler": [
+        "Yalnız II",
+        "Yalnız III",
+        "I ve II",
+        "Yalnız I",
+        "II ve III"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre eşitlik için kaynaklar bölgelerin nüfusuna dayalı dağıtılmalı, ama nüfusla birlikte bölgelerin **sağlık gereksinimleri ve koşulları** da göz önüne alınmalıdır. Nüfustan bağımsız davranmak bu yaklaşıma aykırıdır; bu yüzden I ve II olumlu sonuç verir."
+    },
+    {
+      "id": "saglik-cikmis-002",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "I. Besinlerin bozulmasını önleyici kimyasal maddeler\nII. Doğal gübreler\nIII. Genetik yapısıyla oynanmış besinler\nYukarıdakilerden hangisi veya hangileri besin güvenliği bakımından küresel besin endüstrisinin oluşturduğu tehditlerden değildir?",
+      "secenekler": [
+        "I ve II",
+        "II ve III",
+        "I ve III",
+        "Yalnız II",
+        "Yalnız I"
+      ],
+      "cevap": 3,
+      "aciklama": "Küreselleşme ünitesinde besin güvenliğini tehdit edenler pestisitler, **sentetik** gübreler, bozulmayı önleyici ve koku-renk verici kimyasallar ile genetik yapısıyla oynanmış besinlerdir. Doğal gübreler bu tehditler arasında sayılmaz."
+    },
+    {
+      "id": "saglik-cikmis-003",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "I. Sağlık hizmeti arzını sağlık hizmeti talebi belirlemeye başlamıştır.\nII. Küresel sermaye, sağlık hizmetlerine talebin boyutunu arttırmaya odaklanmıştır.\nIII. Küresel sermaye, ekonomide yeni bir artı değer olarak sağlık alanının konumlandırılamayacağını anlamıştır.\n1970’li yıllarda sağlık alanında dünyada yaşanan değişimlere ilişkin yukarıda verilen ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız III",
+        "I ve II",
+        "Yalnız II",
+        "I ve III",
+        "II ve III"
+      ],
+      "cevap": 1,
+      "aciklama": "Hamzaoğlu'na göre 1970'lerle birlikte sağlık hizmeti arzını talep belirlemeye başlamış; küresel sermaye sağlığı **yeni bir artı değer alanı** olarak görüp talebin boyutunu artırmaya odaklanmıştır. III. ifade bunun tersini söylediği için yalnız I ve II doğrudur."
+    },
+    {
+      "id": "saglik-cikmis-004",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Sağlık iletişimi alanında ilk gelişmeler aşağıdaki ülkelerden hangisinde başlamıştır?",
+      "secenekler": [
+        "İtalya",
+        "Almanya",
+        "ABD",
+        "Fransa",
+        "İngiltere"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre sağlık iletişimi alanının kavramsal tanımı ve uygulamaları ilk olarak **ABD**'de gerçekleşmiş, 1970'lerde başlayan bu gelişme oradan Avrupa'ya yayılmıştır."
+    },
+    {
+      "id": "saglik-cikmis-005",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "I. Kadınlarda göğüs kanseri riskinin erkeklerden fazla olması\nII. Kız çocuklarının eğitim durumlarının düşük olması\nIII. Prostat kanserinin erkeklerde görülmesi\nYukarıdakilerden hangisi veya hangileri sağlıkta eşitsizliğe ilişkin doğru örnektir?",
+      "secenekler": [
+        "I ve II",
+        "Yalnız I",
+        "Yalnız III",
+        "II ve III",
+        "Yalnız II"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap, kadınlarda göğüs kanseri riskinin yüksekliği gibi doğal ve kaçınılamaz farkları eşitsizlik saymaz; **kız çocuklarının eğitim düzeyinin düşüklüğü** ise kültürel nedenli, kaçınılabilir ve kabul edilemez bir eşitsizliktir. Prostat kanseri de biyolojik bir farktır."
+    },
+    {
+      "id": "saglik-cikmis-006",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Dünya Sağlık Örgütü (DSÖ) ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Uluslararası bir örgüttür.",
+        "Sağlığa dair bütün konularla ilgilidir.",
+        "Uluslarüstü bir örgüttür.",
+        "Ülkelerin gönüllü olarak üye oldukları bir örgüttür.",
+        "Birleşmiş Milletler sistemi içinde özerk bir kuruluştur."
+      ],
+      "cevap": 2,
+      "aciklama": "Kitapta DSÖ'nün \"uluslarüzeri\" değil **uluslararası** bir örgüt olduğu, politikalarının üye ülkelerin katkısıyla belirlendiği vurgulanır; ayrıca BM sistemi içinde özerk, gönüllü üyelikli ve tüm sağlık konularıyla ilgili bir kuruluştur."
+    },
+    {
+      "id": "saglik-cikmis-007",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "14 Mart 1827’de II. Mahmut’un açtığı Tıphane-i Amire (İstanbul Üniversitesi Tıp Fakültesi), aşağıdaki süreçlerden hangisine dayalı olarak açılmıştır?",
+      "secenekler": [
+        "Osmanlıcılık",
+        "Cumhuriyet",
+        "Türkçülük",
+        "Küreselleşme",
+        "Batılılaşma"
+      ],
+      "cevap": 4,
+      "aciklama": "Tıphane-i Amire, II. Mahmut'un **Batılılaşma** süreci bağlamında 14 Mart 1827'de açtığı ve zamanla İstanbul Üniversitesi Tıp Fakültesi'ne dönüşen kurumdur."
+    },
+    {
+      "id": "saglik-cikmis-008",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi küreselleşme ile birlikte yaygınlaşan ve sağlık üzerinde olumsuz etkisi bulunan alışkanlıklardan değildir?",
+      "secenekler": [
+        "Uyuşturucu kullanımı",
+        "Sigara kullanımı",
+        "Alkol kullanımı",
+        "Düzenli beden egzersizleri yapma",
+        "Atıştırma (fast food) şeklinde yemek yeme"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre küreselleşmeyle yaygınlaşan Batılı yaşam ve beslenme biçimi, alkol-sigara ve uyuşturucu kullanımı ile atıştırma tarzı yeme sağlığı olumsuz etkiler. **Düzenli egzersiz** ise olumsuz bir alışkanlık değildir."
+    },
+    {
+      "id": "saglik-cikmis-009",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "I. Şanssızlık, dikkatsizlik ve kötü alışkanlıklar\nII. Sağlığa zararlı ürünleri üreten-pazarlayan şirketlerin politikaları\nIII. Bireylerin içine doğdukları olumsuz nesnel koşullar\nYukarıdakilerden hangisi veya hangileri sağlığı doğrudan olumsuz etkileyen makro unsurlardır?",
+      "secenekler": [
+        "I ve II",
+        "Yalnız I",
+        "II ve III",
+        "I ve III",
+        "Yalnız II"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitap, sağlığı bozan bireysel davranışların ardında daha makro sosyoekonomik etkenler bulunduğunu söyler: zararlı ürünleri üreten-pazarlayan **şirketlerin politikaları** ve bireyin içine doğduğu nesnel koşullar bu makro unsurlardır. Şanssızlık, dikkatsizlik ve kötü alışkanlıklar ise bireysel faktör olarak anılır."
+    },
+    {
+      "id": "saglik-cikmis-010",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Sağlık alanında 1986 yılında yayınlanan Ottowa Sözleşmesi kapsamında aşağıdakilerden hangisi yoktur?",
+      "secenekler": [
+        "Sağlık hizmetlerini yeniden düzenlemek",
+        "Sağlıklı kamu politikaları oluşturmak",
+        "Sağlıkla ilgili konularda toplumsal eylemi güçlendirmek",
+        "Sağlıkla ilişkin konularda destekleyici çevreler yaratmak",
+        "Sağlığın yalnızca kişisel becerilerle geliştirilebileceğini vurgulamak"
+      ],
+      "cevap": 4,
+      "aciklama": "Ottawa Sözleşmesi'nin beş anahtar stratejisi sağlıklı kamu politikaları, destekleyici çevreler, toplum eylemini güçlendirmek, kişisel becerileri geliştirmek ve sağlık hizmetlerini yeniden düzenlemektir. Kitap sağlığın **yalnızca kişisel çabalara bırakılamayacağını** vurgular."
+    },
+    {
+      "id": "saglik-cikmis-011",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "I. 1961 Anayasası'na göre devlet, herkesin beden ve ruh sağlığı içinde yaşayabilmesini sağlamakla ödevlidir.\nII. 1961 Anayasası'na göre devlet, herkesin tıbbî bakım görmesini sağlamakla ödevlidir.\nIII. Devletin yoksul ve dar gelirliler için konut ihtiyaçlarını karşılayıcı tedbirler alması gereği, 1961 Anayasası'nda ihmâl edilmiş bir husustur.\n1961 Anayasası’nda sağlık alanındaki düzenlemelere ilişkin yukarıda verilen ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız I",
+        "I ve II",
+        "Yalnız II",
+        "I ve III",
+        "II ve III"
+      ],
+      "cevap": 1,
+      "aciklama": "1961 Anayasası'nın 49. maddesi devleti herkesin beden ve ruh sağlığı içinde yaşamasını ve **tıbbi bakım görmesini** sağlamakla yükümlü kılar; yoksul ve dar gelirlilerin konut ihtiyacına yönelik tedbir de aynı maddede açıkça yer aldığından III. ifade yanlıştır."
+    },
+    {
+      "id": "saglik-cikmis-012",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Sağlığı etkileyen unsurların bireysel olduğunu savunanlara göre aşağıdakilerden hangisi geçerli olamaz?",
+      "secenekler": [
+        "Sağlığı şanssızlık, kötü alışkanlıklar gibi bireye ilişkin unsurlar bozmaktadır.",
+        "Sağlığı geliştirmek üzere makro/toplumsal düzeyde belirleyicilere yönelmek enerji kaybıdır.",
+        "Sağlığı geliştirmek üzere mikro/bireysel düzeyde belirleyicilere yönelmek gerekir.",
+        "Bireyler ebeveynlerinden devraldıkları sınıfsal-toplumsal pozisyona göre sağlık alışkanlıkları geliştirirler.",
+        "Bireysel davranışlardaki olumsuzluklar bireyin sağlığını bozar."
+      ],
+      "cevap": 3,
+      "aciklama": "Bireysel yaklaşıma göre sağlığı şanssızlık ve kötü alışkanlıklar gibi bireysel unsurlar bozar ve çaba bireysel belirleyicilere yöneltilmelidir. Bireylerin **ebeveynlerinden devraldıkları sınıfsal-toplumsal pozisyona** göre sağlık alışkanlığı geliştirdiği ise makro yaklaşımın savıdır."
+    },
+    {
+      "id": "saglik-cikmis-013",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "I. Cumhuriyetin ilk dönemlerinde koruyucu hekimlik çalışmalarına önem verilmiştir.\nII. 1940-1945 arasında sağlık alanında olumlu giden gelişmeler kesintiye uğramıştır.\nIII. Dünya Sağlık Örgütü ile ilişkiler 1980'li yılların ortasında başlamıştır.\nTürkiye'nin sağlık alanının farklı dönemler içinde değerlendirilmesiyle ilgili yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "II ve III",
+        "Yalnız I",
+        "I ve III",
+        "I ve II",
+        "Yalnız II"
+      ],
+      "cevap": 3,
+      "aciklama": "Cumhuriyetin ilk döneminde koruyucu hekimliğe önem verilmiş, 1940-1945 arasında savaş ekonomisi olumlu gidişi kesintiye uğratmıştır. DSÖ ile ilişkiler ise **1950'li yılların ortasında** başlamıştır; bu yüzden yalnız I ve II doğrudur."
+    },
+    {
+      "id": "saglik-cikmis-014",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Toplumsal yapıya ilişkin aşağıda verilen ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Toplumsal yapı, ögeleri arasındaki anlamlı ilişkiler üzerine kuruludur.",
+        "Toplumsal yapı statiktir yani durağandır.",
+        "Toplum, toplumsal ilişkilerden kuruludur.",
+        "Her toplum belirli bir iç düzene sahiptir.",
+        "Her toplum göreceli bir sürekliliğe sahiptir."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre her toplumun belirli bir iç düzeni yani yapısı vardır, ancak bu yapı **durağan değildir**, değişime açıktır; toplumlar dinamik bir yapıya ve göreli bir sürekliliğe sahiptir."
+    },
+    {
+      "id": "saglik-cikmis-015",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Hastalıklar önceden belirlenemediğinden sağlık hizmetlerinin arzına yönelik bir fiyatlandırma yapılamamaktadır.\nYukarıdaki açıklama sağlık hizmetlerinin klasik piyasa yapısından aşağıdaki hangi farklı yönünü ifade etmektedir?",
+      "secenekler": [
+        "Hizmetin dışsal yapısı",
+        "Hizmetin belirsizliği",
+        "Sağlık hizmetlerinde talebin yapısı",
+        "Fiyat yapısı",
+        "Ahlâkî sorunlar"
+      ],
+      "cevap": 0,
+      "aciklama": "Mortan ve Tokgöz'ün sekiz farkından **hizmetin dışsal yapısı**nda, hastalıklar önceden belirlenemediği için arzın baştan kestirilemediği ve fiyatlandırma yapılamadığı anlatılır; kitabın ünite sorusu da bu ifadeyi dışsal yapıyla eşleştirir."
+    },
+    {
+      "id": "saglik-cikmis-016",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi 1982 Anayasası’nın sağlık alanına ilişkin düzenlemeleri bakımından yanlış bir ifadedir?",
+      "secenekler": [
+        "Bu anayasa, “Devletin sağlık ile ilgili görevlerini özel sağlık kuruluşlarından yararlanarak yerine getirebileceği”ne hükmetmiştir.",
+        "1982 Anayasası, sağlık hizmetlerinin özel sektörce yerine getirilmesine yönelik ilk düzenlemedir.",
+        "Bu anayasa uyarınca sağlık yatırımları teşvik kapsamına alınmış ve kamu fonları özel sektöre yönlendirilmiştir.",
+        "İlk kez 1982 Anayasası’nda sağlık sigortası ve katılım payından söz edilmektedir.",
+        "Sağlığa ilişkin hukuksal altyapı 1982 Anayasası’nda değiştirilmemiştir."
+      ],
+      "cevap": 4,
+      "aciklama": "1982 Anayasası devletin sağlık görevlerini özel kuruluşlardan yararlanarak yerine getirebileceğini hükme bağlamış, ilk kez sağlık sigortası ve katılım payından söz etmiştir. Bu dönemde sağlıkla ilgili **hukuksal altyapı önemli ölçüde değiştirilmiş**, sağlık yatırımları teşvik kapsamına alınmıştır."
+    },
+    {
+      "id": "saglik-cikmis-017",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi sağlık iletişiminin ilgi alanları arasında değildir?",
+      "secenekler": [
+        "Bireylerin yaşam kalitelerinin iyileştirilmesi",
+        "Kozmetik bakım ürünlerinin geliştirilmesi",
+        "Ulusal sağlık programlarının hazırlanması",
+        "Evrensel sağlık programlarının hazırlanması",
+        "Bireylerin sağlığının geliştirilmesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitapta aktarılan tanıma göre sağlık iletişiminin ilgi alanı bireylerin sağlığı ve yaşam kalitesinin iyileştirilmesinden ulusal ve evrensel sağlık programlarının hazırlanmasına uzanır. **Kozmetik ürün geliştirmek** bu alana girmez."
+    },
+    {
+      "id": "saglik-cikmis-018",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi doğudan batıya ve güneyden kuzeye yayılarak sağlık üzerinde tehlike oluşturmaktadır?",
+      "secenekler": [
+        "Bulaşıcı hastalıklar",
+        "Şeker hastalığı",
+        "Beslenme bozuklukları",
+        "Uyuşturucu kullanımı",
+        "Depresyon"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap **bulaşıcı hastalıkları** güneyden kuzeye, doğudan batıya yayılan tehlike olarak, bulaşıcı olmayan hastalıkları ise kuzeyden güneye, batıdan doğuya yayılan tehlike olarak ele alır."
+    },
+    {
+      "id": "saglik-cikmis-019",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi sağlık üzerinde belirleyici çevresel/dışsal bir etken değildir?",
+      "secenekler": [
+        "Kalıtsal bir hastalığa sahip olmak",
+        "Eşitlik ve ulaşılabilirlik",
+        "Sosyoekonomik koşullar",
+        "Kültür ve eğitim",
+        "Toplumsal destek"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitapta sağlığın bireysel genetik ve davranışsal alanlarının ötesindeki geniş belirleyicileri sosyoekonomik koşullar, kültür, eğitim, eşitlik ve ulaşılabilirlik, ulusal gönenç ve toplumsal destek olarak sayılır. **Kalıtsal hastalık** ise bireysel genetik bir etkendir."
+    },
+    {
+      "id": "saglik-cikmis-020",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Dünya Bankası ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Dünya Sağlık Örgütü'nün bir ihtisas kuruluşudur.",
+        "Neoliberal sağlık politikaları Dünya Bankası gözetiminde uygulamaya konulmuştur.",
+        "Birleşmiş Milletler’in bir ihtisas kuruluşudur.",
+        "Ekonomik kuruluş olarak işlev görmektedir.",
+        "Bretton Woods anlaşması uyarınca 1946’da kurulmuştur."
+      ],
+      "cevap": 0,
+      "aciklama": "Dünya Bankası 1944 Bretton Woods anlaşması uyarınca 1946'da kurulmuş, aynı yıl **Birleşmiş Milletler**'in ihtisas kuruluşu olmuş ve ekonomik kuruluş olarak işlev görür. DSÖ'ye bağlı bir kuruluş değildir."
+    },
+    {
+      "id": "saglik-cikmis-021",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Sağlık hizmetleri esnasında Hipokrat yeminine bağlı kalma gerekliliği, sağlık hizmetlerinin klasik piyasa yapısı içinde verilmesini uygunsuz kılan nedenlerden bir tanesidir.\nAşağıdakilerden hangisi Hipokrat yemininin içeriği ile ilişkilidir?",
+      "secenekler": [
+        "Sağlık hizmetlerinin dışsal yapısı",
+        "Sağlık hizmetlerinde talebin yapısı",
+        "Hizmetin belirsizliği",
+        "Ahlaki sorunlar",
+        "Fiyat yapısı"
+      ],
+      "cevap": 3,
+      "aciklama": "Mortan ve Tokgöz'ün sınıflamasında fiyatlandırma dışında kalan ve Hipokrat yemini çerçevesinde ele alınan sorunlar **ahlaki sorunlar** başlığını oluşturur."
+    },
+    {
+      "id": "saglik-cikmis-022",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Toplum sağlığı konularında ticari kaygılarla hareket ettiği gerekçesiyle eleştirilen makro düzey sağlık iletişimi kuramı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sosyal Pazarlama",
+        "Sosyal Öğrenme Kuramı",
+        "Risk İletişimi",
+        "Akla Dayalı Eylem Kuramı",
+        "Yeniliklerin Yayılımı Kuramı"
+      ],
+      "cevap": 0,
+      "aciklama": "Makro düzey kuramlardan **sosyal pazarlama**, toplum sağlığı konularında bireyleri müşteri gibi görüp ürün ve hizmetleri ticari kaygılarla sunduğu ve sağlık sorunlarını bireysel risklere indirgediği için eleştirilir."
+    },
+    {
+      "id": "saglik-cikmis-023",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Sağlık hizmeti çalışanlarının, destek gruplarının, etik komitelerinin ve ailelerin önemli sağlık hizmetleri kararları almaları esnasında sağlık bilgilerini paylaşırken birbirleri ile koordinasyonları hangi sağlık iletişimi araştırma alanının konusudur?",
+      "secenekler": [
+        "Toplumsal sağlık iletişimi araştırmaları",
+        "Kişinin kendi zihnine/düşüncesine yönelik sağlık iletişimi araştırmaları",
+        "Kişilerarası sağlık iletişimi araştırmaları",
+        "Kurumsal sağlık iletişimi araştırmaları",
+        "Grup sağlık iletişimi araştırmaları"
+      ],
+      "cevap": 4,
+      "aciklama": "Krebs ve arkadaşlarının sınıflamasında sağlık çalışanları, destek grupları, etik komiteler ve ailelerin önemli kararlar alırken bilgi paylaşımındaki koordinasyonu **grup sağlık iletişimi araştırmaları**nın konusudur."
+    },
+    {
+      "id": "saglik-cikmis-024",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Gündem belirleme\nII. Şekillendirme\nIII. Politikayı ilerletme\nHabere erişimi sağlamak üzere haberin ilgi çekecek biçimde düzenlenmesi, medyada savunuculuk yaklaşımında yukarıdaki hangi öge veya ögeler ile ifade edilir?",
+      "secenekler": [
+        "I ve II",
+        "Yalnız II",
+        "Yalnız III",
+        "II ve III",
+        "Yalnız I"
+      ],
+      "cevap": 4,
+      "aciklama": "Medyada savunuculuğun üç ögesinden **gündem belirleme** (erişim için çerçevelendirme), habere erişimi sağlamak için haberin ilgi çekecek biçimde düzenlenmesidir. Şekillendirme içerik için çerçevelendirme, politikayı ilerletme ise üçüncü ögedir."
+    },
+    {
+      "id": "saglik-cikmis-025",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Medya, sağlık hizmetlerinin şeyleşme (açık/görünür/somut bir şey hâline dönüşme) sürecine katkıda bulunur.\nII. Medya, sağlık hizmetlerinin metalaşmasına karşıt bir anlayışla çalışır.\nIII. Sağlık alanında medya okuryazarlığı, sağlığın medya üretim süreci içinde analizini ve değerlendirilmesini gerekli kılar.\nMedya ve sağlık ilişkisi ile ilgili yukarıdaki ifadelerden hangisi ya da hangileri doğrudur?",
+      "secenekler": [
+        "II ve III",
+        "Yalnız I",
+        "I ve III",
+        "I ve II",
+        "Yalnız II"
+      ],
+      "cevap": 2,
+      "aciklama": "Özdemir ve Özdemir'e göre metalaşma, sağlık hizmetlerinin somut bir şeye dönüşmesini yani şeyleşmesini gerektirir ve medya bu süreçte rol oynar; ayrıca sağlığın medya üretim süreci içinde de ele alınması gerekir. Medya metalaşmaya **karşıt değil**, bu sürecin parçasıdır; bu yüzden I ve III doğrudur."
+    },
+    {
+      "id": "saglik-cikmis-026",
+      "unite": 14,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Faydalı olma ilkesi\nII. Zarar vermeme ilkesi\nIII. Başkaları için bakım ve ilgi ilkesi\nIV. Yaşam için saygı ilkesi\nYukarıdakilerden hangileri biyoetiğe ilişkin bütünleyici ilkelerdendir?",
+      "secenekler": [
+        "II ve IV",
+        "I ve II",
+        "II ve III",
+        "I ve IV",
+        "III ve IV"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitapta faydalı olma ve zarar vermeme biyoetiğin iki merkezi ilkesidir; bütünleyici ilkeler olarak ise **adalet, anlaşılırlık, dâhil etme ve gizlilik** sayılır. Yaşam için saygı ile başkaları için bakım ve ilgi, biyoetiğin bunlara ek olarak ilgilendiği değerler diye anılır; kâğıttaki cevap bu ikisidir, ancak kitap bunları açıkça \"bütünleyici ilke\" olarak adlandırmaz."
+    },
+    {
+      "id": "saglik-cikmis-027",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Sağlık alanında kamu yönetimi özel sektöre göre daha verimlidir.\nII. Koruyucu sağlık hizmetleri tedavi edici sağlık hizmetlerinden daha önceliklidir.\nIII. Kalite ve maliyetin en iyi düzenleyicisi olan pazar anlayışı sağlık alanında merkezi olmalıdır.\nYukarıdaki ifadelerden hangisi ya da hangileri, 1980 sonrası sağlık hizmetlerine ilişkin neoliberal politik anlayışa uygundur?",
+      "secenekler": [
+        "II ve III",
+        "I ve III",
+        "Yalnız II",
+        "Yalnız III",
+        "Yalnız I"
+      ],
+      "cevap": 3,
+      "aciklama": "1980 sonrası neoliberal söyleme göre kalite ve maliyetin en iyi düzenleyicisi **pazar** olduğundan pazar anlayışı geliştirilmeli, özel sektör kamudan daha verimlidir. Kamunun daha verimli olduğu ya da koruyucu hizmetin öncelikli olduğu görüşü bu söyleme uymaz."
+    },
+    {
+      "id": "saglik-cikmis-028",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer almaz?",
+      "secenekler": [
+        "Akla Dayalı Eylem Kuramı",
+        "Risk İletişimi",
+        "Sağlık İnancı Modeli",
+        "Yeniliklerin Yayılımı Kuramı",
+        "Sosyal Öğrenme Kuramı"
+      ],
+      "cevap": 3,
+      "aciklama": "Sezgin'in sınıflamasında mikro düzey kuramlar sağlık inancı modeli, sosyal öğrenme kuramı, akla dayalı eylem kuramı ve risk iletişimidir. **Yeniliklerin yayılımı kuramı** ise sosyal pazarlamayla birlikte makro düzey kuramlardandır."
+    },
+    {
+      "id": "saglik-cikmis-029",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Bulaşıcı hastalıklar\nII. Katkı maddeleri olan yiyeceklerin tüketimi\nIII. Fast-food (atıştırma) şeklindeki yeme biçimi\nYukarıdakilerden hangisi veya hangileri batıdan doğuya ve kuzeyden güneye yayılarak sağlığı tehdit etmektedir?",
+      "secenekler": [
+        "Yalnız III",
+        "Yalnız I",
+        "I ve III",
+        "Yalnız II",
+        "II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitapta bulaşıcı olmayan hastalıklar kuzeyden güneye, batıdan doğuya yayılan tehlikedir; bunun nedeni Batılı yaşam ve beslenme biçimi, **katkı maddeli yiyecekler ve atıştırma tarzı yeme**dir. Bulaşıcı hastalıklar ise ters yönde, doğudan batıya yayılır."
+    },
+    {
+      "id": "saglik-cikmis-030",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Sağlıktaki altyapı ve beceri eksikliğini karşılamak\nII. Sağlık hizmetini sunanlar ile hasta ilişkilerini iyileştirmek\nIII. Tedavi ve önlem eksikliğini ve teşhis yetersizliğini telafi etmek\nYukarıdakilerden hangisi veya hangileri sağlık iletişimi yoluyla etki sağlanabilen sorunlar arasındadır?",
+      "secenekler": [
+        "Yalnız III",
+        "II ve III",
+        "Yalnız II",
+        "Yalnız I",
+        "I ve II"
+      ],
+      "cevap": 2,
+      "aciklama": "Schiavo'ya göre sağlık iletişimi sağlık hizmetini sunanlarla **hasta ilişkilerini iyileştirebilir**; ancak yerel altyapı ve beceri eksikliğini karşılamak, tedavi ve önlem eksikliğini ya da teşhis yetersizliğini telafi etmek sağlık iletişiminin yapamayacakları arasındadır."
+    },
+    {
+      "id": "saglik-cikmis-031",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Bireyin sosyal ve fiziksel dünya ile dengede kalabilme kapasitesi ile sağlık arasında doğrusal bağlantı kuran sağlık iletişim modeli aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sağlık inancı modeli",
+        "İyilik hali modeli",
+        "Tıbbi model",
+        "Çevresel uyumlanma modeli",
+        "Dünya Sağlık Örgütü modeli"
+      ],
+      "cevap": 3,
+      "aciklama": "Larson'ın dört modelinden **çevresel uyumlanma modeli**, sağlığı çevreye uyum sorunu olarak görür ve bireyin sosyal ve fiziksel çevreye uyum kapasitesi ile sağlık arasında doğrusal bağlantı kurar."
+    },
+    {
+      "id": "saglik-cikmis-032",
+      "unite": 14,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Faydalı olma ilkesi\nII. Zarar vermeme ilkesi\nIII. Anlaşılırlık ilkesi\nIV. Gizlilik ilkesi\nYukarıdakilerden hangileri biyoetiğe ilişkin zorunlu iki merkezi ilkedir?",
+      "secenekler": [
+        "I ve IV",
+        "I ve II",
+        "II ve IV",
+        "I ve III",
+        "II ve III"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre biyoetikte özenle uygulanan iki merkezi etik zorunluluk **faydalı olma** ve **zarar vermeme**dir; anlaşılırlık ve gizlilik ise bütünleyici ilkelerdendir."
+    },
+    {
+      "id": "saglik-cikmis-033",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Medya sağlık iletilerini genel kabul görecek bir anlatı yoluyla çerçeveye alır.\nII. Medya sağlık iletilerinde hayati ihtiyaçlara öncelik verir.\nIII. Medya sağlık iletilerini medyatikleştirmekten (medyatik tıp) özenle kaçınır.\nSağlığın bir medya ürünü olarak kurgulanmasına ilişkin yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız II",
+        "I ve II",
+        "Yalnız I",
+        "Yalnız III",
+        "I ve III"
+      ],
+      "cevap": 2,
+      "aciklama": "Özdemir ve Özdemir'e göre medya sağlığı **genel kabul görecek bir anlatıyla** çevreler; hayati ihtiyaçlar yerine estetik kaygıları öne çıkarır ve sağlığı \"medyatikleştirilmiş tıp\" olarak kurgular. Bu yüzden yalnız I doğrudur."
+    },
+    {
+      "id": "saglik-cikmis-034",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "Bilgisayar okuryazarlığı ile sağlık okuryazarlığı arasında bir ilişki yoktur.",
+        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş bulunmamaktadır.",
+        "Sağlık okuryazarlığının bugüne değin yapılmış bir sınıflandırması yoktur.",
+        "İnternette sağlık bilgilerine erişim konusu sağlık okuryazarlığı yaklaşımında önem taşımaz.",
+        "Sağlık okuryazarlığı, bireylerin sağlık hizmetlerinden yararlanma biçimlerini etkilemez."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap, sağlık okuryazarlığının sağlık hizmetlerinden yararlanmayı etkilediğini, ancak **ölçülmesi konusunda ortak bir görüş oluşturulamadığını** önemli bir sorun olarak belirtir. Nutbeam'in bir sınıflaması vardır; bilgisayar okuryazarlığı ve internet de konuyla ilişkilidir."
+    },
+    {
+      "id": "saglik-cikmis-035",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "TBMM ilanından sonra kurulan Sağlık ve Sosyal Yardım Bakanlığına ilişkin ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Milli Mücadele'nin sağlık işlerini örgütlemiştir.",
+        "Kanserle mücadeleyi birincil hedef olarak belirlemiştir.",
+        "Savaş sonucu öksüz kalan çocukların bakımı gibi sosyal sorunlara ağırlık vermiştir.",
+        "Bulaşıcı hastalıklarla mücadele etmiştir.",
+        "Göç sonucu öksüz kalan çocukların bakımı gibi sosyal sorunlara ağırlık vermiştir."
+      ],
+      "cevap": 1,
+      "aciklama": "Adnan Adıvar ile kurulan Sağlık ve Sosyal Yardım Bakanlığı Milli Mücadele'nin sağlık işlerini örgütlemiş, bulaşıcı hastalıklarla mücadele etmiş, göç ve savaş sonucu öksüz kalan çocuklar gibi sosyal sorunlara ağırlık vermiştir. **Kanserle mücadele** birincil hedefleri arasında sayılmaz."
+    },
+    {
+      "id": "saglik-cikmis-036",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Bireylerden topluma ulaşan kademeli bir yaklaşım benimsenir.\nII. Sağlık sorunları ile engelleri azaltmak üzere sosyal koşulları değiştirmenin önemi vurgulanır.\nIII. Medyada savunuculuk yaklaşımı ile istenen değişim çok fazla sağlanabilmektedir.\nSağlık iletişiminde medyada savunuculuk yaklaşımına ilişkin yukarıdaki ifadelerden hangisi veya hangileri yanlıştır?",
+      "secenekler": [
+        "Yalnız III",
+        "I ve III",
+        "I ve II",
+        "Yalnız I",
+        "Yalnız II"
+      ],
+      "cevap": 0,
+      "aciklama": "Medyada savunuculukta bireylerden başlayıp toplumun bütününe ulaşan kademeli bir yaklaşım benimsenir ve sosyal koşulları değiştirmenin önemi vurgulanır. Ancak kitaba göre istenen değişim **çok az** sağlanabilmektedir; yanlış olan yalnız III'tür."
+    },
+    {
+      "id": "saglik-cikmis-037",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi kişinin kendi zihninde oluşan sağlık iletişimi araştırmaları ile ilgilidir?",
+      "secenekler": [
+        "Gündelik hayattaki ilişkilerin sağlık üzerindeki etkileri",
+        "İnsanların sağlıkla ilgili mesajlara yönelik düşünceleri",
+        "Sağlık hizmetleri görüşmelerinde ilgili bilginin değiş tokuşu",
+        "Sağlık kurumlarındaki bilgi akışı",
+        "Medya aracılığıyla bireylere iletilen sağlık bilgisinin nasıl üretildiği, yayıldığı ve uygulandığı"
+      ],
+      "cevap": 1,
+      "aciklama": "Kişinin kendi zihninde oluşan sağlık iletişimi araştırmaları; insanların tutumları, inançları, değerleri ve **sağlıkla ilgili mesajlara yönelik düşünceleri** gibi içsel süreçleri inceler. Gündelik ilişkiler ve bilgi değiş tokuşu kişilerarası, kurumlardaki bilgi akışı ise kurumsal düzeye aittir."
+    },
+    {
+      "id": "saglik-cikmis-038",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "I. Bilgisayar okuryazarlığı, sağlık okuryazarlığının bir biçimi olarak da ifade edilmektedir.\nII. Sağlık, internet üzerinde araştırılan konular arasında arka sıralardadır.\nIII. Yanlış ve zararlı sağlık bilgisinin de sunulduğu internet, sağlık okuryazarlığı bakımından sorunlu bir mecradır.\nSağlık okuryazarlığı ile bilgisayar/ internet arasındaki ilişkiye dair yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "I ve III",
+        "II ve III",
+        "Yalnız II",
+        "Yalnız I",
+        "I ve II"
+      ],
+      "cevap": 0,
+      "aciklama": "Bilgisayar okuryazarlığı sağlık bilgisine erişim yolu olduğu için bir sağlık okuryazarlığı biçimi sayılır; internet ise yanlış ve zararlı bilgi de sunduğundan **sorunlu bir mecra**dır. Sağlık internette en çok araştırılan konulardan biri olduğu için II yanlıştır."
+    },
+    {
+      "id": "saglik-cikmis-039",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Sağlık iletişimi yönetimine ilişkin ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Endişe veren sağlık konularını kamu gündeminden uzaklaştıran çalışmalara yönelir.",
+        "Sağlık kuruluşlarına etkili enformasyon sağlamaya yönelir.",
+        "Sağlık sorunlarıyla mücadeleyi hedefleyen çalışmalara yönelir.",
+        "Sağlığın geliştirilmesiyle ilgili alanlara katkı sağlamaya yönelir.",
+        "Sağlık hizmetlerinin tanınmasını hedefleyen çalışmalara yönelir."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitapta sağlık iletişimi, sağlık konularını **kamunun gündeminde tutmayı**, sağlık sorunlarıyla mücadeleyi, sağlığın geliştirilmesine katkıyı, sağlık kuruluşlarına etkili enformasyon sağlamayı ve sağlık hizmetlerinin tanınmasını hedefler. Endişe verici konuları gündemden uzaklaştırmak bu hedeflere aykırıdır."
+    }
+  ]
+}

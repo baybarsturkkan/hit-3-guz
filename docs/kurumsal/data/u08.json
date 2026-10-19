@@ -1,212 +1,514 @@
 {
   "unite": 8,
   "kartlar": [
-    { "on": "Geleneksel kurumsal iletişimin özelliği", "arka": "Tek yönlü, kurum merkezli, kontrollü; kurum tek otorite, paydaş pasif alıcı." },
-    { "on": "Yazılı ve sözlü araçların işlevi", "arka": "Yazılı: resmiyet ve kalıcılık.\nSözlü: samimiyet ve anlık geri bildirim." },
-    { "on": "Faaliyet raporu", "arka": "Finansal, operasyonel ve sosyal sorumluluk performansını yıllık belgeleyen, yatırımcı ve kamuoyu için en kritik resmî doküman." },
-    { "on": "Town hall buluşması", "arka": "Üst yönetimin tüm çalışanlarla doğrudan, şeffaf soru-cevap yaptığı, hiyerarşiyi esneten toplantı." },
-    { "on": "Intranet", "arka": "Kurum içinde kapalı devre çalışan, bilgi ve doküman yönetimini merkezileştiren platform." },
-    { "on": "Slack/Teams'in örgüte etkisi", "arka": "Dikey iletişimi esnetir, yatay iletişimi artırır; serbest modele yakın ağ yapısı." },
-    { "on": "Bilgi aşırı yüklemesi", "arka": "Sürekli e-posta ve bildirimlerin yarattığı dikkat dağınıklığı ve iletişim yorgunluğu." },
-    { "on": "Otantiklik", "arka": "Kurumun doğal, insan odaklı, şeffaf ve hatasını kabul eden dil benimsemesi." },
-    { "on": "Influencer CEO", "arka": "Liderin kişisel sosyal medyasıyla vizyonu aktarması ve paydaşlarla doğrudan bağ kurması (Elon Musk, Murat Ülker)." },
-    { "on": "Çalışan elçiliği", "arka": "Çalışanların iş deneyimlerini sosyal medyada paylaşması; reklamdan daha inandırıcı." },
-    { "on": "Kitlesel kişiselleştirme", "arka": "Yapay zekânın mesajları paydaşların ilgi alanı ve veri profiline göre uyarlaması." },
-    { "on": "Duygu analizi", "arka": "Paylaşım ve haberleri tarayıp kurum hakkındaki algıyı ve duygusal eğilimi anlık haritalama." },
-    { "on": "Yapay zekânın üç riski", "arka": "Halüsinasyon (yanlış bilgi), otantiklik kaybı (sentetik iletişim), veri gizliliği ve telif." }
+    {
+      "on": "Geleneksel kurumsal iletişimin özelliği",
+      "arka": "Tek yönlü, kurum merkezli, kontrollü; kurum tek otorite, paydaş pasif alıcı."
+    },
+    {
+      "on": "Yazılı ve sözlü araçların işlevi",
+      "arka": "Yazılı: resmiyet ve kalıcılık.\nSözlü: samimiyet ve anlık geri bildirim."
+    },
+    {
+      "on": "Faaliyet raporu",
+      "arka": "Finansal, operasyonel ve sosyal sorumluluk performansını yıllık belgeleyen, yatırımcı ve kamuoyu için en kritik resmî doküman."
+    },
+    {
+      "on": "Town hall buluşması",
+      "arka": "Üst yönetimin tüm çalışanlarla doğrudan, şeffaf soru-cevap yaptığı, hiyerarşiyi esneten toplantı."
+    },
+    {
+      "on": "Intranet",
+      "arka": "Kurum içinde kapalı devre çalışan, bilgi ve doküman yönetimini merkezileştiren platform."
+    },
+    {
+      "on": "Slack/Teams'in örgüte etkisi",
+      "arka": "Dikey iletişimi esnetir, yatay iletişimi artırır; serbest modele yakın ağ yapısı."
+    },
+    {
+      "on": "Bilgi aşırı yüklemesi",
+      "arka": "Sürekli e-posta ve bildirimlerin yarattığı dikkat dağınıklığı ve iletişim yorgunluğu."
+    },
+    {
+      "on": "Otantiklik",
+      "arka": "Kurumun doğal, insan odaklı, şeffaf ve hatasını kabul eden dil benimsemesi."
+    },
+    {
+      "on": "Influencer CEO",
+      "arka": "Liderin kişisel sosyal medyasıyla vizyonu aktarması ve paydaşlarla doğrudan bağ kurması (Elon Musk, Murat Ülker)."
+    },
+    {
+      "on": "Çalışan elçiliği",
+      "arka": "Çalışanların iş deneyimlerini sosyal medyada paylaşması; reklamdan daha inandırıcı."
+    },
+    {
+      "on": "Kitlesel kişiselleştirme",
+      "arka": "Yapay zekânın mesajları paydaşların ilgi alanı ve veri profiline göre uyarlaması."
+    },
+    {
+      "on": "Duygu analizi",
+      "arka": "Paylaşım ve haberleri tarayıp kurum hakkındaki algıyı ve duygusal eğilimi anlık haritalama."
+    },
+    {
+      "on": "Yapay zekânın üç riski",
+      "arka": "Halüsinasyon (yanlış bilgi), otantiklik kaybı (sentetik iletişim), veri gizliliği ve telif."
+    }
   ],
   "sorular": [
     {
       "id": "kurumsal-08-01",
       "soru": "Geleneksel kurumsal iletişim ekosistemi için aşağıdakilerden hangisi doğrudur?",
-      "secenekler": ["Çok yönlü ve veri odaklıdır.", "Paydaşlar içerik üreten aktif aktörlerdir.", "Tek yönlü, kurum merkezli ve kontrollü araçlarla yürür; paydaş pasif alıcıdır.", "Yapay zekâ ile duygu analizi yapılır.", "Influencer CEO'lar temel araçtır."],
+      "secenekler": [
+        "Çok yönlü ve veri odaklıdır.",
+        "Paydaşlar içerik üreten aktif aktörlerdir.",
+        "Tek yönlü, kurum merkezli ve kontrollü araçlarla yürür; paydaş pasif alıcıdır.",
+        "Yapay zekâ ile duygu analizi yapılır.",
+        "Influencer CEO'lar temel araçtır."
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Geleneksel ekosistemde basın bülteni, basın toplantısı, matbu yayın ve reklam gibi tek yönlü araçlar kullanılır; kurum tek otoritedir.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-02",
       "soru": "Dijitalleşme ve yapay zekâ kurumsal iletişimi nasıl bir yapıya dönüştürmüştür?",
-      "secenekler": ["Daha tek yönlü ve kontrollü", "Çok yönlü, etkileşimli, anlık ve veri odaklı", "Yalnızca matbu yayınlara dayalı", "Paydaşları tamamen dışlayan", "Yalnızca yöneticiler arası"],
+      "secenekler": [
+        "Daha tek yönlü ve kontrollü",
+        "Çok yönlü, etkileşimli, anlık ve veri odaklı",
+        "Yalnızca matbu yayınlara dayalı",
+        "Paydaşları tamamen dışlayan",
+        "Yalnızca yöneticiler arası"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Kurumlar artık ne söyledikleriyle değil, nasıl diyalog kurduklarıyla ve veriyi nasıl işlediklerıyla değerlendirilir.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-03",
       "soru": "Kitaptaki araç sınıflandırmasına göre hangi eşleştirme **yanlıştır**?",
-      "secenekler": ["Yazılı araçlar – resmiyet ve kalıcılık", "Sözlü araçlar – anlık geri bildirim ve samimiyet", "Teknolojik araçlar – dikey hiyerarşiyi esnetme", "Yeni nesil araçlar – otantiklik ve insani yüz", "Yapay zekâ araçları – kurumsal hafızayı yalnızca basılı arşivde tutma"],
+      "secenekler": [
+        "Yazılı araçlar – resmiyet ve kalıcılık",
+        "Sözlü araçlar – anlık geri bildirim ve samimiyet",
+        "Teknolojik araçlar – dikey hiyerarşiyi esnetme",
+        "Yeni nesil araçlar – otantiklik ve insani yüz",
+        "Yapay zekâ araçları – kurumsal hafızayı yalnızca basılı arşivde tutma"
+      ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Yapay zekâ araçları veri odaklı karar, kitlesel kişiselleştirme, proaktif kriz yönetimi ve içerik otomasyonu sağlar.",
-      "onemli": ["1.3", "1.4"]
+      "onemli": [
+        "1.3",
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-04",
       "soru": "Kurumun finansal, operasyonel ve sosyal sorumluluk performansını yıllık olarak belgeleyen, yatırımcılar ve kamuoyu için en kritik resmî doküman hangisidir?",
-      "secenekler": ["Faaliyet raporu", "Kurum içi dergi", "El kitabı", "Basın bülteni", "Intranet duyurusu"],
+      "secenekler": [
+        "Faaliyet raporu",
+        "Kurum içi dergi",
+        "El kitabı",
+        "Basın bülteni",
+        "Intranet duyurusu"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Faaliyet raporları (annual reports) büyük kurumlarda özenle hazırlanır ve imajda önemli rol oynar.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-05",
       "soru": "Yeni çalışanların kurumsal değerlere, politikalara ve iş süreçlerine uyumunu hızlandıran yazılı rehberler hangileridir?",
-      "secenekler": ["Faaliyet raporları", "Kurumsal bültenler", "El kitapları ve oryantasyon dokümanları", "Basın kitleri", "Reklam broşürleri"],
+      "secenekler": [
+        "Faaliyet raporları",
+        "Kurumsal bültenler",
+        "El kitapları ve oryantasyon dokümanları",
+        "Basın kitleri",
+        "Reklam broşürleri"
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: El kitapları yeni çalışanlarda aidiyet oluşturur ve rehberlik eder. Kurum içi dergiler kültürü yaygınlaştırır, bültenler kısa duyurulardır.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-06",
       "soru": "Samimiyet, anlık geri bildirim ve etkileşim kapasitesi en yüksek olan kurumsal iletişim kanalları hangileridir?",
-      "secenekler": ["Yazılı iletişim araçları", "Basılı reklamlar", "Faaliyet raporları", "Sözlü iletişim araçları", "Kurumsal logo ve tipografi"],
+      "secenekler": [
+        "Yazılı iletişim araçları",
+        "Basılı reklamlar",
+        "Faaliyet raporları",
+        "Sözlü iletişim araçları",
+        "Kurumsal logo ve tipografi"
+      ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Sözlü araçlar (yüz yüze görüşme, toplantı, town hall, oryantasyon) iç iklimi ve güveni inşa etmede kritiktir.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-07",
       "soru": "Şirket üst yönetiminin tüm çalışanlarla doğrudan bir araya gelip şeffaf soru-cevap yaptığı, hiyerarşiyi esneten ve özellikle ABD ile İngiltere'de yaygın olan toplantılara ne ad verilir?",
-      "secenekler": ["Birebir mülakat", "Oryantasyon", "Basın toplantısı", "Koçluk seansı", "Town hall buluşması"],
+      "secenekler": [
+        "Birebir mülakat",
+        "Oryantasyon",
+        "Basın toplantısı",
+        "Koçluk seansı",
+        "Town hall buluşması"
+      ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Town hall buluşmaları yalnızca ticari değil, belediye ve üniversite gibi kurumlarda da düzenlenir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-08",
       "soru": "Yeni işe alım süreçlerinde kurum kültürünün ilk elden, sözlü ve etkileşimli biçimde aktarıldığı oturumlar hangileridir?",
-      "secenekler": ["Oryantasyon programları ve sunumlar", "Faaliyet raporları", "Intranet duyuruları", "Duygu analizi raporları", "Basın bültenleri"],
+      "secenekler": [
+        "Oryantasyon programları ve sunumlar",
+        "Faaliyet raporları",
+        "Intranet duyuruları",
+        "Duygu analizi raporları",
+        "Basın bültenleri"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Büyük kurumlar yeni katılanların ilk yıl içinde en az bir kez oryantasyon programına katılmasını sağlar.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-09",
       "soru": "Kurum içinde kapalı devre çalışan, bilgi paylaşımını ve doküman yönetimini merkezileştiren dijital platform hangisidir?",
-      "secenekler": ["Town hall", "Intranet", "Faaliyet raporu", "Sosyal medya hesabı", "Basın odası"],
+      "secenekler": [
+        "Town hall",
+        "Intranet",
+        "Faaliyet raporu",
+        "Sosyal medya hesabı",
+        "Basın odası"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Intranet ve kurumsal ağlar kurum içi kapalı devre platformlardır.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-10",
-      "soru": "Intranet, Slack ve Teams gibi dijital araçların yaygınlaşması örgütsel yapıda nasıl bir değişime yol açmıştır?",
-      "secenekler": ["Hiyerarşik kanalları uzatıp bilgi akışını yavaşlatmıştır.", "Çalışanların yöneticilere erişimini tamamen engellemiştir.", "Yatay iletişimi artırarak hiyerarşiyi esnetmiş ve iletişimi hızlandırmıştır.", "Yazılı iletişimi tamamen bitirmiştir.", "Ağları tek merkezde toplayıp katı bir tekerlek modeli yaratmıştır."],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: İş birliği platformları dikey iletişimi esnetir ve serbest modele yakın yatay ağ yapısını destekler.",
-      "onemli": ["3.2"]
+      "soru": "Kurum içi iletişimi destekleyen Intranet, Slack ve Teams gibi dijital araçların yaygınlaşması, örgütsel yapıda nasıl bir değişime yol açmıştır?",
+      "secenekler": [
+        "Hiyerarşik kanalları uzatmış ve bilgi akışını yavaşlatmıştır.",
+        "Yatay iletişimi artırarak hiyerarşik yapıyı esnetmiş ve iletişimi hızlandırmıştır.",
+        "Çalışanların yöneticilerine erişimini tamamen engellemiştir.",
+        "Yazılı iletişimin önemini tamamen bitirmiştir.",
+        "İletişim ağlarını tek bir merkezde toplayarak katı bir tekerlek modeline dönüştürmüştür."
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İş birliği platformları dikey iletişimi esnetir ve serbest modele yakın yatay ağ yapısını destekler.",
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "kurumsal-08-11",
       "soru": "Hibrit ve uzaktan çalışma modellerinin kurumsal sınırları muğlaklaştırması; \"hız toplumunda\" zaman ve mekânın eskisi kadar bağlayıcı olmaması teknolojinin tetiklediği hangi değişimdir?",
-      "secenekler": ["Hiyerarşinin sertleşmesi", "Bilgi aşırı yüklemesi", "Otantiklik kaybı", "Zamandan ve mekândan bağımsızlaşma", "Sentetik iletişim"],
+      "secenekler": [
+        "Hiyerarşinin sertleşmesi",
+        "Bilgi aşırı yüklemesi",
+        "Otantiklik kaybı",
+        "Zamandan ve mekândan bağımsızlaşma",
+        "Sentetik iletişim"
+      ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Teknoloji, fiziksel olarak başka yerde olan çalışan ve paydaşların da kurumu etkileyebilmesini sağlamıştır.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-12",
       "soru": "E-posta ve anlık mesajlaşma sayesinde en alt kademedeki çalışanın üst yöneticiye doğrudan erişebilmesi hangi değişimi anlatır ve kitaba göre olumsuz yanı nedir?",
-      "secenekler": ["Hiyerarşinin düzleşmesi – duygusal ve profesyonel hayat arasındaki net ayrımın kaybolması", "Bilgi aşırı yüklemesi – maliyetlerin düşmesi", "Merkezileşme – karar hızının artması", "Mekândan bağımsızlaşma – müşteri kaybı", "Otantiklik – reklam bütçesinin artması"],
+      "secenekler": [
+        "Hiyerarşinin düzleşmesi – duygusal ve profesyonel hayat arasındaki net ayrımın kaybolması",
+        "Bilgi aşırı yüklemesi – maliyetlerin düşmesi",
+        "Merkezileşme – karar hızının artması",
+        "Mekândan bağımsızlaşma – müşteri kaybı",
+        "Otantiklik – reklam bütçesinin artması"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: İletişim kanalları kısalmıştır; ama kitaba göre bunun zararları da vardır, iş ile duygusal hayat arasındaki sınır bulanıklaşmıştır.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-13",
       "soru": "Sürekli gelen e-posta ve bildirimlerin çalışanlarda dikkat dağınıklığı ve iletişim yorgunluğuna yol açması hangi kavramla açıklanır?",
-      "secenekler": ["Örgütsel sessizlik", "Çalışan elçiliği", "Kitlesel kişiselleştirme", "Hiyerarşinin düzleşmesi", "Bilgi aşırı yüklemesi (information overload)"],
+      "secenekler": [
+        "Örgütsel sessizlik",
+        "Çalışan elçiliği",
+        "Kitlesel kişiselleştirme",
+        "Hiyerarşinin düzleşmesi",
+        "Bilgi aşırı yüklemesi (information overload)"
+      ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Kitaba göre bilgi ve iletişimin çokluğu sağlıklı ve etkili iletişim anlamına gelmez.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-14",
-      "soru": "Dijitalleşmeyle birlikte cilalı ve aşırı kurgulanmış mesajlar yerine kurumların doğal, insan odaklı, şeffaf ve gerektiğinde hatasını kabul eden bir dil benimsemesi hangi kavramla ifade edilir?",
-      "secenekler": ["Bürokratik iletişim", "Otantiklik (authenticity)", "Statik iletişim", "Tek yönlü akış", "Sentetik iletişim"],
+      "soru": "Dijitalleşmeyle birlikte kurumsal iletişimde cilalı ve aşırı kurgulanmış mesajlar yerine tercih edilen, kurumların doğal, insan odaklı ve şeffaf bir dil benimsemesini ifade eden kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Bürokratik İletişim",
+        "Otantiklik (Authenticity)",
+        "Statik İletişim",
+        "Tek Yönlü Akış",
+        "Dikey Hiyerarşi"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Modern paydaşlar kurumların otantik duruşuna güvenir; kurumun iddia ettiği değerlere uygun \"otantik performans\" göstermesi hayatidir.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "kurumsal-08-15",
-      "soru": "Aşağıdakilerden hangisi influencer kurum anlayışının temel özelliğidir?",
-      "secenekler": ["Yalnızca ürün ve hizmet satışına odaklanmak", "Geleneksel medyayı tamamen bırakmak", "Sosyal medyada içerik üreten ve toplumsal konularda görüş bildiren dijital aktörlere dönüşmek", "İletişimi yalnızca çalışanlara yöneltmek", "Tüm iletişimi reklam ajanslarına devretmek"],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Influencer kurumlar kendi yayın mecrası olan dijital yayıncılar gibi davranır; bu özellikle genç nesille bağ kurmada önemlidir.",
-      "onemli": ["4.2"]
+      "soru": "Aşağıdakilerden hangisi influencer kurum anlayışının temel özelliklerinden biridir?",
+      "secenekler": [
+        "Kurumların yalnızca ürün ve hizmet satışına odaklanması",
+        "Kurumların sosyal medyada içerik üreten ve toplumsal konularda görüş bildiren dijital aktörlere dönüşmesi",
+        "Kurumların geleneksel medya kullanımını tamamen bırakması",
+        "Kurumsal iletişimin yalnızca çalışanlara yönelik yürütülmesi",
+        "Kurumların tüm iletişim faaliyetlerini reklam ajanslarına devretmesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Influencer kurumlar kendi yayın mecrası olan dijital yayıncılar gibi davranır; bu özellikle genç nesille bağ kurmada önemlidir.",
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "kurumsal-08-16",
-      "soru": "Bir CEO'nun kendi sosyal medya hesaplarında şirketin vizyonunu ve kültürünü samimi bir dille paylaşarak paydaşlarla doğrudan bağ kurması hangi trendi anlatır?",
-      "secenekler": ["Statü koruma", "Geleneksel liderlik", "Reaktif iletişim", "Influencer CEO", "Kurum içi sansür"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Influencer CEO modelinde kurumsal itibar liderin kişisel markasıyla bütünleşir; kitap Elon Musk ve Murat Ülker'i örnek verir.",
-      "onemli": ["4.3"]
+      "soru": "Şirket üst yöneticilerinin (CEO) kişisel sosyal medya hesaplarını kurumsal vizyonu aktarmak, kurum kültürünü insani kılmak ve paydaşlarla doğrudan bağ kurmak amacıyla aktif şekilde kullanması trendine ne ad verilir?",
+      "secenekler": [
+        "Statü Koruma",
+        "Geleneksel Liderlik",
+        "Influencer CEO",
+        "Reaktif İletişim",
+        "Kurum İçi Sansür"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Influencer CEO modelinde kurumsal itibar liderin kişisel markasıyla bütünleşir; kitap Elon Musk ve Murat Ülker'i örnek verir.",
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "kurumsal-08-17",
-      "soru": "Çalışanların kendi iş deneyimlerini ve kurum hakkındaki görüşlerini sosyal medyada paylaşması hangi kavramla açıklanır?",
-      "secenekler": ["Veri madenciliği", "Kurumsal sessizlik", "Kitlesel kişiselleştirme", "Sentetik iletişim", "Çalışan elçiliği (employee advocacy)"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Çalışan elçiliğinde çalışanlar kurumun en güçlü iletişim aracıdır; doğal paylaşımlar reklamdan daha inandırıcıdır, ama hoşnutsuzluk da imaj kaybı doğurabilir.",
-      "onemli": ["4.4"]
+      "soru": "Çalışanların kendi iş deneyimlerini ve kurum hakkındaki görüşlerini sosyal medyada paylaşması aşağıdaki kavramlardan hangisiyle açıklanır?",
+      "secenekler": [
+        "Veri madenciliği",
+        "Kurumsal sessizlik",
+        "Çalışan elçiliği (Employee Advocacy)",
+        "Kitlesel kişiselleştirme",
+        "Sentetik iletişim"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Çalışan elçiliğinde çalışanlar kurumun en güçlü iletişim aracıdır; doğal paylaşımlar reklamdan daha inandırıcıdır, ama hoşnutsuzluk da imaj kaybı doğurabilir.",
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "kurumsal-08-18",
-      "soru": "Yapay zekânın kurumsal iletişimde dinamik içerik üretimi amacıyla kullanılmasına hangisi örnektir?",
-      "secenekler": ["Basın bülteni, sosyal medya metni ve rapor özetlerinin yapay zekâyla taslak olarak hazırlanması", "Çalışanların sosyal medya hesaplarını kapatmak", "Tüm kanalları tek yönlü hâle getirmek", "Paydaş iletişimini tamamen insanlara bırakmak", "Verileri fiziksel arşivde tutmak"],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: Dinamik içerik üretiminde bültenler, duyurular ve rapor özetleri saniyeler içinde taslak hâline getirilir.",
-      "onemli": ["5.1"]
+      "soru": "Yapay zekânın kurumsal iletişimde dinamik içerik üretimi amacıyla kullanılmasına aşağıdakilerden hangisi örnektir?",
+      "secenekler": [
+        "Çalışanların sosyal medya hesaplarını kapatmak",
+        "Basın bülteni, sosyal medya metni ve rapor özetlerinin yapay zekâ ile taslak olarak hazırlanması",
+        "Kurumun tüm iletişim kanallarını tek yönlü hâle getirmek",
+        "Paydaşlarla iletişimi tamamen insanlara bırakmak",
+        "Kurumsal verilerin fiziksel arşivlerde tutulması"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Dinamik içerik üretiminde bültenler, duyurular ve rapor özetleri saniyeler içinde taslak hâline getirilir.",
+      "onemli": [
+        "5.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "kurumsal-08-19",
-      "soru": "Yatırımcıya, müşteriye ve çalışana giden mesajların yapay zekâyla her grubun ilgisine ve verisine göre ayrı ayrı biçimlendirilmesi nasıl adlandırılır?",
-      "secenekler": ["Çalışan elçiliği", "Kitlesel kişiselleştirme", "Otantik performans", "Kurumsal dizayn", "Kriz sonrası iletişim"],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Kitlesel kişiselleştirmede yatırımcı, müşteri, çalışan gibi gruplara özel mesajlar anlık üretilir.",
-      "onemli": ["5.2"]
+      "soru": "Yapay zekânın farklı paydaş gruplarına yönelik mesajları onların ilgi alanlarına ve veri profillerine göre uyarlaması hangi kavramla açıklanır?",
+      "secenekler": [
+        "Kitlesel kişiselleştirme",
+        "Çalışan elçiliği",
+        "Otantik performans",
+        "Kurumsal dizayn",
+        "Kriz sonrası iletişim"
+      ],
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Kitlesel kişiselleştirmede yatırımcı, müşteri, çalışan gibi gruplara özel mesajlar anlık üretilir.",
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "kurumsal-08-20",
-      "soru": "Duygu analizi (sentiment analysis) kurumsal iletişimde temel olarak hangi amaçla kullanılır?",
-      "secenekler": ["Çalışan maaşlarını belirlemek", "Logonun görsel özelliklerini değiştirmek", "Fiziksel çalışma alanlarını tasarlamak", "Sosyal medya ve haber akışlarını analiz ederek kurum hakkındaki algıyı ve duygusal eğilimleri izlemek", "Yalnızca basılı reklamların etkisini ölçmek"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Yapay zekâ milyonlarca paylaşımı tarayarak kurum algısını anlık haritalandırır.",
-      "onemli": ["5.3"]
+      "soru": "Duygu analizi (Sentiment Analysis) kurumsal iletişimde temel olarak hangi amaçla kullanılmaktadır?",
+      "secenekler": [
+        "Kurumun çalışanlarının maaşlarını belirlemek",
+        "Kurumsal logonun görsel özelliklerini değiştirmek",
+        "Sosyal medya ve haber akışlarındaki verileri analiz ederek kurum hakkındaki algıyı ve duygusal eğilimleri izlemek",
+        "Kurumun fiziksel çalışma alanlarını tasarlamak",
+        "Yalnızca basılı reklamların etkisini ölçmek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yapay zekâ milyonlarca paylaşımı tarayarak kurum algısını anlık haritalandırır.",
+      "onemli": [
+        "5.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 11
     },
     {
       "id": "kurumsal-08-21",
       "soru": "Potansiyel kriz risklerinin daha patlak vermeden veri sapmalarından tespit edilmesi kurumsal iletişime ne kazandırır?",
-      "secenekler": ["Yalnızca reaktif kriz iletişimi", "Önleyici/proaktif kriz iletişimi", "Krizlerin tamamen ortadan kalkması", "İletişim ihtiyacının azalması", "Otantikliğin artması"],
+      "secenekler": [
+        "Yalnızca reaktif kriz iletişimi",
+        "Önleyici/proaktif kriz iletişimi",
+        "Krizlerin tamamen ortadan kalkması",
+        "İletişim ihtiyacının azalması",
+        "Otantikliğin artması"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Erken kriz uyarısı proaktif iletişimi mümkün kılar; kitaba göre bu bir paradigma değişikliği olabilir.",
-      "onemli": ["5.4"]
+      "onemli": [
+        "5.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-08-22",
-      "soru": "Yapay zekânın kurumsal iletişimde kullanılmasının doğurabileceği risklerden biri aşağıdakilerden hangisidir?",
-      "secenekler": ["Kanalların çeşitlenmesi", "İçerik üretiminin hızlanması", "Kişiselleştirmenin artması", "Yanlış bilgi üretimi (halüsinasyon), otantiklik kaybı ve veri gizliliği sorunları", "Krizlerin daha erken fark edilmesi"],
+      "soru": "Yapay zekânın kurumsal iletişimde kullanılmasının doğurabileceği etik ve iletişimsel risklerden biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumsal iletişim kanallarının çeşitlenmesi",
+        "İçerik üretiminin hızlanması",
+        "Paydaşlara yönelik kişiselleştirmenin artması",
+        "Yanlış bilgi üretimi, otantiklik kaybı ve veri gizliliği sorunları",
+        "Krizlerin daha erken fark edilmesi"
+      ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Halüsinasyon, sentetik iletişim algısı ve kurumsal sırların açık modellere beslenmesi başlıca risklerdir. Diğer seçenekler olanaklardır.",
-      "onemli": ["5.5"]
+      "onemli": [
+        "5.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 12
     },
     {
       "id": "kurumsal-08-23",
-      "soru": "Aşağıdakilerden hangisi yapay zekânın kurumsal iletişim süreçlerine sağladığı olanaklardan biri **değildir**?",
-      "secenekler": ["Anlık duygu analizi yapabilme", "Kitlesel kişiselleştirilmiş mesajlar üretebilme", "Kriz risklerini önceden tahmin edebilme", "Rutin içerik üretimini otomatikleştirebilme", "İnsani etik sorumlulukları ve empati ihtiyacını tamamen ortadan kaldırma"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Yapay zekâ etik sorumluluğu ve empati ihtiyacını ortadan kaldırmaz; krizde yapay zekâyla yazılmış soğuk bir özür tepki doğurabilir.",
-      "onemli": ["5.6"]
+      "soru": "Aşağıdakilerden hangisi Yapay Zekanın (AI) kurumsal iletişim süreçlerine sağladığı temel olanaklardan biri değildir?",
+      "secenekler": [
+        "Milyonlarca dijital veriden anlık duygu analizi (sentiment analysis) yapabilme",
+        "Farklı paydaş grupları için kitlesel kişiselleştirilmiş mesajlar üretebilme",
+        "İletişim süreçlerindeki tüm insani etik sorumlulukları ve empati ihtiyacını tamamen ortadan kaldırma",
+        "Potansiyel kriz risklerini önceden tahmin edebilme",
+        "Rutin içerik üretimi süreçlerini otomatize edebilme"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Yapay zekâ etik sorumluluğu ve empati ihtiyacını ortadan kaldırmaz; krizde yapay zekâyla yazılmış soğuk bir özür tepki doğurabilir.",
+      "onemli": [
+        "5.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "kurumsal-08-24",
       "soru": "Tüm kurumsal metinlerin yapay zekâ tarafından yazıldığı algısının kurumun otantikliğine zarar vermesi hangi riskle ifade edilir?",
-      "secenekler": ["Halüsinasyon", "Veri gizliliği", "Sentetik iletişim (otantiklik kaybı)", "Bilgi aşırı yüklemesi", "Hiyerarşinin düzleşmesi"],
+      "secenekler": [
+        "Halüsinasyon",
+        "Veri gizliliği",
+        "Sentetik iletişim (otantiklik kaybı)",
+        "Bilgi aşırı yüklemesi",
+        "Hiyerarşinin düzleşmesi"
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Sentetik iletişim algısı otantiklik kaybı yaratır. Halüsinasyon ise yanlış bilgi üretimidir.",
-      "onemli": ["5.5"]
+      "onemli": [
+        "5.5"
+      ],
+      "tur": "yz"
+    },
+    {
+      "id": "kurumsal-08-25",
+      "soru": "Dijitalleşmeyle birlikte kurumsal iletişimde önem kazanan otantiklik anlayışı aşağıdakilerden hangisini ifade eder?",
+      "secenekler": [
+        "Kurumun tüm iletişimlerini resmî ve kusursuz bir dille yürütmesini",
+        "Kurumun yalnızca reklam kampanyalarına odaklanmasını",
+        "Kurumun doğal, samimi, insan odaklı ve gerektiğinde hatalarını kabul edebilen bir iletişim anlayışı benimsemesini",
+        "Kurumun sosyal medyadan tamamen uzak durmasını",
+        "Kurumsal mesajların yalnızca yöneticiler tarafından hazırlanmasını"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Dijital çağda paydaşlar kusursuz kurgulanmış metinlerden çok kurumun doğal, insan odaklı ve hatasını kabul edebilen duruşuna güvenir; kurumun iddia ettiği değerlere uygun bir \"otantik performans\" göstermesi beklenir.",
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
+    },
+    {
+      "id": "kurumsal-08-26",
+      "soru": "Influencer CEO kavramı aşağıdakilerden hangisini ifade etmektedir?",
+      "secenekler": [
+        "CEO'nun yalnızca kurum içindeki çalışanlarla iletişim kurmasını",
+        "CEO'nun kişisel sosyal medya ve dijital iletişim faaliyetleri aracılığıyla kurumun kimliği ve itibarıyla doğrudan ilişki kurmasını",
+        "CEO'nun sosyal medyada yalnızca şirket reklamlarını paylaşmasını",
+        "CEO'nun kurumsal iletişim süreçlerinden tamamen çekilmesini",
+        "CEO'nun yalnızca geleneksel basın toplantılarını kullanmasını"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Influencer CEO modelinde liderin kişisel markası kurumsal itibarla bütünleşir; LinkedIn, X ya da podcast'lerde görüşlerini ve kurum kültürünü paylaşan lider kurumu daha erişilebilir ve insani gösterir (kitaptaki örnekler: Elon Musk, Murat Ülker).",
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     }
   ]
 }

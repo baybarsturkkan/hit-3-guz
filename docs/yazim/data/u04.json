@@ -1,230 +1,519 @@
 {
   "unite": 4,
   "kartlar": [
-    { "on": "Journaliste", "arka": "Fransızca gazeteci; \"jour\" = gün. \"Günü çözümleyen\" kişi anlamına gelir." },
-    { "on": "Haber üretiminin 6 aşaması", "arka": "Seçim, araştırma, yeniden seçim, ayıklama, biçimlendirme (kurgulama), yayımlama." },
-    { "on": "Gazeteciliğin can damarı", "arka": "Haber seçimi. Bilgi miktarı her beş yılda bir ikiye katlanmaktadır." },
-    { "on": "Haber değeri", "arka": "Bir olayı öteki olaylardan ayıran yön ya da boyut. \"Haber kokusu\" mesleki becerinin ana ölçütüdür." },
-    { "on": "Araştırmanın temel amacı", "arka": "Olabildiğince çok veriye ulaşmak; verilerin çokluğu güvenilirliği artırır." },
-    { "on": "Yeniden seçim örneği", "arka": "Konut haberi yapacak muhabirin araştırmadan sonra toplu konut haberinde karar kılması." },
-    { "on": "Ayıklama", "arka": "Veri azaltma; en az bilgi toplama kadar önemli. İyi haber, neyi içermediğiyle de tanımlanır." },
-    { "on": "Biçimlendirme", "arka": "Verilere dayanarak metne içerik ve anlam kazandırmak." },
-    { "on": "Paragraf uzunluğu", "arka": "Her paragraf 4–5 cümleyi aşmamalı; her cümlenin ayrı bir öznesi olmalı." },
-    { "on": "1K+5N ve kökeni", "arka": "Kim, Ne, Nerede, Ne zaman, Nasıl, Neden. 20 yüzyıl önce Quintilien formüle etti." },
-    { "on": "İlk paragrafta mutlaka olanlar", "arka": "\"Kim\" ve \"Ne\" sorularının yanıtları." },
-    { "on": "6. N ve 7. N", "arka": "6. N: Nereden? (kaynak, güvenilirlik).\n7. N: Nedir? (anlam ve sonuç; haber analizi)." },
-    { "on": "Lasswell formülü (1948)", "arka": "Kim, neyi, kime, hangi kanalla, hangi etkiyle söylüyor? (5 W)" },
-    { "on": "2K+2N", "arka": "Magazin haberciliğinin formülü: Kim, Kiminle, Nerede, Ne yapıyor?" },
-    { "on": "Slow news, no news", "arka": "Geciktirilmiş haber, haber değildir." }
+    {
+      "on": "Journaliste",
+      "arka": "Fransızca gazeteci; \"jour\" = gün. \"Günü çözümleyen\" kişi anlamına gelir."
+    },
+    {
+      "on": "Haber üretiminin 6 aşaması",
+      "arka": "Seçim, araştırma, yeniden seçim, ayıklama, biçimlendirme (kurgulama), yayımlama."
+    },
+    {
+      "on": "Gazeteciliğin can damarı",
+      "arka": "Haber seçimi. Bilgi miktarı her beş yılda bir ikiye katlanmaktadır."
+    },
+    {
+      "on": "Haber değeri",
+      "arka": "Bir olayı öteki olaylardan ayıran yön ya da boyut. \"Haber kokusu\" mesleki becerinin ana ölçütüdür."
+    },
+    {
+      "on": "Araştırmanın temel amacı",
+      "arka": "Olabildiğince çok veriye ulaşmak; verilerin çokluğu güvenilirliği artırır."
+    },
+    {
+      "on": "Yeniden seçim örneği",
+      "arka": "Konut haberi yapacak muhabirin araştırmadan sonra toplu konut haberinde karar kılması."
+    },
+    {
+      "on": "Ayıklama",
+      "arka": "Veri azaltma; en az bilgi toplama kadar önemli. İyi haber, neyi içermediğiyle de tanımlanır."
+    },
+    {
+      "on": "Biçimlendirme",
+      "arka": "Verilere dayanarak metne içerik ve anlam kazandırmak."
+    },
+    {
+      "on": "Paragraf uzunluğu",
+      "arka": "Her paragraf 4–5 cümleyi aşmamalı; her cümlenin ayrı bir öznesi olmalı."
+    },
+    {
+      "on": "1K+5N ve kökeni",
+      "arka": "Kim, Ne, Nerede, Ne zaman, Nasıl, Neden. 20 yüzyıl önce Quintilien formüle etti."
+    },
+    {
+      "on": "İlk paragrafta mutlaka olanlar",
+      "arka": "\"Kim\" ve \"Ne\" sorularının yanıtları."
+    },
+    {
+      "on": "6. N ve 7. N",
+      "arka": "6. N: Nereden? (kaynak, güvenilirlik).\n7. N: Nedir? (anlam ve sonuç; haber analizi)."
+    },
+    {
+      "on": "Lasswell formülü (1948)",
+      "arka": "Kim, neyi, kime, hangi kanalla, hangi etkiyle söylüyor? (5 W)"
+    },
+    {
+      "on": "2K+2N",
+      "arka": "Magazin haberciliğinin formülü: Kim, Kiminle, Nerede, Ne yapıyor?"
+    },
+    {
+      "on": "Slow news, no news",
+      "arka": "Geciktirilmiş haber, haber değildir."
+    }
   ],
   "sorular": [
     {
       "id": "yazim-04-01",
-      "soru": "Fransızca \"journaliste\" sözcüğü etimolojik olarak ne anlama gelir?",
-      "secenekler": ["Gün", "Günlük", "Günü çözümleyen", "Güncel", "Gazete okuru"],
-      "cevap": 2,
+      "soru": "Journaliste sözcüğü etimolojik olarak ne anlama gelmektedir?",
+      "secenekler": [
+        "Gazeteci",
+        "Günü çözümleyen",
+        "Gün",
+        "Güncel",
+        "Günlük"
+      ],
+      "cevap": 1,
       "aciklama": "\"Jour\" gün demektir; \"journaliste\" ise günü çözümleyen kişidir. Gazeteciden beklenen, o gün olup bitenleri hızla çözümlemesidir.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "yazim-04-02",
-      "soru": "Aşağıdakilerden hangisi haber üretim aşamalarından biri **değildir**?",
-      "secenekler": ["Seçim", "Araştırma", "Ayıklama", "Dinleme", "Yeniden seçim"],
+      "soru": "Hangisi haber üretim aşamalarından biri değildir?",
+      "secenekler": [
+        "Seçim",
+        "Araştırma",
+        "Ayıklama",
+        "Dinleme",
+        "Yeniden Seçim"
+      ],
       "cevap": 3,
       "aciklama": "Altı aşama seçim, araştırma, yeniden seçim, ayıklama, biçimlendirme ve yayımlamadır. Dinleme bunlardan biri değildir.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "yazim-04-03",
-      "soru": "Aşağıdakilerden hangisi haber üretim aşamaları arasında yer **almaz**?",
-      "secenekler": ["Arşivleme", "Kurgulama", "Seçim", "Araştırma", "Yayımlama"],
-      "cevap": 0,
-      "aciklama": "Kurgulama (biçimlendirme), seçim, araştırma ve yayımlama aşamalardandır; arşivleme değildir.",
-      "onemli": ["1.2"]
+      "soru": "Aşağıdakilerden hangisi haber üretim aşamalarından biri değildir?",
+      "secenekler": [
+        "Seçim",
+        "Kurgulama",
+        "Arşivleme",
+        "Araştırma",
+        "Ayıklama"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Seçim, araştırma, ayıklama ve kurgulama (biçimlendirme) haber üretim aşamalarındandır; arşivleme bu aşamalar arasında yer almaz.",
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "yazim-04-04",
-      "soru": "\"…………… gazeteciliğin can damarıdır.\" Boşluğa aşağıdakilerden hangisi gelmelidir?",
-      "secenekler": ["Araştırma", "Ayıklama", "Biçimlendirme", "Yeniden seçim", "Haber seçimi"],
+      "soru": "................................, gazeteciliğin can damarıdır. Cümlesinde boş bırakılan yere hangi kelimenin getirilmesi uygundur?",
+      "secenekler": [
+        "Araştırma",
+        "Ayıklama",
+        "Biçimlendirme",
+        "Yeniden seçim",
+        "Haber seçimi"
+      ],
       "cevap": 4,
       "aciklama": "Bilgi miktarının her beş yılda bir ikiye katlandığı dünyada haber seçimi gazeteciliğin can damarıdır.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "yazim-04-05",
       "soru": "Ünitede bilgi miktarının ne kadar sürede bir ikiye katlandığı belirtilir?",
-      "secenekler": ["Her yıl", "Her beş yılda bir", "Her on yılda bir", "Her yirmi yılda bir", "Her ay"],
+      "secenekler": [
+        "Her yıl",
+        "Her beş yılda bir",
+        "Her on yılda bir",
+        "Her yirmi yılda bir",
+        "Her ay"
+      ],
       "cevap": 1,
       "aciklama": "Bilgi miktarı her beş yılda bir ikiye katlanmaktadır; bu yüzden bir uzmanın bile çoğu bilgiyi anlaması zordur ve haber seçimi kritik hâle gelir.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-06",
       "soru": "Bir olayın öteki olaylardan ayrılmasını sağlayan yönüne ya da boyutuna ne ad verilir?",
-      "secenekler": ["Haber kaynağı", "Haber dekoru", "Haber değeri", "Haber analizi", "Haber akışı"],
+      "secenekler": [
+        "Haber kaynağı",
+        "Haber dekoru",
+        "Haber değeri",
+        "Haber analizi",
+        "Haber akışı"
+      ],
       "cevap": 2,
       "aciklama": "Haber değeri, bir olayı benzerlerinden ayıran yön ya da boyuttur. Bu farkı algılamak haberi üretene bağlıdır.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-07",
       "soru": "Ünitede habercinin \"haber kokusu\" da denen karar verme yetisi (haber seçimi) nasıl nitelendirilir?",
-      "secenekler": ["Habercilikteki mesleki becerinin ana ölçütü", "Yalnızca yöneticilerde bulunan bir yetenek", "Haberin yayımlanma hızı", "Gazetenin satış rakamı", "Haberin uzunluğu"],
+      "secenekler": [
+        "Habercilikteki mesleki becerinin ana ölçütü",
+        "Yalnızca yöneticilerde bulunan bir yetenek",
+        "Haberin yayımlanma hızı",
+        "Gazetenin satış rakamı",
+        "Haberin uzunluğu"
+      ],
       "cevap": 0,
       "aciklama": "Haber seçimi ya da haber kokusu, habercilik evrenindeki mesleki becerinin ana ölçütüdür.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-08",
       "soru": "Haber üretiminin araştırma aşamasında temel amaç nedir?",
-      "secenekler": ["Haberi en kısa sürede yayımlamak", "Gereksiz bilgileri atmak", "Başlığı belirlemek", "Olabildiğince çok sayıda veriye ulaşmak", "Haberi yorumlamak"],
+      "secenekler": [
+        "Haberi en kısa sürede yayımlamak",
+        "Gereksiz bilgileri atmak",
+        "Başlığı belirlemek",
+        "Olabildiğince çok sayıda veriye ulaşmak",
+        "Haberi yorumlamak"
+      ],
       "cevap": 3,
       "aciklama": "Araştırmada amaç olabildiğince çok veriye ulaşmaktır; verilerin çokluğu haberin güvenilirliğini artıran etkenlerin başında gelir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-09",
       "soru": "Konut haberi yapmaya karar veren bir muhabirin araştırma sonrasında toplu konut haberinde karar kılması, haber üretiminin hangi aşamasına örnektir?",
-      "secenekler": ["Seçim", "Yeniden seçim", "Ayıklama", "Biçimlendirme", "Yayımlama"],
+      "secenekler": [
+        "Seçim",
+        "Yeniden seçim",
+        "Ayıklama",
+        "Biçimlendirme",
+        "Yayımlama"
+      ],
       "cevap": 1,
       "aciklama": "Toplanan bilgiler değerlendirildikten sonra konunun hangi yönünün, ne ölçüde işleneceğinin belirlenmesi yeniden seçimdir.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-10",
       "soru": "Ünitede genç gazetecinin yeniden seçim aşamasında gereken deneyime ulaşması için en geçerli yöntem olarak ne gösterilir?",
-      "secenekler": ["Yalnızca kitap okumak", "Haber yazmayı bırakıp gözlem yapmak", "Çevresindeki uzmanları gözlemlemek ya da kendisine bir usta görevlendirilmesi", "Yalnızca ajans haberlerini kopyalamak", "Yurt dışına gitmek"],
+      "secenekler": [
+        "Yalnızca kitap okumak",
+        "Haber yazmayı bırakıp gözlem yapmak",
+        "Çevresindeki uzmanları gözlemlemek ya da kendisine bir usta görevlendirilmesi",
+        "Yalnızca ajans haberlerini kopyalamak",
+        "Yurt dışına gitmek"
+      ],
       "cevap": 2,
       "aciklama": "En geçerli yöntem uzmanları gözlemlemek ya da bir ustanın görevlendirilmesidir; genç gazeteci ayrıca diğer yayınları eleştirel izlemeli ve çok haber yazmalıdır.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-11",
       "soru": "\"İyi bir haber öyküsü, neyi içerdiği kadar, neyi içermediğiyle de tanımlanır.\" görüşü haber üretiminin hangi aşamasıyla ilgilidir?",
-      "secenekler": ["Seçim", "Araştırma", "Yayımlama", "Yeniden seçim", "Ayıklama"],
+      "secenekler": [
+        "Seçim",
+        "Araştırma",
+        "Yayımlama",
+        "Yeniden seçim",
+        "Ayıklama"
+      ],
       "cevap": 4,
       "aciklama": "Ayıklama (veri azaltma), en az bilgi toplama kadar önemsenmesi gereken aşamadır; iyi haber neyi içermediğiyle de tanımlanır.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-12",
       "soru": "Haberi biçimlendirme nedir?",
-      "secenekler": ["Haberin verilere dayandırılarak metne içerik ve anlam kazandırılması", "Haberin redakte edilmesi", "Haberin önem derecesinin belirlenmesi", "Gereksiz görülen bilgilerin atılması", "Haberin arşive kaldırılması"],
+      "secenekler": [
+        "Haberin verilere dayandırılarak metne anlam, içerik kazandırılması.",
+        "Haberin redakte edilmesi.",
+        "Haberin önem derecesinin belirlenmesi.",
+        "Gereksiz görülen bilgilerin atılması.",
+        "Haberin yazım kurallarına uygun yazılması."
+      ],
       "cevap": 0,
       "aciklama": "Biçimlendirme (kurgulama), haberi işlemek, yani verilere dayanarak metne içerik ve anlam kazandırmaktır. Gereksiz bilgileri atmak ayıklamadır.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "yazim-04-13",
       "soru": "Ünitedeki biçimlendirme kurallarına göre bir haber paragrafı en fazla kaç cümleden oluşmalıdır?",
-      "secenekler": ["1–2", "4–5", "8–10", "12–15", "Sınır yoktur"],
+      "secenekler": [
+        "1–2",
+        "4–5",
+        "8–10",
+        "12–15",
+        "Sınır yoktur"
+      ],
       "cevap": 1,
       "aciklama": "Her paragraf 4–5 cümleyi aşmamalıdır; uzun paragraflar hedef kitleyi haberden kaçırır. Ayrıca her cümlenin ayrı bir öznesi olmalıdır.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-14",
-      "soru": "Gazetecilikteki 5N+1K kuralını 20 yüzyıl önce bir soru dizisi olarak formüle eden kimdir?",
-      "secenekler": ["Quentin", "Franklin", "Quintilien", "Abdi İpekçi", "Milton"],
+      "soru": "5N - K kuralını kim formüle etmiştir?",
+      "secenekler": [
+        "Quentin",
+        "Franklin",
+        "Quintilien",
+        "Abdi İpekçi",
+        "Milton"
+      ],
       "cevap": 2,
       "aciklama": "Kural, 20 yüzyıl önce Quintilien tarafından Latince sorular (quis, quid, ubi…) biçiminde formüle edilmiştir.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "yazim-04-15",
       "soru": "Aşağıdakilerden hangisi 1K+5N sorularından biri **değildir**?",
-      "secenekler": ["Kim?", "Nerede?", "Ne zaman?", "Kiminle?", "Nasıl?"],
+      "secenekler": [
+        "Kim?",
+        "Nerede?",
+        "Ne zaman?",
+        "Kiminle?",
+        "Nasıl?"
+      ],
       "cevap": 3,
       "aciklama": "1K+5N: Kim, Ne, Nerede, Ne zaman, Nasıl, Neden (Niçin). \"Kiminle?\" magazinin 2K+2N formülünde yer alır.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-16",
       "soru": "Ünitede 1K+5N kuralının temelini oluşturan iki soru hangisinde doğru verilmiştir?",
-      "secenekler": ["\"Kim ne yaptı?\" ve \"Ne oldu?\"", "\"Nerede?\" ve \"Ne zaman?\"", "\"Nasıl?\" ve \"Neden?\"", "\"Nereden?\" ve \"Nedir?\"", "\"Kiminle?\" ve \"Ne yapıyor?\""],
+      "secenekler": [
+        "\"Kim ne yaptı?\" ve \"Ne oldu?\"",
+        "\"Nerede?\" ve \"Ne zaman?\"",
+        "\"Nasıl?\" ve \"Neden?\"",
+        "\"Nereden?\" ve \"Nedir?\"",
+        "\"Kiminle?\" ve \"Ne yapıyor?\""
+      ],
       "cevap": 0,
       "aciklama": "Kuralın temeli \"Kim ne yaptı?\" ve \"Ne oldu?\" (Kimin başına ne geldi?) sorularıdır; nerede, ne zaman, nasıl, neden ek bilgilerdir.",
-      "onemli": ["4.2"]
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-17",
       "soru": "Haber yazımında, yanıtların yeri değişse bile değişmeyen tek kural nedir?",
-      "secenekler": ["\"Neden\" sorusunun ilk cümlede yanıtlanması", "\"Nerede\" sorusunun başlıkta yer alması", "\"Kim\" ve \"Ne\" sorularının yanıtlarının daima ilk paragrafta bulunması", "\"Nasıl\" sorusunun son paragrafta yanıtlanması", "\"Ne zaman\" sorusunun hiç yanıtlanmaması"],
+      "secenekler": [
+        "\"Neden\" sorusunun ilk cümlede yanıtlanması",
+        "\"Nerede\" sorusunun başlıkta yer alması",
+        "\"Kim\" ve \"Ne\" sorularının yanıtlarının daima ilk paragrafta bulunması",
+        "\"Nasıl\" sorusunun son paragrafta yanıtlanması",
+        "\"Ne zaman\" sorusunun hiç yanıtlanmaması"
+      ],
       "cevap": 2,
       "aciklama": "Yanıtların yeri haberin özelliğine göre değişebilir; ama \"Kim\" ve \"Ne\" yanıtları daima ilk paragrafta yer alır. Altı sorunun tümüne yanıt vermeyen haberin bütünlüğünden söz edilemez.",
-      "onemli": ["4.3"]
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-18",
       "soru": "Ünitede okurların \"neden\" ve \"niçin\" sorularını genellikle haberin kaçıncı satırından sonra sorduğu belirtilir?",
-      "secenekler": ["3. satır", "5. satır", "20. satır", "10. satır", "30. satır"],
+      "secenekler": [
+        "3. satır",
+        "5. satır",
+        "20. satır",
+        "10. satır",
+        "30. satır"
+      ],
       "cevap": 3,
       "aciklama": "Okurlar genellikle 10. satırdan sonra \"neden, niçin\" diye sorar; bu sorular geciktirilmeden yanıtlanmazsa haber yarıda bırakılır.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-19",
       "soru": "1K+5N kuralına sonradan eklenen \"6. N\" sorusu ve amacı hangisinde doğru verilmiştir?",
-      "secenekler": ["Nedir? – Haberin anlamını açıklamak", "Kiminle? – Magazin haberini zenginleştirmek", "Ne kadar? – Sayısal veri vermek", "Nereden? – Haberin kaynağını bildirip güvenilirliği pekiştirmek", "Niçin? – Yorum katmak"],
+      "secenekler": [
+        "Nedir? – Haberin anlamını açıklamak",
+        "Kiminle? – Magazin haberini zenginleştirmek",
+        "Ne kadar? – Sayısal veri vermek",
+        "Nereden? – Haberin kaynağını bildirip güvenilirliği pekiştirmek",
+        "Niçin? – Yorum katmak"
+      ],
       "cevap": 3,
       "aciklama": "6. N \"Nereden?\" sorusudur; haberin kaynağını bildirerek güvenilirliği pekiştirir. \"Nedir?\" ise 7. N'dir.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-20",
       "soru": "\"Bunun anlamı nedir, sonucu nedir?\" sorusunu ifade eden \"7. N\" hangi uygulamayla ilişkilidir?",
-      "secenekler": ["Magazin haberciliği", "Haber analizi (news analysis)", "Basın bülteni", "Emir tekrarı", "Sorumsuzca aktarma"],
+      "secenekler": [
+        "Magazin haberciliği",
+        "Haber analizi (news analysis)",
+        "Basın bülteni",
+        "Emir tekrarı",
+        "Sorumsuzca aktarma"
+      ],
       "cevap": 1,
       "aciklama": "7. N (Nedir?), haber analiziyle bilgi yığınlarını ve saptırılmış bilgileri ayıklayıp perde arkasını katarak haberi daha anlaşılır kılmayı amaçlar.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-21",
-      "soru": "Bir iletişim eylemini \"Kim, neyi, kime, hangi kanalla, hangi etkiyle söylüyor?\" sorularıyla tanımlayan ve bunu 1948'de bir makalede dile getiren kimdir?",
-      "secenekler": ["Harold D. Lasswell", "Umberto Eco", "Ferdinand de Saussure", "Van Dijk", "Noam Chomsky"],
+      "soru": "“Bir iletişim eylemini tanımlamanın en uygun yolu şu sorulara yanıt aramakla bulunabilir: ‘Who says what, to whom, through what medium, for what purpose, under what circumstances and what effects’. Bu cümleyi özetle şöyle formüle etmek de olasıdır: ‘Who says What, to Whom, in Which channel, With what effect. (5 W), (Kim neyi, kime, hangi kanalla, hangi etkiyle söylüyor.)’” Bu sözler kime aittir?",
+      "secenekler": [
+        "Harold D. Lasswell",
+        "Umberto Eco",
+        "Ferdinand de Saussure",
+        "Van Dijk",
+        "Noam Chomsky"
+      ],
       "cevap": 0,
       "aciklama": "Bu formül (5 W) Harold D. Lasswell'e aittir.",
-      "onemli": ["4.6"]
+      "onemli": [
+        "4.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "yazim-04-22",
-      "soru": "Ünitede 1K+5N kuralına uymayıp yalnızca 2K+2N formülünü kullandığı belirtilen haber türü hangisidir?",
-      "secenekler": ["Spor", "Polis–adliye", "Ekonomi", "Kültür–sanat", "Magazin"],
-      "cevap": 4,
+      "soru": "5N+1K kuralına uymayan haber türü hangisidir?",
+      "secenekler": [
+        "Magazin",
+        "Spor",
+        "Polis Adliye",
+        "Ekonomi",
+        "Kültür Sanat"
+      ],
+      "cevap": 0,
       "aciklama": "Kitle iletişim araçlarının \"cankurtaranı\" sayılan magazin haberciliği, \"Kim, Kiminle, Nerede, Ne yapıyor?\" (2K+2N) formülünü uygular.",
-      "onemli": ["4.7"]
+      "onemli": [
+        "4.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "yazim-04-23",
       "soru": "Aşağıdakilerden hangisi ünitede sayılan gazetecilik etiğinin temel değerlerinden biri **değildir**?",
-      "secenekler": ["Hakkaniyet", "Adalet", "Önyargıdan uzaklık", "Zarar vermekten kaçınma", "Rakipten önce yayımlama"],
+      "secenekler": [
+        "Hakkaniyet",
+        "Adalet",
+        "Önyargıdan uzaklık",
+        "Zarar vermekten kaçınma",
+        "Rakipten önce yayımlama"
+      ],
       "cevap": 4,
       "aciklama": "Temel etik değerler hakkaniyet, adalet, önyargıdan uzaklık ve zarar vermekten kaçınmadır. Hızlı yayın yayımlama aşamasının konusudur, etik değer olarak sayılmaz.",
-      "onemli": ["4.8"]
+      "onemli": [
+        "4.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-24",
       "soru": "\"Öteki önlemler\" başlığında haber yazarken yapılması önerilenler arasında aşağıdakilerden hangisi **yoktur**?",
-      "secenekler": ["Konuyla ilgili tüm bilgileri aktarmak", "Tartışmalı konularda tarafların görüşlerini bildirmek", "Kaynağın sözlerini tırnak içinde bolca kullanmak", "Haberde olabildiğince çok maddi gerçeğe yer vermek", "Haberi yalnızca tek kaynağa dayandırmak"],
+      "secenekler": [
+        "Konuyla ilgili tüm bilgileri aktarmak",
+        "Tartışmalı konularda tarafların görüşlerini bildirmek",
+        "Kaynağın sözlerini tırnak içinde bolca kullanmak",
+        "Haberde olabildiğince çok maddi gerçeğe yer vermek",
+        "Haberi yalnızca tek kaynağa dayandırmak"
+      ],
       "cevap": 4,
       "aciklama": "Önlemler tüm bilgileri aktarmak, tarafların görüşlerini vermek, gerçek olduğu ileri sürülen açıklamalara yer vermek, tırnaklı alıntıları bolca kullanmak ve maddi gerçeklere yer vermektir.",
-      "onemli": ["4.8"]
+      "onemli": [
+        "4.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-04-25",
-      "soru": "Haberin yazımı ve denetimi tamamlandıktan sonra yapılması gereken iş nedir?",
-      "secenekler": ["Haberi bekletmek", "Haberi hızla yayımlamak", "Haberi patrona okutmak", "Haberi arşivlemek", "Haberi yeniden araştırmak"],
+      "soru": "Haberin, yazımı ve denetimi tamamlandıktan sonra hızla yapılacak iş nedir?",
+      "secenekler": [
+        "Haberi bekletmek",
+        "Haberi yayımlamak",
+        "Haberi patrona okutmak",
+        "Haberi arşivlemek",
+        "Haberi yeniden gözden geçirmek"
+      ],
       "cevap": 1,
       "aciklama": "Yazım ve denetimden sonra haber hızla yayımlanır; doğru ve önemli haberi rakiplerden önce vermek aracın saygınlığını ve etkinliğini artırır.",
-      "onemli": ["5.1"]
+      "onemli": [
+        "5.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "yazim-04-26",
-      "soru": "\"Slow news, no news\" ifadesinin Türkçedeki anlamı aşağıdakilerden hangisidir?",
-      "secenekler": ["Haber yavaşsa, haber yoktur.", "Olmayan haber yavaştır.", "Geciktirilmiş haber, haber değildir.", "Yavaş okunan haber anlaşılır.", "Haber yoksa yavaşla."],
+      "soru": "“Slow news, no news” ifadesi Türkçe’de ne anlama gelmektedir?",
+      "secenekler": [
+        "Haber yavaşsa, haber değildir.",
+        "Haber yavaşsa, haber yoktur.",
+        "Geciktirilmiş haber, haber değildir.",
+        "Olmayan haber yavaştır.",
+        "Geciken haber yoktur."
+      ],
       "cevap": 2,
       "aciklama": "İfade, geciktirilmiş (yavaş) haberin haber değeri taşımadığını anlatır.",
-      "onemli": ["5.2"]
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     }
   ]
 }

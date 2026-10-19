@@ -65,7 +65,8 @@
       "aciklama": "Doğru cevap C: Nurullah Ataç dil eleştirilerini \"Ahfeş\" adıyla yazmış ve Ahfeş'in öyküsünü de anlatmıştır.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-13-02",
@@ -81,7 +82,8 @@
       "aciklama": "Doğru cevap A: Ahfeş derslerini keçiye anlatıp ipini çekerek başını sallatırmış; bu yüzden bir sözü anlamadan onaylayana \"Ahfeş'in keçisi\" denir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-13-03",
@@ -98,7 +100,8 @@
       "onemli": [
         "1.3",
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-13-04",
@@ -114,7 +117,8 @@
       "aciklama": "Doğru cevap B: Kitaba göre yanlışlar, genel tanımla ilkokul mezunu, orta yaş grubundaki hedef kitleye hızla ulaşır ve kısa sürede benimsenir.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-13-05",
@@ -130,169 +134,190 @@
       "aciklama": "Doğru cevap E: Kitap, habercinin kamu görevi ilkelerinden biri olan eğitimin bu yanlışlar yüzünden amacına ulaşamadığını belirtir.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-13-06",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir trafik kazası haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir trafik kazası haberinde yapılmış yanlıştır?",
       "secenekler": [
-        "Adeta kudurmuş gibiydi",
         "Yağmur yağdı böyle oldu",
+        "Adeta kudurmuş gibiydi",
         "Araçtaki 40 milyarı alıp kaçtılar",
         "Bir yangın meydana geldi",
-        "Eğlencenin doruğuna çıkan konuklar"
+        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: \"Yağmur yağdı böyle oldu\" trafik kazası listesindedir; diğerleri cinayet, soygun, yangın ve düğün listelerindendir.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: \"Yağmur yağdı böyle oldu\" trafik kazası listesindedir; diğerleri cinayet, soygun, yangın ve kar yağışı listelerindendir.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "yazim-13-07",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir cinayet haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir cinayet haberinde yapılmış yanlıştır?",
       "secenekler": [
         "Yağmur yağdı böyle oldu",
+        "Adeta kudurmuş gibiydi",
         "Araçtaki 40 milyarı alıp kaçtılar",
         "Bir yangın meydana geldi",
-        "Adeta kudurmuş gibiydi",
-        "Kar yağışı şehir hayatını aksattı"
+        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: \"Adeta kudurmuş gibiydi\" cinayet haberleri listesindedir.",
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: \"Adeta kudurmuş gibiydi\" cinayet haberleri listesindedir.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "yazim-13-08",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir soygun haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir soygun haberinde yapılmış yanlıştır?",
       "secenekler": [
-        "Araçtaki 40 milyarı alıp kaçtılar",
         "Yağmur yağdı böyle oldu",
         "Adeta kudurmuş gibiydi",
+        "Araçtaki 40 milyarı alıp kaçtılar",
         "Bir yangın meydana geldi",
-        "Fenalık geçiren ailesini sevenleri teselli etti"
+        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi"
       ],
-      "cevap": 0,
-      "aciklama": "Doğru cevap A: \"Araçtaki 40 milyarı alıp kaçtılar\" soygun haberleri listesindedir.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Araçtaki 40 milyarı alıp kaçtılar\" soygun haberleri listesindedir.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "yazim-13-09",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir yangın haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir yangın haberinde yapılmış yanlıştır?",
       "secenekler": [
         "Yağmur yağdı böyle oldu",
         "Adeta kudurmuş gibiydi",
         "Araçtaki 40 milyarı alıp kaçtılar",
-        "Eğlencenin doruğuna çıkan konuklar",
-        "Bir yangın meydana geldi"
+        "Bir yangın meydana geldi",
+        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: \"Bir yangın meydana geldi\" yangın haberleri listesindedir.",
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: \"Bir yangın meydana geldi\" yangın haberleri listesindedir.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "yazim-13-10",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir kar yağışı haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir kar yağışı haberinde yapılmış yanlıştır?",
       "secenekler": [
         "Yağmur yağdı böyle oldu",
         "Adeta kudurmuş gibiydi",
-        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi",
         "Araçtaki 40 milyarı alıp kaçtılar",
-        "Bir yangın meydana geldi"
+        "Bir yangın meydana geldi",
+        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Bu ifade kar yağışı haberleri listesindedir.",
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: Bu ifade kar yağışı haberleri listesindedir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "yazim-13-11",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir düğün haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir düğün haberinde yapılmış yanlıştır?",
       "secenekler": [
-        "Anadolu'dan kaçırılan Osmanlı mozaikleri yuvasına döndü",
-        "Fenalık geçiren ailesini sevenleri teselli etti",
         "Eğlencenin doruğuna çıkan konuklar",
-        "Kar yağışı şehir hayatını aksattı",
-        "On bin hektar alanındaki ağaçlar hasar gördü"
-      ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: \"Eğlencenin doruğuna çıkan konuklar\" düğün haberleri listesindedir; diğerleri açılış, cenaze, kar yağışı ve yangın listelerindendir.",
-      "onemli": [
-        "2.6"
-      ]
-    },
-    {
-      "id": "yazim-13-12",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir açılış töreni haberinde yapılmış yanlış olarak yer alır?",
-      "secenekler": [
-        "Anadolu'dan kaçırılan Osmanlı mozaikleri yuvasına döndü",
-        "Eğlencenin doruğuna çıkan konuklar",
+        "Anadolu’dan kaçırılan Osmanlı mozaikleri yuvasına döndü",
         "Fenalık geçiren ailesini sevenleri teselli etti",
         "Kar yağışı şehir hayatını aksattı",
         "On bin hektar alanındaki ağaçlar hasar gördü"
       ],
       "cevap": 0,
-      "aciklama": "Doğru cevap A: Bu ifade açılış töreni haberleri listesindedir.",
+      "aciklama": "Doğru cevap A: \"Eğlencenin doruğuna çıkan konuklar\" düğün haberleri listesindedir; diğerleri açılış, cenaze, kar yağışı ve yangın listelerindendir.",
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
+    },
+    {
+      "id": "yazim-13-12",
+      "soru": "Aşağıdakilerden hangisi bir açılış töreni haberinde yapılmış yanlıştır?",
+      "secenekler": [
+        "Eğlencenin doruğuna çıkan konuklar",
+        "Anadolu’dan kaçırılan Osmanlı mozaikleri yuvasına döndü",
+        "Fenalık geçiren ailesini sevenleri teselli etti",
+        "Kar yağışı şehir hayatını aksattı",
+        "On bin hektar alanındaki ağaçlar hasar gördü"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Bu ifade açılış töreni haberleri listesindedir.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "yazim-13-13",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir cenaze töreni haberinde yapılmış yanlış olarak yer alır?",
+      "soru": "Aşağıdakilerden hangisi bir cenaze töreni haberinde yapılmış yanlıştır?",
       "secenekler": [
         "Eğlencenin doruğuna çıkan konuklar",
-        "Anadolu'dan kaçırılan Osmanlı mozaikleri yuvasına döndü",
-        "Kar yağışı şehir hayatını aksattı",
+        "Anadolu’dan kaçırılan Osmanlı mozaikleri yuvasına döndü",
         "Fenalık geçiren ailesini sevenleri teselli etti",
+        "Kar yağışı şehir hayatını aksattı",
         "On bin hektar alanındaki ağaçlar hasar gördü"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Bu ifade cenaze töreni haberleri listesindedir.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Bu ifade cenaze töreni haberleri listesindedir.",
       "onemli": [
         "2.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "yazim-13-14",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir trafik kazası haberinde yapılmış yanlışlar arasında **yer almaz**?",
+      "soru": "Aşağıdakilerden hangisi bir trafik kazası haberinde yapılmış yanlış değildir?",
       "secenekler": [
         "Arabasını yaptırırken yakalandı",
-        "İki sevgilinin güzel başladıkları gece hüzünle bitti",
         "Aşırı hız bir can daha aldı",
         "Katil araba kayıp",
-        "Trafik canavarı işbaşında"
+        "Trafik canavarı iş başında",
+        "İki sevgilinin güzel başladıkları gece hüzünle bitti"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: \"İki sevgilinin güzel başladıkları gece hüzünle bitti\" cinayet haberleri listesindedir; diğerleri trafik kazası listesindendir.",
+      "cevap": 4,
+      "aciklama": "Doğru cevap E: \"İki sevgilinin güzel başladıkları gece hüzünle bitti\" cinayet haberleri listesindedir; diğerleri trafik kazası listesindendir.",
       "onemli": [
         "2.1",
         "2.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "yazim-13-15",
-      "soru": "Aşağıdakilerden hangisi kitaptaki listede bir cinayet haberinde yapılmış yanlışlar arasında **yer almaz**?",
+      "soru": "Aşağıdakilerden hangisi bir cinayet haberinde yapılmış yanlış değildir?",
       "secenekler": [
         "Olay sonrası yapılan incelemelerin ardından",
         "Otopark anlaşmazlığı yüzünden çıkan kavga",
+        "Kafasına vurulan darbeyle etkisizleştirildi",
         "Yanlış cinayet",
-        "Başına aldığı kurşun darbesiyle",
-        "Kafasına vurulan darbeyle etkisizleştirildi"
+        "Başına aldığı kurşun darbesiyle"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: \"Kafasına vurulan darbeyle etkisizleştirildi\" soygun haberleri listesindedir.",
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: \"Kafasına vurulan darbeyle etkisizleştirildi\" soygun haberleri listesindedir.",
       "onemli": [
         "2.2",
         "2.3"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "yazim-13-16",
@@ -308,7 +333,8 @@
       "aciklama": "Doğru cevap B: Bu ifadeler yoruma açık yakıştırmalardır; 10. ünitede de trafik haberlerinde bu tür yakıştırmaların yapılmaması gerektiği belirtilmişti.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "yazim-13-17",
@@ -324,7 +350,8 @@
       "aciklama": "Doğru cevap D: Yaralı hastaneye kaldırılır; gözaltı ve tutuklama farklı işlemlerdir; \"belli olmayan bir sebepten dolayı\" ise aynı anlamı tekrarlar.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

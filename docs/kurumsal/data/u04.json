@@ -1,19 +1,58 @@
 {
   "unite": 4,
   "kartlar": [
-    { "on": "Strateji sözcüğünün kökü", "arka": "Yunanca strategos: askerî sevk ve idare sanatı." },
-    { "on": "Strateji", "arka": "Kurumun uzun vadeli amaçları için izlediği genel yönelim, temel ilkeler ve genel kararlar bütünü." },
-    { "on": "İletişim stratejisi neyi analiz eder?", "arka": "Kimlik (kim olduğu), vizyon (nasıl algılanmak istediği) ve itibar (şu an nasıl algılandığı); aradaki farkı kapatmaya çalışır." },
-    { "on": "İtibar", "arka": "Paydaşların zihninde zamanla biriken genel değerlendirme; tek bir olayla oluşmaz, sürdürmek de zordur." },
-    { "on": "Kurumsal itibar", "arka": "Paydaşların kurumun geçmiş ve geleceğine dair kolektif değerlendirmesi; soyut özvarlık, krizde güven kalkanı." },
-    { "on": "İtibar yönetimini PR/reklamdan ayıran", "arka": "Kurumun eylemleri ile söylemleri arasında tutarlılık sağlayan bütüncül bir yönetim fonksiyonu olması." },
-    { "on": "Van Riel ve Fombrun: kimlik ve imaj", "arka": "Kimlik = kurumun öz değerlendirmesi.\nİmaj = dış paydaşların algısı." },
-    { "on": "RepTrak", "arka": "Fombrun'un itibar ölçüm modeli (eski adı Reputation Quotient); itibarı ampirik olarak ölçülebilir kıldı." },
-    { "on": "ESG", "arka": "Çevresel, Sosyal ve Kurumsal Yönetişim ilkeleri; itibar yönetimini C-suite gündemine taşıdı." },
-    { "on": "Stratejik niyet (strategic intent)", "arka": "Mevcut itibar ile kurumsal vizyon arasındaki farktan (itibar boşluğu) doğan stratejik yön." },
-    { "on": "Üçlü saç ayağı", "arka": "Kurumsal yönetim, kurumsal sürdürülebilirlik ve kurumsal itibar." },
-    { "on": "Strateji oluşturmanın üç ilkesi", "arka": "Planlı + emergent süreçlerin bileşimi; genel bir yönelim; kurum–çevre uyumu (best fit)." },
-    { "on": "Strateji / program / taktik", "arka": "Strateji: 3–5 yıl, konumlanma.\nProgram: yıllık kampanya.\nTaktik: anlık araç (bülten, gönderi)." }
+    {
+      "on": "Strateji sözcüğünün kökü",
+      "arka": "Yunanca strategos: askerî sevk ve idare sanatı."
+    },
+    {
+      "on": "Strateji",
+      "arka": "Kurumun uzun vadeli amaçları için izlediği genel yönelim, temel ilkeler ve genel kararlar bütünü."
+    },
+    {
+      "on": "İletişim stratejisi neyi analiz eder?",
+      "arka": "Kimlik (kim olduğu), vizyon (nasıl algılanmak istediği) ve itibar (şu an nasıl algılandığı); aradaki farkı kapatmaya çalışır."
+    },
+    {
+      "on": "İtibar",
+      "arka": "Paydaşların zihninde zamanla biriken genel değerlendirme; tek bir olayla oluşmaz, sürdürmek de zordur."
+    },
+    {
+      "on": "Kurumsal itibar",
+      "arka": "Paydaşların kurumun geçmiş ve geleceğine dair kolektif değerlendirmesi; soyut özvarlık, krizde güven kalkanı."
+    },
+    {
+      "on": "İtibar yönetimini PR/reklamdan ayıran",
+      "arka": "Kurumun eylemleri ile söylemleri arasında tutarlılık sağlayan bütüncül bir yönetim fonksiyonu olması."
+    },
+    {
+      "on": "Van Riel ve Fombrun: kimlik ve imaj",
+      "arka": "Kimlik = kurumun öz değerlendirmesi.\nİmaj = dış paydaşların algısı."
+    },
+    {
+      "on": "RepTrak",
+      "arka": "Fombrun'un itibar ölçüm modeli (eski adı Reputation Quotient); itibarı ampirik olarak ölçülebilir kıldı."
+    },
+    {
+      "on": "ESG",
+      "arka": "Çevresel, Sosyal ve Kurumsal Yönetişim ilkeleri; itibar yönetimini C-suite gündemine taşıdı."
+    },
+    {
+      "on": "Stratejik niyet (strategic intent)",
+      "arka": "Mevcut itibar ile kurumsal vizyon arasındaki farktan (itibar boşluğu) doğan stratejik yön."
+    },
+    {
+      "on": "Üçlü saç ayağı",
+      "arka": "Kurumsal yönetim, kurumsal sürdürülebilirlik ve kurumsal itibar."
+    },
+    {
+      "on": "Strateji oluşturmanın üç ilkesi",
+      "arka": "Planlı + emergent süreçlerin bileşimi; genel bir yönelim; kurum–çevre uyumu (best fit)."
+    },
+    {
+      "on": "Strateji / program / taktik",
+      "arka": "Strateji: 3–5 yıl, konumlanma.\nProgram: yıllık kampanya.\nTaktik: anlık araç (bülten, gönderi)."
+    }
   ],
   "sorular": [
     {
@@ -28,7 +67,10 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Bu, kitabın stratejik iletişim tanımıdır.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-02",
@@ -42,21 +84,28 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Strategos askerî sevk ve idare sanatıdır; strateji uzun vadeli yönelimdir. Başarısı sabır ve kurumsal değerlerle tutarlılık ister.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-03",
-      "soru": "İletişim stratejisinin geliştirilmesinde aşağıdakilerden hangilerinin birlikte değerlendirilmesi önemlidir?",
+      "soru": "İletişim stratejisinin geliştirilmesinde aşağıdakilerden hangisinin birlikte değerlendirilmesi önemlidir?",
       "secenekler": [
-        "Üretim kapasitesi, çalışan sayısı ve satış hacmi",
+        "Kurumun üretim kapasitesi, çalışan sayısı ve satış hacmi",
+        "Kurum kimliği, vizyonu ve paydaşların kuruma ilişkin algısı",
         "Rakiplerin reklam bütçeleri, ürün fiyatları ve satış kanalları",
-        "Yalnızca sosyal medya görünürlüğü",
-        "Çalışanların bireysel iletişim tercihleri",
-        "Kurum kimliği, vizyonu ve paydaşların kuruma ilişkin algısı"
+        "Kurumun yalnızca sosyal medya görünürlüğü",
+        "Çalışanların bireysel iletişim tercihleri"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: İletişim stratejisi kimliği (kim olduğu), vizyonu (nasıl algılanmak istediği) ve itibarı (mevcut algı) analiz ederek aradaki farkı kapatmaya çalışır.",
-      "onemli": ["1.3"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İletişim stratejisi kimliği (kim olduğu), vizyonu (nasıl algılanmak istediği) ve itibarı (mevcut algı) analiz ederek aradaki farkı kapatmaya çalışır.",
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "kurumsal-04-04",
@@ -70,77 +119,101 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Stratejist, yansıtıcı yaklaşımla kuruma ayna tutar ve aynı zamanda kurumun stratejisini dışarıya başarıyla anlatır.",
-      "onemli": ["1.4"]
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-05",
-      "soru": "İtibarı diğer algı biçimlerinden ayıran temel özellik aşağıdakilerden hangisidir?",
+      "soru": "İtibarın diğer algı biçimlerinden ayrılan temel özelliklerinden biri aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Tek bir olayla hızla ortaya çıkması",
-        "Sadece kurumun kendi mesajlarıyla şekillenmesi",
-        "Zaman içinde deneyim, tutarlılık ve paydaş beklentilerinin karşılanmasıyla oluşması",
+        "Tek bir olay sonucunda kısa sürede oluşabilmesi",
+        "Yalnızca kurumun kendi iletişim faaliyetleriyle belirlenmesi",
         "Esas olarak medya görünürlüğüne dayanması",
-        "Yalnızca kriz dönemlerinde önem kazanması"
+        "Zaman içinde deneyim, tutarlılık ve paydaş beklentilerinin karşılanmasıyla oluşması",
+        "Sadece kriz dönemlerinde önem kazanması"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: İtibar anlık ya da tekil bir olayla oluşmaz; deneyim, şeffaflık, tutarlılık ve beklentilerin karşılanmasının uzun vadeli bileşkesidir.",
-      "onemli": ["1.5"]
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: İtibar anlık ya da tekil bir olayla oluşmaz; deneyim, şeffaflık, tutarlılık ve beklentilerin karşılanmasının uzun vadeli bileşkesidir.",
+      "onemli": [
+        "1.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "kurumsal-04-06",
-      "soru": "Kurumsal itibar ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Kurumsal itibarın oluşturulması ve sürdürülmesiyle ilgili aşağıdakilerden hangisi doğrudur?",
       "secenekler": [
-        "Paydaşların kurumun geçmiş performansı ve gelecekteki niteliklerine dair kolektif değerlendirmesidir.",
-        "Soyut (intangible) bir özvarlıktır.",
-        "Kriz anlarında kurumu koruyan bir güven kalkanı işlevi görür.",
-        "Kısa süreli bir kampanyayla kalıcı olarak oluşturulabilir.",
-        "Sürdürülmesi tutarlı ve güvenilir bir performans gerektirir."
+        "İtibar yalnızca kurumun medya görünürlüğüne bağlıdır.",
+        "İtibar kısa süreli iletişim kampanyalarıyla kalıcı olarak oluşturulabilir.",
+        "İtibarın sürdürülmesi, kurumun tutarlı ve güvenilir bir performans göstermesini gerektirir.",
+        "İtibar yalnızca müşterilerin değerlendirmelerinden oluşur.",
+        "İtibar yönetimi yalnızca kriz dönemlerinde önem kazanır."
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: İtibar kısa kampanyalarla kalıcı biçimde oluşturulamaz; zamanla birikir ve tutarlı performansla sürdürülür.",
-      "onemli": ["1.5", "1.6"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: İtibar zamanla birikir; sürdürülmesi kurumun tutarlı ve güvenilir bir performans göstermesine bağlıdır. Kısa süreli kampanyalarla kalıcı itibar kurulamaz, itibar yalnızca medya görünürlüğüne ya da müşteri yargılarına indirgenemez ve yalnızca krizde önem kazanan bir şey de değildir.",
+      "onemli": [
+        "1.5",
+        "1.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 11
     },
     {
       "id": "kurumsal-04-07",
-      "soru": "Kurumsal itibar neden kurum açısından önemli bir soyut varlık olarak değerlendirilir?",
+      "soru": "Kurumsal itibar neden kurum açısından önemli bir soyut varlık olarak değerlendirilmektedir?",
       "secenekler": [
         "Kurumun fiziksel altyapısını doğrudan oluşturduğu için",
+        "Kurumun yalnızca reklam maliyetlerini azalttığı için",
         "Paydaşların kuruma ilişkin değerlendirmelerini ve güvenini etkilediği için",
-        "Yalnızca reklam maliyetlerini azalttığı için",
         "Kurumun tüm operasyonel faaliyetlerinin yerini aldığı için",
-        "Yalnızca finansal performansı belirlediği için"
+        "Sadece finansal performansı belirlediği için"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Kurumsal itibar paydaşların güvenini ve değerlendirmesini belirler; bu yüzden krizde güven kalkanıdır.",
-      "onemli": ["1.6"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kurumsal itibar paydaşların güvenini ve değerlendirmesini belirler; bu yüzden krizde güven kalkanıdır.",
+      "onemli": [
+        "1.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "kurumsal-04-08",
-      "soru": "İtibar yönetimini yalnızca halkla ilişkiler ya da reklam faaliyetlerinden ayıran temel özellik nedir?",
+      "soru": "İtibar yönetimini yalnızca halkla ilişkiler veya reklam faaliyetlerinden ayıran temel özellik aşağıdakilerden hangisidir?",
       "secenekler": [
+        "Kurumun eylemleri ile söylemleri arasında tutarlılık sağlamaya yönelik bütüncül bir yaklaşım olması",
         "Yalnızca olumlu medya haberleri üretmeye odaklanması",
-        "Sadece kriz anında devreye girmesi",
-        "Ürün ve hizmetlerle hiçbir bağının olmaması",
-        "Yalnızca dış paydaşlarla iletişimi kapsaması",
-        "Kurumun eylemleri ile söylemleri arasında tutarlılık sağlayan bütüncül bir yönetim fonksiyonu olması"
+        "Sadece kriz ortaya çıktığında uygulanması",
+        "Kurumun ürün ve hizmetlerinden bağımsız yürütülmesi",
+        "Yalnızca dış paydaşlarla iletişimi kapsaması"
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: İtibar yönetimi proaktif ve reaktif süreçleri kapsayan, eylem–söylem tutarlılığını sağlayan bütüncül bir fonksiyondur.",
-      "onemli": ["1.7"]
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: İtibar yönetimi proaktif ve reaktif süreçleri kapsayan, eylem–söylem tutarlılığını sağlayan bütüncül bir fonksiyondur.",
+      "onemli": [
+        "1.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "kurumsal-04-09",
-      "soru": "Van Riel ve Fombrun'a göre bir kurumun \"kendi kendini nasıl değerlendirdiği\" ile \"dış paydaşlarca nasıl algılandığı\" sırasıyla hangi kavramlarla ifade edilir?",
+      "soru": "Bir kurumun \"kendi kendisini nasıl değerlendirdiği\" ile \"dış paydaşlar tarafından nasıl algılandığı\" kavramları sırasıyla aşağıdakilerden hangisinde doğru verilmiştir?",
       "secenekler": [
         "İmaj – Kimlik",
-        "Kimlik – İmaj",
         "İtibar – Kültür",
+        "Kimlik – İmaj",
         "Vizyon – Misyon",
         "Taktik – Strateji"
       ],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Kimlik kurumun öz değerlendirmesi (öz algı), imaj ise dış paydaşların algısıdır. A seçeneği sırayı tersine çevirir.",
-      "onemli": ["1.8"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kimlik kurumun öz değerlendirmesi (öz algı), imaj ise dış paydaşların algısıdır. A seçeneği sırayı tersine çevirir.",
+      "onemli": [
+        "1.8"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "kurumsal-04-10",
@@ -154,35 +227,46 @@
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: İtibar; yönetim kalitesi, ürün standartları, finansal sağlamlık, yatırım değeri, kaynak yönetimi, topluma sorumluluk, yenilikçilik ve nitelikli insan kaynağı gibi kriterlerin bileşkesidir.",
-      "onemli": ["1.9"]
+      "onemli": [
+        "1.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-11",
-      "soru": "Dijital ve sosyal medyanın yaygınlaşması itibar yönetiminin stratejik önemini hangi yolla artırmıştır?",
+      "soru": "Dijital medya ve sosyal medyanın yaygınlaşması, itibar yönetiminin stratejik önemini aşağıdakilerden hangisi üzerinden artırmıştır?",
       "secenekler": [
-        "Kurumların paydaşlarla doğrudan iletişimini zorlaştırarak",
-        "Kurumsal iletişimi yalnızca geleneksel medyaya bağımlı kılarak",
-        "Bireysel eleştiri ve krizlerin kısa sürede geniş kitlelere ulaşıp hızlı bir itibar baskısı oluşturmasıyla",
-        "İtibarın yalnızca reklamla yönetilebilmesini sağlayarak",
-        "İtibarın finansal kararlarla ilişkisini azaltarak"
+        "Kurumların paydaşlarla doğrudan iletişim kurmasını zorlaştırması",
+        "Kurumsal iletişim faaliyetlerinin yalnızca geleneksel medyaya bağımlı hale gelmesi",
+        "Kurumların itibarlarını artık yalnızca reklam yoluyla yönetebilmesi",
+        "Bireysel eleştirilerin ve krizlerin kısa sürede geniş kitlelere ulaşabilmesi ve kurum üzerinde hızlı bir itibar baskısı oluşturabilmesi",
+        "Kurumsal itibarın finansal ve yönetsel kararlarla ilişkisinin azalması"
       ],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Bugün bir bireysel eleştiri bile önce sosyal medyada sonra genel medyada ilgi uyandırabilir; bu yüzden itibarı sürdürmek zorlaşmıştır.",
-      "onemli": ["1.10"]
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Bugün bir bireysel eleştiri bile önce sosyal medyada sonra genel medyada ilgi uyandırabilir; bu yüzden itibarı sürdürmek zorlaşmıştır.",
+      "onemli": [
+        "1.10"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "kurumsal-04-12",
-      "soru": "İtibar yönetiminin hem akademide hem iş dünyasında ayrı bir uzmanlık alanına dönüşmesinde hangi gelişme etkili olmuştur?",
+      "soru": "İtibar yönetiminin akademik ve profesyonel alanda önem kazanmasında aşağıdakilerden hangisi etkili olmuştur?",
       "secenekler": [
         "Kurumların fiziksel varlıklarının öneminin tamamen ortadan kalkması",
-        "Halkla ilişkiler faaliyetlerinin kurumlarda sona ermesi",
-        "Kurumsal iletişimin yalnızca reklama indirgenmesi",
         "Dijitalleşme, küreselleşme ve soyut varlıkların kurumsal değer açısından önem kazanması",
+        "Halkla ilişkiler faaliyetlerinin kurumlarda tamamen sona ermesi",
+        "Kurumsal iletişimin yalnızca reklam faaliyetlerine indirgenmesi",
         "Kurumların paydaşlarla iletişim ihtiyacının azalması"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Kitabın metnine göre küreselleşme, dijitalleşme ve marka değeri, itibar, güven gibi soyut varlıkların piyasa değerini belirler hâle gelmesi etkili olmuştur. Not: Kitabın ünite sonu cevap anahtarı bu soruda \"reklama indirgenme\" seçeneğini gösterir; bu, metinle çelişir. Metin esas alınmıştır.",
-      "onemli": ["2.1"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Kitabın metnine göre küreselleşme, dijitalleşme ve marka değeri, itibar, güven gibi soyut varlıkların piyasa değerini belirler hâle gelmesi etkili olmuştur. Not: Kitabın ünite sonu cevap anahtarı D şıkkını (\"Kurumsal iletişimin yalnızca reklam faaliyetlerine indirgenmesi\") gösteriyor; kitabın metnine göre doğrusu B şıkkıdır. Metin esas alınmıştır.",
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 12
     },
     {
       "id": "kurumsal-04-13",
@@ -196,7 +280,10 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Fombrun'un RepTrak modeli (eski adıyla Reputation Quotient) itibarı ölçülebilir kılmıştır.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-14",
@@ -210,7 +297,10 @@
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Krizlerin saniyeler içinde küreselleşmesi (iptal kültürü, boykot, linç) ve ESG ilkeleri itibar yönetimini C-suite gündemine taşımıştır. Fiziksel kapasite bunlardan biri değildir.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-15",
@@ -224,7 +314,10 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: İtibar direktörlükleri gibi bağımsız birimler kurulur; ABD ve İngiltere'de yönetim kuruluna ve CEO'ya raporlayan itibar yöneticileri çalışır.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-16",
@@ -238,21 +331,28 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Raporlarda itibar riski; mali riskler ve siber güvenlik riskleriyle aynı ağırlıkta, hem tehdit hem fırsat olarak değerlendirilir.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-17",
-      "soru": "Kurumun bugün paydaşlarca nasıl görüldüğü (itibar) ile ileride nasıl görünmek istediği (vizyon) arasındaki mesafeden yola çıkılarak belirlenen stratejik yön hangi kavramla anılır?",
+      "soru": "Bir kurumun mevcut paydaş algısı (itibar) ile gelecekte ulaşmak istediği konum (vizyon) arasındaki farkı analiz ederek iletişim hedeflerini belirleme sürecine ne ad verilir?",
       "secenekler": [
-        "Taktiksel iletişim",
-        "Kriz iletişimi",
-        "Ağ tipi örgütlenme",
-        "Stratejik niyet (strategic intent)",
-        "Kurumsal reklamcılık"
+        "Taktiksel İletişim",
+        "Stratejik Niyet (Strategic Intent)",
+        "Kriz İletişimi",
+        "Kurumsal Reklamcılık",
+        "Ağ Tipi Örgütlenme"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: İtibar boşluğu analizi stratejik niyeti belirler (Cornelissen, 2020).",
-      "onemli": ["3.1"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: İtibar boşluğu analizi stratejik niyeti belirler (Cornelissen, 2020).",
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "kurumsal-04-18",
@@ -266,7 +366,10 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Örtüşme varsa strateji olumlu algıyı pekiştirir; sapma ya da olumsuz algı varsa kapsamlı kampanya ve programlar devreye girer.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-19",
@@ -280,21 +383,29 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Kurumsal yönetim (şeffaflık, hesap verebilirlik), kurumsal sürdürülebilirlik ve kurumsal itibar birbirini besleyen bir bütündür.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-20",
-      "soru": "Aşağıdakilerden hangisi strateji oluşturma süreçlerine ilişkin üzerinde uzlaşılan temel ilkelerden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi strateji oluşturma süreçlerine dair üzerinde uzlaşılan temel ilkelerden biri değildir?",
       "secenekler": [
-        "Strateji hem planlı hem kendiliğinden gelişen süreçlerin bileşimidir.",
-        "Strateji kurum ile dış çevresi arasındaki uyumu sağlar.",
+        "Strateji hem planlı hem de kendiliğinden gelişen (emergent) süreçlerin bileşimidir.",
+        "Strateji sadece günlük ve anlık taktiklerden oluşur.",
+        "Strateji kurum ile dış çevresi arasındaki uyumu (fit) sağlar.",
         "Strateji kurumun uzun vadeli yönelimini ifade eder.",
-        "Strateji yalnızca günlük ve anlık taktiklerden oluşur.",
-        "Strateji çevresel fırsat ve tehditlere karşı esnek olabilir."
+        "Strateji çevresel fırsat ve tehditlere karşı esnek/adaptif olabilir."
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Strateji yalnızca taktik ya da plan değildir; genel bir yönelimdir. Taktikler stratejiye tabidir.",
-      "onemli": ["4.1", "4.6"]
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Strateji yalnızca taktik ya da plan değildir; genel bir yönelimdir. Taktikler stratejiye tabidir.",
+      "onemli": [
+        "4.1",
+        "4.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "kurumsal-04-21",
@@ -308,21 +419,29 @@
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Bunlar emergent süreçlerdir. Yıllık kurgulanan ve bütçelenen itibar, sosyal sorumluluk ve sponsorluk kampanyaları ise planlı süreçlerdir.",
-      "onemli": ["4.2", "4.3"]
+      "onemli": [
+        "4.2",
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-22",
       "soru": "Strateji ile taktik arasındaki temel fark aşağıdakilerden hangisidir?",
       "secenekler": [
         "Strateji yalnızca iletişim alanında kullanılır.",
-        "Taktik stratejiden daha uzun vadelidir.",
+        "Taktik, stratejiden daha uzun vadeli bir yaklaşımı ifade eder.",
+        "Strateji uzun vadeli amaç ve yönelimleri, taktik ise daha kısa vadeli uygulamaları ifade eder.",
         "Strateji yalnızca kriz dönemlerinde uygulanır.",
-        "Taktik kurumun değerlerinden bağımsız belirlenir.",
-        "Strateji uzun vadeli amaç ve yönelimleri, taktik ise kısa vadeli uygulamaları ifade eder."
+        "Taktik, kurumun temel değerlerinden bağımsız olarak belirlenir."
       ],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Strateji 3–5 yıllık yönelim ve konumlanmadır; taktik basın bülteni, sosyal medya gönderisi gibi kısa vadeli araçtır.",
-      "onemli": ["4.4"]
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Strateji 3–5 yıllık yönelim ve konumlanmadır; taktik basın bülteni, sosyal medya gönderisi gibi kısa vadeli araçtır.",
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "kurumsal-04-23",
@@ -336,7 +455,10 @@
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Yıllık kampanya bir programdır. Sürdürülebilirlik odaklı itibar inşası stratejiye, basın bülteni ise taktiğe örnektir.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-04-24",
@@ -350,7 +472,28 @@
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Strateji, misyon–vizyon ile çevredeki fırsat ve tehditler arasında en iyi stratejik uyumu (best fit) yakalama sürecidir.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
+    },
+    {
+      "id": "kurumsal-04-25",
+      "soru": "Van Riel ve Fombrun'un yaklaşımına göre kurum kimliği ve kurum imajı arasındaki ilişki aşağıdakilerden hangisinde doğru verilmiştir?",
+      "secenekler": [
+        "Kimlik dış paydaşların algısı, imaj ise kurumun öz değerlendirmesidir.",
+        "Kimlik ve imaj aynı kavramın farklı adlarıdır.",
+        "Kimlik kurumun öz değerlendirmesini, imaj ise dış paydaşların kuruma ilişkin algısını ifade eder.",
+        "Kimlik kurumun geçmişini, imaj ise geleceğini ifade eder.",
+        "Kimlik çalışanlarla, imaj ise yalnızca müşterilerle ilişkilidir."
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Van Riel ve Fombrun'a göre kimlik kurumun kendini nasıl değerlendirdiğini (öz algı), imaj ise dış paydaşların kurumu nasıl algıladığını anlatır. A seçeneği iki kavramın yerini değiştirmiştir.",
+      "onemli": [
+        "1.8"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     }
   ]
 }

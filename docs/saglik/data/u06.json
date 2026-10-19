@@ -1,34 +1,77 @@
 {
   "unite": 6,
   "kartlar": [
-    { "on": "1970'lerde arz–talep değişimi", "arka": "Önce talebi arz yaratıyordu; 70'lerle birlikte sağlık hizmeti arzını talep belirlemeye başladı." },
-    { "on": "Küresel sermayenin sağlığa bakışı (70'ler)", "arka": "Yeni bir artı değer elde etme alanı; talebin boyutunu artırmaya odaklanıldı." },
-    { "on": "Washington Uzlaşması", "arka": "1980'ler başı, Dünya Bankası ve IMF'nin yapısal uyum politikaları: maliyet çok yüksek, kriz kapıda, reform zorunlu." },
-    { "on": "Dünya Bankası", "arka": "Uluslararası İmar ve Kalkınma Bankası; 1944 Bretton Woods ile 1946'da kuruldu, aynı yıl BM ihtisas kuruluşu oldu; ekonomik işlevli." },
-    { "on": "24 Ocak 1980 kararları", "arka": "Sağlıkta süreci tersine çeviren dönüm noktası; teşviklerle özel hastane sayısı 80'lerin sonunda patladı." },
-    { "on": "Reform dönemleri", "arka": "1980–2002: teorik hazırlık dönemi.\n2002–2003 sonrası: uygulama dönemi / Sağlıkta Dönüşüm Programı." },
-    { "on": "Reformun tamamlanması", "arka": "1 Ocak 2012: 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Yasası + 663 sayılı KHK." },
-    { "on": "1961 ve 1982 Anayasası (Soyer)", "arka": "1961: sosyal devletçi, devlet sorumlu.\n1982: devlet düzenleyici; özel kesimden yararlanma; ilk kez sağlık sigortası ve katılım payı." },
-    { "on": "3359 sayılı kanun (1987)", "arka": "Sağlık Hizmetleri Temel Kanunu: kamu–özel aynı yaklaşım, kamu kuruluşları işletme, hizmetler fiyatlandırıldı; bazı maddeleri Anayasa Mahkemesi'nce iptal." },
-    { "on": "Sağlık Projeleri", "arka": "İkraz Anlaşması 1990; 1. proje 1991; 2. proje 1994. Belek: esas amaç sağlık reformları." },
-    { "on": "Reformun basamakları", "arka": "1. basamak: aile hekimliği.\n2. basamak: hastanelerin özerkleştirilmesi.\n3. basamak (finansman): sağlık sigortası." },
-    { "on": "Sağlık işletmeciliği (Waitzkin)", "arka": "Büyük özel kuruluşların yönetiminde ve finansal liderliğinde verilen sağlık hizmeti; ABD'de yavaşlayınca gelişmekte olan ülkelere ihraç." },
-    { "on": "2001 Krizi ve sağlık", "arka": "Kamusal harcamalarda çalışan ve yoksul aleyhine olumsuzluk; bulaşıcı ve psikiyatrik hastalıklarda artış (Hamzaoğlu)." }
+    {
+      "on": "1970'lerde arz–talep değişimi",
+      "arka": "Önce talebi arz yaratıyordu; 70'lerle birlikte sağlık hizmeti arzını talep belirlemeye başladı."
+    },
+    {
+      "on": "Küresel sermayenin sağlığa bakışı (70'ler)",
+      "arka": "Yeni bir artı değer elde etme alanı; talebin boyutunu artırmaya odaklanıldı."
+    },
+    {
+      "on": "Washington Uzlaşması",
+      "arka": "1980'ler başı, Dünya Bankası ve IMF'nin yapısal uyum politikaları: maliyet çok yüksek, kriz kapıda, reform zorunlu."
+    },
+    {
+      "on": "Dünya Bankası",
+      "arka": "Uluslararası İmar ve Kalkınma Bankası; 1944 Bretton Woods ile 1946'da kuruldu, aynı yıl BM ihtisas kuruluşu oldu; ekonomik işlevli."
+    },
+    {
+      "on": "24 Ocak 1980 kararları",
+      "arka": "Sağlıkta süreci tersine çeviren dönüm noktası; teşviklerle özel hastane sayısı 80'lerin sonunda patladı."
+    },
+    {
+      "on": "Reform dönemleri",
+      "arka": "1980–2002: teorik hazırlık dönemi.\n2002–2003 sonrası: uygulama dönemi / Sağlıkta Dönüşüm Programı."
+    },
+    {
+      "on": "Reformun tamamlanması",
+      "arka": "1 Ocak 2012: 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Yasası + 663 sayılı KHK."
+    },
+    {
+      "on": "1961 ve 1982 Anayasası (Soyer)",
+      "arka": "1961: sosyal devletçi, devlet sorumlu.\n1982: devlet düzenleyici; özel kesimden yararlanma; ilk kez sağlık sigortası ve katılım payı."
+    },
+    {
+      "on": "3359 sayılı kanun (1987)",
+      "arka": "Sağlık Hizmetleri Temel Kanunu: kamu–özel aynı yaklaşım, kamu kuruluşları işletme, hizmetler fiyatlandırıldı; bazı maddeleri Anayasa Mahkemesi'nce iptal."
+    },
+    {
+      "on": "Sağlık Projeleri",
+      "arka": "İkraz Anlaşması 1990; 1. proje 1991; 2. proje 1994. Belek: esas amaç sağlık reformları."
+    },
+    {
+      "on": "Reformun basamakları",
+      "arka": "1. basamak: aile hekimliği.\n2. basamak: hastanelerin özerkleştirilmesi.\n3. basamak (finansman): sağlık sigortası."
+    },
+    {
+      "on": "Sağlık işletmeciliği (Waitzkin)",
+      "arka": "Büyük özel kuruluşların yönetiminde ve finansal liderliğinde verilen sağlık hizmeti; ABD'de yavaşlayınca gelişmekte olan ülkelere ihraç."
+    },
+    {
+      "on": "2001 Krizi ve sağlık",
+      "arka": "Kamusal harcamalarda çalışan ve yoksul aleyhine olumsuzluk; bulaşıcı ve psikiyatrik hastalıklarda artış (Hamzaoğlu)."
+    }
   ],
   "sorular": [
     {
       "id": "saglik-06-01",
-      "soru": "1970'li yıllarda dünyada sağlık alanında yaşanan değişimlerle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "70’li yıllarda sağlık alanında dünyada yaşanan değişimlere ilişkin ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "70'lerle birlikte sağlık hizmeti arzını sağlık hizmeti talebi belirlemeye başlamıştır.",
-        "70'lerle birlikte sağlık hizmeti talebini sağlık hizmeti arzı belirlemeye başlamıştır.",
-        "70'lerin ikinci yarısında kapitalizmin yapısal krizine üretilen çözümlerle sağlık yeniden yapılandırılmıştır.",
-        "Küresel sermaye sağlığı yeni bir artı değer alanı olarak görmüştür.",
-        "Küresel sermaye sağlık hizmetlerine talebin boyutunu artırmaya odaklanmıştır."
+        "70’li yıllarla birlikte sağlık hizmeti arzını sağlık hizmeti talebi belirlemeye başlamıştır.",
+        "70’li yıllarla birlikte sağlık hizmeti talebini sağlık hizmeti arzı belirlemeye başlamıştır.",
+        "70’li yıllarda kapitalizmin yapısal krizi ve buna ilişkin üretilen çözümlere bağlı olarak sağlık alanı, toplumsal yaşantının diğer alanları gibi yeniden yapılandırılmıştır.",
+        "70’li yıllarda küresel sermaye ile uluslararası örgütleri, sağlık alanının yeni bir artı değer elde etme alanı olarak konumlandırılabileceğini görmüşlerdir.",
+        "70’li yıllarda küresel sermaye ile uluslararası örgütleri, sağlık hizmetlerine talebin boyutunu arttırmaya odaklanmışlardır."
       ],
       "cevap": 1,
       "aciklama": "1970'lerden önce talebi arz yaratıyordu; 70'lerle birlikte tam tersine arzı talep belirlemeye başladı. B şıkkı bu değişimi ters veriyor.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-06-02",
@@ -42,7 +85,10 @@
       ],
       "cevap": 2,
       "aciklama": "Küresel sermaye ve uluslararası örgütler sağlığı yeni bir artı değer elde etme alanı olarak gördü ve talebin boyutunu artırmaya odaklandı.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-03",
@@ -56,35 +102,46 @@
       ],
       "cevap": 3,
       "aciklama": "Önceden toplumsal bölüşümün yeniden düzenlendiği (kamusal–parasız hizmet) bir alan olan sağlık bu kapsamdan çıkarılmış, sağlık harcamaları hizmeti kullananlara yaptırılmaya başlanmıştır.",
-      "onemli": ["1.3"]
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-04",
-      "soru": "Aşağıdakilerden hangisi 1980'lerin başında Dünya Bankası ve IMF'nin \"Washington Uzlaşması\" olarak anılan yapısal uyum politikalarının ana mesajı arasında **yer almaz**?",
+      "soru": "Aşağıdakilerden hangisi 80’li yılların başında Dünya Bankası ve IMF’in uygulamaya koyduğu ve “Washington Uzlaşması” olarak anılan yapısal uyum politikalarının ana mesajı kapsamında yer almaz?",
       "secenekler": [
-        "Sağlık alanındaki maliyet çok yüksek boyutlara ulaşmıştır.",
-        "Önlem alınmazsa bir sağlık krizi yaşanacaktır.",
+        "Sağlık alanındaki maliyet çok yüksek boyutlara ulaşmıştır ve önlem alınmalıdır.",
+        "Sağlıkta reform uygulamasına gidilmesine henüz gerek yoktur.",
         "Sağlıkta reform uygulaması zorunludur.",
-        "Dünya Bankası'nın \"Sağlık Reformu\" dediği reform uygulanmalıdır.",
-        "Sağlıkta reforma gidilmesine henüz gerek yoktur."
+        "Sağlık alanında önlem alınmazsa bir sağlık krizi yaşanacaktır.",
+        "Dünya Bankası tarafından “Sağlık Reformu” olarak adlandırılan reformun uygulanması gereklidir."
       ],
-      "cevap": 4,
+      "cevap": 1,
       "aciklama": "Washington Uzlaşması'nın mesajı reformun zorunlu olduğudur; \"henüz gerek yok\" ifadesi bu mesajla çelişir.",
-      "onemli": ["1.4"]
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "saglik-06-05",
-      "soru": "Dünya Bankası ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Dünya Bankası ile ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Dünya Bankası, BM'den bağımsız, ekonomik işlevli bir kuruluştur.",
-        "1944'te imzalanan Bretton Woods anlaşması uyarınca 1946'da kurulmuştur.",
-        "1946'da Birleşmiş Milletler'in ihtisas kuruluşu hâline getirilmiştir.",
-        "Esasen ekonomik bir kuruluş olarak işlev görür.",
-        "Neoliberal sağlık politikaları onun gözetiminde uygulanmıştır."
+        "Dünya Bankası, 1944 yılında imzalanan Bretton Woods anlaşması uyarınca 1946’da kurulmuştur.",
+        "Dünya Bankası, 1946’da Birleşmiş Milletler’in bir ihtisas kuruluşu haline getirilmiştir.",
+        "Dünya Bankası ekonomik işlevi olan bağımsız bir kuruluştur.",
+        "Neoliberal sağlık politikaları Dünya Bankası gözetiminde uygulamaya konulmuştur.",
+        "Dünya Bankası ekonomik işlevi olan bir kuruluştur."
       ],
-      "cevap": 0,
+      "cevap": 2,
       "aciklama": "Dünya Bankası (Uluslararası İmar ve Kalkınma Bankası) 1946'da BM'nin ihtisas kuruluşu olmuştur; bu yüzden \"bağımsız\" bir kuruluş değildir.",
-      "onemli": ["1.5"]
+      "onemli": [
+        "1.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "saglik-06-06",
@@ -98,7 +155,10 @@
       ],
       "cevap": 1,
       "aciklama": "Bu politikalar \"özel sektör kamudan daha verimli\" vurgusuyla devletin işlevini sınırladı, ona yalnızca düzenleyici bir rol verdi ve hizmet sunumunu özel sektöre bıraktı.",
-      "onemli": ["1.6"]
+      "onemli": [
+        "1.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-07",
@@ -112,7 +172,10 @@
       ],
       "cevap": 2,
       "aciklama": "Savaşkan'a göre metalaşma sosyal yardım miktarlarını artırmamış, düşürmüştür.",
-      "onemli": ["1.7"]
+      "onemli": [
+        "1.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-08",
@@ -126,7 +189,10 @@
       ],
       "cevap": 3,
       "aciklama": "1980 öncesinde egemen görüş sağlık hizmetlerinin kamusallığıydı; 224 sayılı yasa da bu niteliği amaçlıyordu.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-09",
@@ -140,7 +206,10 @@
       ],
       "cevap": 4,
       "aciklama": "24 Ocak 1980 kararları sağlıkta süreci tersine çevirmiş; teşviklerle 1980 öncesinde çoğu yabancı ve azınlıklarca kurulan özel hastanelerin sayısı 80'lerin sonundan itibaren patlamıştır.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-10",
@@ -154,7 +223,10 @@
       ],
       "cevap": 0,
       "aciklama": "1980–2002 \"sağlık reformlarının teorik hazırlık dönemi\", 2002–2003 sonrası \"uygulama dönemi\" ya da \"Sağlıkta Dönüşüm Programı\" olarak adlandırılmıştır.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-11",
@@ -168,7 +240,10 @@
       ],
       "cevap": 1,
       "aciklama": "Süreç, 5510 sayılı yasanın tüm maddeleriyle yürürlüğe girmesi ve Sağlık Bakanlığı teşkilatını yeniden yapılandıran 663 sayılı KHK'nin (Kasım 2011) uygulanmasıyla 1 Ocak 2012'de tamamlanmıştır.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-12",
@@ -182,7 +257,10 @@
       ],
       "cevap": 2,
       "aciklama": "1982 Anayasası'ndaki \"devlet sağlıkla ilgili görevlerini özel sağlık kuruluşlarından yararlanarak yerine getirebilir\" hükmü bu yöndeki ilk düzenlemedir; ilk kez sağlık sigortası ve katılım payından da söz edilir.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-13",
@@ -196,21 +274,28 @@
       ],
       "cevap": 3,
       "aciklama": "Soyer'e göre 1961'in sağlığı insan hakkı sayıp devleti güvence veren sorumlu konuma koyan sosyal devletçi anlayışı, 1982'de devletin sorumlu değil düzenleyici olduğu anlayışla değiştirilmiştir.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-14",
-      "soru": "Aşağıdakilerden hangisi 1982 Anayasası ile birlikte Türkiye'de sağlık alanında görülen değişikliklerden biri **değildir**?",
+      "soru": "Hangisi 1982 Anayasası ile birlikte Türkiye’de sağlık alanında gözlenen değişikliklerden değildir?",
       "secenekler": [
-        "Sağlıkla ilgili hukuksal alt yapı önemli ölçüde değiştirildi.",
-        "Sağlık yatırımları teşvik kapsamına alındı.",
-        "Kamu fonları özel sektöre yönlendirildi.",
-        "Kamu fonlarıyla beslenen bir özel sağlık pazarı yaratıldı.",
-        "Sağlık alanında kamusallık yaklaşımı öne geçti."
+        "Sağlıkla ilgili hukuksal altyapı önemli ölçüde değiştirilmiştir.",
+        "Sağlık yatırımları teşvik kapsamına alınmıştır.",
+        "Kamu fonları özel sektöre yönlendirilmiştir.",
+        "Sağlık alanında kamusallık yaklaşımı ön plana geçmiştir.",
+        "Kamu fonları eliyle beslenen bir özel sağlık pazarı yaratılmıştır."
       ],
-      "cevap": 4,
+      "cevap": 3,
       "aciklama": "1982 sonrasında kamusallık yaklaşımı öne geçmemiş, tam tersine terk edilmeye başlanmıştır.",
-      "onemli": ["2.7"]
+      "onemli": [
+        "2.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-06-15",
@@ -224,7 +309,10 @@
       ],
       "cevap": 0,
       "aciklama": "1983 sonrası hükümet programı sağlık kurumlarında rasyonellik ve verimlilik, diğer adıyla sağlık işletmeciliği anlayışını getirmiştir.",
-      "onemli": ["2.8"]
+      "onemli": [
+        "2.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-16",
@@ -238,7 +326,10 @@
       ],
       "cevap": 1,
       "aciklama": "3359 sayılı kanun kamu ve özel kuruluşları aynı yaklaşımla ele almış, kamu kuruluşlarını işletme statüsüne sokmuş, hizmetleri fiyatlandırmıştır; Anayasa Mahkemesi'nin bazı maddeleri iptaliyle uygulama olanağı büyük ölçüde yitirilmiştir.",
-      "onemli": ["2.9"]
+      "onemli": [
+        "2.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-17",
@@ -252,7 +343,10 @@
       ],
       "cevap": 2,
       "aciklama": "Gerileme koruyucu sağlık hizmetlerinin iflasını getirmiş; işlevini yitiren Bakanlık, Dünya Bankası anlaşmasıyla kurulan Sağlık Proje Koordinatörlüğü'ne dönüşmüştür.",
-      "onemli": ["2.10"]
+      "onemli": [
+        "2.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-18",
@@ -266,7 +360,10 @@
       ],
       "cevap": 3,
       "aciklama": "Çerçeve ilk kez 1990'da DPT için yürütülen Sağlık Sektörü Master Plan Çalışması ile (Price Waterhouse) saptanmıştır.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-19",
@@ -280,7 +377,10 @@
       ],
       "cevap": 4,
       "aciklama": "Sağlık Projeleri İkraz Anlaşması 1990'da imzalanmış, 1. Sağlık Projesi 1991'de başlamış; 2. proje 1994'te imzalanmış ve 1. projeyle benzer yapıdadır.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-20",
@@ -294,35 +394,46 @@
       ],
       "cevap": 0,
       "aciklama": "İki bileşen: illerdeki hizmetlerin reorganizasyonu–güçlendirilmesi ve kurumsal gelişim (yönetim reformu, desantralizasyon, kullanıcı ödentilerinin finansmana katılması).",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-21",
-      "soru": "1. ve 2. Sağlık Projeleriyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "1990’lı yıllarda Türkiye Hükümeti ile Dünya Bankası arasında imzalanan 1. ve 2. Sağlık Projelerine ilişkin ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Projelerin amacı sağlık reformlarının planlanması ve uygulanmasıdır.",
-        "Koruyucu sağlık hizmetleri ön plana alınmıştır.",
-        "Projeler kapsamındaki reformlar bütün Türkiye'yi ilgilendirir.",
-        "Projeler sağlık sisteminin tüm boyutlarında köklü ve kalıcı değişiklik öngörür.",
-        "Projelerin amaçlarından biri gerekli maddi, politik ve hukuksal olanakların sağlanmasıdır."
+        "Projeler’in amacı sağlık reformlarının planlanması ve uygulanmasıdır.",
+        "Projeler’in amaçlarından biri, uygulanabilmeleri için gerekli maddi, politik ve hukuksal olanakların sağlanmasıdır.",
+        "Projeler kapsamındaki sağlık reformları bütün Türkiye’yi ilgilendirmektedir.",
+        "Projeler Türkiye sağlık sisteminin tüm boyutlarında köklü ve kalıcı değişiklikler gerçekleştirmeye yöneliktir.",
+        "Koruyucu sağlık hizmetleri ön plana alınmıştır."
       ],
-      "cevap": 1,
+      "cevap": 4,
       "aciklama": "1990'ların Sağlık Projeleriyle koruyucu sağlık hizmetleri ön plana değil, daha da arka plana atılmıştır.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "saglik-06-22",
-      "soru": "Aşağıdakilerden hangisi 1990'lı yıllarda Türkiye'de sağlık alanında görülen gelişmelerden biri **değildir**?",
+      "soru": "Hangisi 1990’lı yıllarda sağlık alanında Türkiye’de gözlenen değişikliklerden değildir?",
       "secenekler": [
-        "Piyasacı sağlık yaklaşımı devam etmiştir.",
-        "Dünya Bankası ile Sağlık Projeleri İkraz Anlaşması imzalanmıştır.",
         "Koruyucu sağlık hizmetleri ön plana alınmıştır.",
-        "Sağlık Reformu Çerçeve Taslağı yayımlanmıştır.",
-        "Bakanlık bürokrasisi devre dışı bırakılmıştır."
+        "Piyasacı sağlık yaklaşımı devam etmiştir.",
+        "Türkiye Hükümeti ile Dünya Bankası arasında Sağlık Projeleri İkraz Anlaşması imzalanmıştır.",
+        "Sağlık Reformu Çerçeve Taslağı yayınlanmıştır.",
+        "1990’lı yıllarda Türkiye’de sağlık reformu başlatılmıştır."
       ],
-      "cevap": 2,
+      "cevap": 0,
       "aciklama": "1990'larda reform 1980 sonrası piyasacı anlayışın uzantısıydı; koruyucu hizmetler arka plana atıldı. Bakanlık bürokrasisi devre dışı bırakılıp projeleri Sağlık Proje Koordinatörlüğü yürüttü.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "saglik-06-23",
@@ -336,7 +447,10 @@
       ],
       "cevap": 3,
       "aciklama": "Reformların kuramsal–politik alt yapısı 1991–1993'te tamamlandı; 1992 taslağında paket 7 başlıkta toplandı, en önemlileri hizmet sunumu, hizmet finansmanı ve yönetim reformlarıdır.",
-      "onemli": ["3.6"]
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-24",
@@ -350,21 +464,28 @@
       ],
       "cevap": 4,
       "aciklama": "Reform çalışmaları Dünya Bankası ve DSÖ'nün finansal, ideolojik, teknik katkısı ve belirleyiciliğinde başlamış; Bakanlık kurumsal olarak geri plana itildiği için projelerde geri kalınmıştır.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-25",
-      "soru": "Aşağıdakilerden hangisi 1990'larda Türkiye'deki sağlık reformlarının bileşenleriyle ilgili **yanlış** bir ifadedir?",
+      "soru": "Hangisi 1990’lı yıllarda Türkiye’de sağlık alanında gözlenen değişikliklerden değildir?",
       "secenekler": [
-        "Finansman için sağlık sigortası, reformun en önemli bileşeni olarak birinci basamakta yer almıştır.",
-        "Aile hekimliği birinci basamakta yer almıştır.",
-        "Hastanelerin özerkleştirilmesi ikinci basamakta yer almıştır.",
-        "Sağlık reformu çalışmaları Dünya Bankası ve DSÖ'nün katkısıyla başlamıştır.",
-        "1990'lara sağlık reformu damgasını vurmuştur."
+        "Türkiye’de 1990’ yıllara “sağlık reformu” damgasını vurmaktadır.",
+        "Türkiye’de 1990’lı yılların başında, Dünya Bankası ve Dünya Sağlık Örgütü’nün finansal, ideolojik, teknik katkıları ve belirleyiciliğinde sağlık reformu çalışmaları başlatılmıştır.",
+        "Finansman için sağlık sigortası, sağlık reformlarının en önemli bileşeni olarak birinci basamakta yer almıştır.",
+        "Aile hekimliği, sağlık reformlarının en önemli bileşeni olarak birinci basamakta yer almıştır.",
+        "Hastanelerin özerkleştirilmesi/özelleştirilmesi sağlık reformlarının bir bileşeni olarak ikinci basamakta yer almıştır."
       ],
-      "cevap": 0,
+      "cevap": 2,
       "aciklama": "Belek'e göre birinci basamakta aile hekimliği, ikinci basamakta hastanelerin özerkleştirilmesi, üçüncü basamakta finansman için sağlık sigortası yer alır. Sağlık sigortası birinci basamakta değildir.",
-      "onemli": ["3.8"]
+      "onemli": [
+        "3.8"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-06-26",
@@ -378,7 +499,10 @@
       ],
       "cevap": 1,
       "aciklama": "Belek'e göre aile hekimliğiyle koruyucu hizmetler arka plana atılmıştır; Hamzaoğlu'na göre birinci basamak sağlık hizmetleri de böylece piyasaya eklemlenmiştir.",
-      "onemli": ["3.9"]
+      "onemli": [
+        "3.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-27",
@@ -392,7 +516,10 @@
       ],
       "cevap": 2,
       "aciklama": "Belek'e göre özerkleştirmeyle eşitsizlikler, maliyet ve verimsizlik azalmamış, artmıştır.",
-      "onemli": ["3.10"]
+      "onemli": [
+        "3.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-28",
@@ -406,7 +533,10 @@
       ],
       "cevap": 3,
       "aciklama": "Reform ülke koşulları gözetilmeden tek tip uygulanmıştır. Kitaba göre yerel koşulları gözetmeyen bir proje demokratik anlamda hayat bulamaz; sağlık iletişimi projelerinde hedef dışındaki gruplar da olumsuz etkilenmemelidir.",
-      "onemli": ["3.11"]
+      "onemli": [
+        "3.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-29",
@@ -420,49 +550,65 @@
       ],
       "cevap": 4,
       "aciklama": "Rapor sağlık sigortacılığını, özelleştirmeyi ve piyasa rekabetini vurgular; Dünya Bankası'nın sağlığı kişisel bir sorun, sağlık hizmetini özel bir meta sayan ideolojiyi yerleştirmeye çalıştığı eleştirilmektedir.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-30",
-      "soru": "Sağlık işletmeciliğiyle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık işletmeciliğine ilişkin ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Sağlık işletmeciliğinin gelişimi ABD'de hiçbir zaman yavaşlamamıştır.",
-        "Büyük özel kuruluşların yönetiminde ve finansal liderliğinde verilen sağlık hizmetidir.",
-        "Yeni pazar arayışları yeni kamuoyu yaratma ihtiyacını doğurmuştur.",
-        "ABD'de genişlemesi yavaşladığı için yeni pazarlar aranmıştır.",
-        "Sağlık işletmeciliğinde hasta yerine müşteri vardır."
+        "Sağlık işletmeciliği, büyük özel kuruluşların yönetiminde ve finansal liderliğinde verilen sağlık hizmeti olarak tanımlanmaktadır.",
+        "Sağlık işletmeciliğine yönelik pazar arayışları yeni kamuoyu yaratma ihtiyacını doğurmuştur.",
+        "ABD’de gelişmesi yavaşladığı için sağlık işletmeciliğinde yeni pazar arayışları ihtiyacı doğmuştur.",
+        "Sağlık işletmeciliğinin gelişimi ABD’de hiçbir zaman yavaşlamamıştır.",
+        "Sağlık işletmeciliğinde hasta değil müşteri vardır."
       ],
-      "cevap": 0,
+      "cevap": 3,
       "aciklama": "Waitzkin'e göre sağlık işletmeciliğinin ABD'de genişlemesi yavaşladığı için gelişmekte olan ülkelerde yeni pazarlar aranmıştır.",
-      "onemli": ["4.2", "4.3"]
+      "onemli": [
+        "4.2",
+        "4.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "saglik-06-31",
-      "soru": "Aşağıdakilerden hangisi sağlık işletmeciliğine yönelik pazar arayışlarından doğan yeni kamuoyu oluşturma mesajlarından biri **olamaz**?",
+      "soru": "Hangisi sağlık işletmeciliğine yönelik pazar arayışlarından doğan yeni kamuoyu yaratmaya yönelik mesajlardan olamaz?",
       "secenekler": [
-        "Krizi çözmek için işletmecilik anlayışı yeni ve zorunlu bir rasyonalite sunar.",
-        "Talep değil arz öne çıkmalıdır.",
-        "Kalite ve maliyetin en iyi düzenleyicisi olduğu için pazar anlayışı geliştirilmelidir.",
-        "Esnek istihdam, verim ve kalite için en uygun düzenektir.",
-        "Kamu yönetimine göre özel sektör daha verimlidir."
+        "Sağlıkta krizi çözmek üzere işletmecilik anlayışı yeni ve zorunlu bir rasyonalite sunar.",
+        "Arz değil talep ön plana çıkmalıdır.",
+        "Talep değil arz ön plana çıkmalıdır.",
+        "Sağlıkta kalite ve maliyetin en iyi düzenleyicisi olduğu için pazar anlayışı geliştirilmelidir.",
+        "Sağlık alanında verim, üretkenlik ve kalite açısından esnek istihdam en iyi mekanizmadır."
       ],
-      "cevap": 1,
-      "aciklama": "Waitzkin'in aktardığı mesajlardan biri \"arz değil talep öne çıkmalıdır\" şeklindedir; B şıkkı bunun tersidir.",
-      "onemli": ["4.4"]
+      "cevap": 2,
+      "aciklama": "Waitzkin'in aktardığı mesajlardan biri \"arz değil talep öne çıkmalıdır\" şeklindedir; C şıkkı bunun tersidir.",
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "saglik-06-32",
-      "soru": "Hamzaoğlu'na göre aşağıdakilerden hangisi 2000'li yıllarda (2001 Krizi döneminde) Türkiye'de sağlık alanında görülen değişikliklerden biri **değildir**?",
+      "soru": "Hangisi 2000’li yıllarda Türkiye’de sağlık alanında gözlenen değişikliklerden değildir?",
       "secenekler": [
-        "Bulaşıcı hastalıklarda artış oldu.",
-        "Kamusal sağlık harcamalarında çalışanlar aleyhine olumsuzluklar yaşandı.",
-        "Psikiyatrik hastalıklarda gerileme oldu.",
-        "Kamusal sağlık harcamalarında yoksullar aleyhine olumsuzluklar yaşandı.",
-        "Psikiyatrik hastalıklarda artış oldu."
+        "Psikiyatrik hastalıklarda gerileme olmuştur.",
+        "Psikiyatrik hastalıklarda artış olmuştur.",
+        "Bulaşıcı hastalıklarda artış olmuştur.",
+        "Sağlık alanına yönelik kamusal harcamalarda çalışanlar aleyhine olumsuzluklar yaşanmıştır.",
+        "Sağlık alanına yönelik kamusal harcamalarda yoksullar aleyhine olumsuzluklar yaşanmıştır."
       ],
-      "cevap": 2,
+      "cevap": 0,
       "aciklama": "Hamzaoğlu'na göre bu dönemde hem bulaşıcı hem psikiyatrik hastalıklarda artış olmuştur; gerileme olmamıştır.",
-      "onemli": ["5.1"]
+      "onemli": [
+        "5.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "saglik-06-33",
@@ -476,7 +622,10 @@
       ],
       "cevap": 3,
       "aciklama": "2001'deki kriz çevre ülkelerle sınırlıyken 2008 sonunda kriz merkez kapitalist ülkelerde başlamış ve ikinci bir halka olarak çevre ülkelere geçmiştir; sağlıktaki olumsuzluklar artarak sürmüştür.",
-      "onemli": ["5.2"]
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-34",
@@ -490,7 +639,10 @@
       ],
       "cevap": 4,
       "aciklama": "Özel sermaye sağlık turizmi ve yurt dışı hastane yatırımları yoluyla uluslararasılaşarak dünya pazarına yönelmiş; dönüşüm diğer sektörlerle iç içe ilerleyip sermayenin bütününün birikimine katkı sağlamıştır.",
-      "onemli": ["5.3"]
+      "onemli": [
+        "5.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-06-35",
@@ -504,7 +656,10 @@
       ],
       "cevap": 0,
       "aciklama": "Sağlığı temel insan hakkı sayan bir sistem yerine hastaların müşteri olduğu ve ödeyebilenin hizmet aldığı bir sistem büyük ölçüde tamamlanmış; erişimdeki eşitsizlik artmaktadır.",
-      "onemli": ["5.4"]
+      "onemli": [
+        "5.4"
+      ],
+      "tur": "yz"
     }
   ]
 }

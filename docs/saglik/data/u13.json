@@ -73,7 +73,8 @@
       "aciklama": "Sağlık okuryazarlığı, sağlık iletişimi amaçlarının gerçekleştirilmesinde en önemli belirleyicilerden biridir.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-02",
@@ -89,7 +90,8 @@
       "aciklama": "Sağlık okuryazarlığı, okuryazarlığın yanında bilgisayar ve internet gibi teknolojik araçlara özgü okuryazarlığı da gerektirir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-03",
@@ -105,7 +107,8 @@
       "aciklama": "Terim ilk kez 1974'te Simonds'ın \"Sosyal Politika Olarak Sağlık Eğitimi\" (Health Education as Social Policy) kitabında kullanılmıştır.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-04",
@@ -121,7 +124,8 @@
       "aciklama": "Ratzan, sağlık sistemi, eğitim sistemi, kitle iletişimi ve sağlık okuryazarlığı arasında bağ olduğunu; sağlık tüm toplumsal kesimleri ilgilendirdiği için sağlık okuryazarlığının herkesi ilgilendirdiğini belirtir.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-05",
@@ -137,7 +141,8 @@
       "aciklama": "1990'larda Amerikan Tıp Kurumu sağlık okuryazarlığını reçeteleri, randevu kâğıtlarını ve diğer sağlık materyallerini okuyabilme ve anlama becerisi olarak tanımlamıştır.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-06",
@@ -153,39 +158,44 @@
       "aciklama": "DSÖ'ye göre sağlık okuryazarlığı, sağlığı sürdürmeye katkı veren biçimde bireyin bilgiye ulaşma, anlama ve kullanma gücünü ve motivasyonunu belirleyen bilişsel ve sosyal becerilerdir.",
       "onemli": [
         "1.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-07",
-      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Bireylerin kendi sağlıklarına ilişkin karar alma süreçleri ve davranışlarıyla ilgili değildir.",
-        "Sağlıklı olmayı sürdürmeyi sağlayan yollarla ilgilidir.",
-        "Bireylerin kendi sağlıklarına ilişkin karar alma süreçleriyle ilgilidir.",
-        "Bireylerin toplum sağlığına ilişkin karar alma süreçleriyle ilgilidir.",
-        "Bilgiyi kullanabilmeyi ve diğer kişilere aktarabilmeyi de kapsar."
+        "Sağlıklı olmayı sürdürme ve bu duruma katkıda bulunmayı sağlayan yollarla ilgilidir.",
+        "Bireylerin kendi sağlıklarına ilişkin karar alma süreçleri ve davranışları ile ilgilidir.",
+        "Bireylerin kendi sağlıklarına ilişkin karar alma süreçleri ve davranışları ile ilgili değildir.",
+        "Bireylerin toplum sağlığına yönelik karar alma süreçleri ve davranışları ile ilgilidir.",
+        "Bireylerin temel düzeydeki sağlık bilgisi ve hizmetleri konusundaki bilgilerini kullanabilmeleri ve diğer kişilere aktarabilmeleri ile ilgilidir."
       ],
-      "cevap": 0,
+      "cevap": 2,
       "aciklama": "Sezgin'e göre sağlık okuryazarlığı bireylerin kendi sağlıklarına ve toplum sağlığına yönelik karar alma süreçleri ve davranışlarıyla ilgilidir; ilgisiz olduğu söylenemez.",
       "onemli": [
         "1.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-13-08",
-      "soru": "Sağlık metinleri profesyonel sağlık bilgisine sahip olmayan bireyler ile sağlık profesyonelleri arasında nasıl bir iletişime dayanır?",
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Simetrik",
-        "Asimetrik",
-        "Hiç iletişime dayanmaz",
-        "Yalnızca sözsüz",
-        "Yalnızca yazılı"
+        "Sağlık okuryazarlığında bireyin kültürel alt yapısı önemlidir.",
+        "Sağlık okuryazarlığı tıbbi terimleri anlaşılır şekilde ifade etmeyi gerektirir.",
+        "Sağlık okuryazarlığı, profesyonel sağlık bilgisine sahip olmayan bireyler ve sağlık profesyonelleri arasındaki bilgi bakımından, asimetrik bir iletişime dayanır.",
+        "Sağlık okuryazarlığı, profesyonel sağlık bilgisine sahip olmayan bireyler ve sağlık profesyonelleri arasındaki bilgi bakımından, simetrik bir iletişime dayanır.",
+        "Sağlık okuryazarlığında amaçları gerçekleştirmek bakımından, sağlık okuryazarlığı eyleminin içinde gerçekleştiği ortam/bağlam da belirleyicidir."
       ],
-      "cevap": 1,
-      "aciklama": "Sağlık metinleri, profesyonel bilgisi olmayanlar ile sağlık profesyonelleri tarafından farklı okunan asimetrik bir iletişime dayanır; bu asimetri sağlık hizmeti sunanların kendi aralarındaki okuryazarlık farklarından da kaynaklanır.",
+      "cevap": 3,
+      "aciklama": "Sağlık metinleri, profesyonel sağlık bilgisi olmayan bireyler ile sağlık profesyonelleri arasında bilgi bakımından asimetrik bir iletişime dayanır; simetrik değildir. Bireyin kültürel alt yapısı ve okuryazarlığın gerçekleştiği bağlam da belirleyicidir.",
       "onemli": [
         "1.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "saglik-13-09",
@@ -201,7 +211,8 @@
       "aciklama": "İyi sağlık okuryazarlığı yalnızca tıbbi terimlere aşina olmakla kazanılmaz; bu terimleri anlaşılır şekilde ifade edebilmek ve belirli bir sağlık konusu bağlamında nasıl anlamlandırılacağını bilmek de gerekir.",
       "onemli": [
         "1.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-10",
@@ -217,39 +228,44 @@
       "aciklama": "Sağlık okuryazarlığının amaçları bağlam, bireyin kültürel alt yapısı, sağlık hizmetlerine ulaşım ve sunum biçimleriyle belirlenir. Kültürel alt yapı, sağlık iletişiminde sosyal öğrenme kuramına temas eder.",
       "onemli": [
         "1.10"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-11",
-      "soru": "Nutbeam'a göre sağlık okuryazarlığıyla ilgili aşağıdakilerden hangisi doğrudur?",
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Yalnızca kişisel faydaları vardır.",
-        "Yalnızca sosyal faydaları vardır.",
-        "Hem kişisel hem sosyal faydaları vardır; sosyal, ekonomik ve çevresel etkilerine dair farkındalık da artırılmalıdır.",
-        "Hiçbir faydası yoktur.",
-        "Yalnızca ekonomik faydası vardır."
+        "Sağlık okuryazarlığının yalnızca sosyal yararları vardır.",
+        "Sağlık okuryazarlığının hem kişisel hem de sosyal yararları vardır.",
+        "Sağlıklı olmayı sürdürme ve bu duruma katkıda bulunmayı sağlayan yollarla ilgilidir.",
+        "Bireylerin temel düzeydeki sağlık bilgisi ve hizmetleri konusundaki bilgilerini kullanabilmeleri ve diğer kişilere aktarabilmeleri ile ilgilidir.",
+        "Sağlık okuryazarlığında bireyin kültürel alt yapısı önemlidir."
       ],
-      "cevap": 2,
-      "aciklama": "Nutbeam'a göre sağlık okuryazarlığının hem kişisel hem sosyal faydaları vardır ve bir kaynak olarak yalnızca kişisel çıkara değil sosyal, ekonomik ve çevresel etkilerine dair farkındalığı da artırmalıdır.",
+      "cevap": 0,
+      "aciklama": "Nutbeam'a göre sağlık okuryazarlığının yalnızca sosyal değil, hem kişisel hem sosyal yararları vardır; bir kaynak olarak sosyal, ekonomik ve çevresel etkilerine dair farkındalığı da artırmalıdır.",
       "onemli": [
         "1.11"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "saglik-13-12",
-      "soru": "Nutbeam'ın sağlık okuryazarlığı sınıflaması aşağıdakilerden hangisinde doğru verilmiştir?",
+      "soru": "Sağlık okuryazarlığının sınıflandırılmasına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Tıbbi, sosyal, çevresel",
-        "Birincil, ikincil, üçüncül",
-        "Bireysel, grup, kitle",
-        "Temel, orta, ileri",
-        "İşlevsel, interaktif, eleştirel"
+        "Bu sınıflandırmada “işlevsel sağlık okuryazarlığı” yer almaktadır.",
+        "Bu sınıflandırmada “interaktif sağlık okuryazarlığı” yer almaktadır.",
+        "Bu sınıflandırmada “eleştirel sağlık okuryazarlığı” yer almaktadır.",
+        "Bu sınıflandırma yukarıdakilerin her birini (a, b ve c) kapsamaktadır.",
+        "Bu sınıflandırmada yalnızca a ve b vardır ama c yoktur."
       ],
       "cevap": 4,
-      "aciklama": "Nutbeam sağlık okuryazarlığını işlevsel, interaktif ve eleştirel olmak üzere üç türe ayırır.",
+      "aciklama": "Nutbeam sağlık okuryazarlığını işlevsel, interaktif ve eleştirel olmak üzere üç türe ayırır; eleştirel sağlık okuryazarlığının sınıflamada yer almadığını söylemek yanlıştır.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-13-13",
@@ -265,7 +281,8 @@
       "aciklama": "İşlevsel sağlık okuryazarlığı, toplumsal yararı da olmakla birlikte daha bireye yönelik olarak sağlık riskleri hakkında gerçek bilgi verilmesi ve sağlık sisteminin nasıl kullanılacağının vurgulanmasıdır.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-14",
@@ -281,7 +298,8 @@
       "aciklama": "İnteraktif sağlık okuryazarlığı, bireyin bilgi biriktirme kapasitesini artırma, motive etme ve kendine güven geliştirmesi üzerine odaklıdır.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-15",
@@ -297,23 +315,26 @@
       "aciklama": "Eleştirel sağlık okuryazarlığında bireyin sağlık bilgilerini ve medyadaki sağlık haberlerini doğru yorumlaması ve değerlendirmesi, bu sorgulamayla sağlığa ilişkin sosyal ve politik hareketin desteklenmesi ve toplumsal kazanım öngörülür.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-16",
-      "soru": "Sağlık okuryazarlığıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Sağlık okuryazarlığı, bireylerin sağlık hizmetlerinden yararlanma ve sonuç alma biçimlerini etkiler.",
-        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş oluşturulamamıştır.",
-        "Bilgisayar okuryazarlığı da bir sağlık okuryazarlığı biçimi sayılır.",
-        "İnternette sağlık bilgisine erişim sağlık okuryazarlığı açısından önemlidir.",
-        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş vardır."
+        "Sağlık okuryazarlığı, bireylerin sağlık hizmetlerinden yararlanma ve sonuç alma biçimlerini etkilemektedir.",
+        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş vardır.",
+        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş bulunmamaktadır.",
+        "Bilgisayar okuryazarlığı da bir başka sağlık okuryazarlığı biçimi olarak anılmaktadır.",
+        "İnternette sağlık bilgilerine erişim, sağlık okuryazarlığı yaklaşımında önem taşımaktadır."
       ],
-      "cevap": 4,
+      "cevap": 1,
       "aciklama": "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş oluşturulamamış olması önemli bir sorundur.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-13-17",
@@ -329,23 +350,26 @@
       "aciklama": "Bilgisayar okuryazarlığı sağlık bilgisine erişim yolu olduğu için bir sağlık okuryazarlığı biçimi sayılır; ancak okuryazarlığı yetersiz bazı kişiler bilgisayara erişimde de deneyim eksikliği yaşar.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-18",
-      "soru": "İnternetin sağlık okuryazarlığı bakımından sorunlu bir mecra olmasının nedeni nedir ve sağlık internette nasıl bir konumdadır?",
+      "soru": "Sağlık okuryazarlığı ile bilgisayar/ internet arasındaki ilişkiye dair aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Hiç sağlık bilgisi içermemesi; en az araştırılan konudur.",
-        "Birçok yararlı bilginin yanında çok sayıda yanlış ve zararlı sağlık bilgisi sunması; en çok araştırılan konulardan biridir.",
-        "Yalnızca hekimlerin kullanması; arka sıralardadır.",
-        "Çok pahalı olması; hiç araştırılmaz.",
-        "Yalnızca reklam içermesi; ortalama araştırılır."
+        "Bilgisayar okuryazarlığı da bir başka sağlık okuryazarlığı biçimi olarak anılmaktadır.",
+        "İnternette sağlık bilgilerine erişim, sağlık okuryazarlığı yaklaşımında önem taşımaktadır.",
+        "Sağlık, internet üzerinde araştırılan konular arasında ön sıralardadır.",
+        "Sağlık, internet üzerinde araştırılan konular arasında arka sıralardadır.",
+        "İnternet ortamında birçok faydalı sağlık bilgisinin yanı sıra çok sayıda yanlış ve zararlı sağlık bilgisinin sunuluyor olması, interneti sağlık okuryazarlığı bakımından sorunlu bir mecra konumuna sürüklemektedir."
       ],
-      "cevap": 1,
-      "aciklama": "İnternet birçok faydalı sağlık bilgisinin yanında çok sayıda yanlış ve zararlı bilgi sunduğu için sorunlu bir mecradır; fazla bilgi içermesi ve hızlı erişim nedeniyle sağlık internette en çok araştırılan konulardandır.",
+      "cevap": 3,
+      "aciklama": "Sağlık, fazla bilgi içermesi ve hızlı erişim nedeniyle internette en çok araştırılan konulardandır; arka sıralarda değildir. İnternet birçok faydalı bilginin yanında çok sayıda yanlış ve zararlı sağlık bilgisi de sunduğu için sorunlu bir mecradır.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "saglik-13-19",
@@ -361,7 +385,8 @@
       "aciklama": "Belirli bir okuryazarlık seviyesinin zorunlu olduğu sağlık okuryazarlığında kelimeleri anlama ve önemli kısımları fark etmenin yanında sayıları yorumlayabilme de önemlidir.",
       "onemli": [
         "2.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-20",
@@ -377,7 +402,8 @@
       "aciklama": "Sağlık okuryazarlığı ancak sağlığın, eğitimin ve iletişim programlarının bir arada planlandığı yapıda hedeflerine ulaşır; temel okuryazarlık düzeyi ve iletişim araçlarına erişim–paylaşım olanağı olmadan belirli bir düzey yakalanamaz.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-21",
@@ -393,7 +419,8 @@
       "aciklama": "Sağlık okuryazarlığı yetersiz kişiler korku, güvensizlik ve özsaygı eksikliği yaşar, durumlarını gizlemeye çalışır; bu yüzden durumlarını anlatmaları güçleşir ve sınırlı iletişimle yetinirler.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-22",
@@ -409,7 +436,8 @@
       "aciklama": "Hastalar soru soramaz, açıklama isteyemez, yanlış ya da eksik anladıklarını bildiremez; böylece simetrik (karşılıklı) değil asimetrik iletişim gerçekleşir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-23",
@@ -425,7 +453,8 @@
       "aciklama": "Asimetrik iletişim sürerse hasta hastane hizmetlerinden kaçabilir ve kendi hastalığı konusunda duyarsızlaşabilir; sağlıkta olası en büyük risk budur.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-24",
@@ -441,7 +470,8 @@
       "aciklama": "Sağlık terimleri hizmeti alanların anlayacağı şekilde sunulamaz, hekim bazen hastanın anlamadığını fark etmez; bu özellikle çocuk ve yaşlı nüfusun ve hasta sayısının çok, sirkülasyonun yoğun ve zamanın dar olduğu Türkiye gibi yerlerde kolay oluşur.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-25",
@@ -457,7 +487,8 @@
       "aciklama": "Hekimin iş yükü yalnızca uzmanlık ve hasta sayısından değil, yalnızca kendisinin yapması gereken ek işlerden de fazladır; yardımcı sağlık hizmeti sağlayıcıları zamanı iyi kullandırır, mesafeyi azaltır ve hastanın soru sorma ve doğru anlam çıkarma olasılığını artırır.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-26",
@@ -473,7 +504,8 @@
       "aciklama": "Hastalar hastalıklarını iyi ifade edemediğinde teşhis ve tedavide sorunlar kaçınılmazdır; ilaç piyasasının yanlış yönlendirilmesine kadar gidebilecek sorunlarla bireysel ve kamusal finansal yükler oluşur.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-27",
@@ -489,7 +521,8 @@
       "aciklama": "Tedaviyi anlamayan hasta ya tedaviden uzaklaşır ya da süreci baştan başlatır; bu hem birey hem toplum ve ekonomi için istenmeyen bir durumdur.",
       "onemli": [
         "3.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-28",
@@ -505,7 +538,8 @@
       "aciklama": "Düşük okuryazarlıklı kişilerin hastanede tedavi olma oranı yüksek olanlardan fazladır; ancak hizmeti eksik kullandıkları için tedavi başarısız olur, hastalık süreğenleşir ve maliyet artar.",
       "onemli": [
         "3.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-29",
@@ -521,40 +555,81 @@
       "aciklama": "Bu kişiler çevrelerine, yani aile, arkadaş ve medya gibi kanallara başvurur ve eksik veya yanlış bilgi alıp kullanmaya yönelir; bu yüzden güvenilir sağlık bilgisini nasıl toplayacaklarını öğrenmeleri gerekir.",
       "onemli": [
         "3.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-13-30",
-      "soru": "Aşağıdakilerden hangisi sağlık okuryazarlığındaki düşük düzeyin sonuçlarından biri **değildir**?",
+      "soru": "Sağlık okuryazarlığında düşük düzeyin yol açacağı sorunlarla ilgili ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Mali yüklere neden olması",
-        "Birey sağlığını riske sokması",
-        "Toplum sağlığı üzerinde önemli bir etki yaratmaksızın yalnızca bireyin sağlığını riske sokması",
-        "Toplum sağlığını riske sokması",
-        "Toplumda sağlığa ilişkin yanlış bilinç ve kültür oluşumuna aracılık etmesi"
+        "Mali yüklere neden olur.",
+        "Bireyin sağlığını riske sokar.",
+        "Toplum sağlığını riske sokar.",
+        "Bireyin sağlığını riske sokar ancak toplum sağlığı üzerinde önemli bir etki yaratmaz.",
+        "Belirli bir toplumda sağlığa ilişkin yanlış bilinç oluşumuna aracılık eder."
       ],
-      "cevap": 2,
+      "cevap": 3,
       "aciklama": "Düşük sağlık okuryazarlığı mali yük doğurur, hem birey hem toplum sağlığını riske sokar ve yanlış sağlık bilinci ve kültürüne aracılık eder; toplum sağlığını etkilemediği söylenemez.",
       "onemli": [
         "3.10"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "saglik-13-31",
-      "soru": "Sağlık okuryazarlığının önemiyle ilgili aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Sağlık okuryazarlığının önemi konusunda aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Hekim ile hasta arasındaki güç farkını büyüterek asimetrik iletişimi güçlendirir.",
-        "Hastanın güvensizliğini gidermeye yardımcı olur.",
-        "Simetrik iletişimi güçlendirir.",
-        "Teşhis ve tedavide sorunları azaltır.",
-        "Toplum sağlığına ilişkin riskleri azaltır."
+        "Hastanın sağlık konusunda kendine olan güvensizliğini gidermesine yardımcı olur.",
+        "Sağlık hizmeti sunanlar ile hasta arasındaki ilişkide güç farkını dengelemeye yardımcıdır yani simetrik iletişimi güçlendirir.",
+        "Sağlık hizmeti sunanlar ve hasta arasındaki ilişkide güç farkını büyütür yani asimetrik iletişimi güçlendirir.",
+        "Hastanın sağlık personeline kendi durumunu anlatabilme becerisini güçlendirir.",
+        "Teşhis ve tedavide doğabilecek sorunları azaltır."
       ],
-      "cevap": 0,
+      "cevap": 2,
       "aciklama": "Sağlık okuryazarlığı güç farkını dengelemeye ve simetrik iletişimi güçlendirmeye yardımcıdır; asimetriyi güçlendiren düşük okuryazarlıktır.",
       "onemli": [
         "3.2",
         "3.10"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
+    },
+    {
+      "id": "saglik-13-32",
+      "soru": "Sağlık okuryazarlığının önemi konusunda aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Sağlık personeli ile kurulan iletişimi güçlendirir.",
+        "Hastanın sağlık konusunda kendine olan güvensizliğini gidermesine yardımcı olur.",
+        "Teşhis ve tedavide doğabilecek sorunları azaltır.",
+        "Toplum sağlığına ilişkin riskleri azaltır.",
+        "Birey sağlığına ilişkin riskleri arttırır."
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlık okuryazarlığı sağlık personeliyle kurulan iletişimi güçlendirir, hastanın güvensizliğini gidermesine yardım eder ve teşhis ile tedavide doğabilecek sorunları azaltır; böylece hem birey hem toplum sağlığına ilişkin riskleri azaltır. Birey sağlığına ilişkin riskleri artırdığı söylenemez.",
+      "onemli": [
+        "3.10"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
+    },
+    {
+      "id": "saglik-13-33",
+      "soru": "Sağlık okuryazarlığına ilişkin aşağıdaki ifadelerden hangisi doğrudur?",
+      "secenekler": [
+        "Sağlık okuryazarlığını ölçme konusunda ortak bir görüş vardır.",
+        "Sağlık okuryazarlığı, bireylerin sağlık hizmetlerinden yararlanma ve sonuç alma biçimlerini etkilemektedir.",
+        "İnternette sağlık bilgilerine erişim, sağlık okuryazarlığı yaklaşımında önem taşımaz.",
+        "Sağlık okuryazarlığının bugüne değin yapılmış bir sınıflandırması yoktur.",
+        "Bilgisayar okuryazarlığı ile sağlık okuryazarlığı arasında bir ilişki kurulamaz."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre sağlık okuryazarlığı bireylerin sağlık hizmetlerinden yararlanma ve sonuç alma biçimlerini etkiler. Ölçülmesi konusunda ortak bir görüş yoktur; Nutbeam'ın işlevsel, interaktif ve eleştirel sınıflaması vardır; internette sağlık bilgisine erişim ve bilgisayar okuryazarlığı da sağlık okuryazarlığıyla ilişkilendirilir.",
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     }
   ]
 }

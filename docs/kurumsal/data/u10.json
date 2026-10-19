@@ -1,189 +1,449 @@
 {
   "unite": 10,
   "kartlar": [
-    { "on": "Bernard Cohen'in sözü", "arka": "Basın insanlara ne düşüneceklerini değil, ne hakkında düşüneceklerini söylemede başarılıdır." },
-    { "on": "Medya mantığı (media logic)", "arka": "Medyanın temposunu, deadline baskısını, haber değeri ve format ihtiyaçlarını anlayıp stratejiyi buna göre kurmak." },
-    { "on": "Gündem kurma (agenda building)", "arka": "Kurumun kendi öncelikli konularını ve verilerini medyanın gündemine/radarına sokma çabası." },
-    { "on": "Gündem belirleme (agenda setting)", "arka": "Medyanın konulara yer ve vurgu vererek kamuoyunun neyi önceliklendireceğini belirlemesi." },
-    { "on": "Kurumsal çerçeve", "arka": "Kurumun bakış açısını, değerlerini ve mesajlarını sunduğu resmî söylem ve anlatı çerçevesi." },
-    { "on": "Çerçeve uyumlaştırması", "arka": "Kurumun çerçevesinin gazeteci ve paydaşların değer ve beklentileriyle uyuşması." },
-    { "on": "Çerçeve çatışması", "arka": "Kurumun çerçevesi ile medyanın yaklaşımının tamamen zıt düşmesi; krizlerde sık görülür." },
-    { "on": "Çerçeve yarışı", "arka": "Kurum, rakip, STK, aktivist ve medyanın kendi çerçevesini baskın söylem yapma rekabeti." },
-    { "on": "Çerçeve pazarlığı", "arka": "İletişimci ile gazetecinin etkileşiminden doğan uzlaşmacı/hibrit çerçeve; en sık görülen sonuç." },
-    { "on": "Eşik bekçiliği araştırması", "arka": "Gazeteci ve editörlerin bir bilgiyi habere dönüştürürken kullandığı kriterleri inceler." },
-    { "on": "Ters piramit", "arka": "En kritik bilgi girişte, ayrıntılar önem sırasıyla sonra; yazılı basın tekniği." },
-    { "on": "Basın toplantısının bültenden farkı", "arka": "Gazetecilere soru-cevap (Q&A) imkânı sunar." },
-    { "on": "Dijital basın odası", "arka": "Web sitesindeki tek duraklı, 7/24 erişilen medya bilgi merkezi." },
-    { "on": "Medya olumluluk derecesi", "arka": "Media favourability: haberlerin tonunu ölçerek itibarın sağlık kontrolünü yapar." }
+    {
+      "on": "Bernard Cohen'in sözü",
+      "arka": "Basın insanlara ne düşüneceklerini değil, ne hakkında düşüneceklerini söylemede başarılıdır."
+    },
+    {
+      "on": "Medya mantığı (media logic)",
+      "arka": "Medyanın temposunu, deadline baskısını, haber değeri ve format ihtiyaçlarını anlayıp stratejiyi buna göre kurmak."
+    },
+    {
+      "on": "Gündem kurma (agenda building)",
+      "arka": "Kurumun kendi öncelikli konularını ve verilerini medyanın gündemine/radarına sokma çabası."
+    },
+    {
+      "on": "Gündem belirleme (agenda setting)",
+      "arka": "Medyanın konulara yer ve vurgu vererek kamuoyunun neyi önceliklendireceğini belirlemesi."
+    },
+    {
+      "on": "Kurumsal çerçeve",
+      "arka": "Kurumun bakış açısını, değerlerini ve mesajlarını sunduğu resmî söylem ve anlatı çerçevesi."
+    },
+    {
+      "on": "Çerçeve uyumlaştırması",
+      "arka": "Kurumun çerçevesinin gazeteci ve paydaşların değer ve beklentileriyle uyuşması."
+    },
+    {
+      "on": "Çerçeve çatışması",
+      "arka": "Kurumun çerçevesi ile medyanın yaklaşımının tamamen zıt düşmesi; krizlerde sık görülür."
+    },
+    {
+      "on": "Çerçeve yarışı",
+      "arka": "Kurum, rakip, STK, aktivist ve medyanın kendi çerçevesini baskın söylem yapma rekabeti."
+    },
+    {
+      "on": "Çerçeve pazarlığı",
+      "arka": "İletişimci ile gazetecinin etkileşiminden doğan uzlaşmacı/hibrit çerçeve; en sık görülen sonuç."
+    },
+    {
+      "on": "Eşik bekçiliği araştırması",
+      "arka": "Gazeteci ve editörlerin bir bilgiyi habere dönüştürürken kullandığı kriterleri inceler."
+    },
+    {
+      "on": "Ters piramit",
+      "arka": "En kritik bilgi girişte, ayrıntılar önem sırasıyla sonra; yazılı basın tekniği."
+    },
+    {
+      "on": "Basın toplantısının bültenden farkı",
+      "arka": "Gazetecilere soru-cevap (Q&A) imkânı sunar."
+    },
+    {
+      "on": "Dijital basın odası",
+      "arka": "Web sitesindeki tek duraklı, 7/24 erişilen medya bilgi merkezi."
+    },
+    {
+      "on": "Medya olumluluk derecesi",
+      "arka": "Media favourability: haberlerin tonunu ölçerek itibarın sağlık kontrolünü yapar."
+    }
   ],
   "sorular": [
     {
       "id": "kurumsal-10-01",
       "soru": "\"Basın insanlara ne düşüneceklerini söylemede başarılı olmayabilir; ama ne hakkında düşüneceklerini söylemede şaşırtıcı ölçüde başarılıdır\" düşüncesi kime aittir?",
-      "secenekler": ["Manuel Castells", "Bernard Cohen", "Stuart Hall", "Raymond Williams", "William Gibson"],
+      "secenekler": [
+        "Manuel Castells",
+        "Bernard Cohen",
+        "Stuart Hall",
+        "Raymond Williams",
+        "William Gibson"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Ünitenin özlü sözü Bernard Cohen'e aittir ve gündem belirleme yaklaşımının özünü anlatır.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-02",
       "soru": "Bölüm özetine göre haber mecraları kurumsal iletişim açısından nasıl görülmelidir?",
-      "secenekler": ["Yalnızca duyuru yapılan nötr alanlar", "Kurumsal itibarı ve paydaş algısını şekillendiren stratejik iletişim kanalları (conduit)", "Kurumla ilgisi olmayan bağımsız yapılar", "Yalnızca reklam satın alınan mecralar", "Yalnızca kriz anında başvurulan araçlar"],
+      "secenekler": [
+        "Yalnızca duyuru yapılan nötr alanlar",
+        "Kurumsal itibarı ve paydaş algısını şekillendiren stratejik iletişim kanalları (conduit)",
+        "Kurumla ilgisi olmayan bağımsız yapılar",
+        "Yalnızca reklam satın alınan mecralar",
+        "Yalnızca kriz anında başvurulan araçlar"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Medya mesajı ileten nötr bir araç değil, algıyı aktif olarak inşa eden stratejik bir paydaş alanıdır.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-03",
-      "soru": "Medyanın hızını, teslim saatlerini (deadline), neyi haber saydığını ve hangi formata ihtiyaç duyduğunu kavrayıp iletişimi buna göre planlama yeteneği hangi kavramla anılır?",
-      "secenekler": ["Dijital iletişim stratejisi", "Bütünleşik iletişim", "Çerçeve pazarlığı", "Medya mantığı (media logic)", "Kurumsal itibar endeksi"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Medya mantığı; gazete, radyo-TV ve uzmanlık servislerinin farklı haber mantıklarına uyumu kapsar.",
-      "onemli": ["1.3"]
+      "soru": "Haber medyasının çalışma temposunu, zaman baskılarını (deadline), haber değeri kriterlerini ve format ihtiyaçlarını doğru anlayarak iletişim stratejilerini buna uygun kurgulama kapasitesi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Dijital İletişim Stratejisi",
+        "Medya Mantığı (Media Logic)",
+        "Bütünleşik İletişim",
+        "Çerçeve Pazarlığı (Frame Negotiation)",
+        "Kurumsal İtibar Endeksi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Medya mantığı; gazete, radyo-TV ve uzmanlık servislerinin farklı haber mantıklarına uyumu kapsar.",
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "kurumsal-10-04",
-      "soru": "Kurumsal iletişimcilerin kendi stratejik önceliklerini, araştırma verilerini ve kurum lehine konuları medyanın ilgisine sunarak haber gündemine dâhil etme çabasına ne ad verilir?",
-      "secenekler": ["Gündem belirleme (agenda setting)", "Eşik bekçiliği (gate-keeping)", "Medya olumluluk derecesi (media favourability)", "Çerçeve yarışı (frame contest)", "Gündem kurma (agenda building)"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Kurumun konularını medyanın radarına sokma çabası gündem kurmadır. Not: Kitabın ünite sonu cevap anahtarı bu soruda \"medya olumluluk derecesi\"ni gösterir; bu, kitabın kendi tanımıyla çelişir. Metin esas alınmıştır.",
-      "onemli": ["2.1"]
+      "soru": "Kurumsal iletişimcilerin kendi stratejik önceliklerini, araştırma verilerini ve kurum lehine olan konuları medyanın ilgisine sunarak haber gündemine dahil etme çabasına ne ad verilir?",
+      "secenekler": [
+        "Agenda Setting (Gündem Belirleme)",
+        "Gate-keeping (Eşik Bekçiliği)",
+        "Agenda Building (Gündem Kurma)",
+        "Media Favourability (Medya Olumluluk Derecesi)",
+        "Frame Contest (Çerçeve Yarışı)"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Kurumun konularını medyanın radarına sokma çabası gündem kurmadır. Not: Kitabın ünite sonu cevap anahtarı D şıkkını (\"Media Favourability (Medya Olumluluk Derecesi)\") gösteriyor; kitabın metnine göre doğrusu C şıkkıdır. Metin esas alınmıştır.",
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "kurumsal-10-05",
-      "soru": "Gündem kurma (agenda building) kavramı aşağıdakilerden hangisini ifade eder?",
-      "secenekler": ["Medyanın kamuoyunun hangi konulara önem vereceğini belirlemesini", "Gazetecilerin kurum haberlerini olduğu gibi yayımlamasını", "Kurumların kendi öncelikli konularını medya gündemine taşıma çabasını", "Kamuoyunun medya gündemini tamamen belirlemesini", "Kurumların yalnızca krizde medyayla iletişim kurmasını"],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Gündem kurmayı kurum yapar. A seçeneği medyanın yaptığı gündem belirlemedir.",
-      "onemli": ["2.1"]
+      "soru": "Gündem Kurma (Agenda Building) kavramı aşağıdakilerden hangisini ifade eder?",
+      "secenekler": [
+        "Medyanın kamuoyunun hangi konulara önem vereceğini belirlemesini",
+        "Kurumların kendi öncelikli konularını medya gündemine taşıma çabasını",
+        "Gazetecilerin kurumların haberlerini doğrudan yayımlamasını",
+        "Kamuoyunun medya gündemini tamamen belirlemesini",
+        "Kurumların yalnızca kriz dönemlerinde medya ile iletişim kurmasını"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Gündem kurmayı kurum yapar. A seçeneği medyanın yaptığı gündem belirlemedir.",
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "kurumsal-10-06",
-      "soru": "Gündem belirleme (agenda setting) yaklaşımına göre medyanın temel etkisi nedir?",
-      "secenekler": ["Her konuda eşit miktarda bilgi sunmak", "Bazı konuları öne çıkarıp sık işleyerek kamuoyunun öncelik sırasını etkilemek", "Kurumların hangi konuları gündeme taşıyacağını doğrudan belirlemek", "İletişimcilerin çerçevelerini değiştirmeden yayımlamak", "Haberlerin yalnızca ekonomik değerini belirlemek"],
-      "cevap": 1,
-      "aciklama": "Doğru cevap B: Medya yoğun haberleştirdiği konuyu kamusal öncelik hâline getirir.",
-      "onemli": ["2.2"]
+      "soru": "Gündem Belirleme (Agenda Setting) yaklaşımına göre medyanın temel etkisi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kamuoyuna her konu hakkında aynı miktarda bilgi sunmak",
+        "Kurumların hangi konuları gündeme taşıyacağını doğrudan belirlemek",
+        "Belirli konulara daha fazla yer ve vurgu vererek kamuoyunun hangi konuları önceliklendireceğini etkilemek",
+        "Kurumsal iletişimcilerin hazırladığı çerçeveleri değiştirmeden yayımlamak",
+        "Haberlerin yalnızca ekonomik değerini belirlemek"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Medya yoğun haberleştirdiği konuyu kamusal öncelik hâline getirir.",
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "kurumsal-10-07",
-      "soru": "Bir kurumun olaylara bakış açısını, değerlerini ve temel mesajlarını belirli bir anlatı içinde sunduğu resmî söylem çerçevesi hangi kavramla ifade edilir?",
-      "secenekler": ["Çerçeve yarışı", "Çerçeve çatışması", "Gündem belirleme", "Çerçeve pazarlığı", "Kurumsal çerçeve"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Kurumsal çerçeve (corporate frame) yalnızca yazılı değil, görsel ve işitsel metinleri de kapsayabilir.",
-      "onemli": ["2.3"]
+      "soru": "Bir kurumun kendi olaylara bakış açısını, değerlerini ve temel mesajlarını belirli bir anlatı içinde sunması aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "secenekler": [
+        "Çerçeve Yarışı",
+        "Çerçeve Çatışması",
+        "Gündem Belirleme",
+        "Kurumsal Çerçeve",
+        "Çerçeve Pazarlığı"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Kurumsal çerçeve (corporate frame) yalnızca yazılı değil, görsel ve işitsel metinleri de kapsayabilir.",
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "kurumsal-10-08",
       "soru": "Kurumun ortaya koyduğu anlatı çerçevesinin gazetecilerin ve paydaşların değerleri, beklentileri ve algılarıyla büyük ölçüde uyuşması durumuna ne ad verilir?",
-      "secenekler": ["Çerçeve uyumlaştırması (frame alignment)", "Çerçeve çatışması (frame conflict)", "Çerçeve yarışı (frame contest)", "Gündem kurma", "Eşik bekçiliği"],
+      "secenekler": [
+        "Çerçeve uyumlaştırması (frame alignment)",
+        "Çerçeve çatışması (frame conflict)",
+        "Çerçeve yarışı (frame contest)",
+        "Gündem kurma",
+        "Eşik bekçiliği"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Uyum sağlandığında mesajların medyada kabul görme oranı yükselir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-09",
-      "soru": "Bir çevre krizinde şirketin resmî anlatısı ile basının olayı yorumlayışı birbirinin tam tersiyse bu durum hangi kavramla açıklanır?",
-      "secenekler": ["Çerçeve uyumlaştırması (frame alignment)", "Çerçeve pazarlığı (frame negotiation)", "Gündem kurma (agenda building)", "Çerçeve çatışması (frame conflict)", "Medya mantığı (media logic)"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Tamamen zıt çerçeveler çerçeve çatışmasıdır; sorumluluk kaçırma ve şeffaf olmama durumlarında krizlerde sık görülür. Not: Kitabın ünite sonu cevap anahtarı bu soruda \"çerçeve uyumlaştırması\"nı gösterir; bu, kitabın tanımıyla çelişir. Metin esas alınmıştır.",
-      "onemli": ["2.5"]
+      "soru": "Bir şirketin çevre krizine ilişkin sunduğu resmi açıklamalar ve kurumsal duruşu (Kurumsal Çerçeve) ile gazetecilerin konuyu ele alış biçiminin tamamen zıt düşmesi sonucu yaşanan kavramsal uyuşmazlık aşağıdakilerden hangisiyle ifade edilir?",
+      "secenekler": [
+        "Frame Alignment (Çerçeve Uyumlaştırması)",
+        "Frame Negotiation (Çerçeve Pazarlığı)",
+        "Frame Conflict (Çerçeve Çatışması)",
+        "Agenda Building (Gündem Kurma)",
+        "Media Logic (Medya Mantığı)"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Tamamen zıt çerçeveler çerçeve çatışmasıdır; sorumluluk kaçırma ve şeffaf olmama durumlarında krizlerde sık görülür. Not: Kitabın ünite sonu cevap anahtarı A şıkkını (\"Frame Alignment (Çerçeve Uyumlaştırması)\") gösteriyor; kitabın metnine göre doğrusu C şıkkıdır. Metin esas alınmıştır.",
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "kurumsal-10-10",
       "soru": "Kurum, rakipler, sivil toplum kuruluşları, aktivistler ve medya gibi farklı aktörlerin kendi çerçevelerini baskın haber söylemi hâline getirmek için girdikleri rekabet hangisidir?",
-      "secenekler": ["Çerçeve pazarlığı", "Çerçeve yarışı / mücadelesi (frame contest)", "Çerçeve uyumlaştırması", "Gündem belirleme", "Kurumsal çerçeve"],
+      "secenekler": [
+        "Çerçeve pazarlığı",
+        "Çerçeve yarışı / mücadelesi (frame contest)",
+        "Çerçeve uyumlaştırması",
+        "Gündem belirleme",
+        "Kurumsal çerçeve"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Çerçeve yarışı birçok aktör arasındaki söylem rekabetidir.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-11",
-      "soru": "Kurumsal iletişimciler ile gazetecilerin etkileşim ve ikna süreçleri sonucunda, iki tarafın beklentilerini kısmen karşılayan ortak bir haber anlatısının ortaya çıkması hangisidir?",
-      "secenekler": ["Çerçeve uyumlaştırması", "Çerçeve yarışı", "Gündem kurma", "Çerçeve çatışması", "Çerçeve pazarlığı"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Çerçeve pazarlığı uzlaşmacı/hibrit bir çerçeve doğurur; kitaba göre en sık görülen sonuçtur, tam uyuşma nadirdir.",
-      "onemli": ["2.7"]
+      "soru": "Kurumsal iletişimciler ile gazetecilerin etkileşim ve ikna süreçleri sonucunda, her iki tarafın beklentilerini kısmen karşılayan ortak bir haber anlatısının ortaya çıkması aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Çerçeve Uyumlaştırması",
+        "Çerçeve Yarışı",
+        "Çerçeve Pazarlığı",
+        "Gündem Kurma",
+        "Çerçeve Çatışması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Çerçeve pazarlığı uzlaşmacı/hibrit bir çerçeve doğurur; kitaba göre en sık görülen sonuçtur, tam uyuşma nadirdir.",
+      "onemli": [
+        "2.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "kurumsal-10-12",
-      "soru": "Bir iletişim uzmanının sektör raporunu basına sunmadan önce gazetecilerin ve editörlerin hangi kriterlere göre haber seçtiğini incelemek için yürüttüğü araştırma türü hangisidir?",
-      "secenekler": ["Medya olumluluk analizi", "Çerçeve uyumlaştırması", "Eşik bekçiliği araştırması (gate-keeping research)", "Medya izlemesi", "Gündem belirleme"],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Eşik bekçiliği araştırması haber değeri, yenilik, çatışma ve görsel nitelik gibi seçim kriterlerini inceler.",
-      "onemli": ["3.1"]
+      "soru": "Kurumsal iletişim alanında çalışan bir uzmanın, geliştirdiği sektör raporunu basına sunmadan önce gazetecilerin ve haber editörlerinin hangi kriterlere göre haber seçimi yaptığını incelemek amacıyla yürüttüğü araştırma türü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Medya Olumluluk Analizi (Media Favourability)",
+        "Eşik Bekçiliği Araştırması (Gate-keeping Research)",
+        "Çerçeve Uyumlaştırması (Frame Alignment)",
+        "Medya İzlemesi (Media Monitoring)",
+        "Gündem Belirleme (Agenda Setting)"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Eşik bekçiliği araştırması haber değeri, yenilik, çatışma ve görsel nitelik gibi seçim kriterlerini inceler.",
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "kurumsal-10-13",
       "soru": "Kitaba göre bir basın bülteninin haberleşme potansiyeli aşağıdakilerden hangisine bağlı **değildir**?",
-      "secenekler": ["Güncel olmasına", "İnsani dokunuş (human interest) içermesine", "Tarafsız ve olgusal bir dille yazılmasına", "Abartılı ve reklam diliyle yazılmasına", "Haber değeri taşıyan yeni bir gelişmeyi aktarmasına"],
+      "secenekler": [
+        "Güncel olmasına",
+        "İnsani dokunuş (human interest) içermesine",
+        "Tarafsız ve olgusal bir dille yazılmasına",
+        "Abartılı ve reklam diliyle yazılmasına",
+        "Haber değeri taşıyan yeni bir gelişmeyi aktarmasına"
+      ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Bülten tarafsız ve olgusal olmalıdır; reklam dili haberleşme şansını düşürür.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-14",
-      "soru": "Yazılı basında kullanılan ters piramit haber yazım tekniğinin temel özelliği nedir?",
-      "secenekler": ["Haberin kronolojik düzenlenmesi", "En önemli bilginin sonda verilmesi", "En önemli bilginin girişte verilmesi ve ayrıntıların önem sırasına göre sonra aktarılması", "Tüm bilgilerin eşit ağırlıkta sunulması", "Haberin yalnızca görsel ögelerden oluşması"],
-      "cevap": 2,
-      "aciklama": "Doğru cevap C: Ters piramitte kritik bilgi giriş paragrafındadır.",
-      "onemli": ["3.3"]
+      "soru": "Yazılı basında kullanılan Ters Piramit haber yazım tekniğinin temel özelliği aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Haber metninin kronolojik olarak düzenlenmesi",
+        "En önemli bilginin metnin sonunda verilmesi",
+        "Haber boyunca tüm bilgilerin eşit ağırlıkta sunulması",
+        "En önemli bilginin haberin girişinde verilmesi ve ayrıntıların daha sonra aktarılması",
+        "Haberin yalnızca görsel unsurlardan oluşması"
+      ],
+      "cevap": 3,
+      "aciklama": "Doğru cevap D: Ters piramitte kritik bilgi giriş paragrafındadır.",
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "kurumsal-10-15",
       "soru": "Kitaba göre radyo ve televizyona yönelik iletişimde aşağıdakilerden hangisi doğrudur?",
-      "secenekler": ["Kritik bilgi ilk saniyelerde verilmelidir; hızlı yayın nedeniyle yanlış haber riski daha yüksektir.", "Kritik bilgi programın sonunda verilmelidir.", "Uzun ve ayrıntılı cümleler tercih edilmelidir.", "Bu mecralarda yanlış haber riski hiç yoktur.", "Ters piramit kullanılamaz, kronolojik anlatım zorunludur."],
+      "secenekler": [
+        "Kritik bilgi ilk saniyelerde verilmelidir; hızlı yayın nedeniyle yanlış haber riski daha yüksektir.",
+        "Kritik bilgi programın sonunda verilmelidir.",
+        "Uzun ve ayrıntılı cümleler tercih edilmelidir.",
+        "Bu mecralarda yanlış haber riski hiç yoktur.",
+        "Ters piramit kullanılamaz, kronolojik anlatım zorunludur."
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Zaman kısıtı nedeniyle akıcı ve net ifadelerle bilgi hemen verilmelidir.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-16",
       "soru": "Bülten dağıtımındaki değişimle ilgili aşağıdakilerden hangisi kitapta yer alır?",
-      "secenekler": ["Toplu ve otomatik bülten servisleri giderek daha etkili olmuştur.", "Toplu otomatik dağıtım etkisini yitirmiş; ilgili gazeteciye odaklanan hedefli yaklaşım önem kazanmış, standart veriler için AP'nin Wordsmith'i gibi otomasyon yazılımları yaygınlaşmıştır.", "Bültenler tamamen ortadan kalkmıştır.", "Yapay zekâ bülten yazımında hiç kullanılmamaktadır.", "Bültenler yalnızca faksla gönderilmektedir."],
+      "secenekler": [
+        "Toplu ve otomatik bülten servisleri giderek daha etkili olmuştur.",
+        "Toplu otomatik dağıtım etkisini yitirmiş; ilgili gazeteciye odaklanan hedefli yaklaşım önem kazanmış, standart veriler için AP'nin Wordsmith'i gibi otomasyon yazılımları yaygınlaşmıştır.",
+        "Bültenler tamamen ortadan kalkmıştır.",
+        "Yapay zekâ bülten yazımında hiç kullanılmamaktadır.",
+        "Bültenler yalnızca faksla gönderilmektedir."
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: AP, Wordsmith yazılımıyla bir çeyrekte 4.300 haber üretmiştir.",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-17",
-      "soru": "Basın toplantılarını basın bültenlerinden ayıran temel özellik nedir?",
-      "secenekler": ["Yalnızca krizde düzenlenmeleri", "Yalnızca yazılı bilgi sunmaları", "Yalnızca CEO'ların katılması", "Gazetecilere doğrudan soru sorma ve cevap alma (Q&A) imkânı sağlamaları", "Önceden planlanamamaları"],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Basın toplantıları planlı (genel kurul, finansal sonuç) ya da ad-hoc (ürün toplatma, kaza, skandal) olabilir; temel farkları Q&A imkânıdır.",
-      "onemli": ["3.6"]
+      "soru": "Basın toplantılarını basın bültenlerinden ayıran temel özellik aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yalnızca kriz dönemlerinde düzenlenmeleri",
+        "Sadece yazılı bilgi sunmaları",
+        "Gazetecilere doğrudan soru sorma ve cevap alma imkânı sağlamaları",
+        "Yalnızca CEO'ların katılımıyla gerçekleştirilmesi",
+        "Önceden planlanmalarının mümkün olmaması"
+      ],
+      "cevap": 2,
+      "aciklama": "Doğru cevap C: Basın toplantıları planlı (genel kurul, finansal sonuç) ya da ad-hoc (ürün toplatma, kaza, skandal) olabilir; temel farkları Q&A imkânıdır.",
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 11
     },
     {
       "id": "kurumsal-10-18",
       "soru": "Ürün toplatma, kaza ya da skandal gibi kriz anlarında kamuoyuna anlık ve doğru bilgi aktarmak için düzenlenen basın toplantısı türü hangisidir?",
-      "secenekler": ["Planlı toplantı", "Hissedar genel kurulu", "Ad-hoc (geçici, kriz odaklı) toplantı", "Finansal sonuç açıklaması", "Oryantasyon toplantısı"],
+      "secenekler": [
+        "Planlı toplantı",
+        "Hissedar genel kurulu",
+        "Ad-hoc (geçici, kriz odaklı) toplantı",
+        "Finansal sonuç açıklaması",
+        "Oryantasyon toplantısı"
+      ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Ad-hoc toplantılar kriz odaklıdır; planlı toplantılar takvime bağlıdır.",
-      "onemli": ["3.6"]
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-19",
       "soru": "Kamera karşısında konuşacak yöneticilerin mesajda kalma (stay on message), beden dili ile sözlü mesaj uyumu ve zor sorulara yanıt verme becerileri için eğitilmesine ne ad verilir?",
-      "secenekler": ["Medya eğitimi (media training)", "Oryantasyon", "Eşik bekçiliği", "Çerçeve pazarlığı", "Medya izleme"],
+      "secenekler": [
+        "Medya eğitimi (media training)",
+        "Oryantasyon",
+        "Eşik bekçiliği",
+        "Çerçeve pazarlığı",
+        "Medya izleme"
+      ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Medya eğitimi başarılı CEO iletişimi için gereklidir; mülakat kontrolü de soruların ve taslağın önceden istenmesini kapsar.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "kurumsal-10-20",
-      "soru": "Dijital basın odalarının medya ilişkileri açısından temel avantajı nedir?",
-      "secenekler": ["İletişimi mesai saatleriyle sınırlaması", "Basın toplantısı ihtiyacını tamamen ortadan kaldırması", "Yalnızca finansal raporları yayımlaması", "Gazetecilerin kuruma soru yöneltmesini engellemesi", "Gazetecilerin ihtiyaç duyduğu farklı içeriklere tek merkezden sürekli (7/24) erişmesini sağlaması"],
-      "cevap": 4,
-      "aciklama": "Doğru cevap E: Dijital basın odaları görsel kütüphane, video, podcast ve aranabilir arşiv içeren tek duraklı (one-stop shop) merkezlerdir.",
-      "onemli": ["3.8"]
+      "soru": "Dijital basın odalarının medya ilişkileri açısından temel avantajı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumun medya ile iletişimini yalnızca mesai saatleriyle sınırlandırması",
+        "Gazetecilerin ihtiyaç duyduğu farklı içeriklere tek bir merkezden sürekli erişebilmesini sağlaması",
+        "Basın toplantılarına olan ihtiyacı tamamen ortadan kaldırması",
+        "Yalnızca kurumun finansal raporlarını yayımlaması",
+        "Gazetecilerin kuruma doğrudan soru yöneltmesini engellemesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Dijital basın odaları görsel kütüphane, video, podcast ve aranabilir arşiv içeren tek duraklı (one-stop shop) merkezlerdir.",
+      "onemli": [
+        "3.8"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 12
     },
     {
       "id": "kurumsal-10-21",
       "soru": "Şirket hakkındaki haberlerin niteliğini ve tonunu ölçerek kurumsal itibarın \"sağlık kontrolünü\" sağlayan analizler hangileridir?",
-      "secenekler": ["Ters piramit ve bülten yazımı", "Medya takibi (media monitoring) ve medya olumluluk derecesi (media favourability)", "Odak grup ve A/B testi", "Gündem kurma ve gündem belirleme", "Oryantasyon ve medya eğitimi"],
+      "secenekler": [
+        "Ters piramit ve bülten yazımı",
+        "Medya takibi (media monitoring) ve medya olumluluk derecesi (media favourability)",
+        "Odak grup ve A/B testi",
+        "Gündem kurma ve gündem belirleme",
+        "Oryantasyon ve medya eğitimi"
+      ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Medya takibi ve olumluluk analizleri yayımlanan haberlerin tonunu ölçer.",
-      "onemli": ["3.9"]
+      "onemli": [
+        "3.9"
+      ],
+      "tur": "yz"
+    },
+    {
+      "id": "kurumsal-10-22",
+      "soru": "Eşik Bekçiliği Araştırması (Gate-keeping Research) kurumsal iletişim açısından temel olarak neyi anlamaya yöneliktir?",
+      "secenekler": [
+        "Kamuoyunun kurum hakkındaki genel itibar algısını",
+        "Gazeteci ve editörlerin hangi bilgileri haber değeri taşıyan içerik olarak değerlendirdiğini",
+        "Çalışanların kurum içindeki iletişim alışkanlıklarını",
+        "Sosyal medya kullanıcılarının marka sadakatini",
+        "Kurumun finansal performansını"
+      ],
+      "cevap": 1,
+      "aciklama": "Doğru cevap B: Eşik bekçiliği araştırması, gazeteci ve editörlerin bir bilgiyi habere çevirirken hangi ölçütlere (haber değeri, yenilik, çatışma, görsel nitelik) baktığını inceler; böylece hangi verinin haber olabileceği önceden kestirilir.",
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     }
   ]
 }

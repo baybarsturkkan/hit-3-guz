@@ -7,6 +7,10 @@ export interface Soru {
   cevap: number
   aciklama: string
   onemli?: string[]
+  /** Ünite sorusunun kaynağı: kitabın ünite sonu sorusundan uyarlanan ya da yapay zekânın kitaptan ürettiği (varsayılan) */
+  tur?: 'unite-sonu' | 'yz'
+  /** tur 'unite-sonu' ise kitaptaki ünite sonu soru numarası */
+  uniteSonu?: number
 }
 export interface Kart {
   on: string
@@ -89,6 +93,43 @@ export async function cikmisYukle(slug: string, tur: 'vize' | 'final', eskiDahil
     .filter((s) => eskiDahil || s.guncel !== false)
     .filter((s) => tur === 'final' || (s.unite ? s.unite <= 7 : s.sinav === 'vize'))
     .map(({ sinav, ...s }) => ({ ...s, ders: slug, unite: s.unite ?? 0 }))
+}
+
+/** Sorunun tasnifi: çıkmış sınav sorusu, kitabın ünite sonu sorusu ya da yapay zekânın kitaptan ürettiği soru. */
+export type SoruKaynagi = 'cikmis' | 'unite-sonu' | 'yz'
+
+export const KAYNAK_ADI: Record<SoruKaynagi, string> = {
+  cikmis: 'Çıkmış soru',
+  'unite-sonu': 'Ünite sonu sorusu',
+  yz: 'Yapay zekâ sorusu',
+}
+
+/**
+ * Çıkmış havuzundaki "Ek soru"lar bir sınavda çıkmamıştır; çıkmış soru bulunmayan konular için
+ * yapay zekâ tarafından kitaptan hazırlanmıştır, bu yüzden 'yz' sayılır.
+ */
+export function soruKaynagi(s: Pick<KonumluSoru, 'id' | 'kaynak' | 'tur'>): SoruKaynagi {
+  if (s.id.includes('-cikmis-')) return (s.kaynak ?? []).some((k) => k !== 'Ek soru') ? 'cikmis' : 'yz'
+  return s.tur === 'unite-sonu' ? 'unite-sonu' : 'yz'
+}
+
+/** Kitabında ünite sonu sorusu bulunan dersler (İmaj ve TV e-kitaplarında çoktan seçmeli ünite sonu sorusu yok). */
+const UNITE_SONU_OLAN = new Set(['ikna', 'kurumsal', 'saglik', 'yazim'])
+export function uniteSonuVarMi(slug: string) {
+  return UNITE_SONU_OLAN.has(slug)
+}
+
+/** Deneme için üç kaynağın havuzları (kapsam: vize/final; eski müfredat çıkmışları isteğe bağlı). */
+export async function havuzlariYukle(
+  slug: string,
+  tur: 'vize' | 'final',
+  uniteler: number[],
+  eskiDahil = true,
+): Promise<Record<SoruKaynagi, KonumluSoru[]>> {
+  const [cikmis, unite] = await Promise.all([cikmisYukle(slug, tur, eskiDahil), sorulariYukle(slug, uniteler)])
+  const h: Record<SoruKaynagi, KonumluSoru[]> = { cikmis: [], 'unite-sonu': [], yz: [] }
+  for (const s of [...cikmis, ...unite]) h[soruKaynagi(s)].push(s)
+  return h
 }
 
 /** Soru id'lerinden ("ikna-03-07", "ikna-cikmis-012") soruları bulur; silinmiş sorular atlanır. */

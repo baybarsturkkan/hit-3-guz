@@ -1,0 +1,852 @@
+{
+  "aciklama": "Önceki yılların AUZEF Televizyon Analizi ve Eleştirisi sınav sorularıdır (soru ve şıklar sınavdaki gibi). Cevap anahtarı kitapla çelişen sorularda kitap esas alınmış ve açıklamada belirtilmiştir.",
+  "sorular": [
+    {
+      "id": "tv-cikmis-001",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)",
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Modern kitle iletişim araçlarının içeriği ve gerçek dünya arasındaki ilişkiyi sistemli olarak ilk kez aşağıdakilerden hangisi araştırmıştır?",
+      "secenekler": [
+        "John Fiske",
+        "Horace Newcomb",
+        "Ien Ang",
+        "Walter Lippmann",
+        "Jean Baudrillard"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap, kitle iletişim araçlarının içeriğiyle gerçek dünya arasındaki ilişkiyi sistemli biçimde ilk inceleyen kişi olarak **Walter Lippmann**'ı anar. Lippmann'a göre bu araçlar gerçeği çarpıtarak yansıtır; zihnimizdeki dünya ile gerçek dünya arasındaki fark, insanların gerçek yaşama sağlıklı müdahalesini engeller."
+    },
+    {
+      "id": "tv-cikmis-002",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi nitel televizyon dramalarının özelliklerinden biridir?",
+      "secenekler": [
+        "Birbirinden bağımsız bölümler şeklinde devam etmesi",
+        "İzleyiciyi düşünmeye yönlendiren olay örgüsü",
+        "Kadın izleyiciye yönelik tasarlanması",
+        "Seriyallik",
+        "Komedi unsuru taşıması"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap nitel televizyonun **belleği olduğunu** söyler: bölümler önceki bölümlere gönderme yapar, karakterler dizi sürdükçe gelişir; kâğıttaki cevap bu süreklilik özelliğine dayanır. Ancak kitap aynı yerde bu şovların serileştirilmiş olsun olmasın böyle olduğunu da ekler; ayrıca nitel televizyonun düşünceyi kışkırttığını ve komediyle trajediyi birleştirdiğini söylediği için düşünmeye yönlendiren olay örgüsü ve komedi unsuru şıkları da kitapla uyumludur. Soru bu yüzden tartışmalıdır; kâğıttaki cevap korunmuştur."
+    },
+    {
+      "id": "tv-cikmis-003",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi televizyona radyodan geçen bir program türü değildir?",
+      "secenekler": [
+        "Belgesel programları",
+        "Müzik programları",
+        "Haber programları",
+        "Tartışma programları",
+        "Soap operalar (pembe diziler)"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre televizyon soap opera, yarışma ve haber programları gibi formatları radyodan almış, müzikal formüllerin çoğu da bu yolla aktarılmıştır. **Belgesel** ise sinema kökenli bir türdür (ilk örnekler Lumière kardeşlerin filmleri ve Flaherty'nin Nanook of the North'udur); bu yüzden radyodan gelen bir tür değildir."
+    },
+    {
+      "id": "tv-cikmis-004",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Televizyonun yönlendirme etkisi aşağıdaki hangi şarta bağlı olarak gerçekleşmektedir?",
+      "secenekler": [
+        "İzleyicinin reyting oranına",
+        "İzleyicinin eğitimine",
+        "İzleyicinin farklı türlerde programlar izlemesine",
+        "İzleyicinin televizyonu izlediği mekâna",
+        "İzleyicinin televizyonu dikkatli seyretmesine"
+      ],
+      "cevap": 1,
+      "aciklama": "Güncel kitapta televizyonun yönlendirme etkisinin hangi şarta bağlı olduğu ayrıca anlatılmaz; konuya en yakın yer, izleyicinin alımlamasının toplumsal, demografik ve psikolojik etkenlere göre değiştiğini söyleyen 7. ünitedir. Kâğıttaki cevaba göre bu etki izleyicinin **eğitim düzeyine** bağlıdır.",
+      "guncel": false
+    },
+    {
+      "id": "tv-cikmis-005",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdaki türlerden hangisi mevcut sisteme eleştiri getiren ve direnen bir içerik yapısına sahiptir?",
+      "secenekler": [
+        "Durum komedisi",
+        "Sabun köpüğü",
+        "Seriyaller",
+        "Diziler",
+        "Haber programları"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap durum komedisinin, bazı eleştirel yorumcuların aksine halkı uyuşturmadığını, onun etkin bir öğretmeni olmaya çalıştığını; başka bir deyişle **sisteme direnen ve eleştiri getiren** bir yapısı olduğunu söyler."
+    },
+    {
+      "id": "tv-cikmis-006",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi “Kullanımlar ve Doyumlar” kuramında ifade edilen kitle iletişim araçlarını kullanmanın nedenlerinden biri değildir?",
+      "secenekler": [
+        "İzleyicinin kitle iletişim araçlarını kullanarak haber alması, bilgilenmesi",
+        "Toplumda varolan çarpıklıklara karşı tepki gösterilmesi",
+        "Toplumsal duyarlılığın sağlanması",
+        "Toplumsal ve psikolojik sorunların giderilmesi ya da azaltılması",
+        "İzleyicinin pasif konumunun sağlanması"
+      ],
+      "cevap": 4,
+      "aciklama": "Kullanımlar ve doyumlar yaklaşımı izleyiciyi **etkin (aktif)** görür: insanlar toplumsal ve psikolojik gereksinimlerini gidermek, bilgi almak, gerginliklerini azaltmak için araç ve içerik seçer. İzleyiciyi pasif bir konuma yerleştirmek bu yaklaşımın tam tersidir."
+    },
+    {
+      "id": "tv-cikmis-007",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "\"Sanat filmi”nin televizyon versiyonu ifadesi aşağıdaki türlerden hangisine karşılık gelmektedir?",
+      "secenekler": [
+        "Diziler",
+        "Nitel (quality) televizyon",
+        "Durum komedileri",
+        "Seriyaller",
+        "Reality showlar"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap ciddi romanların ve filmlerin popüler örneklerden ayrılması gibi, **nitel (quality) televizyonun** basitçe sanat filminin televizyondaki karşılığı olduğunu söyler."
+    },
+    {
+      "id": "tv-cikmis-008",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Film iletişimi modelinde alıcı yerine aşağıdaki ifadelerden hangisi kullanılır?",
+      "secenekler": [
+        "İzleyici",
+        "Dinleyici",
+        "Kullanıcı",
+        "Tüketici",
+        "Okuyucu"
+      ],
+      "cevap": 4,
+      "aciklama": "Jakobson'un konuşma modeli filmsel iletişime uyarlandığında modeldeki **alıcı** yerine **okuyucu (reader)** sözcüğü kullanılır. Sinema, televizyon ve fotoğraf gibi araçların içeriklerinin algılanması da bu yüzden okuma olarak adlandırılır."
+    },
+    {
+      "id": "tv-cikmis-009",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Nitel televizyonun hedef kitlesi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İşçi sınıfı",
+        "Gençler",
+        "Orta sınıf",
+        "Çocuklar",
+        "Beyaz yakalılar"
+      ],
+      "cevap": 4,
+      "aciklama": "Kâğıtlar çelişkilidir: A kâğıdının anahtarı orta sınıfı, B kâğıdı beyaz yakalıları doğru sayar. Kitap nitel televizyonun hedefini yüksek kâr marjı getirecek bir izleyici kitlesi olarak tanımlar ve bu kitleyi **lüks tüketen, eğitimli, şehirli ve genç** izleyiciler diye anlatır. Metinde geçen mavi yakalı ifadesi bu tarifle çelişir; büyük olasılıkla çeviri hatasıdır. Tarife en uygun şık **beyaz yakalılar** olduğu için cevap buna göre verilmiştir (kitapta orta sınıf ifadesi nitel televizyon için değil, reality show'lar için geçer)."
+    },
+    {
+      "id": "tv-cikmis-010",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Reality Show”lar gerçek olaylardan yola çıkarak hazırlanan bir program türü olduğuna göre aşağıdaki hangi programlar “reality show” olarak nitelendirilemez?",
+      "secenekler": [
+        "Belgeseller",
+        "Magazin programları",
+        "Dizi ve seriyaller",
+        "Yarışma programları",
+        "Haber programları"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre bugün dramalar ve televizyon filmleri dışındaki bütün kurmaca olmayan programlar (haberler, tartışma ve sohbet programları, belgeseller, hava durumu vb.) reality show kapsamında sayılır. **Dizi ve seriyaller** kurmaca olduğu için bu kapsama girmez."
+    },
+    {
+      "id": "tv-cikmis-011",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)",
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "“Kullanımlar ve Doyumlar” kuramı izleyiciyi nasıl konumlandırmıştır?",
+      "secenekler": [
+        "Hâkim okuma yapan",
+        "Pasif",
+        "İhtiyaç sahibi",
+        "Aktif",
+        "Çok anlam çıkarabilen"
+      ],
+      "cevap": 3,
+      "aciklama": "Kullanımlar ve doyumlar yaklaşımı izleme etkinliğini edilgin değil, faal biçimde katılınan bir süreç olarak tanımlar; izleyici araç ve içerikleri gereksinimlerine göre seçer. Bu yüzden izleyiciyi **aktif** konumlandırır."
+    },
+    {
+      "id": "tv-cikmis-012",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)",
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Türkiye'de yayınlanan yerli dramalar aşağıdaki hangi formattadır?",
+      "secenekler": [
+        "Dizi",
+        "Seriyal",
+        "Soap Operalar (Pembe Dizi)",
+        "Aile komedisi",
+        "Durum komedisi (sitcom)"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre günümüz yerli dramalarında dizi ile seriyal arasındaki ayrım yumuşamıştır; yine de bu yapımlar kapanmayan ana öykü, çoğul karakterler ve bölümden bölüme süren merak gibi **seriyal** özelliklerini taşır."
+    },
+    {
+      "id": "tv-cikmis-013",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)",
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Belgesel program türünün kökeni aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Roman",
+        "Televizyon",
+        "Tiyatro",
+        "Radyo",
+        "Sinema"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap belgesel (documentary) kavramının **sinema kökenli** olduğunu açıkça belirtir; ilk belgeseller Lumière kardeşlerin filmleri ve Robert Flaherty'nin Nanook of the North (1922) filmidir."
+    },
+    {
+      "id": "tv-cikmis-014",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi kamu hizmeti ve tecimsel yayıncılık yapan kuruluşların ortak yayın özelliklerinden biri değildir?",
+      "secenekler": [
+        "Gelir elde etme",
+        "Bilgi sağlama",
+        "Eğlendirme",
+        "Halkı eğitme",
+        "Mal ve hizmetlerin tanıtımı"
+      ],
+      "cevap": 0,
+      "aciklama": "Kamu hizmeti ve tecimsel yayıncılığın karşılaştırılması güncel kitapta işlenmez; en yakın konu televizyonun teknolojik olduğu kadar toplumsal, kültürel ve endüstriyel bir biçim olduğunu anlatan 1. ünitedir. Bilgilendirme, eğitme, eğlendirme ve tanıtım her iki yayıncılıkta da görülür; **gelir elde etme** ise tecimsel yayıncılığın amacıdır, ortak özellik sayılmaz.",
+      "guncel": false
+    },
+    {
+      "id": "tv-cikmis-015",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "“Nitel (Quality) televizyon” hakkında aşağıdaki hangi ifade yanlıştır?",
+      "secenekler": [
+        "Dürüst ve aydınlatıcıdır.",
+        "Öğreten, zenginleştiren ve meydan okuyan bir türdür.",
+        "Zekâya yönelik, hislere dokunan bir türdür.",
+        "Sıradan ve basit bir türdür.",
+        "Konsantrasyon ve dikkat ister."
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre nitel bir dizi öğretir, zenginleştirir, meydan okur; dürüst ve aydınlatıcıdır, zekâya yönelir ve hislere dokunur, konsantrasyon ister. Nitel televizyon en iyi **alışılmış televizyon olmamasıyla** tanımlanır; bu yüzden sıradan ve basit olduğu ifadesi yanlıştır."
+    },
+    {
+      "id": "tv-cikmis-016",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "Haber programlarının temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İzleyicinin merakını gidermektir.",
+        "İzleyicinin konuya dikkatini çekerek, kamuoyu oluşturmaktır.",
+        "Haber programlarının amacı haber vermektir.",
+        "İzleyicinin konu hakkında detaylı bilgi almasını sağlamaktır.",
+        "Toplumsal birliği sağlamaya katkı sağlamaktır."
+      ],
+      "cevap": 3,
+      "aciklama": "Haber bültenleri olayları kısa ve yorumsuz verir; haber programları bu eksikliği kapatmak için önemli bir haberi nedenleri, gelişimi ve sonuçlarıyla **ayrıntılı biçimde** ele alır. Temel amaç izleyicinin konu hakkında derinlemesine bilgi edinmesidir."
+    },
+    {
+      "id": "tv-cikmis-017",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi dizi ve seriyal arasındaki farklardan biridir?",
+      "secenekler": [
+        "Zaman dizide de seriyalde de belli değildir.",
+        "Diziler, seriyallerden daha uzun sürelidir.",
+        "Seriyallerin oyuncuları dizilerden daha az sayıdadır.",
+        "Dizi karakterleri seriyal karakterlerine göre daha detaylı anlatılır.",
+        "Dizilerin aksine seriyallerde kapanmayan her bölümde devam eden bir öykü vardır."
+      ],
+      "cevap": 4,
+      "aciklama": "Dizilerde her bölümde bir öykü başlar ve biter, bölümler herhangi bir sırayla gösterilebilir. **Seriyallerde** ise ana öykü kapanmaz, iç içe geçen yan öykülerle bölümden bölüme sürer; temel fark budur."
+    },
+    {
+      "id": "tv-cikmis-018",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "\"Yayın” aşağıdaki ifadelerden hangisiyle tanımlanabilir?",
+      "secenekler": [
+        "Aktarılan ses ve görüntünün, bir program niteliği taşımasıdır.",
+        "Ses ve görüntünün bir kesimin yararlanması amacıyla aktarılması ve bu aktarılan ses ve görüntünün, bir program niteliği taşımasıdır.",
+        "Elektromanyetik dalgaların bir yerden başka bir yere ulaştırılmasıdır.",
+        "Sabit ya da hareketli cisimlerin kalıcı olmayan görüntülerinin elektrik yoluyla uzağa iletilmesidir.",
+        "Ses ve görüntünün bir kesimin yararlanması amacıyla sadece aktarılmasıdır."
+      ],
+      "cevap": 1,
+      "aciklama": "Yayının tanımı güncel kitapta yer almaz; konu en yakın biçimde televizyonun ne olduğunu tartışan 1. üniteyle ilgilidir. Yayın, ses ve görüntünün belli bir kesimin yararlanması için **aktarılması** ve aktarılan bu içeriğin **program niteliği taşımasıdır**; yalnızca aktarım ya da yalnızca program niteliği tanımı eksik bırakır.",
+      "guncel": false
+    },
+    {
+      "id": "tv-cikmis-019",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "Dizi ve seriyallerden bazı özellikleri alınarak ortaya yeni bir tür çıkarılmıştır. Aşağıdakilerden hangisi bu türün ortaya çıkarılmasının temel nedenidir?",
+      "secenekler": [
+        "Farklı gruplardan izleyici çekmek için",
+        "Daha yüksek izlenilirlik oranına ulaşmak için",
+        "Program türlerini azaltmak için",
+        "İzleyiciyi sıkmamak için",
+        "Daha düşük maliyetli olduğu için"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap dizi ve seriyal ayrımının, yaratıcıların **daha fazla seyirci çekmek** amacıyla iki formatın özelliklerini birlikte kullanmasıyla yumuşadığını söyler. Ortaya çıkan karma format hem sürekli izleyiciyi hem de bazı bölümleri kaçıran epizodik izleyiciyi yakalamayı hedefler."
+    },
+    {
+      "id": "tv-cikmis-020",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "Türkiye’de “reality show” aşağıdaki hangi dönemde televizyonlarda bir program türü olarak yayınlanmaya başlamıştır?",
+      "secenekler": [
+        "1980 döneminde",
+        "Kamu yayıncılığı döneminde",
+        "İlk televizyon yayını başladığı dönemde",
+        "2001 yılındaki ekonomik kriz döneminde",
+        "Özel (tecimsel) kanalların yayın hayatına başladığı dönemde"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitaba göre Türkiye'de reality show, 1990'da ilk özel kanal Star 1'in yayına başlaması ve **tecimsel yayıncılığa geçişle** ortaya çıkmıştır; tür adı ilk kez Sıcağı Sıcağına (1993) programıyla anılmıştır."
+    },
+    {
+      "id": "tv-cikmis-021",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi haber program türlerinden olan “tartışma” programlarının özelliklerinden biri değildir?",
+      "secenekler": [
+        "Sunucunun konuyla ilgili detaylı bilgi sahibi olması",
+        "Tartışma sonunda bir uzlaşma yaratılması",
+        "Program süresinin en az 45 dk olması",
+        "Konunun bütün yönleriyle ele alınması",
+        "Konuyla ilgili uzmanların programda yer alması"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre tartışma programlarında konu farklı açılardan ve ilgili tüm görüşleri temsil eden uzmanlarla ele alınır, karşıt fikirler tartışarak bir sonuca varmaya çalışır ve yönetici konuya hâkim olmalıdır. Program süresine ilişkin **en az 45 dakika** gibi bir koşul yoktur."
+    },
+    {
+      "id": "tv-cikmis-022",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "“Alımlama”nın tanımı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İzleyicilerin metinleri yorumlamaları, deşifre etmeleri, okumaları, anlam üretmeleri, algılamaları ve kavramalarıdır.",
+        "İzleyicilerin bir televizyon metninde birden fazla anlam bulabilmeleridir.",
+        "Televizyon programının izlenilirlik nedenlerini tespit etmeye karşılık gelmektedir.",
+        "İzleyicinin yapımcıların televizyon metinlerinde anlam yaratabilmeleridir.",
+        "İzleyicinin metni yüzeysel olarak algılamalarını dile getiren bir terimdir."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap Brigitte Höijer'e dayanarak **alımlamayı**, izleyicilerin metinleri yorumlaması, deşifre etmesi, okuması, anlam üretmesi, algılaması ve kavraması olarak tanımlar. Alımlama, mesajın edilgen tüketildiği değil etkin biçimde yeniden üretildiği andır."
+    },
+    {
+      "id": "tv-cikmis-023",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (A kâğıdı)"
+      ],
+      "soru": "“Talk show”lar program itibariyle aşağıdaki hangi özelliğe sahip değildir?",
+      "secenekler": [
+        "Programın akışı sunucunun tam kontrolünde değildir, program konuklarının söyledikleriyle şekillenir.",
+        "Programın akışında kendiliğindenlik ve rahatlık bulunur.",
+        "Toplumsal sorunlar hakkında sohbet edilir.",
+        "Bir ya da birden fazla konuk yer alabilir.",
+        "Stüdyo izleyicinin kendisini sohbete dahil olduğunu hissetmesi için oturma odası şeklinde dekore edilir."
+      ],
+      "cevap": 2,
+      "aciklama": "Talk show'un ayrıntılı özellikleri güncel kitapta anlatılmaz; kitap sohbet (talk show) programlarını yalnızca program türleri arasında sayar. Bu programlar sunucu ile konukların kendiliğinden, rahat sohbetine dayanır ve stüdyo bir oturma odası gibi düzenlenir; toplumsal sorunların tartışılması ise **tartışma programlarının** işidir.",
+      "guncel": false
+    },
+    {
+      "id": "tv-cikmis-024",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Televizyon dramalarının bir alt türü olan \"sabun köpüğü (soap opera)\" türünün hedef kitlesi kimlerdir?",
+      "secenekler": [
+        "Çalışan kadınlar",
+        "Ev kadınları",
+        "Okul öncesi çocukları",
+        "Erkekler",
+        "Çalışan kadın ve erkekler"
+      ],
+      "cevap": 1,
+      "aciklama": "Soap operalar gündüz saatlerinde yayınlanır ve sponsorları kadınlara yönelik tüketim malları üreten firmalardır; kitaba göre bu durum hedef kitlenin kadınlar, özellikle **ev kadınları** olduğunu gösterir."
+    },
+    {
+      "id": "tv-cikmis-025",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "\"Haber, ideolojik bir oluşturmanın yanında dünyaya açılan bir penceredir.\" ifadesi haberin yapısal özelliklerinden hangisine karşılık gelmektedir?",
+      "secenekler": [
+        "Haber bir yansıtmadır.",
+        "Haber bir gösteri işidir.",
+        "Haber bir simülasyondur.",
+        "Haber bir inşadır.",
+        "Haber bir yönlendirmedir."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitabın saydığı beş yaklaşımdan **haber bir yansıtmadır** maddesi, haberi ideolojik bir oluşturma olmasının yanında dünyaya açılan bir pencere olarak tanımlar."
+    },
+    {
+      "id": "tv-cikmis-026",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Televizyonun yapısıyla ilgili olarak aşağıdaki ifadelerden hangisi yanlıştır?",
+      "secenekler": [
+        "Psikolojik bir yapıdadır.",
+        "Kültürel bir yapı söz konusudur.",
+        "Teknolojik bir yapı mevcuttur.",
+        "Endüstriyel bir yapıdır.",
+        "Toplumsal bir yapıya sahiptir."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre televizyon yalnızca **teknolojik** bir yapı değil, aynı zamanda **toplumsal, kültürel ve endüstriyel** bir biçimdir. Psikolojik bir yapıdan söz edilmez."
+    },
+    {
+      "id": "tv-cikmis-027",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Soap Opera”ların izleyici kitlesi aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yaşlılar",
+        "Erkekler",
+        "Ev kadınları",
+        "Çalışan kadınlar",
+        "Çocuklar"
+      ],
+      "cevap": 2,
+      "aciklama": "Soap operaların gündüz yayınlanması ve kadınlara yönelik ürünlerin sponsorluğu, kitaba göre hedef kitlenin kadınlar, özellikle **ev kadınları** olduğunu ortaya koyar; bu hedef kitle türün biçimini ve içeriğini de etkiler."
+    },
+    {
+      "id": "tv-cikmis-028",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi televizyon haberleri ve haber programları arasındaki ortak özelliktir?",
+      "secenekler": [
+        "Haber programlarında haberi yorumlamak üzere konuklar bulunur.",
+        "Haber programlarında güncel olaylar ele alınır.",
+        "Haber programlarında genellikle ülkeyle ilgili haberler ele alınır.",
+        "Haberlerde her haber kısa olarak verilir.",
+        "Haber programlarında bir ya da birkaç haber ele alınır."
+      ],
+      "cevap": 1,
+      "aciklama": "Haber programları, haber bültenlerinde yer alan önemli bir haberi daha ayrıntılı ele alır; dolayısıyla her ikisinin de konusu **güncel olaylardır**. Konuk bulunması, bir ya da birkaç haberin işlenmesi gibi özellikler yalnızca haber programlarına aittir."
+    },
+    {
+      "id": "tv-cikmis-029",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi “belgesel” türünün özelliklerinden değildir?",
+      "secenekler": [
+        "Belgelere dayanarak hazırlanması",
+        "Olguların hiçbir kurmaca malzemeyle katıştırılmaksızın, olduğu gibi sunulması",
+        "Geçmişten günümüze değin birçok farklı konuyu ele alması",
+        "Gündemdeki olayları konu almaması",
+        "Canlı tanıklarla yapılan röportajlara yer verilmesi"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap belgeseli belgelere dayanan, Grierson'a göre olguları kurmaca katmadan olduğu gibi sunan bir tür olarak tanımlar; haber belgeseli ise doğrudan **haber niteliğindeki, gündemdeki** olayları konu alır. Bu yüzden gündemdeki olayları konu almaması belgeselin özelliği değildir."
+    },
+    {
+      "id": "tv-cikmis-030",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "\"Seriyallik\" özelliği televizyon programlarında aşağıdakilerden hangisini sağlamaktadır?",
+      "secenekler": [
+        "Programın zamanıyla ilgili düzenlemeleri sağlamaktadır.",
+        "Epizodik anlatımın güçlenmesini sağlamaktadır.",
+        "Programın zamansal ve mekânsal ilişkilerini düzenlemektedir.",
+        "Program yapım ve yayın mantığını ve biçimini düzenlemektedir.",
+        "Televizyon dizilerinin ve seriyallerinin anlatım biçimleri arasındaki benzerliği ve farklılığı sağlamaktadır."
+      ],
+      "cevap": 3,
+      "aciklama": "Kâğıttaki cevap dizilerle seriyallerin anlatım biçimleri arasındaki benzerlik ve farklılık şıkkıdır; kitaba göre doğrusu **program yapım ve yayın mantığını ve biçimini düzenlemesidir**. Kitap dizisel (serial) formu televizyon programcılığının paradigmatik biçimi sayar ve dizisellik (seriality) için tam olarak bu işlevi verir; benzerlik ve farklılıkların ise dizisel ve sözdizimsel yapılarla, zaman ve mekân ilişkilerinde ortaya çıktığını söyler."
+    },
+    {
+      "id": "tv-cikmis-031",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi McQuail, Blumler, Brown’ın önerdiği kitle iletişim araçlarını kullanmanın verdiği doyumdan biri değildir?",
+      "secenekler": [
+        "Alımlama",
+        "Gözetme",
+        "Kişisel özdeşlik (kimlik)",
+        "Kişisel ilişki",
+        "Vakit geçirme"
+      ],
+      "cevap": 0,
+      "aciklama": "McQuail, Blumler ve Brown'ın dört doyumu **vakit geçirme, kişisel ilişki, kişisel özdeşlik (kimlik) ve gözetmedir**. Alımlama bir doyum türü değil, izleyicinin metni yorumlayıp anlam üretme sürecidir."
+    },
+    {
+      "id": "tv-cikmis-032",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Kitle iletişim araçlarını “devletin ideolojik aygıtları” olarak tanımlayan iletişimci aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Louis Althusser",
+        "Stuart Hall",
+        "Denise Mc Quail",
+        "Raymond Williams",
+        "Richard Hoggart"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre **Louis Althusser**'in Devletin İdeolojik Aygıtları kavramı ve Gramsci'nin hegemonya kavramı, Kültürel Çalışmalar kuramcılarını en çok etkileyen kavramlardır."
+    },
+    {
+      "id": "tv-cikmis-033",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "“Temsil” kavramını aşağıdakilerden hangisi en iyi ifade eder?",
+      "secenekler": [
+        "Karakterlerin kendini gerçekleştirme süreci",
+        "Bir nesneyi tanımlamak",
+        "Göstergelerin, anlamlarının yerine geçirilmesinde kopya, model süreci",
+        "Nesne ya da kişilerin sıfatlarla tanımlanması",
+        "Toplumsal dünya bağlamında bir benlik duygusu yaratma süreci"
+      ],
+      "cevap": 2,
+      "aciklama": "Temsil sözcüğü benzetme, benzerini yapma, örnek verme anlamı taşır; Hall da temsili bir kültürün üyelerinin dili kullanarak anlam ürettiği süreç olarak tanımlar. Bu yüzden temsil, göstergelerin anlamların yerine geçtiği **kopya ya da model** sürecidir."
+    },
+    {
+      "id": "tv-cikmis-034",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Düz ya da notan aydınlatmanın amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yaratılan anlama derinlik katmak",
+        "Zaman-mekan algısı yaratmak",
+        "Nesneyi görünür kılmak",
+        "Anlam yaratmak",
+        "Derinlik yaratmak"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre düz (notan) aydınlatmanın amacı yalnızca **nesnelerin görüntü içinde algılanmasını**, yani görünür olmasını sağlamaktır; bu aydınlatmada estetik bir kaygı yoktur. Derinlik ve dramatik etki yaratmak chiaroscuro aydınlatmanın işidir."
+    },
+    {
+      "id": "tv-cikmis-035",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "“Prime time” aşağıdaki ifadelerden hangisine karşılık gelmektedir?",
+      "secenekler": [
+        "Televizyonun popüler program türlerine",
+        "Benzer televizyon formatlarına",
+        "En fazla izlenilen programa",
+        "Televizyon yayınlarının 20.00-23.00 arasındaki zaman dilimine",
+        "İzleyicinin televizyon izleme yoğunluğuna"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap ana yayın kuşağını (prime time) **20.00-23.00** arasındaki zaman dilimi olarak verir; en çok izlenen saatler bu aralıktır."
+    },
+    {
+      "id": "tv-cikmis-036",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Belgesel türünün gerçekliği konusunda tartışma yaratan sebep aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurguya yer verilmesi",
+        "Kameranın varlığının ortamın doğallığını bozması",
+        "Efektlerin kullanılması",
+        "Dramatik bir anlatıya sahip olması",
+        "Filmsel ögelerin yer alması"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap belgeselde gerçekliğin ortaya konmasının iki yapısal sınırını sayar: kamera bir olayın bütün evrelerinde bulunamaz ve **kamera ile çekim ekibinin varlığı ortamın doğallığını bozabilir**, insanlar doğal davranamayabilir."
+    },
+    {
+      "id": "tv-cikmis-037",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Kültürel Çalışmalar Geleneği'nin doğduğu yer aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İngiltere-Birmingham Üniversitesi",
+        "Kanada-Toronto Okulu",
+        "İngiltere-Cambridge Üniversitesi",
+        "Almanya-Frankfurt Okulu",
+        "Fransa- Sorbonne Üniversitesi"
+      ],
+      "cevap": 0,
+      "aciklama": "Kültürel Çalışmalar Britanya kökenlidir; bu geleneğin araştırmaları 1964'te Richard Hoggart'ın kurduğu **Birmingham Üniversitesi** Çağdaş Kültürel Çalışmalar Merkezi'nde yapılmıştır."
+    },
+    {
+      "id": "tv-cikmis-038",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Elektronik görüntüyü oluşturan ışık aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Dış ışık",
+        "Dik ışık",
+        "Yan Işık",
+        "İç ışık",
+        "Arka ışık"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre iki tür ışık vardır: aydınlatma için kamera önünde kullanılan **dış ışık** ve elektronik görüntüyü oluşturan **iç ışık**. Elektronik görüntünün oluştuğu yüzey ışıktan oluşur."
+    },
+    {
+      "id": "tv-cikmis-039",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "“Çarpıtılmış bir iletişim şekli” olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yapı",
+        "Kod",
+        "Anlam",
+        "İdeoloji",
+        "Mesaj"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap ideolojinin farklı tanımlarını verirken Habermas'ın **ideolojiyi** çarpıtılmış bir iletişim biçimi olarak tanımladığını belirtir."
+    },
+    {
+      "id": "tv-cikmis-040",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi “düz anlam-yan anlam” ilişkisiyle ilgili değildir?",
+      "secenekler": [
+        "Neyin fotoğraflandığı ve nasıl fotoğraflandığını ifade eder.",
+        "Gösterge-gösterilen ilişkisini ifade eder.",
+        "Göstergenin aşikar anlamıyla, kapalı anlamını ifade eder.",
+        "Anlamlandırmanın birinci ve ikinci düzeyini anlatır.",
+        "Kodlama-kodaçımlama ile ilişkili bir süreci ifade eder."
+      ],
+      "cevap": 0,
+      "aciklama": "Kâğıttaki cevaba göre neyin ve nasıl fotoğraflandığı ifadesi düz anlam-yan anlam ilişkisiyle ilgili değildir; oysa kitap bu ayrımı tam da bu sözlerle yapar: düz anlam **neyin** fotoğraflandığı, yan anlam **nasıl** fotoğraflandığıdır. Kitap ayrıca düz anlamı anlamlandırmanın birinci düzeyi, aşikâr anlam ve gösteren-gösterilen ilişkisi olarak anlatır, yan anlamları kodaçımıyla ilişkilendirir; dolayısıyla kitaba göre ilgisiz sayılabilecek tek bir şık yoktur. Soru sorunludur; kâğıttaki cevap korunmuştur."
+    },
+    {
+      "id": "tv-cikmis-041",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Toplumsal cinsiyet kavramı aşağıdakilerden hangisiyle ilişkili değildir?",
+      "secenekler": [
+        "Ataerkil yapı",
+        "Dijitalleşme",
+        "Demokrasi",
+        "Toplumsal adalet",
+        "İnsan hakları"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre toplumsal cinsiyet, kadınla erkek arasındaki farkın toplumsal ve kültürel olarak kurulmasını ve cinsler arasındaki **eşitsiz güç ilişkilerini** anlatır; ataerkil yapı, adalet ve haklar bu tartışmanın parçasıdır. **Dijitalleşme** ise teknolojik bir süreçtir, kavramla doğrudan ilgili değildir."
+    },
+    {
+      "id": "tv-cikmis-042",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Aşağıdaki ifadelerden hangisi “toplumsal cinsiyet” kavramını tanımlar?",
+      "secenekler": [
+        "Soyun sürdürülmesinde kadın ve erkeğin üstlendiği düşünülen rollerdir.",
+        "Biyolojik cinsiyetten farklı olarak toplumsal ve kültürel olarak belirlenen ve dolayısıyla içeriği toplumdan topluma olduğu kadar tarihsel olarak da değişebilen cinsiyet konumudur.",
+        "Kadın ve erkeğin biyolojik özelliklerinden doğan farklılıklara göre kadın ve erkek kimliğine giydirilen cinsiyet kalıplarıdır.",
+        "Erkek ve kadına ilişkin cinsiyet rollerinin pekiştirilmesini destekleyen toplumsal önlemlerdir.",
+        "Kadın ve erkek arasındaki farklılığı oluşturan biyolojik unsurlardır."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap toplumsal cinsiyeti, biyolojik cinsiyetten farklı olarak **toplumsal ve kültürel olarak belirlenen**, bu yüzden toplumdan topluma ve tarih içinde değişebilen cinsiyet konumu ya da cins kimliği olarak tanımlar."
+    },
+    {
+      "id": "tv-cikmis-043",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Televizyonda “temsil”i etkileyen en önemli unsur aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Toplumsal cinsiyet",
+        "Yaş",
+        "İdeoloji",
+        "Eğitim",
+        "Dil"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre televizyondaki temsiller birtakım güçlerin denetiminde biçimlenir; stereotipler temsili **ideolojik** kılar ve Fiske'nin ideolojik kodları toplumsal ve teknik kodların içine gömülüdür. Bu nedenle temsili belirleyen en önemli unsur ideolojidir."
+    },
+    {
+      "id": "tv-cikmis-044",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Kodlama ve kodaçımlama sürecinde kodlanan anlamla kodaçımlanan anlamın örtüşmesi aşağıdaki hangi okuma biçimini tanımlamaktadır?",
+      "secenekler": [
+        "Tartışmalı",
+        "Muhalif",
+        "Yapısal",
+        "Müzakereli",
+        "Hegemonik"
+      ],
+      "cevap": 4,
+      "aciklama": "Hall'un modelinde **hâkim (hegemonik) okumada** metin, mesajın önerdiği anlamla yorumlanır; kodlama ile kodaçımlama arasında tam bir denklik vardır. Pazarlıklı (müzakereli) okuma uzlaşmalı bir çatışmayı, muhalif okuma ise hâkim anlamın reddini anlatır."
+    },
+    {
+      "id": "tv-cikmis-045",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi kültürel çalışmalar penceresinden baktığımızda televizyona ait unsurları incelediğimiz perspektiflerden biri değildir?",
+      "secenekler": [
+        "Dini tercihler",
+        "Toplumsal cinsiyet",
+        "Etnik farklılıklar",
+        "Dil",
+        "İnsan- nesne farkı"
+      ],
+      "cevap": 4,
+      "aciklama": "Kültürel Çalışmalar gündelik yaşamı, popüler kültürü ve kimlikleri inceler; kitap temsil tartışmasında cinsiyet, ırk, etnisite gibi tikel kimlikleri ve dili öne çıkarır. **İnsan-nesne farkı** ise bu perspektiflerden biri değildir."
+    },
+    {
+      "id": "tv-cikmis-046",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "Çıkmış (C kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi Raymond Williams'ın televizyon program türleri kategorisinde yer almaz?",
+      "secenekler": [
+        "İç tanıtımlar",
+        "Arkası yarınlar",
+        "Dini programlar",
+        "Spor programları",
+        "Filmler"
+      ],
+      "cevap": 1,
+      "aciklama": "Raymond Williams'ın program türleri sınıflandırması güncel kitapta yer almaz; konu en yakın biçimde program türlerini anlatan 3. üniteyle ilgilidir. Kâğıttaki cevaba göre **arkası yarınlar** (radyo dizileri) bu kategoriler arasında sayılmaz.",
+      "guncel": false
+    }
+  ]
+}

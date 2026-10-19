@@ -3,9 +3,19 @@ import { computed, nextTick, onMounted, ref, useId } from 'vue'
 import TestOyna from './TestOyna.vue'
 import { DERSLER, VIZE_SON_UNITE, dersBul } from '../../dersler'
 import { denemeKaydet, durum, yukle } from '../store'
-import { cikmisVarMi, cikmisYukle, dengeliSec, karistir, sorulariYukle, uniteVarMi, type KonumluSoru } from '../veri'
+import {
+  cikmisVarMi,
+  dengeliSec,
+  havuzlariYukle,
+  karistir,
+  uniteSonuVarMi,
+  uniteVarMi,
+  type KonumluSoru,
+  type SoruKaynagi,
+} from '../veri'
 
-type Kaynak = 'cikmis' | 'unite' | 'karisik'
+type Kaynak = SoruKaynagi | 'karisik'
+const KAYNAKLAR: Kaynak[] = ['cikmis', 'unite-sonu', 'yz', 'karisik']
 
 const uid = useId()
 const ayarBaslik = ref<HTMLElement | null>(null)
@@ -20,15 +30,22 @@ const sorular = ref<KonumluSoru[]>([])
 const basladi = ref(false)
 const yukleniyor = ref(false)
 const havuz = ref(0)
+const bosHavuz = ref(false)
 
 const cikmisVar = computed(() => cikmisVarMi(ders.value))
-// Çıkmış havuzu olmayan derste kaynak seçimi gösterilmez; yalnızca ünite soruları kullanılır.
-const etkinKaynak = computed<Kaynak>(() => (cikmisVar.value ? kaynak.value : 'unite'))
+const uniteSonuVar = computed(() => uniteSonuVarMi(ders.value))
+/** Derste bulunmayan kaynak seçilemez (ör. e-kitabında ünite sonu sorusu olmayan ders). */
+const kaynakVar = (k: Kaynak) =>
+  k === 'cikmis' ? cikmisVar.value : k === 'unite-sonu' ? uniteSonuVar.value : true
+// Seçili kaynak bu derste yoksa karışığa düşülür.
+const etkinKaynak = computed<Kaynak>(() => (kaynakVar(kaynak.value) ? kaynak.value : 'karisik'))
 const kaynakAdi: Record<Kaynak, string> = {
   cikmis: 'Çıkmış sorular',
-  unite: 'Ünite soruları',
+  'unite-sonu': 'Ünite sonu soruları',
+  yz: 'Yapay zekâ soruları',
   karisik: 'Karışık',
 }
+const cikmisDahil = computed(() => cikmisVar.value && (etkinKaynak.value === 'cikmis' || etkinKaynak.value === 'karisik'))
 
 onMounted(() => {
   yukle()
@@ -46,20 +63,28 @@ const eksik = computed(() => kapsam.value.length - hazirUniteler.value.length)
 async function baslat() {
   yukleniyor.value = true
   const k = etkinKaynak.value
-  const [cikmis, unite] = await Promise.all([
-    k === 'unite' ? [] : cikmisYukle(ders.value, tur.value, eskiDahil.value),
-    k === 'cikmis' ? [] : sorulariYukle(ders.value, hazirUniteler.value),
-  ])
-  havuz.value = cikmis.length + unite.length
+  const h = await havuzlariYukle(ders.value, tur.value, hazirUniteler.value, eskiDahil.value)
   if (k === 'karisik') {
-    // Yarı yarıya: çıkmışlardan ve ünite sorularından dengeli seçim
-    const yari = Math.ceil(adet.value / 2)
-    const a = dengeliSec(cikmis, yari)
-    sorular.value = karistir([...a, ...dengeliSec(unite, adet.value - a.length)])
+    // Dolu kaynaklardan eşit pay; bir kaynak yetmezse eksik kalan diğerlerinden tamamlanır.
+    const doluHavuzlar = (['cikmis', 'unite-sonu', 'yz'] as SoruKaynagi[]).map((x) => h[x]).filter((x) => x.length)
+    havuz.value = doluHavuzlar.reduce((t, x) => t + x.length, 0)
+    const secilen: KonumluSoru[] = []
+    doluHavuzlar.forEach((x, i) => {
+      const pay = Math.ceil((adet.value - secilen.length) / (doluHavuzlar.length - i))
+      secilen.push(...dengeliSec(x, pay))
+    })
+    if (secilen.length < adet.value) {
+      const kalan = doluHavuzlar.flat().filter((s) => !secilen.includes(s))
+      secilen.push(...dengeliSec(kalan, adet.value - secilen.length))
+    }
+    sorular.value = karistir(secilen)
   } else {
-    sorular.value = dengeliSec(k === 'cikmis' ? cikmis : unite, adet.value)
+    havuz.value = h[k].length
+    sorular.value = dengeliSec(h[k], adet.value)
   }
   yukleniyor.value = false
+  bosHavuz.value = !sorular.value.length
+  if (bosHavuz.value) return
   basladi.value = true
   window.scrollTo({ top: 0 })
 }
@@ -116,32 +141,50 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
           </label>
         </div>
       </fieldset>
-      <fieldset v-if="cikmisVar" class="form-satir">
+      <fieldset class="form-satir">
         <legend class="etiket">Soru kaynağı</legend>
         <div class="secim-grup">
           <label
-            v-for="k in (['cikmis', 'unite', 'karisik'] as Kaynak[])"
+            v-for="k in KAYNAKLAR"
             :key="k"
             class="cip"
-            :class="{ aktif: kaynak === k }"
+            :class="{ aktif: etkinKaynak === k, pasif: !kaynakVar(k) }"
           >
-            <input v-model="kaynak" class="cip-girdi" type="radio" :name="`${uid}-kaynak`" :value="k" />
-            {{ kaynakAdi[k] }}
+            <input
+              v-model="kaynak"
+              class="cip-girdi"
+              type="radio"
+              :name="`${uid}-kaynak`"
+              :value="k"
+              :disabled="!kaynakVar(k)"
+            />
+            {{ kaynakAdi[k] }}<span v-if="!kaynakVar(k)"> (bu derste yok)</span>
           </label>
         </div>
       </fieldset>
       <label class="form-satir satir-ici"><input v-model="sureli" type="checkbox" /> Süreli (soru başına 1 dakika: {{ adet }}<span aria-hidden="true"> dk</span><span class="sr-only"> dakika</span>)</label>
-      <label v-if="cikmisVar && etkinKaynak !== 'unite'" class="form-satir satir-ici">
+      <label v-if="cikmisDahil" class="form-satir satir-ici">
         <input v-model="eskiDahil" type="checkbox" /> Güncel e-kitapta artık yer almayan eski konulardaki çıkmış soruları da kat
       </label>
 
       <p v-if="eksik && etkinKaynak !== 'cikmis'" class="not uyari">
         Bu kapsamdaki {{ eksik }} ünite henüz hazırlanıyor; ünite soruları yalnızca hazır ünitelerden gelir.
       </p>
-      <p v-if="etkinKaynak !== 'unite'" class="not">
-        <strong>Çıkmış sorular:</strong> Önceki yılların AUZEF sınav sorularından, aynı bilgiyi sınayacak biçimde yeniden
-        yazılmıştır; kitaptaki eksik konular için ek sorular eklenmiştir.
-      </p>
+      <ul class="not kaynak-aciklama">
+        <li>
+          <strong>Çıkmış sorular:</strong> Önceki yılların AUZEF sınav sorularıdır.
+        </li>
+        <li>
+          <strong>Ünite sonu soruları:</strong> E-kitabın ünite sonundaki sorulardır<template
+            v-if="!uniteSonuVar"
+          > (bu dersin e-kitabında ünite sonu sorusu yok)</template>.
+        </li>
+        <li>
+          <strong>Yapay zekâ soruları:</strong> Ünite metinlerinden yapay zekâ ile hazırlanmıştır; çıkmış soru
+          bulunmayan konular için eklenen sorular da bu gruptadır.
+        </li>
+        <li><strong>Karışık:</strong> Mevcut kaynaklardan eşit sayıda soru.</li>
+      </ul>
       <p class="not">
         Sorular kapsamdaki ünitelerden dengeli seçilir. Sınav bitene kadar doğru cevap gösterilmez; yanlış ve boş
         bıraktıkların tekrar listene eklenir.
@@ -149,11 +192,14 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
       <button
         type="button"
         class="dugme buyuk"
-        :disabled="(etkinKaynak === 'unite' && !hazirUniteler.length) || yukleniyor"
+        :disabled="yukleniyor"
         @click="baslat"
       >
         {{ yukleniyor ? 'Hazırlanıyor…' : 'Denemeyi başlat' }}
       </button>
+      <p v-if="bosHavuz" class="not uyari" role="alert">
+        Bu seçimde soru bulunamadı; başka bir soru kaynağı ya da sınav türü seç.
+      </p>
 
       <template v-if="gecmis.length">
         <h2 class="bilesen-h2">Son denemelerin</h2>
@@ -217,6 +263,20 @@ label.cip {
   margin: 0;
   opacity: 0;
   cursor: pointer;
+}
+label.cip.pasif {
+  opacity: 1;
+  color: var(--vp-c-text-2);
+  border-style: dashed;
+}
+label.cip.pasif .cip-girdi {
+  cursor: not-allowed;
+}
+.kaynak-aciklama {
+  padding-left: 1.2rem;
+}
+.kaynak-aciklama li + li {
+  margin-top: 0.15rem;
 }
 label.cip:has(> input:focus-visible) {
   outline: 3px solid var(--hit-odak);

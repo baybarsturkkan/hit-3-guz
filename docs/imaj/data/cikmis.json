@@ -1,0 +1,640 @@
+{
+  "aciklama": "Önceki yılların AUZEF Kişisel İmaj Yönetimi ve İmaj Danışmanlığı sınav sorularıdır (soru ve şıklar sınavdaki gibi). Cevap anahtarı kitapla çelişen sorularda kitap esas alınmış ve açıklamada belirtilmiştir.",
+  "sorular": [
+    {
+      "id": "imaj-cikmis-001",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Kişisel imajın bir bileşeni olan ve \"kendimizi nasıl gördüğümüzdür\" tanımına uyan seçenek aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İstenen imaj",
+        "Öz imaj",
+        "Algılanan imaj",
+        "Yargı",
+        "Tutum"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap kişisel imajı üç bileşene ayırır: **öz imaj** kendimizi nasıl gördüğümüz, algılanan imaj başkalarının bizi nasıl gördüğü, istenen (ideal) imaj ise nasıl görünmek ve görünmek istediğimizdir."
+    },
+    {
+      "id": "imaj-cikmis-002",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Biz kendimizi kabul ettik mi, diğerleri de bizi kabul edeceklerdir. Bir kere gerçek kişiliğimiz kabul edildiğinde aşağıdaki durumların hangisinin ilk aşamada gerçekleşmesi düşünülemez?",
+      "secenekler": [
+        "Başarımız artar ve moralimiz düzelir.",
+        "Bizi üzen şeyler ortadan kaybolur.",
+        "Başkalarına olan güvenimiz artar.",
+        "Gerginliğimiz gider.",
+        "Artık ufak tefek şeylere aldırmayız."
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre kendimizi kabul ettiğimizde başarı ve moral artar, gerginlik ve bizi üzen şeyler kaybolur, ufak tefek şeylere aldırmayız; yükselen güven **kendimize** olan güvendir. Başkalarına güvenin artması bu listede yer almaz."
+    },
+    {
+      "id": "imaj-cikmis-003",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Sosyal yaşamda kadın ve erkek ilişkileri ile ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": [
+        "Erkeklerin selamlama için ayağa kalkmaları şarttır.",
+        "Hanımlar restoranlarda tanıdıklarını ayağa kalkmadan oturdukları yerden de selamlayabilirler.",
+        "Bir restorana erkekler hanımlardan sonra girer, restorandan çıkarken de hanımlardan önce çıkar.",
+        "Sosyal yaşamda erkekler, önce hanımların onlara selam vermesini beklemelidirler.",
+        "Hanımlar çok yaşlı ve saygıdeğer kişilerle karşılaşma hâlinde ayağa kalkabilirler."
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaptaki kurala göre restorana **erkekler hanımlardan önce girer, çıkarken de sonra çıkar**; şıktaki ifade bu sırayı tersine çevirdiği için yanlıştır. Diğer ifadeler sosyal yaşam etiketinde aynen sayılır."
+    },
+    {
+      "id": "imaj-cikmis-004",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": ".........., kendimizle ilgili olumlu duygular geliştirmemiz sonucunda ortaya çıkan, ‘kendimizi iyi hissetme hâli’ ve ‘harekete geçme gücü’ biçiminde tanımlanabilir. Başka bir deyişle ‘kişinin, kendisi olmaktan memnun olması’ ve bunun sonucu olarak ‘kendisi ve çevresiyle barışık olması’ demektir.\nYukarıdaki ifadede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "İmaj",
+        "Öz güven",
+        "İdeal imaj",
+        "Bileşik imaj",
+        "Öz imaj"
+      ],
+      "cevap": 1,
+      "aciklama": "Kendimizle ilgili olumlu duygulardan doğan iyi hissetme hâli ve harekete geçme gücü, kişinin kendisi olmaktan memnun ve çevresiyle barışık olması kitapta **öz güven**in tanımıdır."
+    },
+    {
+      "id": "imaj-cikmis-005",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Göz teması iletişimiyle ilgili aşağıdakilerden hangisi yanlıştır?",
+      "secenekler": [
+        "Birinden uzak durmak istiyorsanız, gözlerinin içine bakmak yerine uzun bakışlar atınız.",
+        "Daha fazla ilgi istiyorsanız, karşınızdaki kişinin gözlerine normalden bir saniye daha uzun bakınız.",
+        "Biri önemli bir şey söylemeye çalışırken ona bakmalısınız. Aksi takdirde karşınızdakine utandığınız ya da ilgilenmediğiniz sinyalleri gidecektir.",
+        "Göz teması en önemli ögelerden biridir ve ilginin net bir belirtisidir.",
+        "Normalde biriyle konuşurken karşımızdakinin gözlerine bakarız. Böylece ilgili, dürüst ve birlikteyken rahat olduğumuz mesajını veririz."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap, birinden uzak durmak istendiğinde gözlerine bakmak yerine **kısa** bakışlar atılmasını önerir; uzun ve dikkatli bakış ise tehdit hissi uyandırabilir. Bu yüzden \"uzun bakışlar atınız\" ifadesi yanlıştır."
+    },
+    {
+      "id": "imaj-cikmis-006",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi kişisel imajı oluşturan ögelerden biri değildir?",
+      "secenekler": [
+        "Saygı ve güven",
+        "Sunum ve yazım tarzı",
+        "Beden dili",
+        "Görüntü",
+        "Birikimler"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitapta kişisel imajı oluşturan ögeler görüntü, sözlü ve sözsüz iletişim (beden dili dâhil), yazma-sunum-dinleme gibi diğer iletişim özellikleri, karakter, birikimi içeren yeterlilikler ve davranışlardır. **Saygı ve güven** bu ögeler arasında sayılmaz."
+    },
+    {
+      "id": "imaj-cikmis-007",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "İnsanlar dış görünüşleriyle karşılanır, şahsiyetleriyle uğurlanırlar. Karşımızdaki kişi hakkında yargılara varmaya başladığımız ilk an karşılaşma anımızdır.\nYukarıdaki ifadede tanımlanan kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Bileşik imaj",
+        "Öz saygı",
+        "İlk izlenim",
+        "Öz imaj",
+        "Öz güven"
+      ],
+      "cevap": 2,
+      "aciklama": "Karşılaşma anında dış görünüşe dayanarak yargıya varmaya başlamamız **ilk izlenim**dir; kitap ilk izlenimin sonraki izlenimleri de yönlendirdiğini ve ikinci bir şansın olmadığını vurgular."
+    },
+    {
+      "id": "imaj-cikmis-008",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi zayıf bir kişisel imaja sahip olanların özellikleri (zayıf bir kişisel imajın belirtileri) arasında sayılamaz?",
+      "secenekler": [
+        "Nedensiz olarak eş ve arkadaşlarını kıskanırlar.",
+        "Daha iyisini elde edebileceklerini bilseler bile itiraz ederler.",
+        "Verdikleri tepkiler yapılanların yanında çok uygunsuz ve aşırıdır.",
+        "Başkalarının başarısı onları çileden çıkarır.",
+        "Kendilerini, eleştirel ve kıskanç davranışlarıyla hemen belli ederler."
+      ],
+      "cevap": 1,
+      "aciklama": "Zayıf kişisel imajlı kişiler kıskanç ve eleştireldir, başkasının başarısına öfkelenir, aşırı tepki verir; kitaba göre daha iyisini elde edeceklerini bilseler bile **itiraz edemezler**. \"İtiraz ederler\" ifadesi bu yüzden belirtiler arasında sayılamaz."
+    },
+    {
+      "id": "imaj-cikmis-009",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Etkili bir dinleme için aşağıdakilerden hangisi önerilemez?",
+      "secenekler": [
+        "İnsanlar konuşmalarını bitirmeden bir yargıya varın.",
+        "Belli aralıklarla diğer insanların söylediklerini özetleyin.",
+        "Dinlediğiniz kişiye herhangi bir tepki göstermeden önce kendi duygularınızı kontrol edin.",
+        "Karşınızdaki insanın o anki ihtiyacını anlamaya çalışın.",
+        "Dinlerken nazik bir tavırla düzenli sorular sorup konuya açıklık getirmeye çalışın."
+      ],
+      "cevap": 0,
+      "aciklama": "Etkili dinleme önerileri arasında kişinin ihtiyacını anlamak, tepkiden önce duyguları kontrol etmek, aralıklarla özetlemek ve nazikçe soru sormak vardır; kitap insanlar konuşmasını bitirmeden **yargıya varılmamasını** ister."
+    },
+    {
+      "id": "imaj-cikmis-010",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "\"Karşımızdaki insanın moralini nasıl yükseltebiliriz ve daha çok tercih ediliriz?\" sorusunun yanıtı aşağıdaki seçeneklerden hangisi olamaz?",
+      "secenekler": [
+        "Kendilerini özel hissettirip iyi bir ruh hâline sokarak",
+        "Dikkatini ortamdaki olumlu şeylere çekerek",
+        "Sırıtarak",
+        "Eğlendirerek",
+        "Neşeli davranarak"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre karşımızdakinin moralini **gülümseyerek**, neşeli davranarak, eğlendirerek ve dikkatini olumlu şeylere çekerek yükseltir, onu özel hissettirerek daha çok tercih ediliriz. Sırıtmak gülümsemenin yerini tutmaz."
+    },
+    {
+      "id": "imaj-cikmis-011",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Profesyonel bir izlenim oluşturmak için yapılması gerekenler arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": [
+        "Selamlamak",
+        "Göz teması kurmak",
+        "El sıkışmak",
+        "Tanıştırılan olmak",
+        "Gülümsemek"
+      ],
+      "cevap": 3,
+      "aciklama": "Profesyonel izlenim ünitesinde etkili giriş, selamlamak, el sıkışmak, göz teması kurmak, gülümsemek ve **tanıştıran olmak** başlıkları yer alır; \"tanıştırılan olmak\" bu adımlar arasında geçmez."
+    },
+    {
+      "id": "imaj-cikmis-012",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi, \"Öz güven nasıl geliştirilebilir?\" sorusunun yanıtı olamaz?",
+      "secenekler": [
+        "Yalnızca tek bir sorunla ilgilenmek",
+        "“Eğer şöyle olursa” gibi senaryolarla kafamızı doldurmak",
+        "Bedenimizin gevşemesini sağlamak",
+        "Duygularımıza hâkim olmayı başarmak",
+        "Kendimize zaman ayırmak"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap öz güveni geliştirmek için sakinleşmeyi, tek bir sorunla ilgilenmeyi, kendine zaman ayırmayı, bedeni gevşetmeyi ve duygulara hâkim olmayı önerir; \"eğer şöyle olursa\" senaryolarıyla kafayı **doldurmamak** gerektiğini söyler."
+    },
+    {
+      "id": "imaj-cikmis-013",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Sağlıklı bir kişisel imaj oluşturmak için aşağıdaki seçeneklerden hangisi önerilemez?",
+      "secenekler": [
+        "Olumsuz özelliklerinize odaklanın.",
+        "Kendinizi olduğunuz gibi sevin.",
+        "İnsanların gözlerinin içine bakın.",
+        "Dış görünüşünüze özen gösterin.",
+        "Başarılı insanların biyografilerini okuyun."
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlıklı bir kişisel imaj için önerilenler arasında kendini olduğu gibi sevmek, dış görünüşe özen, başarılı insanların biyografilerini okumak ve **olumlu** özelliklere odaklanmak vardır; olumsuz özelliklere odaklanmak önerilmez."
+    },
+    {
+      "id": "imaj-cikmis-014",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi alçak gönüllü davranmanın yollarından biri değildir?",
+      "secenekler": [
+        "Zayıflıklarınızı ve hatalarınızı göstermeniz güçlü bir karaktere sahip olduğunuzun belirtisidir.",
+        "Neşeli bir şekilde kendinizi eleştirebilirsiniz.",
+        "Kırdığınız potları itiraf edebilirsiniz.",
+        "Süsleyip püslemeden kendinizi tanıtmanız iyi bir başlangıçtır.",
+        "Zayıflıklarınızı ve hatalarınızı göstermeniz güçlü bir karaktere sahip olmadığınızın belirtisidir."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitapta alçak gönüllülüğün yolları süslemeden kendini tanıtmak, neşeyle kendini eleştirmek, potları itiraf etmek ve zayıflıkları göstermektir; zayıflıkları göstermek **güçlü bir karakterin** belirtisi sayılır. Tersini söyleyen ifade bu yüzden yanlıştır."
+    },
+    {
+      "id": "imaj-cikmis-015",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Göze çarparlık düzeyini düşüren etmenler arasında aşağıdakilerden hangisi yoktur?",
+      "secenekler": [
+        "Hesapta olmayan popülarite kayıpları: Denetimimiz dışındaki değişimler",
+        "Ayrılma: Bir partneri, kurumu, grubu terk etme; dolayısıyla statü yitirme",
+        "Denetlenemez ego: Kendimize duyduğumuz inancın kibre dönüşmesi",
+        "Yüksek ya da tutarlı performans",
+        "Yaş: Gençlere yol açma gereği"
+      ],
+      "cevap": 3,
+      "aciklama": "Göze çarparlığı düşüren etmenler kitapta denetlenemez ego, hesapta olmayan popülarite kayıpları, ayrılma, yaş ve **düşük ya da tutarsız** performans olarak sayılır; yüksek ve tutarlı performans düşürücü bir etmen değildir."
+    },
+    {
+      "id": "imaj-cikmis-016",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi imaj kırıcılardan biri olamaz?",
+      "secenekler": [
+        "Üzerinde sloganlar olan rozetler",
+        "Sloganlı tişört",
+        "Küçük tepe perukları",
+        "Deri veya süet pantolonlar",
+        "Rahatsız etmeyen saç süsleri"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitaptaki imaj kırıcılar listesinde sloganlı rozet ve tişört, deri veya süet pantolon, küçük tepe perukları ve **rahatsız edici** saç süsleri vardır; rahatsız etmeyen saç süsleri imaj kırıcı sayılmaz."
+    },
+    {
+      "id": "imaj-cikmis-017",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "“………., bir olay ya da durumun bizim inancımızda ve anlayışımızda anlamına kavuşması ya da duyularla alınan bir uyaran söz konusu olmaksızın bilinçte beliren nesne ve olaylardır; bir başka deyişle kişi, kurum ve hizmetle ilgili olarak hedef kitle tarafından belleğe alınan geri çağrılabilen düşünsel ve duygusal izlenimler bütünüdür” tümcesindeki boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
+      "secenekler": [
+        "Olay",
+        "Duyum",
+        "Tutum",
+        "Olgu",
+        "İmaj"
+      ],
+      "cevap": 4,
+      "aciklama": "Hedef kitlenin kişi, kurum ya da hizmetle ilgili belleğine aldığı ve geri çağırabildiği düşünsel ve duygusal izlenimler bütünü, kitapta **imaj**ın en yaygın tanımıdır."
+    },
+    {
+      "id": "imaj-cikmis-018",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Hediye kültürü ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+      "secenekler": [
+        "Seçilen hediyeler, hediyeyi veren kişinin eğitim ve kültür düzeyini, profesyonelliğini, dikkatini, zevkini, düşünceleri ve duygularını yansıtır.",
+        "İster iş yaşantısında ister sosyal yaşantıda olsun, birine hediye almaya ve birilerinden hediye kabul etmeye çok özen gösterilmelidir.",
+        "Hediye, hediyeyi alan kişinin ilgilendiği, değer verdiği, kullanabileceği bir şey olmalıdır. İnce bir zevki ve düşünceyi yansıtmalıdır.",
+        "Hediye düşünülmeden, zaman ayrılmadan gelişigüzel alınmamalıdır.",
+        "Hediyenin değeri pahasıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap hediyenin değerinin **pahası olmadığını**, onu seçenin ince düşüncesi olduğunu vurgular; hediye özenle, alanın ilgisine göre seçilmeli ve vereni yansıttığı unutulmamalıdır."
+    },
+    {
+      "id": "imaj-cikmis-019",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Sözsüz iletişimin bir kolunu oluşturan sessiz İletişim aşağıdaki ögelerden hangisini içermez?",
+      "secenekler": [
+        "Jestler",
+        "Mimikler",
+        "Göz teması",
+        "Ton",
+        "Duruş"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitapta sessiz iletişim, yani beden dili; mimik, jest, duruş gibi beden hareketleriyle verilen mesajlardır. Vurgu, **ton**, sesin tizliği ve pesliği ise sesli iletişime girer."
+    },
+    {
+      "id": "imaj-cikmis-020",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Birisiyle düşünce ayrılığına düştüğünüzde hedefiniz “bir tartışmadan galip çıkmak” yerine karşınızdakinin kendi düşüncesini değiştirmesini ve olayları sizin gözünüzle görmesini sağlamak olmalıdır. Bu nedenle onun egosunu işe karıştırmaktan kaçınmalısınız.\nBunu gerçekleştirmede aşağıdakilerden hangisi size yardımcı olamaz?",
+      "secenekler": [
+        "Üçüncü kişi(ler) aracılığıyla konuşun.",
+        "Karşınızdakinin “onurunu kurtarmasına” olanak tanıyın.",
+        "Kişisel görüşünüzü ılımlı ve açık anlatılın.",
+        "Yüzde 100 galibiyet konusunda ısrarcı olun.",
+        "Yanıtlamadan önce bekleyin."
+      ],
+      "cevap": 3,
+      "aciklama": "Görüş ayrılığında karşı tarafın egosunu işe karıştırmamak için kitap üçüncü kişilerden yararlanmayı, yanıtlamadan önce beklemeyi, karşıdakinin onurunu kurtarmasına izin vermeyi önerir; **yüzde 100 galibiyette ısrar etmemek** gerekir, çünkü aşırı ısrar direnci artırır."
+    },
+    {
+      "id": "imaj-cikmis-021",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi duyguları ile başa çıkabilen çocukların özellikleri arasında yer almaz?",
+      "secenekler": [
+        "Anlaşmazlık olduğunda kendilerini iyi savunurlar.",
+        "Korkuları ve kaygılarıyla başa çıkabildikleri için riskleri göze alabilirler.",
+        "Duygularının esiridirler.",
+        "İlişkilerinde neşe, sevgi ve mutluluk ararlar.",
+        "Sıkıntılı dönemlerini kısa sürede atlatabilirler."
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre duygularıyla başa çıkabilen çocuklar **duygularının esiri olmazlar**, korku ve kaygılarıyla başa çıkıp risk alabilir, sıkıntılarını kısa sürede atlatırlar."
+    },
+    {
+      "id": "imaj-cikmis-022",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Yerinden taşınamayan, örneğin; bir ofis içindeki duvarlar, pencereler, kapılar gibi eşyaların kişiler arasında oluşturduğu alana verilen addır.\nYukarıdaki tanıma uyan seçenek aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Yarı-belirlenmiş alanlar",
+        "Belirlenmiş alanlar",
+        "Bedenin tampon bölgesi",
+        "Kişisel alan",
+        "Balon"
+      ],
+      "cevap": 1,
+      "aciklama": "Proksemi ünitesinde duvar, pencere, kapı gibi yerinden taşınamayan eşyanın oluşturduğu alan **belirlenmiş alan**, mobilya gibi yeri değiştirilebilen eşyanın oluşturduğu alan ise yarı-belirlenmiş alandır."
+    },
+    {
+      "id": "imaj-cikmis-023",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi giyim konusunda hizmet sektörüne örnek olarak verilemez?",
+      "secenekler": [
+        "Halkla ilişkiler",
+        "Mali müşavirlik",
+        "Turizm ve otelcilik",
+        "İnsan kaynakları yönetimi",
+        "Sağlık hizmetleri"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitapta hizmet sektörü turizm ve otelcilik, sağlık hizmetleri, insan kaynakları yönetimi, halkla ilişkiler, eğitim gibi alanları kapsar; **mali müşavirlik** ise bankacılık, hukuk ve sigortacılıkla birlikte geleneksel ve konservatif sektörlerde sayılır."
+    },
+    {
+      "id": "imaj-cikmis-024",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Konuşmanın kelimelerin dışında kalan, ancak söylenenleri desteklemek için başvurulan tüm vokal efektleri (sesin tonu, şiddeti, tınısı ve konuşmanın akıcılığı vb. özellikler) …… olarak adlandırılır; bazı uzmanlar tarafından dil-ötesi iletişim olarak da adlandırılır ve sesin tonu, hızı, şiddeti, hangi sözcüklerin vurgulandığı, duraklamalar ve benzeri özellikler bu başlık altında ele alınır.”\nYukarıdaki boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
+      "secenekler": [
+        "Kroksemi / Kronomi/ Zaman aracılığıyla iletişim",
+        "Paralengüistik / Vokal unsurlar",
+        "Kinezik / Beden dili",
+        "Proksemi / Uzamsal iletişim / Mekan dili",
+        "Haptik / Dokunma yoluyla iletişim"
+      ],
+      "cevap": 1,
+      "aciklama": "Sözcükler dışında kalan ve söyleneni destekleyen ton, şiddet, tını, hız, vurgu ve duraklama gibi ses özellikleri **paralinguistik** (vokal unsurlar) adını alır; bazı uzmanlar buna dil-ötesi iletişim de der."
+    },
+    {
+      "id": "imaj-cikmis-025",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Sözsüz iletişimin sesli yönüne ek olarak çok sayıda ve farklı konulardaki çalışmaları içeren .......... boyutunun da incelenmesi gerekir. Bu kapsamda yer alan çalışmalar; proksemi, haptik, kronomi, davranışsal kinezik, estetik iletişim, fiziksel görünüş, genel görünüş olarak sıralanmaktadır.\nYukarıdaki ifadede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "nesnel",
+        "yazılı",
+        "sözlü",
+        "dijital",
+        "öznel"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre sözsüz iletişimin sesli yönünün yanında **nesnel** boyutu da incelenir; proksemi, haptik, kronemi, estetik iletişim, fiziksel ve genel görünüş bu nesnel iletişim çalışmaları içinde yer alır."
+    },
+    {
+      "id": "imaj-cikmis-026",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Otto Schober’a göre ……; duyulabilen, konuşmayla ortaya çıkan ve dilden bağımsız olan ama dille yakından ilgili olgular (vurgular ve konuşmalar) ve bağımsız ifadeler (sesli gülmek, içini çekmek ya da susma davranışı) üzerinde durur.”\nYukarıdaki boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
+      "secenekler": [
+        "sessiz iletişim",
+        "yazılı iletişim",
+        "dijital iletişim",
+        "uz iletişim",
+        "sesli iletişim"
+      ],
+      "cevap": 4,
+      "aciklama": "Otto Schober'un sözsüz iletişimi sessiz, sesli ve nesnel diye üçe ayıran sınıflamasında duyulabilen, konuşmayla ortaya çıkan vurgular ve gülme, iç çekme, susma gibi bağımsız ifadeler **sesli iletişim**in konusudur."
+    },
+    {
+      "id": "imaj-cikmis-027",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdaki ifadelerde tanımlanan alan, parantez içinde verilen kavramdır ve sözsüz iletişimin alt unsuruna denk gelmektedir.\nYukarıdaki ifadeye göre aşağıdaki hangi seçenek yanlıştır?",
+      "secenekler": [
+        "Zaman Kullanımı (Kroksemi)",
+        "Vücut Şekli ve Boyutu, Ten Rengi vb. (Fiziksel Görünüş)",
+        "Beden Dili (Proksemi)",
+        "Kıyafetler, Makyaj, Gözlük, Mücevherat Kullanımı vb. (Genel Görünüş)",
+        "Müzik, Renk, Koku ve Tatların Kullanımı (Estetik)"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaptaki eşleştirmede beden dili **kinezik**tir; proksemi, kişiler arası mesafe ve mekân kullanımını anlatır. Zaman kullanımı (kroksemi), estetik, fiziksel ve genel görünüş eşleşmeleri ise doğrudur."
+    },
+    {
+      "id": "imaj-cikmis-028",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdaki seçeneklerden hangisi Birdwhistell’e göre beden diline ilişkin altı temel ilkeden biri değildir?",
+      "secenekler": [
+        "İnsanlar görsel beden aktiviteleri yardımıyla karşılarındakileri etkileyebilir, çünkü aslında sözle duyguları ifade etmeden çok, sözsüz olanlara sıklıkla başvurulur.",
+        "Her ne kadar beden hareketlerinin biyolojik sınırları olsa da sosyal sistemlerdeki etkileşimler açısından beden hareketleri olmazsa olmaz mesaj aktarıcılarıdır.",
+        "Tüm beden hareketleri, içinde gerçekleştikleri iletişimsel ortamlarla dolaylı olarak ilintili potansiyel anlam taşıyıcılarıdır.",
+        "Davranışlar, örüntüler ve tekrarlar aracılığıyla analiz edilebilir.",
+        "Jestler evrensel değildir hatta mimikler bile tüm dünyada benzer okunmasına karşın, yine de kültürel anlamda değer verilmeleri açısından farklılıklar taşıyabilir."
+      ],
+      "cevap": 2,
+      "aciklama": "Birdwhistell'in ilk ilkesine göre beden hareketleri, içinde gerçekleştikleri iletişimsel ortamla **doğrudan** ilintili potansiyel anlam taşıyıcılarıdır; şıktaki \"dolaylı\" ifadesi ilkeyi bozduğu için ilkelerden biri değildir."
+    },
+    {
+      "id": "imaj-cikmis-029",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Lavater tarafından geliştirilen, \"yüz okuma sanatı” olarak bilinen kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Antropolojik kriminoloji",
+        "Kiroloji (El bilimi)",
+        "Kironomi",
+        "Fizyonomi (Fizyognomi)",
+        "Frenoloji"
+      ],
+      "cevap": 3,
+      "aciklama": "İsviçreli John Caspar Lavater, \"yüz okuma sanatı\" olarak bilinen **fizyonomi** (fizyognomi) çalışmalarıyla tanınır; kiroloji ve kironomi el, frenoloji ise kafatası üzerinedir."
+    },
+    {
+      "id": "imaj-cikmis-030",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi giyim konusunda geleneksel ve konservatif sektörlere örnek olarak verilemez?",
+      "secenekler": [
+        "Danışmanlık",
+        "Hukuk",
+        "Devlet hizmetleri",
+        "Bankacılık",
+        "Mali müşavirlik"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitabın temel sınıflamasında geleneksel ve konservatif sektörler bankacılık, mali müşavirlik, sigortacılık, hukuk, devlet hizmetleri, politika ve kamu kuruluşlarıdır; **danışmanlık** ise hizmet sektörü içinde sayılır."
+    },
+    {
+      "id": "imaj-cikmis-031",
+      "unite": 14,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Günümüzde olumlu bir davranışın, hissedilen güzel bir duygunun ya da alınan güzel bir hediyenin karşılığı olarak ..... yaygın bir biçimde kullanılan sözsüz bir dışavurumdur. Özellikle sıcak iklim insanları (dokunmatik kültür üyeleridir de aynı zamanda) söz konusu davranışa sözsüz iletişim becerilerinin bir parçası olarak yoğun bir biçimde başvururlar.”\nYukarıdaki paragraftaki boşluğa aşağıdaki seçeneklerden hangisi getirilmelidir?",
+      "secenekler": [
+        "tokalaşma",
+        "selamlaşma",
+        "kucaklaşma",
+        "sarılma",
+        "öpüşmek"
+      ],
+      "cevap": 4,
+      "aciklama": "Haptik konusunda kitap, olumlu bir davranışa, güzel bir duyguya ya da hediyeye karşılık olarak yaygın biçimde kullanılan dışavurumun **öpüşmek** olduğunu, buna özellikle sıcak iklim ve dokunmatik kültür üyelerinin başvurduğunu belirtir."
+    },
+    {
+      "id": "imaj-cikmis-032",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Jones ve Pittman’ a göre (1982) bireyler tipik biçimde beş izlenim yönetimi taktiğini kullanmaktadırlar.\nAşağıdaki seçeneklerden hangisi söz konusu taktiklerden biri değildir?",
+      "secenekler": [
+        "Gözden düşme",
+        "Gözdağı verme-Korkutma",
+        "Kişisel sunum",
+        "Örnek birey olma",
+        "Yalvarma"
+      ],
+      "cevap": 0,
+      "aciklama": "Jones ve Pittman'ın beş izlenim yönetimi taktiği göze girme, kişisel sunum, örnek birey olma, yalvarma ve gözdağı verme-korkutmadır; **gözden düşme** bu taktikler arasında yer almaz."
+    },
+    {
+      "id": "imaj-cikmis-033",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Ellerin incelenmesi yoluyla kişilik analizi yapan bir çalışma alanıdır ve elin sıcaklığına, soğukluğuna, kuru veya nemli oluşuna, derinin rengine, kalınlığına ve avuç içindeki çizgilere göre bireyin kişiliğini ortaya çıkarmayı hedefler.\nYukarıdaki tanıma uygun olan kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kironomi",
+        "Fizyonomi (Fizyognomi)",
+        "Antropolojik kriminoloji",
+        "Kiroloji",
+        "Frenoloji"
+      ],
+      "cevap": 3,
+      "aciklama": "Elin sıcaklığı, nemi, derinin rengi ve kalınlığı ile avuç içi çizgilerinden kişilik analizi yapan alan **kiroloji** (el bilimi) olarak tanımlanır."
+    },
+    {
+      "id": "imaj-cikmis-034",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Sözel ile sözsüz iletişimin dansı bağlamında aşağıdaki seçeneklerden hangisi yanlıştır?",
+      "secenekler": [
+        "Sözel ve sözsüz iletişim becerileri çoğu zaman karşımıza “el ele” çıkar.",
+        "Sözel ve sözsüz beceriler, konuşmanın akışının belirlenmesine destek olur.",
+        "İletişimlerde tepki (geri bildirim) verilirken sözel mesajların yanında sözsüz mesajlar da kullanılır.",
+        "Sözel beceriler daha çok duygularla, sözsüz beceriler ise daha çok düşüncelerle ilintilidir.",
+        "Sözel ve sözsüz iletişim becerileri kişisel imaj üzerinde oldukça etkilidir."
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre **sözel beceriler daha çok fikirlerle, sözsüz beceriler ise daha çok duygularla** ilintilidir; şıktaki ifade bu ilişkiyi tersine çevirdiği için yanlıştır."
+    },
+    {
+      "id": "imaj-cikmis-035",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Bu şekilde bireyler kendi zayıflıklarını özellikle göstererek yardıma muhtaç görünürler.\nYukarıdaki tanıma uygun olan seçenek aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Örnek birey olma",
+        "Gözdağı verme - Korkutma",
+        "Göze girme",
+        "Yalvarma",
+        "Kişisel sunum"
+      ],
+      "cevap": 3,
+      "aciklama": "Jones ve Pittman'ın taktiklerinden **yalvarma** (supplication), bireyin zayıflıklarını öne çıkararak yardıma muhtaç görünmesidir; göze girme pohpohlamaya, gözdağı ise korkutmaya dayanır."
+    }
+  ]
+}

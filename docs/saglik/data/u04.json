@@ -1,20 +1,62 @@
 {
   "unite": 4,
   "kartlar": [
-    { "on": "Sağlıkta eşitlik (Whitehead)", "arka": "Herkese tam sağlık gizil gücüne ulaşma fırsatı; kaçınılabilir nedenle kimsenin dezavantajlı olmaması. Amaç farklılıkları değil, kaçınılabilir ve adaletsiz etkenleri yok etmek." },
-    { "on": "DSÖ'ye göre eşitsizlik", "arka": "Gereksiz ve kaçınılabilir olmanın yanında haksız ve adaletsiz farklılıklar. Eşitsizlik farklılıkların bir alt grubudur." },
-    { "on": "Şenel / Öngen / Belek", "arka": "Şenel: eşitsizlik noosfer (akıllı doğa) düzeyinde.\nÖngen: belirleyici ekonomik eşitsizlik; sınıflı toplumla başlar.\nBelek: toplumsal, önlenebilir, kabul edilemez." },
-    { "on": "Mills'in üç strateji grubu", "arka": "Makroekonomik (yeniden yatırımcı) politikalar, sosyal yatırım (eğitim), doğrudan sağlık sistemiyle ilgili stratejiler." },
-    { "on": "Sağlık hakkının dayanakları", "arka": "İnsan Hakları Evrensel Bildirgesi 25. madde (beslenme, konut, tıbbi bakım); 2. madde (ayrım yasağı); 1982 Anayasası 56. madde." },
-    { "on": "Hamzaoğlu: sosyoekonomik statü ve sağlık", "arka": "İlişki doğrusaldır; her aşamada kötüleşir; eşik değer savı geçersizdir; yoksulluk rahimde başlar." },
-    { "on": "Sağlık hizmetinde adil yaklaşımın bileşenleri", "arka": "Hizmetin gereksinime göre düzenlenmesi: eşit ulaşım, eşit kullanım, herkese eşit kalite." },
-    { "on": "Göğüs kanseri ve kız çocuk eğitimi örneği", "arka": "Kadınlarda göğüs kanseri riskinin fazlalığı doğal ve kaçınılamaz; kızların düşük eğitimi kültürel, kaçınılabilir, kabul edilemez eşitsizlik." },
-    { "on": "DSÖ'nün kuruluşu", "arka": "7 Nisan 1948; amaç tüm insanların mümkün olan en üst sağlık düzeyine ulaşması. BM içinde özerk, uluslararası (uluslarüstü değil) örgüt." },
-    { "on": "Alma-Ata Konferansı", "arka": "1978, temel sağlık hizmetleri konulu; DSÖ tarihinde dönüm noktası; \"Herkes İçin Sağlık\" sloganı burada doğdu." },
-    { "on": "Aksakoğlu'nun eleştirisi", "arka": "\"Herkes İçin Sağlık\" edilgen, popülist, yüzeysel; yeni modeller üretilmiş gibi gösterilip apolitizasyona girildi." },
-    { "on": "Katz'a göre 2000 hedefinin başarısızlığı", "arka": "Neoliberal politikaların ve sağlığa neoliberal yaklaşımın doğrudan sonucu. \"Herkes İçin Sağlık\" ütopya değildir." },
-    { "on": "DSÖ'nün geri çekilişi", "arka": "Mayıs 1998'de öncü rolünden çekildi; kuruluş yıllarındaki teknik danışmanlık işlevine döndü." },
-    { "on": "5 büyük küresel pandemi", "arka": "Tüberküloz, HIV/AIDS, malarya, tütünle ilgili hastalıklar, şiddet/travma — ölümlerin %20'si." }
+    {
+      "on": "Sağlıkta eşitlik (Whitehead)",
+      "arka": "Herkese tam sağlık gizil gücüne ulaşma fırsatı; kaçınılabilir nedenle kimsenin dezavantajlı olmaması. Amaç farklılıkları değil, kaçınılabilir ve adaletsiz etkenleri yok etmek."
+    },
+    {
+      "on": "DSÖ'ye göre eşitsizlik",
+      "arka": "Gereksiz ve kaçınılabilir olmanın yanında haksız ve adaletsiz farklılıklar. Eşitsizlik farklılıkların bir alt grubudur."
+    },
+    {
+      "on": "Şenel / Öngen / Belek",
+      "arka": "Şenel: eşitsizlik noosfer (akıllı doğa) düzeyinde.\nÖngen: belirleyici ekonomik eşitsizlik; sınıflı toplumla başlar.\nBelek: toplumsal, önlenebilir, kabul edilemez."
+    },
+    {
+      "on": "Mills'in üç strateji grubu",
+      "arka": "Makroekonomik (yeniden yatırımcı) politikalar, sosyal yatırım (eğitim), doğrudan sağlık sistemiyle ilgili stratejiler."
+    },
+    {
+      "on": "Sağlık hakkının dayanakları",
+      "arka": "İnsan Hakları Evrensel Bildirgesi 25. madde (beslenme, konut, tıbbi bakım); 2. madde (ayrım yasağı); 1982 Anayasası 56. madde."
+    },
+    {
+      "on": "Hamzaoğlu: sosyoekonomik statü ve sağlık",
+      "arka": "İlişki doğrusaldır; her aşamada kötüleşir; eşik değer savı geçersizdir; yoksulluk rahimde başlar."
+    },
+    {
+      "on": "Sağlık hizmetinde adil yaklaşımın bileşenleri",
+      "arka": "Hizmetin gereksinime göre düzenlenmesi: eşit ulaşım, eşit kullanım, herkese eşit kalite."
+    },
+    {
+      "on": "Göğüs kanseri ve kız çocuk eğitimi örneği",
+      "arka": "Kadınlarda göğüs kanseri riskinin fazlalığı doğal ve kaçınılamaz; kızların düşük eğitimi kültürel, kaçınılabilir, kabul edilemez eşitsizlik."
+    },
+    {
+      "on": "DSÖ'nün kuruluşu",
+      "arka": "7 Nisan 1948; amaç tüm insanların mümkün olan en üst sağlık düzeyine ulaşması. BM içinde özerk, uluslararası (uluslarüstü değil) örgüt."
+    },
+    {
+      "on": "Alma-Ata Konferansı",
+      "arka": "1978, temel sağlık hizmetleri konulu; DSÖ tarihinde dönüm noktası; \"Herkes İçin Sağlık\" sloganı burada doğdu."
+    },
+    {
+      "on": "Aksakoğlu'nun eleştirisi",
+      "arka": "\"Herkes İçin Sağlık\" edilgen, popülist, yüzeysel; yeni modeller üretilmiş gibi gösterilip apolitizasyona girildi."
+    },
+    {
+      "on": "Katz'a göre 2000 hedefinin başarısızlığı",
+      "arka": "Neoliberal politikaların ve sağlığa neoliberal yaklaşımın doğrudan sonucu. \"Herkes İçin Sağlık\" ütopya değildir."
+    },
+    {
+      "on": "DSÖ'nün geri çekilişi",
+      "arka": "Mayıs 1998'de öncü rolünden çekildi; kuruluş yıllarındaki teknik danışmanlık işlevine döndü."
+    },
+    {
+      "on": "5 büyük küresel pandemi",
+      "arka": "Tüberküloz, HIV/AIDS, malarya, tütünle ilgili hastalıklar, şiddet/travma — ölümlerin %20'si."
+    }
   ],
   "sorular": [
     {
@@ -29,7 +71,10 @@
       ],
       "cevap": 0,
       "aciklama": "İletişim süreçleri bir yandan içinde var olduğu kültürel ortamla biçimlenir, bir yandan da politik yapının etkisi altındadır; bu sağlık iletişimi için de geçerlidir.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-02",
@@ -43,7 +88,10 @@
       ],
       "cevap": 1,
       "aciklama": "Küreselleşmenin tüm dünyaya dayattığı yeknesaklık (tek tiplik) sağlık alanında da kendini gösterir; doğal sonucu küreselleşmeyle hızlanan eşitsizliklerin sağlığa yansımasıdır.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-03",
@@ -57,21 +105,29 @@
       ],
       "cevap": 2,
       "aciklama": "Çubukçu'ya göre kültür kalıcı ve sağlamdır; politik bir kararla değiştirilemez. Ancak tarihsel deneyim, politikanın kültürü yeni bir içerikle doldurabileceğini gösterir.",
-      "onemli": ["1.3"]
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-04",
-      "soru": "Aşağıdakilerden hangisi sağlıkta eşitliğin amacı **değildir**?",
+      "soru": "Sağlıkta eşitliğin amacı hangisi değildir?",
       "secenekler": [
-        "Herkese tam sağlık gizil gücüne ulaşma fırsatı vermek",
-        "Kaçınılabilir bir nedenle kimsenin dezavantajlı olmamasını sağlamak",
-        "Farklılıklara yol açan adaletsiz etkenleri azaltmak",
-        "Sağlık düzeyindeki tüm farklılıkları ortadan kaldırmak",
-        "Kaçınılabilir etkenleri ortadan kaldırmak"
+        "İdeal olarak herkese tam sağlık gizil gücüne (potansiyeline) ulaşma fırsatı verilmesi",
+        "Kaçınılabilir bir nedenle hiç kimsenin tam sağlık gizil gücüne ulaşmada dezavantajlı olmaması",
+        "Sağlık düzeyinde tüm farklılıkları ortadan kaldırmak",
+        "Sağlık düzeyinde tüm farklılıkları ortadan kaldırmak değil, sağlık düzeyinde farklılıklara yol açan kaçınılabilir ve adaletli olmayan faktörleri azaltmak ya da ortadan kaldırmak",
+        "a ve b"
       ],
-      "cevap": 3,
+      "cevap": 2,
       "aciklama": "Whitehead'e göre sağlıkta eşitliğin amacı sağlık düzeyindeki farklılıkları yok etmek değil, bu farklılıklara yol açan kaçınılabilir ve adaletsiz etkenleri azaltmak ya da kaldırmaktır.",
-      "onemli": ["2.1", "2.2"]
+      "onemli": [
+        "2.1",
+        "2.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-04-05",
@@ -85,7 +141,10 @@
       ],
       "cevap": 4,
       "aciklama": "DSÖ eşitsizliği yalnızca gereksiz ve kaçınılabilir değil, aynı zamanda haksız ve adaletsiz farklılıklar olarak tanımlar.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-06",
@@ -99,23 +158,44 @@
       ],
       "cevap": 0,
       "aciklama": "Her farklılık eşitsizlik değildir; doğaya, biyolojik sürece ve gönüllü seçime dayanan farklılıklar eşitsizlik sayılmaz. Eşitsizlik, farklılıkların haksız ve kaçınılabilir alt grubudur.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-07",
       "soru": "Eşitsizliğin varlığın \"akıllı doğa (noosfer)\" düzeyinde gerçekleştiğini ve yaratılıştaki farklılık olmadığını ileri süren isim kimdir?",
-      "secenekler": ["Öngen", "Şenel", "Belek", "Mills", "Whitehead"],
+      "secenekler": [
+        "Öngen",
+        "Şenel",
+        "Belek",
+        "Mills",
+        "Whitehead"
+      ],
       "cevap": 1,
       "aciklama": "Bu görüş Şenel'e (1997) aittir. Öngen ekonomik eşitsizliği, Belek toplumsal ve önlenebilir olmayı vurgular.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-08",
       "soru": "Toplumsal eşitsizlikleri asıl belirleyenin ekonomik eşitsizlik olduğunu, eşitsizliğin de sınıflı toplumun doğuşuyla başladığını savunan isim kimdir?",
-      "secenekler": ["Şenel", "Hamzaoğlu", "Öngen", "İnandı", "Dedeoğlu"],
+      "secenekler": [
+        "Şenel",
+        "Hamzaoğlu",
+        "Öngen",
+        "İnandı",
+        "Dedeoğlu"
+      ],
       "cevap": 2,
       "aciklama": "Öngen'e (1998) göre toplumsal eşitsizliklerin belirleyicisi ekonomik eşitsizliklerdir ve eşitsizlikler sınıflı toplumlarla başlamıştır.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-09",
@@ -129,7 +209,10 @@
       ],
       "cevap": 3,
       "aciklama": "Belek'e (1998) göre sağlıkta eşitsizlik, toplumsal nedenli, önlenebilir ve bu nedenle kabul edilemez sağlıkla ilgili farklılıklardır.",
-      "onemli": ["2.7"]
+      "onemli": [
+        "2.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-10",
@@ -143,35 +226,46 @@
       ],
       "cevap": 4,
       "aciklama": "Mills'e göre eşitlik tartışmaları etik ve pragmatik zeminde şekillenir; büyük ve kaçınılabilir farklılıkların etik olarak kabul edilemeyeceğinde görüş birliği artmaktadır; konu hiyerarşik bir yaklaşım gerektirir.",
-      "onemli": ["2.8"]
+      "onemli": [
+        "2.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-11",
-      "soru": "Mills'e göre aşağıdakilerden hangisi sağlıkta eşitliği geliştirmek için **geniş etkili** bir strateji olarak değerlendirilemez?",
+      "soru": "Hangisi sağlıkta eşitliği geliştirmek üzere geniş etkili bir strateji olarak değerlendirilemez?",
       "secenekler": [
-        "Yalnızca spesifik alanlara yönelen stratejiler",
-        "Sağlığın belirleyicileri üzerinde etkili makroekonomik politikalar",
-        "Eğitim gibi sosyal yatırımlar",
-        "Doğrudan sağlık sistemleriyle ilgili stratejiler",
-        "Yeniden yatırımcı politikalar"
+        "Spesifik alanlara yönelen stratejiler",
+        "Sağlığın belirleyicileri ve eşitlik üzerinde etkide bulunan makroekonomik politikalar",
+        "Sosyal yatırımlar (örneğin eğitim)",
+        "Doğrudan sağlık sistemleriyle ilgili olan stratejiler",
+        "c ve d"
       ],
       "cevap": 0,
       "aciklama": "Mills'e göre geniş stratejiler (makroekonomik politikalar, sosyal yatırım, sağlık sistemiyle ilgili olanlar) yalnızca spesifik alanlara yönelen stratejilerden daha geniş etkilidir.",
-      "onemli": ["2.9"]
+      "onemli": [
+        "2.9"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "saglik-04-12",
-      "soru": "Sağlık hakkına ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık konusunda hangi ifade doğru değildir?",
       "secenekler": [
-        "Erişilebilir en üst düzeyde sağlık hizmeti temel insan haklarındandır.",
+        "Erişilebilir en üst düzeyde sağlık hizmeti, insan olmanın getirdiği temel haklardan biridir.",
+        "Sağlıklı ve insanca bir yaşam, barış ve güvenliğe erişme ve sürdürmenin önkoşullarından biridir.",
         "Tüm insanların sağlıklı olması kalkınma ve gelişme açısından zorunlu değildir.",
-        "Sağlıklı ve insanca yaşam, barış ve güvenliğin ön koşullarındandır.",
-        "Sağlık hizmeti hiçbir ayrım gözetmeden herkese eşit sunulmalıdır.",
-        "Sağlığın önemi DSÖ ve UNICEF yayınlarında vurgulanmaktadır."
+        "İnsan Hakları Evrensel Bildirgesi’ne göre herkesin kendisi ve ailesinin sağlık ve gönenci için beslenme, konut ve tıbbi bakım hakkı vardır.",
+        "Sağlık hizmeti hiçbir ayrım gözetmeksizin herkese eşit biçimde sunulmalıdır."
       ],
-      "cevap": 1,
-      "aciklama": "İnandı'ya göre tüm insanların sağlıklı olması kalkınma ve gelişme açısından zorunludur; B şıkkı bunun tersini söyler.",
-      "onemli": ["3.1"]
+      "cevap": 2,
+      "aciklama": "İnandı'ya göre tüm insanların sağlıklı olması kalkınma ve gelişme açısından zorunludur; C şıkkı bunun tersini söyler.",
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "saglik-04-13",
@@ -185,15 +279,27 @@
       ],
       "cevap": 2,
       "aciklama": "Bu ifade İnsan Hakları Evrensel Bildirgesi'nin 25. maddesindedir. Aynı bildirgenin 2. maddesi ise hak ve özgürlüklerde ayrım gözetilemeyeceğini belirtir.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-14",
       "soru": "DSÖ'nün \"21. Yüzyılda Herkes İçin Sağlık\" belgesine göre 2000 yılına kadar eşitsizlikler en az ne oranda azaltılmalıdır?",
-      "secenekler": ["%10", "%15", "%20", "%25", "%50"],
+      "secenekler": [
+        "%10",
+        "%15",
+        "%20",
+        "%25",
+        "%50"
+      ],
       "cevap": 3,
       "aciklama": "Belgeye göre eşitsizliklerin önlenmesi sağlık politikasının başlangıç noktasıdır ve 2000 yılına kadar eşitsizlikler en az %25 azaltılmalıdır.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-15",
@@ -207,21 +313,29 @@
       ],
       "cevap": 4,
       "aciklama": "Türkiye Cumhuriyeti 1982 Anayasası'nın 56. maddesi bu ifadeyle sağlık hakkını anayasal olarak benimser.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-16",
-      "soru": "Hamzaoğlu'nun saptadığı doğrulara göre aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Eşitsizliklerden kaynaklanan sağlık eşitsizlikleri konusunda hangi ifade doğru değildir?",
       "secenekler": [
-        "Sosyoekonomik statü ile sağlık durumu arasında bir eşitsizlik ilişkisi yoktur.",
-        "Sosyoekonomik statünün kötüleştiği her aşamada sağlık düzeyi de kötüleşir.",
-        "Sosyoekonomik etkenlerin yalnızca bir eşik değerin üzerinde etkili olduğu savı geçersizdir.",
-        "Sosyoekonomik statü ile sağlık arasındaki ilişki doğrusaldır.",
-        "İnsanların sosyal sınıfları bedenlerinden okunabilir."
+        "Sosyoekonomik statünün kötüleştiği her aşamada sağlık düzeyi de kötüleşmektedir.",
+        "Sosyoekonomik etkenlerin ancak belli bir eşik değerin üzerinde sağlığı kötüleştirici etki gösterdiği görüşü geçerli değildir.",
+        "Sosyoekonomik statü ile sağlık durumu arasındaki eşitsizlik ilişkisi doğrusal bir ilişkidir.",
+        "Sosyoekonomik statü ile sağlık durumu arasında eşitsizlik ilişkisi yoktur.",
+        "İnsanların ait oldukları sosyal sınıfları bedenlerinden okuyabilirsiniz."
       ],
-      "cevap": 0,
+      "cevap": 3,
       "aciklama": "Hamzaoğlu'na göre sosyoekonomik statü ile sağlık arasında doğrusal bir eşitsizlik ilişkisi vardır; ilişkinin olmadığını söylemek yanlıştır.",
-      "onemli": ["3.5", "3.6"]
+      "onemli": [
+        "3.5",
+        "3.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-04-17",
@@ -235,7 +349,10 @@
       ],
       "cevap": 1,
       "aciklama": "Hamzaoğlu'na göre yoksulluk rahimde başlar ve ömür boyu sürer; \"fakirseniz zaman hızlanır, organlarınız çabuk eskir\" ve sosyal sınıf bedenden okunabilir.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-18",
@@ -249,7 +366,10 @@
       ],
       "cevap": 2,
       "aciklama": "Temel sağlık sorunlarından biri olan, insanların en temel sağlık hizmetlerine ulaşabilecekleri kapıları onlara göstermek, sağlık iletişiminin hedeflerinden biridir.",
-      "onemli": ["3.8"]
+      "onemli": [
+        "3.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-19",
@@ -263,7 +383,10 @@
       ],
       "cevap": 3,
       "aciklama": "Değerlendirmede sağlık düzeyi, sağlık hizmetlerinin dağılımı, kullanımı ve kişisel sağlık davranışları incelenir.",
-      "onemli": ["4.1"]
+      "onemli": [
+        "4.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-20",
@@ -277,7 +400,10 @@
       ],
       "cevap": 4,
       "aciklama": "Göğüs kanseri riski doğal ve kaçınılamazdır; kız çocuklarının düşük eğitimi ise kültürel nedenli, kaçınılabilir ve kabul edilemez bir eşitsizliktir.",
-      "onemli": ["4.2"]
+      "onemli": [
+        "4.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-21",
@@ -291,7 +417,10 @@
       ],
       "cevap": 0,
       "aciklama": "Kaynaklar nüfusla birlikte bölgelerin sağlık gereksinimleri ve koşullarına göre dağıtılmalıdır; örneğin nüfusun dağınık ve ulaşımın güç olduğu bölgede personel kenttekiyle aynı yükü taşıyamaz.",
-      "onemli": ["4.3"]
+      "onemli": [
+        "4.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-22",
@@ -305,7 +434,10 @@
       ],
       "cevap": 1,
       "aciklama": "Adil yaklaşım hizmetin gereksinime göre düzenlenmesidir; bileşenleri eşit gereksinim için eşit ulaşım, eşit kullanım ve herkese eşit kalitede hizmettir.",
-      "onemli": ["4.4"]
+      "onemli": [
+        "4.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-23",
@@ -319,7 +451,10 @@
       ],
       "cevap": 2,
       "aciklama": "Eşit ulaşım, alt yapının her coğrafyada erişimi eşit kolaylaştıracak dağılımını gerektirir; kaynakların zengin–kentsel bölgelerde yoğunlaşması ya da azınlık için yüksek teknolojiye harcanması bu ilkeyi bozar.",
-      "onemli": ["4.5"]
+      "onemli": [
+        "4.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-24",
@@ -333,21 +468,28 @@
       ],
       "cevap": 3,
       "aciklama": "Herkese eşit kalitede hizmet, toplumda kişinin sosyal statüsünden çok gereksinimine dayanan adil bir işlem ve ilgide eşit fırsatı kabul eder.",
-      "onemli": ["4.6"]
+      "onemli": [
+        "4.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-25",
-      "soru": "Sağlık hizmetlerinde eşitliğin sağlanmasıyla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Sağlık hizmetlerinde eşitliğin sağlanması konusundaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Sağlık hizmetlerinde eşitlik, sağlık düzeyinde eşitliğin önemli belirleyicilerindendir.",
-        "Önerilerden biri kaynakların bölge nüfusuna göre eşit dağıtılmasıdır.",
-        "Kaynak dağıtımında bölgelerin gereksinimleri de gözetilmelidir.",
-        "Adil yaklaşım hizmetin gereksinime göre düzenlenmesidir.",
-        "Sağlık düzeyinde, hizmete ulaşma–kullanmada ve kalitede mutlak bir eşitlik sağlanabilir."
+        "Sağlık düzeyinde, hizmetlere ulaşma ve kullanma ve kalitede mutlak bir eşitlik sağlanabilir.",
+        "Sağlık hizmetlerinde eşitlik sağlık düzeyinde eşitliği önemli ölçüde etkileyen belirleyicilerden biridir.",
+        "Sağlık hizmetlerinde eşitliğin sağlanmasında önerilerden biri bölgelerin nüfusuna dayalı olarak kaynakların eşit dağılımıdır.",
+        "Kaynakların bölgelere göre dağıtımında nüfusla birlikte bölgelerin sağlık gereksinimleri ve koşulları da göz önüne alınmalıdır.",
+        "Sağlık hizmetlerinde eşitliği sağlayıcı adil bir yaklaşım hizmetin gereksinime göre düzenlenmesidir."
       ],
-      "cevap": 4,
+      "cevap": 0,
       "aciklama": "İnandı'ya göre mutlak eşitlik doğal, biyolojik ve gönüllü seçimler nedeniyle olanaksız görünür; ama eşitsizliğe yol açan sosyal, ekonomik ve kültürel nedenler azaltılabilir.",
-      "onemli": ["4.7"]
+      "onemli": [
+        "4.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "saglik-04-26",
@@ -361,7 +503,10 @@
       ],
       "cevap": 0,
       "aciklama": "DSÖ, 7 Nisan 1948'de herkesin erişebileceği en yüksek sağlık düzeyi için kurulmuştur (Dedeoğlu, 2002).",
-      "onemli": ["5.1"]
+      "onemli": [
+        "5.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-27",
@@ -375,7 +520,10 @@
       ],
       "cevap": 1,
       "aciklama": "DSÖ, BM sistemi içinde yönetsel ve mali açıdan özerktir; ILO, FAO, UNESCO, IMF gibi 15 özel kuruluşla işbirliği ve bilgi alışverişi yapar.",
-      "onemli": ["5.2"]
+      "onemli": [
+        "5.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-28",
@@ -389,7 +537,10 @@
       ],
       "cevap": 2,
       "aciklama": "UNICEF (çocuklar) ve UNFPA (aile planlaması) tek konuda hizmet verirken DSÖ'nün ilgisi bütün sağlık konularını kapsar.",
-      "onemli": ["5.3"]
+      "onemli": [
+        "5.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-29",
@@ -403,7 +554,10 @@
       ],
       "cevap": 3,
       "aciklama": "DSÖ \"uluslarüstü\" değil uluslararası bir örgüttür; politikası ve uygulamaları üye ülkelerin katkısıyla belirlenir.",
-      "onemli": ["5.4"]
+      "onemli": [
+        "5.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-30",
@@ -417,7 +571,10 @@
       ],
       "cevap": 4,
       "aciklama": "Dedeoğlu'na göre DSÖ'nün bilimsel kimliğinin yanında politik bir yanı vardır; eskiden beri ABD hâkimiyeti bulunmaktadır ve süper gücün dünya hâkimiyetine soyunduğu günümüzde etkinliği azalmaktadır.",
-      "onemli": ["5.5"]
+      "onemli": [
+        "5.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-31",
@@ -431,37 +588,62 @@
       ],
       "cevap": 0,
       "aciklama": "Alma-Ata Konferansı 1978'de temel sağlık hizmetleri konusunda yapılmıştır; kararların uygulanması her zaman başarılı olmasa da ilkeleri değerini korumaktadır (Gültekin ve Pala).",
-      "onemli": ["5.6"]
+      "onemli": [
+        "5.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-32",
-      "soru": "Alma-Ata Konferansı ve Bildirgesi'yle ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Alma Ata Konferansı ve Bildirgesi’ne ilişkin ifadelerden hangisi yanlıştır?",
       "secenekler": [
         "Konferans temel sağlık hizmetleri konuludur.",
-        "Bildirgede temel sağlık hizmetleri ile kalkınma arasında bağ kurmak yanlış bir politik anlayış olarak kabul edilmiştir.",
-        "Kabul edilebilir sağlık düzeyine, silahlanmaya harcanan kaynakların daha iyi kullanılmasıyla ulaşılabileceği belirtilmiştir.",
-        "Kararların uygulanma girişimleri her zaman başarılı olmamıştır.",
-        "Temel sağlık hizmetleri kalkınmanın bir parçası olarak kabul edilmiştir."
+        "2000 yılında dünyadaki insanların kabul edilebilir bir sağlık düzeyine erişebilmelerinin dünya kaynaklarının daha iyi kullanılmaları ile gerçekleştirilebileceği Bildirge’de yer almıştır.",
+        "Konferans’ta alınan kararların uygulanmaya konma girişimleri her zaman başarılı olmamıştır.",
+        "Bildirge’de temel sağlık hizmetleri ile kalkınma arasında bir bağ kurulmasının taraflı ve yanlış bir politik bir anlayış olarak kabul edilmiştir.",
+        "Bildirge’de temel sağlık hizmetleri kalkınmanın bir parçası olarak kabul edilmiştir."
       ],
-      "cevap": 1,
+      "cevap": 3,
       "aciklama": "Bildirgeye göre temel sağlık hizmetleri kalkınmanın bir parçasıdır ve kaynaklardan payını almalıdır; ikisi arasında bağ kurmak yanlış sayılmamıştır.",
-      "onemli": ["5.7"]
+      "onemli": [
+        "5.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "saglik-04-33",
       "soru": "\"Herkes İçin Sağlık bir ütopya değildir\" diyen ve dünyanın herkesin iyiliğine yetecek kaynakları olduğunu vurgulayan isim kimdir?",
-      "secenekler": ["Aksakoğlu", "Dedeoğlu", "Alison Katz", "Mills", "Hamzaoğlu"],
+      "secenekler": [
+        "Aksakoğlu",
+        "Dedeoğlu",
+        "Alison Katz",
+        "Mills",
+        "Hamzaoğlu"
+      ],
       "cevap": 2,
       "aciklama": "Alison Katz'a göre \"Herkes İçin Sağlık\" 1978'de Alma-Ata'da DSÖ'nün sloganı olmuştur ve bir ütopya değildir; çünkü dünyanın barışa ve herkesin iyiliğine yetecek kaynakları vardır.",
-      "onemli": ["5.8"]
+      "onemli": [
+        "5.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-34",
       "soru": "Katz'ın daha adil ve sağlıklı bir dünyaya doğru 30 yıllık dekolonizasyon ve iyimserlik dönemi olarak andığı \"Les trentes glorieuses\" hangi yılları kapsar?",
-      "secenekler": ["1918–1948", "1948–1978", "1960–1990", "1945–1975", "1978–2008"],
+      "secenekler": [
+        "1918–1948",
+        "1948–1978",
+        "1960–1990",
+        "1945–1975",
+        "1978–2008"
+      ],
       "cevap": 3,
       "aciklama": "Katz'a göre \"Les trentes glorieuses\" 1945–1975 arasıdır; kaynak ve gücün yeniden dağıtımının tanındığı, kapsamlı kamu hizmetlerine güçlü bağlılığın olduğu bir dekolonizasyon çağıdır.",
-      "onemli": ["5.9"]
+      "onemli": [
+        "5.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-35",
@@ -474,16 +656,30 @@
         "Avrupa için çok ciddi bir önem taşıdığı için eleştirilmiştir."
       ],
       "cevap": 4,
-      "aciklama": "Aksakoğlu'na göre yaygın sağlık sorunu olmayan Avrupa'da \"Herkes İçin Sağlık\" ciddi bir önem taşımıyordu; biçimsel düzenlemenin ötesine geçmiyordu. Diğer şıklar kitaptaki eleştirilerdir.",
-      "onemli": ["6.1", "6.4"]
+      "aciklama": "Aksakoğlu'na göre yaygın sağlık sorunu olmayan Avrupa'da \"Herkes İçin Sağlık\" ciddi bir önem taşımıyordu; biçimsel düzenlemenin ötesine geçmiyordu. Diğer şıklar kitaptaki eleştirilerdir. Not: Kitabın ünite sonu sorusundaki \"Herkes için sağlık, sağlığa neoliberal yaklaşımın doğrudan bir sonucu olarak görülmüştür\" şıkkı metinde bir eleştiri olarak geçmez (Katz, hedefe ulaşılamamasını neoliberal yaklaşımın sonucu sayar); bu hâliyle soru iki doğru cevaplı olacağı için birebir alınmadı, o şık metne uygun biçimde düzeltildi.",
+      "onemli": [
+        "6.1",
+        "6.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "saglik-04-36",
       "soru": "Aksakoğlu'na göre üçüncü dünya ülkelerinin baskısıyla yeni modeller üretilmiş gibi gösterilirken, UNICEF ya da Dünya Bankası devreye sokularak sağlıkta gerçekte hangi sürece girilmiştir?",
-      "secenekler": ["Apolitizasyon", "Dekolonizasyon", "Kamulaştırma", "Demokratikleşme", "Sosyalleşme"],
+      "secenekler": [
+        "Apolitizasyon",
+        "Dekolonizasyon",
+        "Kamulaştırma",
+        "Demokratikleşme",
+        "Sosyalleşme"
+      ],
       "cevap": 0,
       "aciklama": "Aksakoğlu'na göre aslında önemli bir şey değişmemiş, sağlıkta politika üretmek adına gerçekte apolitizasyon (siyasetten arındırma) sürecine girilmiştir.",
-      "onemli": ["6.2"]
+      "onemli": [
+        "6.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-37",
@@ -497,7 +693,10 @@
       ],
       "cevap": 1,
       "aciklama": "Avrupa Bölgesi daha somut bir adım atarak ulaşılabilir 38 hedef saptamış ve bunlara erişme yollarıyla birlikte yayımlamıştır (WHO, 1998).",
-      "onemli": ["6.3"]
+      "onemli": [
+        "6.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-38",
@@ -511,21 +710,28 @@
       ],
       "cevap": 2,
       "aciklama": "Katz'a göre başarısızlık neoliberal politikaların ve sağlığa neoliberal yaklaşımın doğrudan sonucudur; bunu talihsiz hatalara bağlamak güçlülerin borusunu çalmak demektir.",
-      "onemli": ["6.5"]
+      "onemli": [
+        "6.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-39",
-      "soru": "Sağlığa neoliberal yaklaşımla ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Hangisi sağlığa neoliberal yaklaşımla ilgili doğru bir ifade değildir?",
       "secenekler": [
-        "Halk sağlığı ilkelerini inkâr eder.",
-        "Yoksulluğun kök nedenlerini inkâr eder.",
-        "Hastalığın kök nedenlerini inkâr eder.",
-        "Halk sağlığı ilkelerini merkeze alır.",
-        "Daha fazla bağış ve uluslararası yardım önerir."
+        "Sağlığa neoliberal yaklaşım halk sağlığı ilkelerini inkar etmektedir.",
+        "Sağlığa neoliberal yaklaşım halk sağlığı ilkelerini merkeze alır.",
+        "Sağlığa neoliberal yaklaşım yoksulluğun kök nedenlerini inkar etmektedir.",
+        "Sağlığa neoliberal yaklaşım hastalığın kök nedenlerini inkar etmektedir.",
+        "Sağlığa neoliberal yaklaşım daha fazla bağış ve uluslararası yardım önermektedir."
       ],
-      "cevap": 3,
+      "cevap": 1,
       "aciklama": "Katz'a göre sağlığa neoliberal yaklaşım halk sağlığı ilkelerini merkeze almaz, tam tersine inkâr eder; yalnızca ekonomik bakışı dayatır.",
-      "onemli": ["6.6"]
+      "onemli": [
+        "6.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "saglik-04-40",
@@ -539,29 +745,45 @@
       ],
       "cevap": 4,
       "aciklama": "Yeni tavır uluslararası sermaye ve onun örgütsel uzantısı DTÖ tarafından politik bulunmuş; çok geçmeden çok uluslu şirketler ve ABD DSÖ ile sürtüşmeye başlamıştır.",
-      "onemli": ["6.7"]
+      "onemli": [
+        "6.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-41",
       "soru": "Aksakoğlu'na göre DSÖ'nün hakkaniyete ve sorunların birincil sağlık hizmetiyle çözülmesine yönelik çabalarını hangi kuruluşun \"ekonomik büyüme\" adı altındaki yaklaşımı güçsüzleştirmiştir?",
-      "secenekler": ["Dünya Bankası", "UNICEF", "UNFPA", "ILO", "FAO"],
+      "secenekler": [
+        "Dünya Bankası",
+        "UNICEF",
+        "UNFPA",
+        "ILO",
+        "FAO"
+      ],
       "cevap": 0,
       "aciklama": "DSÖ'nün bu çabaları Dünya Bankası'nın ekonomik büyüme adı altında yürüttüğü çelişkili yaklaşımla güçsüzleşmiş ve etkisizleşmiştir.",
-      "onemli": ["6.8"]
+      "onemli": [
+        "6.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-42",
-      "soru": "Dünya Sağlık Örgütü'ne ilişkin aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Dünya Sağlık Örgütü’ne ilişkin ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "DSÖ, 1998'de sağlık politikalarındaki öncü rolünden geri çekilmiştir.",
-        "21. yüzyıl için herkes için sağlık hedeflerinin oluşturulmasında DSÖ'nün hiçbir katkısı yoktur.",
-        "DSÖ'nün kuruluş yıllarındaki temel işlevi teknik danışmanlıktır.",
-        "DSÖ günümüzde teknik danışman olarak işlev görmektedir.",
-        "DSÖ, 2000 hedefini bırakıp yerine 21. yüzyıl hedeflerini koymuştur."
+        "Dünya Sağlık Örgütü sağlık politikalarındaki öncü rolünden geri çekilmiştir (1998).",
+        "Dünya Sağlık Örgütü’nun kuruluş yıllarındaki temel işlevi teknik danışmanlıktır.",
+        "Dünya Sağlık Örgütü günümüzde teknik danışman olarak işlev görmektedir.",
+        "Dünya Sağlık Örgütü, Alma Ata Konferansı’nda belirlenen 2000 yılında herkes için sağlık politikasını terk ederek yerine 21. yüzyılda herkes için sağlık hedefleri belirlemiştir (1999).",
+        "21. yüzyılda herkes için sağlık hedeflerinin oluşturulmasında Dünya Sağlık Örgütü’nün herhangi bir katkısı yoktur."
       ],
-      "cevap": 1,
+      "cevap": 4,
       "aciklama": "21. Yüzyılda Herkes İçin Sağlık politikasını ve küresel hedefleri bizzat DSÖ belirlemiştir; katkısının olmadığını söylemek yanlıştır.",
-      "onemli": ["6.9"]
+      "onemli": [
+        "6.9"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "saglik-04-43",
@@ -575,7 +797,10 @@
       ],
       "cevap": 2,
       "aciklama": "DSÖ, 2000 hedefini terk ederek \"21. Yüzyılda Herkes İçin Sağlık\" sloganıyla yeni bir çizgi getirmiştir (WHO, 1998).",
-      "onemli": ["7.1"]
+      "onemli": [
+        "7.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-44",
@@ -589,21 +814,30 @@
       ],
       "cevap": 3,
       "aciklama": "Yaklaşımlara göre kaynak dağılımında sosyal öncelikler gözetilmelidir. Diğer şıklar 21. yüzyıl yaklaşımları arasında sayılır.",
-      "onemli": ["7.2", "7.3"]
+      "onemli": [
+        "7.2",
+        "7.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-45",
-      "soru": "Aşağıdakilerden hangisi 21. Yüzyılda Herkes İçin Sağlık politikasının yaklaşımları arasında yer **almaz**?",
+      "soru": "Sağlıkta yeni bir eylem ve politikayı öngören 21. Yüzyılda Herkes İçin Sağlık politikası hangisini içermez?",
       "secenekler": [
         "Gelişme insan odaklı olmalıdır.",
-        "Özel sektör ekonomik gelişme için gereklidir.",
-        "Hükümetler sağlık, sosyal ve çevre mevzuatını düzenleme ve izlemede etkin olmalıdır.",
-        "Ticaret, yatırım ve teknoloji transferinde açık ve eşit bir ağ önemlidir.",
-        "Hükümetler sağlık politikalarında karar verici, uygulayıcı ve denetleyici bir rol oynamalıdır."
+        "Hükümetler sağlık, sosyal ve çevresel yönetmeliklerin, politikaların oluşturulmasında karar verici, uygulayıcı ve denetleyici bir rol oynamalıdırlar.",
+        "Hükümetler sağlık, sosyal ve çevresel yönetmeliklerin, politikaların düzenlenmesinde ve izlenmesinde etkin rol oynamalıdırlar.",
+        "Sağlığa, eğitime yapılacak yatırımlar insan kaynaklarının gelişmesinde yaşamsal önem taşımaktadır.",
+        "Kadınların durumunun iyileştirilmesi, güçlendirilmesi, ekonomik-sosyal ve çevresel boyutta sürdürülebilir bir gelişmeye ulaşmak yolundaki çabaların tümüne temel olacaktır."
       ],
-      "cevap": 4,
-      "aciklama": "21. yüzyıl yaklaşımları hükümetlere yalnızca düzenleme ve izleme rolü verir. Karar verici, kaynak aktarıcı, uygulayıcı ve denetleyici rol, Gültekin ve Pala'nın bu yaklaşıma yönelttiği eleştiride istenir.",
-      "onemli": ["7.4", "7.5"]
+      "cevap": 1,
+      "aciklama": "21. Yüzyılda Herkes İçin Sağlık yaklaşımına göre hükümetler politikaların düzenlenmesinde ve izlenmesinde etkin rol oynamalıdır. Karar verici, uygulayıcı ve denetleyici rol ise Gültekin ve Pala'nın bu yaklaşıma yönelttiği eleştiride istenir; politikanın kendisinde yer almaz.",
+      "onemli": [
+        "7.4",
+        "7.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-04-46",
@@ -617,7 +851,10 @@
       ],
       "cevap": 0,
       "aciklama": "UNICEF sağlık hizmetleri ve eğitime daha fazla yatırımı ve sosyal güvenliğin genişletilmesini önerir; Dünya Bankası sosyal sektörlere yatırımın kalkınmanın ön koşulu olduğunu belirtir.",
-      "onemli": ["7.6"]
+      "onemli": [
+        "7.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-47",
@@ -631,7 +868,10 @@
       ],
       "cevap": 1,
       "aciklama": "2005 hedefleri sağlıkta eşitliğin sağlanması ve ülkelerin ulusal Herkes İçin Sağlık politikalarını geliştirmiş, uygulamaya koymuş ve izliyor olmasıdır. Diğerleri 2010 ya da 2020 hedefleridir.",
-      "onemli": ["7.7"]
+      "onemli": [
+        "7.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-48",
@@ -645,23 +885,44 @@
       ],
       "cevap": 2,
       "aciklama": "2020 hedefi: anne ölüm hızı yüz bin canlı doğumda 100'ün, çocuk ölümleri bin canlı doğumda 45'in altında; doğumda beklenen yaşam süresi 70 yılın üzerinde.",
-      "onemli": ["7.8"]
+      "onemli": [
+        "7.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-49",
       "soru": "Dünyadaki tüm ölümlerin %20'sinden sorumlu tutulan ve eğiliminin 2020'ye dek tersine çevrilmesi hedeflenen 5 büyük küresel pandemi arasında aşağıdakilerden hangisi **yoktur**?",
-      "secenekler": ["Tüberküloz", "HIV/AIDS", "Malarya", "Grip (influenza)", "Şiddet/travma"],
+      "secenekler": [
+        "Tüberküloz",
+        "HIV/AIDS",
+        "Malarya",
+        "Grip (influenza)",
+        "Şiddet/travma"
+      ],
       "cevap": 3,
       "aciklama": "Beş pandemi tüberküloz, HIV/AIDS, malarya, tütünle ilgili hastalıklar ve şiddet/travmadır. Grip bu listede yer almaz.",
-      "onemli": ["7.9"]
+      "onemli": [
+        "7.9"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-04-50",
       "soru": "21. Yüzyılda Küresel Sağlık Hedefleri'ne göre 2020 yılına dek eradike edilmesi (tamamen yok edilmesi) öngörülen hastalık hangisidir?",
-      "secenekler": ["Lepra", "Trahom", "Filariazis", "Chagas", "Kızamık"],
+      "secenekler": [
+        "Lepra",
+        "Trahom",
+        "Filariazis",
+        "Chagas",
+        "Kızamık"
+      ],
       "cevap": 4,
       "aciklama": "Hedeflere göre 2020'de kızamık eradike edilecektir. Lepra (2010), filariazis, trahom ve avitaminoz–iyot eksikliği (2020) elimine edilecek; Chagas'ın taşınması 2010'da durdurulacaktır.",
-      "onemli": ["7.10"]
+      "onemli": [
+        "7.10"
+      ],
+      "tur": "yz"
     }
   ]
 }

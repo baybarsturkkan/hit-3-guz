@@ -65,19 +65,21 @@
   "sorular": [
     {
       "id": "ikna-11-01",
-      "soru": "İnsanların düşünce, duygu ve davranışlarını anlamada kullanılan Transaksiyonel Analiz'i ortaya koyan kuramcı kimdir?",
+      "soru": "İnsanların düşünce, duygu ve davranışlarının anlaşılmasında ve açıklanmasında oldukça anlaşılır bir model olan Transaksiyonel Analiz aşağıdaki isimlerden hangisi tarafından ortaya çıkarılmıştır?",
       "secenekler": [
-        "Karen Horney",
+        "Eric Berne",
         "Abraham Maslow",
         "Sigmund Freud",
-        "Eric Berne",
+        "Karen Horney",
         "Alfred Adler"
       ],
-      "cevap": 3,
-      "aciklama": "Doğru cevap D: Transaksiyonel Analiz (TA) Eric Berne'ün kuramıdır.",
+      "cevap": 0,
+      "aciklama": "Doğru cevap A: Transaksiyonel Analiz (TA) Eric Berne'ün kuramıdır.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-11-02",
@@ -93,7 +95,8 @@
       "aciklama": "Doğru cevap E: Berne id, ego, süperego kavramlarını soyut bulmuş ve günlük yaşamda gözlemlenebilir ego durumlarına dayanan bir model kurmuştur.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-03",
@@ -109,24 +112,27 @@
       "aciklama": "Doğru cevap A: Berne'ün 1949'da San Francisco Psikanaliz Enstitüsü'ne başvurusu reddedilince psikanalitik kuramdan kopuşu gerçekleşmiştir. 1911 Adler'in, 1932 Horney'in hayatına aittir.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-04",
-      "soru": "Transaksiyonel Analiz'e ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Transaksiyonel Analiz’e ilişkin aşağıdakilerden hangisi yanlıştır?",
       "secenekler": [
-        "Sosyal psikoloji ve bireye odaklanır.",
-        "Freudyen kuramın çağdaşlaştırılmış, basitleştirilmiş hâlidir.",
-        "Yalnızca iletişim yöntemleriyle sınırlıdır.",
-        "Bir iletişim kuramıdır.",
-        "Temeli psikanalitik kurama dayanır."
+        "Sosyal psikoloji ve bireye odaklanmaktadır.",
+        "Freudian kuramın çağdaşlaştırılmış, basitleştirilmiş halidir.",
+        "İletişim yöntemleri ile sınırlıdır.",
+        "İletişim teorisidir.",
+        "Temeli psikanalitik kurama dayanmaktadır."
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: TA yalnızca iletişimle sınırlı değildir; hem iletişim hem kişilik hem de psikoterapi yöntemlerini içerir.",
       "onemli": [
         "1.3",
         "1.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-11-05",
@@ -142,7 +148,8 @@
       "aciklama": "Doğru cevap E: İletişim transaksiyonlardan oluşur ve TA bu transaksiyonları inceler; bu yüzden aynı zamanda bir iletişim kuramıdır.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-06",
@@ -158,15 +165,16 @@
       "aciklama": "Doğru cevap D: Bu davranış transaksiyonel uyarıcıdır (uyaran); diğer kişinin buna bağlı karşılığı transaksiyonel tepki (yanıt) olarak adlandırılır.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-07",
-      "soru": "Günlük yaşamda sürekli ortaya çıkan ve yinelenen belirli transaksiyonlara ne ad verilir?",
+      "soru": "Günlük yaşamda sürekli olarak ortaya çıkan ve yinelenen belirli transaksiyonlara ne ad verilir?",
       "secenekler": [
         "Transaksiyonel uyarıcı",
         "Transaksiyonel tepki",
-        "Ego durumu",
+        "Transaksasyon",
         "Transaksiyonel yanıt",
         "Oyun"
       ],
@@ -174,7 +182,9 @@
       "aciklama": "Doğru cevap E: Berne kişiler arası etkileşime transaksiyon, sürekli yinelenen belirli transaksiyonlara ise oyun adını vermiştir.",
       "onemli": [
         "1.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-11-08",
@@ -190,7 +200,8 @@
       "aciklama": "Doğru cevap B: Uluslararası TA Derneği 1964'te, Türkiye'deki dernek 2004'te İstanbul'da kurulmuştur.",
       "onemli": [
         "1.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-09",
@@ -206,7 +217,8 @@
       "aciklama": "Doğru cevap E: Bu ilke herkesin değerli olduğunu ve insan olarak eşit sayıldığını anlatır; bu, herkese aynı davranmak değil, herkesin varlığını kabul etmektir.",
       "onemli": [
         "1.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-10",
@@ -222,7 +234,8 @@
       "aciklama": "Doğru cevap E: TA'ya göre sağlıklı bireyde üç ego durumu eşit biçimde bulunur; kişi bunları bilinçli yönetip istediğinde susturabilirse mutlu olur.",
       "onemli": [
         "1.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-11",
@@ -238,7 +251,8 @@
       "aciklama": "Doğru cevap B: Berne'e göre üç ego durumu ebeveyn (anne-baba), yetişkin ve çocuk ego durumlarıdır.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-12",
@@ -254,7 +268,8 @@
       "aciklama": "Doğru cevap A: Ego durumları Freud'un katmanlarına bir ölçüde benzer; ama Berne'ünkiler günlük yaşamda gözlemlenebilir ve rol değil psikolojik gerçekliktir.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-13",
@@ -270,7 +285,8 @@
       "aciklama": "Doğru cevap E: Ebeveyn (anne-baba) ego durumu, küçük yaşta zihne kaydedilen otorite figürlerinin davranışlarıdır; koruyucu ve eleştirel türleri vardır.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-14",
@@ -286,7 +302,8 @@
       "aciklama": "Doğru cevap B: Eleştirel ebeveyn yeni kuşakları kendi düşüncesine göre kurtarma görevini üstlenir. Koruyucu ebeveyn ise başkalarının iyiliği için çabalar ve onları korur.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-15",
@@ -302,7 +319,8 @@
       "aciklama": "Doğru cevap D: Yetişkin ego durumu rasyonel, \"şimdi ve burada\" verilere dayanan ve yarını düşünen yandır. Borca giren kişide çocuk ego baskındır.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-16",
@@ -318,7 +336,8 @@
       "aciklama": "Doğru cevap B: Çocuk ego durumu 0–7 yaş kayıtlarından oluşur ve doğal çocuk ile uyarlanmış çocuk (asi ya da uslu) olarak ikiye ayrılır; kişiliğin sorunlu olduğu anlamına gelmez.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-17",
@@ -334,23 +353,26 @@
       "aciklama": "Doğru cevap B: Az eğitilen asi çocuk kurallara karşı çıkar, çok eğitilen uslu çocuk kurallara uyar.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-18",
-      "soru": "\"…… yön id'e denk gelir ve olgunlaşmamış kişiliği ifade eder.\"\nBoşluğa hangisi gelmelidir?",
+      "soru": "“……………. yön İd'e denk gelir ve olgunlaşmamış kişiliği ifade eder.” Yukarıdaki boşluğa aşağıdakilerden hangisi gelmelidir?",
       "secenekler": [
         "Yetişkin",
         "Ebeveyn",
         "Dışa dönük",
-        "Çocuk",
-        "Self analiz"
+        "Çocukluk",
+        "Self Analiz"
       ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Berne'e göre çocuk ego durumu id'e denk gelir; ama aynı zamanda yaratıcılık ve hayat enerjisi kaynağıdır.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-11-19",
@@ -366,7 +388,8 @@
       "aciklama": "Doğru cevap A: Ruhsal açıdan sağlıklı insanlar üç ego durumunu da kullanır; yetişkin ego durumu çocuk ile ebeveyn arasında ortayı bulur.",
       "onemli": [
         "2.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-20",
@@ -382,7 +405,8 @@
       "aciklama": "Doğru cevap D: Berne'e göre sağlıklı iletişim \"Ben iyiyim, sen de iyisin\" (Ben Okey – Sen Okey) pozisyonuyla, eş düzeyli kurulur.",
       "onemli": [
         "2.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-21",
@@ -398,23 +422,26 @@
       "aciklama": "Doğru cevap D: Berne'e göre insan fark edilmek ve kabul görmek ister; olumlu davranışla bunu alamazsa olumsuz davranışla dikkat çeker. Kabul iletilerine okşama denir.",
       "onemli": [
         "2.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-22",
-      "soru": "Aile içi ilişkilerdeki problemlerin davranış bozukluğuna yol açabileceğini ve sosyokültürel unsurların öğrenme süreci üzerinde etkili olduğunu öne süren kuramcı kimdir?",
+      "soru": "Aile içi ilişkilerdeki problemlerin davranış bozukluğuna sebebiyet verebileceğini ve sosyokültürel unsurların öğrenme süreci üzerinde etki sahibi olduğunu öne süren kişi aşağıdaki isimlerden hangisidir?",
       "secenekler": [
         "Alfred Adler",
         "Sigmund Freud",
         "Karen Horney",
         "Eric Berne",
-        "Carl Gustav Jung"
+        "Carl Gustave Jung"
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Bu görüş Karen Horney'e aittir; Horney kişilik çözümlemesinde sosyalizasyon sürecine önem verir.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-11-23",
@@ -430,7 +457,8 @@
       "aciklama": "Doğru cevap A: Horney'e göre temel güdü korku ve kaygıdan uzaklaşmaktır; insanlar bunun için taktikler geliştirir. Üstünlük sağlama Adler'le ilişkilidir.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-24",
@@ -446,23 +474,26 @@
       "aciklama": "Doğru cevap C: \"Psikanalizde Yeni Yollar\" 1939'da yayımlanmıştır. \"Çağımızın Nevrotik İnsanı\" (1937) Horney'in ilk önemli eseridir.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-25",
-      "soru": "Karen Horney'in kişilik çözümlemesine ilişkin aşağıdakilerden hangisi **yanlıştır**?",
+      "soru": "Karen Horney’in kişilik çözümlemesine ilişkin aşağıdakilerden hangisi yanlıştır?",
       "secenekler": [
-        "Endişe ve korkuyu temel alır.",
-        "Freud'un kuramını mekanik ve biyolojik bulur.",
-        "Kadının anatomisi nedeniyle kendini eksik hissetmesini ve penise imrenmesini savunur.",
-        "Kusurlu ortamda büyüyen çocukta bunun anksiyete olarak geri döndüğünü söyler.",
+        "Kişilik çözümlemesinde endişe ve korkuyu temel almaktadır.",
+        "Freud’un kuramını mekanik ve biyolojik olarak değerlendirmiştir.",
+        "Kadının anatomik yapısı nedeni ile kendini eksik hissetmesini ve penise imrenmesini savunur.",
+        "Çocuklar kusurlu bir ortamda büyümüşse bu ona anksiyete olarak geri dönmektedir.",
         "Narsisizme karşı çıkar."
       ],
       "cevap": 2,
       "aciklama": "Doğru cevap C: Horney penis özentisi görüşüne tamamen karşı çıkar; kadın psikolojisinin temeline güven ve sevgiyi koyar.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-11-26",
@@ -478,23 +509,26 @@
       "aciklama": "Doğru cevap D: Freud bu karmaşayı yapısal bir nedene, Horney ise insan ilişkilerine, yani kusurlu ebeveyn-çocuk yaşantılarına bağlar.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-27",
-      "soru": "\"Saldırganlık doğuştan gelmez; insanların güven duygusunu koruyabilme çabasıdır.\" Bu görüş kime aittir?",
+      "soru": "“Saldırganlığın doğuştan geldiğine inanmamaktadır. Saldırganlık denen durum insanların güven duygusunu koruyabilme çabasıdır.” Düşüncesini savunan kişi aşağıdaki isimlerden hangisidir?",
       "secenekler": [
         "Sigmund Freud",
         "Karen Horney",
         "Alfred Adler",
         "Eric Berne",
-        "Carl Gustav Jung"
+        "Carl Gustave Jung"
       ],
       "cevap": 1,
       "aciklama": "Doğru cevap B: Horney'e göre çevresini düşman algılayan kişi güvenini korumak için saldırganlaşabilir.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-11-28",
@@ -510,7 +544,8 @@
       "aciklama": "Doğru cevap B: Horney narsisizme karşı çıkar; ona göre bu, gerçek bir kendini sevme değil, güvensizliğe karşı kendini aşırı önemli görme çabasıdır.",
       "onemli": [
         "3.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-29",
@@ -526,7 +561,8 @@
       "aciklama": "Doğru cevap B: Horney'e göre kadının en önemli üstünlüğü doğurganlığıdır; erkekler buna karşı uterus kıskançlığı duyar.",
       "onemli": [
         "3.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-30",
@@ -542,23 +578,26 @@
       "aciklama": "Doğru cevap A: Temel anksiyete, anne-babayla ilişkideki güven sarsıcı tutumlardan doğar.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-31",
-      "soru": "Horney'e göre aşağıdakilerden hangisi çocuğun güvensizlik duygusunu artıran karşıt etmenlerden biri **değildir**?",
+      "soru": "Karen Horney’e göre çocuğun çevresindeki karşıt etmenler, çocuğun güvensizlik duygusunun artmasına sebep olmaktadır. Aşağıdakilerden hangisi bu sebeplerden biri değildir?",
       "secenekler": [
-        "Doğrudan ya da dolaylı baskı",
+        "Doğrudan-dolaylı baskı",
         "Çelişen tutumlar",
         "Çocuğa rehber olmama",
-        "İlgi gösterme",
+        "İlgi",
         "Çocuğu kendi çıkarları için kullanma"
       ],
       "cevap": 3,
       "aciklama": "Doğru cevap D: Güvensizliği artıran etmenlerden biri ilgisizliktir; ilgi göstermek bu etmenler arasında yer almaz.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-11-32",
@@ -575,7 +614,8 @@
       "onemli": [
         "4.3",
         "4.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-33",
@@ -591,7 +631,8 @@
       "aciklama": "Doğru cevap B: Sevgi ve onay ihtiyacı yüksek kişiler başkalarının öfkesinden ve dışlamasından endişe duyar ve kolay duygusal bağ kuramaz.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-34",
@@ -607,7 +648,8 @@
       "aciklama": "Doğru cevap A: Güçlü bir eş (yaşamı yönetecek ortak) gereksinimi yüksek kişiler, güçlü bir eşle bütün zorlukları aşacaklarını düşünür.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-35",
@@ -623,7 +665,8 @@
       "aciklama": "Doğru cevap C: Bu özellikler bağımsızlık ve kendine yeterli olmaya yönelik nevrotik ihtiyacı anlatır.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-36",
@@ -639,7 +682,8 @@
       "aciklama": "Doğru cevap E: Kusursuz olma ve eleştiriye karşı savunma ihtiyacı baskın kişiler mükemmeliyetçidir.",
       "onemli": [
         "4.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-37",
@@ -655,23 +699,26 @@
       "aciklama": "Doğru cevap A: Horney on taktiği sempatik-dışa dönük, antipatik-içe dönük ve saldırgan-öfkeli olmak üzere üç kalıpta toplar.",
       "onemli": [
         "4.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-38",
-      "soru": "\"Bu kişilik tipinde olanlar yalnız kaldıklarında kendilerini daha rahat hisseder, yalnız kalarak korku ve kaygıdan uzak durmaya çalışırlar.\" Sözü edilen tip hangisidir?",
+      "soru": "“Bu kişilik tipinde olanlar, yalnız kaldıklarında kendilerini daha rahat hissederler, yalnız kalarak korku ve kaygıdan uzak durmaya çalışırlar.” Yukarıda sözü edilen kişilik tipi aşağıdakilerden hangisidir?",
       "secenekler": [
-        "Sempatik – dışa dönük",
-        "Saldırgan – öfkeli",
-        "Sempatik – içe dönük",
-        "Saldırgan – içe dönük",
-        "Antipatik – içe dönük"
+        "Sempatik – Dışa dönük",
+        "Saldırgan – Öfkeli",
+        "Sempatik – İçe Dönük",
+        "Saldırgan – İç Dönük",
+        "Antipatik – İçe Dönük"
       ],
       "cevap": 4,
       "aciklama": "Doğru cevap E: Antipatik-içe dönük kişi insanlardan uzak durarak ve kendini soyutlayarak korkusunu yok etmeye çalışır.",
       "onemli": [
         "4.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-11-39",
@@ -687,7 +734,8 @@
       "aciklama": "Doğru cevap C: Saldırgan-öfkeli kişi insanlara karşı çıkar, benliğini tehdit edenlere karşı kendini korur ve güçlü olma savaşı başlatır. Sempatik-dışa dönük kişi ise insanlara yaklaşarak korkusunu yok eder.",
       "onemli": [
         "4.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-40",
@@ -703,23 +751,26 @@
       "aciklama": "Doğru cevap C: Normal kişide gerçek ve ideal benlik örtüşür; nevrotik kişide örtüşmez ve aradaki boşluk büyüdükçe kişi gerçek benliğinden uzaklaşır.",
       "onemli": [
         "5.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-11-41",
-      "soru": "Kişinin kendi kişilik özelliklerini kendi kendine görebilmesi hangi kavramla ifade edilir?",
+      "soru": "Kendi kendine kişilik özelliklerine görebilmek aşağıdaki kavramlardan hangisi ile ifade edilmektedir?",
       "secenekler": [
-        "Self analiz",
+        "Self Analiz",
         "Transaksiyon",
         "Psikanaliz",
-        "Bireysel psikoloji",
+        "Bireysel Psikoloji",
         "Ben"
       ],
       "cevap": 0,
       "aciklama": "Doğru cevap A: Horney bu yeteneğe self analiz der ve insanlara öğretilebileceğini söyler.",
       "onemli": [
         "5.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     }
   ]
 }

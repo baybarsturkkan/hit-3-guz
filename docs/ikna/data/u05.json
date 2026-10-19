@@ -61,147 +61,165 @@
   "sorular": [
     {
       "id": "ikna-05-01",
-      "soru": "Kitle psikolojisi kavramını ortaya atan düşünür kimdir?",
+      "soru": "Kitle psikolojsi kavramı kim tarafından ortaya atılmıştır?",
       "secenekler": [
         "Freud",
         "Jung",
         "Adler",
-        "Le Bon",
+        "LeBon",
         "Aristoteles"
       ],
       "cevap": 0,
       "aciklama": "Kitle psikolojisi (massenpsychologie) kavramı Freud tarafından ortaya atılmıştır. Le Bon konuyu daha önce incelemiştir ama kavramın sahibi olarak Freud gösterilir.",
       "onemli": [
         "3.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "ikna-05-02",
-      "soru": "Aşağıdakilerden hangisi kitle içindeki bireyin başlıca özelliklerinden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi kitleler halinde bulunan bireylerin başlıca özelliklerinden biri değildir?",
       "secenekler": [
         "Bilinçli kişiliğin kaybolması",
-        "Telkin edilen düşünceyi hemen uygulama isteği",
-        "Düşünce ve duyguların aynı yöne yönelmesi",
+        "Telkin olan düşüncenin hemen ve anında uygulanmasına yönelik istek",
+        "Düşüncelerin ve duyguların etki etme yoluyla aynı yola yönelişi",
         "Eleştiri yapma isteği",
-        "Hareket ederken bilinçaltının referans alınması"
+        "Hareket etme aşamasında bilinçaltının referans alınması"
       ],
       "cevap": 3,
       "aciklama": "Kitle içindeki birey eleştiri ve yargılama yeteneğini geçici olarak yitirir. Eleştiri isteği bu özelliklerden değildir.",
       "onemli": [
         "2.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
     },
     {
       "id": "ikna-05-03",
-      "soru": "Kitle psikolojisini birey psikolojisinden ayıran üç temel özellik hangi seçenekte doğru verilmiştir?",
+      "soru": "Kitle psikolojisini, birey psikolojisinden ayıran 3 temel özellik vardır. Bu özellikler hangi seçenekte doğru aktarılmıştır?",
       "secenekler": [
-        "Sorumluluğun düşmesi – sosyal bulaşma – sözsüz iletişim",
-        "Sorumluluğun düşmesi – ikna etme – sosyal bulaşma",
-        "Sorumluluğun düşmesi – sosyal bulaşma – özveri",
-        "Sorumluluğun düşmesi – sosyal bulaşma – öngörü",
-        "Sorumluluğun düşmesi – sosyal bulaşma – telkine yatkınlık"
+        "Sorumluluk düşmesi-sosyal bulaşma-sözsüz iletişim",
+        "Sorumluluk düşmesi-ikna etme-sosyal bulaşma",
+        "Sorumluluk düşmesi-sosyal bulaşma-telkin yatkınlığı",
+        "Sorumluluk düşmesi-sosyal bulaşma-özveri",
+        "Sorumluluk düşmesi-sosyal bulaşma-öngörü"
       ],
-      "cevap": 4,
+      "cevap": 2,
       "aciklama": "Üç özellik sorumluluğun düşmesi, sosyal bulaşma ve telkine yatkınlıktır.",
       "onemli": [
         "3.7"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
     },
     {
       "id": "ikna-05-04",
-      "soru": "Aşağıdakilerden hangisi kitlenin temel niteliklerinden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi kitlelerin temel niteliklerinden biri değildir?",
       "secenekler": [
-        "Kitle hep büyümek ister.",
-        "Kitle içinde eşitlik vardır.",
-        "Kitle her zaman empati kurmak ister.",
-        "Kitle yoğunluğu sever.",
-        "Kitlenin bir yöne ihtiyacı vardır."
+        "Kitleler daima büyümek ister.",
+        "Kitleler içinde eşitlik vardır.",
+        "Kitlelerin bir yöne doğru hareket etme gereksinimleri vardır.",
+        "Kitleler yoğunluğu sever.",
+        "Kitleler daima empati kurmak ister."
       ],
-      "cevap": 2,
+      "cevap": 4,
       "aciklama": "Kitlenin temel nitelikleri büyüme isteği, eşitlik, yoğunluk ve bir yöne sahip olmaktır. Empati kurmak bunlardan biri değildir.",
       "onemli": [
         "6.1"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "ikna-05-05",
-      "soru": "20. yüzyılın bir kitleler (yığınlar) çağı olacağını söyleyen ve uygarlıkların çöküşünü düşünce, anlayış ve inanç değişimlerine bağlayan düşünür kimdir?",
+      "soru": "20. yüzyılın bir kitleler (yığınlar) çağı olacağını belirten ve uygarlıkların çöküşünü, insanlarda meydana gelen düşünce, anlayış ve inanç değişmelerine bağlayan kişi kimdir?",
       "secenekler": [
         "Platon",
-        "Le Bon",
+        "LeBon",
         "Freud",
-        "Tarde",
-        "Canetti"
+        "Adler",
+        "Aristoteles"
       ],
       "cevap": 1,
       "aciklama": "Bu görüş Fransız düşünür Gustave Le Bon'a (1841–1931) aittir.",
       "onemli": [
         "3.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "ikna-05-06",
-      "soru": "\"Farklı karakterdeki bireylerin ortak bir konu ya da olay çevresinde birleşip tek bir amaç güttüğü etkileşimden doğan yapı\" aşağıdakilerden hangisinin tanımıdır?",
+      "soru": "“Ortak bir konu veya olay çevresinde birleşmiş ve tek bir amaç güden bir etkileşimden ortaya çıkar.” Yukarıdaki tanımlama aşağıdakilerden hangisine aittir?",
       "secenekler": [
-        "Grup",
-        "Hedef kitle",
         "Kitle",
-        "Örgüt",
-        "Aile"
+        "Grup",
+        "İletişim",
+        "Sorumluluk",
+        "Hedef kitle"
       ],
-      "cevap": 2,
+      "cevap": 0,
       "aciklama": "Bu tanım Katz'ın kitle tanımıdır.",
       "onemli": [
         "1.2"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     },
     {
       "id": "ikna-05-07",
       "soru": "Kitle psikolojisinde bireyin kimliğinin bilinmemesine ne ad verilir?",
       "secenekler": [
         "Kitle ruhu",
-        "Kolektif bilinç",
+        "Kitleleşme",
         "Sorumsuzluk",
         "Anonimlik",
-        "Kitleleşme"
+        "Kolektif bilinç"
       ],
       "cevap": 3,
       "aciklama": "Anonimlik, kitle davranışlarının en tipik özelliğidir ve bireyin kimliğinin bilinmemesi demektir.",
       "onemli": [
         "1.5"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "ikna-05-08",
-      "soru": "Aşağıdakilerden hangisi kitleye özgü niteliklerin oluşmasında etkili olan nedenlerden biridir?",
+      "soru": "Aşağıdakilerden hangisi kitleye özel niteliklerin oluşumunda etkili olan nedenlerden biridir?",
       "secenekler": [
-        "Bireyler sorumluluk duygularının tamamen bilincindedir.",
-        "Bireyler kitleden gelen enerjiyle irade yeteneği kazanır.",
-        "Bireyler bilinçli bir kişiliğe kavuşur.",
-        "Bireyler sorumluluk duygularını bırakıp kendilerini içgüdülerine teslim eder.",
-        "Bireyler zihni bulaşmadan uzaklaşır."
+        "Kitleyi oluşturan bireyler kendi sorumluluk duygularının bilincindedirler.",
+        "Bireyler, kitle tarafından gelen düşünce ve enerjinin güdümüyle irade yeteneği kazanırlar.",
+        "Kitle içindeki bireyler bilinçli bir kişiliğe sahip olur.",
+        "Kitleleri oluşturan bireyler, kendilerini içgüdülerine teslim ederler.",
+        "Kitle içindeki bireyler zihni bulaşma etkisinden uzaklaşırlar."
       ],
       "cevap": 3,
       "aciklama": "Kitleler isimsiz ve sayıca üstün olduğundan birey sorumluluğunu bırakıp içgüdülerine teslim olur; ayrıca zihni bulaşmayla yön bulur ve iradesini yitirir.",
       "onemli": [
         "2.4"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "ikna-05-09",
-      "soru": "Le Bon'a göre kolektif ruhun belirlediği duyguların en önemlisi hangisidir?",
+      "soru": "Kolektif olarak oluşturulmuş olan ruhun güdümüyle belirlen duygulardan en önemlisi aşağıdakilerden hangisidir?",
       "secenekler": [
         "Yenilmezlik",
         "Anonimlik",
         "Sorumluluk",
-        "Telkine yatkınlık",
+        "Telkin yatkınlığı",
         "Aidiyet"
       ],
       "cevap": 0,
       "aciklama": "Kolektif ruhun güdümüyle oluşan duyguların en önemlisi yenilmezliktir.",
       "onemli": [
         "3.6"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "ikna-05-10",
@@ -209,15 +227,17 @@
       "secenekler": [
         "Anonimlik",
         "Sorumluluk",
+        "Telkin yatkınlığı",
         "Yenilmezlik",
-        "Deşarj",
         "Sosyal bulaşma"
       ],
       "cevap": 4,
       "aciklama": "Sosyal bulaşma kitle ruhunun temel özelliğidir ve bireyleri ortak eyleme yönlendirir.",
       "onemli": [
         "3.8"
-      ]
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "ikna-05-11",
@@ -233,7 +253,8 @@
       "aciklama": "Bu tanım Park'a aittir. Gasset ise kitleyi vasat insanların toplamı olarak tanımlar.",
       "onemli": [
         "1.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-12",
@@ -249,7 +270,8 @@
       "aciklama": "Gasset'e göre kitle, özel niteliklere sahip olmayan vasat insanların toplamıdır.",
       "onemli": [
         "1.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-13",
@@ -265,7 +287,8 @@
       "aciklama": "Kitlelerin bir araya gelmesi kalabalığı oluşturur. Kalabalığın geçici ve ortak bir bilinci vardır; amaç gerçekleşince eylem de biter.",
       "onemli": [
         "1.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-14",
@@ -281,7 +304,8 @@
       "aciklama": "Değişimin temelinde inançların yıkılması ve bilim-teknikteki buluşların doğurduğu yeni yaşama ve düşünme koşulları vardır.",
       "onemli": [
         "2.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-15",
@@ -297,7 +321,8 @@
       "aciklama": "Yeni toplumlarda yeni güç kalabalıkların kudretidir; kitlelerin mutlak hukuku hükümdarların mutlak hukukunun yerini almıştır.",
       "onemli": [
         "2.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-16",
@@ -313,7 +338,8 @@
       "aciklama": "Kitleler zekâyı değil vasatı bir araya toplar. Diğer ifadeler doğrudur.",
       "onemli": [
         "2.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-17",
@@ -329,7 +355,8 @@
       "aciklama": "Bu tanım telkine aittir. Kitlede ilk telkin hareketin yönünü belirler.",
       "onemli": [
         "2.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-18",
@@ -345,7 +372,8 @@
       "aciklama": "Freud'a göre kitledeki birey duygu büyümesi ve akıl yitimi yaşar.",
       "onemli": [
         "3.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-19",
@@ -361,7 +389,8 @@
       "aciklama": "Freud telkin yerine libido kavramından yola çıkar; libido sevgi, aşk, cinsellik gibi dürtülerle karakterize olur.",
       "onemli": [
         "3.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-20",
@@ -377,7 +406,8 @@
       "aciklama": "Le Bon kitleyi tek bir organizma olarak görür; Freud da Le Bon'dan alıntıyla heterojen kitlenin homojenleştiğini belirtir.",
       "onemli": [
         "3.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-21",
@@ -393,7 +423,8 @@
       "aciklama": "Gabriel Tarde'ye göre bulaşıcılığın doğru karşılığı taklittir ve mimetik etki kitleyi oluşturan en önemli duygusal durumdur.",
       "onemli": [
         "3.9"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-22",
@@ -409,7 +440,8 @@
       "aciklama": "Canetti'ye göre kitleyi yaratan en önemli olay, herkesin kendini ötekilerle eşit hissettiği deşarj anıdır.",
       "onemli": [
         "3.10"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-23",
@@ -425,7 +457,8 @@
       "aciklama": "Kitleler bilinçaltınca yönetilir, içgüdülerinin esiridir ve durumu kararsızdır; ırkın özellikleri de etkilidir.",
       "onemli": [
         "4.1"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-24",
@@ -441,7 +474,8 @@
       "aciklama": "Kitle etkilenmeye hazırdır; ilk telkin anında herkesin zihnine yerleşir ve hareketin yönünü tayin eder.",
       "onemli": [
         "4.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-25",
@@ -457,7 +491,8 @@
       "aciklama": "Abartı ve sadelik şüphe ve kararsızlığı yok eder; bir kuşku hemen tartışılmaz gerçeğe dönüşür.",
       "onemli": [
         "4.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-26",
@@ -473,7 +508,8 @@
       "aciklama": "Kitleler hayatlarının gerçek koşullarını değiştirecek yeniliklerden bilinçsizce nefret eder; bu onların tutuculuğunu gösterir.",
       "onemli": [
         "4.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-27",
@@ -489,7 +525,8 @@
       "aciklama": "Kitleler çoğu kez düşük ahlak düzeyindedir ama iyi işler yapmada bireyden daha yeteneklidir; şeref, inanç, milliyete seslenilerek etkilenirler.",
       "onemli": [
         "4.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-28",
@@ -505,7 +542,8 @@
       "aciklama": "Kitle fikirleri o anın yarattığı geçici fikirler ile çevre, kalıtım ve kanaatlerin sabitlik verdiği esas fikirlerdir (dinî, demokratik, toplumsal).",
       "onemli": [
         "4.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-29",
@@ -521,7 +559,8 @@
       "aciklama": "Güçlü bir mantık zinciri kitleye anlaşılmaz gelir; buna karşılık olayların efsanevi yanları kitlenin hayal gücünü kolayca etkiler.",
       "onemli": [
         "4.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-30",
@@ -537,7 +576,8 @@
       "aciklama": "Ateş uzaktan görülür ve insanları kendine çeker; kitle sembollerinin en güçlüsüdür.",
       "onemli": [
         "4.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-31",
@@ -554,7 +594,8 @@
       "onemli": [
         "5.1",
         "5.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-32",
@@ -570,7 +611,8 @@
       "aciklama": "Önderler iddia, tekrar ve yayılmaya başvurur; bu telkinlerin etkisi ağır ama devamlıdır. İddia düşünce ekmenin en güvenilir aracıdır.",
       "onemli": [
         "5.3"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-33",
@@ -586,7 +628,8 @@
       "aciklama": "Tekrar hatırlamayı sağlar ve bilinçaltına yerleşir; reklamların etkisi de böyle açıklanır.",
       "onemli": [
         "5.4"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-34",
@@ -602,7 +645,8 @@
       "aciklama": "Yayılma aynı mekânda bulunmayı gerektirmez; aynı hedefe yönelen farklı yerlerdeki insanlar arasında da gerçekleşir. 1848 İhtilali buna örnektir.",
       "onemli": [
         "5.5"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-35",
@@ -618,7 +662,8 @@
       "aciklama": "Dikey eksen üyelerin şefle, yatay eksen birbirleriyle ilişkisidir. Dikey eksen daha önemlidir; kitlenin sürmesi için şef zorunludur.",
       "onemli": [
         "5.6"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-36",
@@ -634,7 +679,8 @@
       "aciklama": "Freud'a göre kitle bağları libidinaldir; her üye ego idealinin yerine şefi koyar ve üyeler birbiriyle özdeşleşir.",
       "onemli": [
         "5.7"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-37",
@@ -650,7 +696,8 @@
       "aciklama": "Öndersiz kitle doğala yakın (spontan), önderli kitle ise yapay ve kültürün ürünüdür (ordu, kilise).",
       "onemli": [
         "5.8"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-38",
@@ -666,7 +713,8 @@
       "aciklama": "Kitle yoğunluğu sever; yoğunluğun en yüksek olduğu an deşarj anıdır.",
       "onemli": [
         "6.2"
-      ]
+      ],
+      "tur": "yz"
     },
     {
       "id": "ikna-05-39",
@@ -682,7 +730,8 @@
       "aciklama": "Kitleyi var eden hedefin erişilmezliğidir; hedefe ulaşılırsa kitle son bulur.",
       "onemli": [
         "6.3"
-      ]
+      ],
+      "tur": "yz"
     }
   ]
 }

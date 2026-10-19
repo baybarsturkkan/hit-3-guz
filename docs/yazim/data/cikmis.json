@@ -1,0 +1,983 @@
+{
+  "aciklama": "Önceki yılların AUZEF Yazım Teknikleri sınav sorularıdır (soru ve şıklar sınavdaki gibi). Cevap anahtarı kitapla çelişen sorularda kitap esas alınmış ve açıklamada belirtilmiştir.",
+  "sorular": [
+    {
+      "id": "yazim-cikmis-001",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi taraflılıktan kaçınma ilkeleri arasında sayılamaz?",
+      "secenekler": [
+        "Olaya duyguları katmak",
+        "Ülke sorunlarını bilmek",
+        "Yakın çevreyle ilgili olmak",
+        "Belirli düzeyde ve çağdaş biçimde eğitilmiş olmak",
+        "Yetkin bir kültür düzeyine sahip bulunmak"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitabın saydığı taraflılıktan kaçınma ilkeleri arasında eğitimli olmak, yetkin bir kültür düzeyi, yakın çevreyle ilgilenmek ve ülke sorunlarını bilmek vardır; ilke **olaya duyguları katmamaktır**. Olaya duyguları katmak bu ilkenin tam tersidir."
+    },
+    {
+      "id": "yazim-cikmis-002",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "François Lesage tarafından 1774’te bulunan, 1830’da Samuel Morse tarafından geliştirilen ve 1844’ten sonra yaygın biçimde kullanılmaya başlanan teknolojiye verilen ad aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Televizyon",
+        "İnternet",
+        "Telgraf",
+        "Radyo",
+        "Telefon"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitap ters piramit yönteminin ilk tarihsel nedenini anlatırken bu teknolojinin **elektrikli telgraf** olduğunu söyler: 1774'te Lesage bulmuş, 1830'da Morse geliştirmiş, 1844'ten sonra yaygınlaşmıştır. Pahalı ve sık arıza yapan telgraf yüzünden gazeteciler en önemli bilgileri ilk paragrafa koymuştur."
+    },
+    {
+      "id": "yazim-cikmis-003",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "5 N - 1 K kuralının açılımı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Niçin, Nasıl, Nereden, Ne zaman, Ne, Kime?",
+        "Ne, Nerede, Ne zaman, Nasıl, Neden, Kim?",
+        "Ne, Nereye ,Nereden, Ne zaman, Neden, Kim?",
+        "Ne, Nerede, Ne zaman, Nasıl, Neden, Kime?",
+        "Ne, Nerede, Ne zaman, Nasıl, Niçin, Kimi?"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre 1K+5N kuralının soruları **Kim, Ne, Nerede, Ne zaman, Nasıl, Neden (Niçin)** sorularıdır; bir haber bu altı sorunun yanıtlarından oluşur. Kime, Kimi, Nereye gibi sorular kuralda yoktur."
+    },
+    {
+      "id": "yazim-cikmis-004",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)",
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Doğru yazı aşağıdakilerden hangisini ifade etmektedir?",
+      "secenekler": [
+        "Özgün buluş ve simgelerle süslenmiş yazıdır.",
+        "Bileşik cümle kurgusuyla yazılmış yazıdır.",
+        "Basit cümle kurgusuyla yazılmış yazıdır.",
+        "Anlatmak istediğini dile uygun olarak anlatan yazıdır.",
+        "İmlâ kurallarına uyulan yazıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Yazı dilinin üç aşaması doğru, iyi ve güzel yazıdır. Kitaba göre **doğru yazı**, içindeki düşünce yanlış da olsa anlatmak istediğini **dil kurallarına uygun** olarak anlatan yazıdır."
+    },
+    {
+      "id": "yazim-cikmis-005",
+      "unite": 14,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)",
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdakilerden hangisi basın toplantısı izlerken yapılacaklardan biri değildir?",
+      "secenekler": [
+        "Not alırken sayfalarınızı numaralayın.",
+        "Yanınıza en rahat davranacak bir arkadaşınızın oturması için özen gösterin.",
+        "Konuşmacıyı en rahat duyabileceğiniz ve en rahat görebileceğiniz yere oturun.",
+        "Basın toplantısının başlama saatinden en az 10 dakika önce belirtilen yerde bulunun.",
+        "Yedek kalem, kâğıt ve kayıt cihazı bulundurun."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitabın basın toplantısı izleme önerileri arasında erken gitmek, konuşmacıyı iyi görüp duyacak yere oturmak, sayfaları numaralamak ve yedek malzeme bulundurmak vardır. Yanınızdaki kişiyle ilgili öneri ise tersidir: dikkatin dağılmaması için yanınıza **geveze bir meslektaşın oturmamasına** özen gösterilmelidir."
+    },
+    {
+      "id": "yazim-cikmis-006",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)",
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdaki sözcüklerden hangisi eş anlamlıdır?",
+      "secenekler": [
+        "Çözümleme - Analitik",
+        "Değin - Temas",
+        "Çözgü - Solüsyon",
+        "Çok gerekli - Ekseriya",
+        "Çocukbilim - Pedagoji"
+      ],
+      "cevap": 4,
+      "aciklama": "Kâğıttaki cevap çocukbilim-pedagoji eşleşmesidir; ancak kitabın Türkçe karşılıklar listesinde çocukbilimin karşılığı **pedoloji**, pedagojinin karşılığı **eğitbilimdir**. Listede öteki eşleşmeler de tam tutmaz: çözümlemenin karşılığı tahlil ya da analiz, değinmenin temas etmek, çözgünün problem, çok gereklinin farzdır. Kitaba göre hiçbir şık tam eş anlamlı değildir; soru sorunludur ve kâğıttaki cevap korunmuştur."
+    },
+    {
+      "id": "yazim-cikmis-007",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Haber içindeki en önemli, en ilginç, en etkili, en çarpıcı ögeyi içermesi gereken bölüm aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Haberin sonuç bölümü",
+        "Haberin gövdesi",
+        "Haberin ilk cümlesi",
+        "Haberin son cümlesi",
+        "Haberin ortası"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre haberin **giriş bölümü, yani ilk cümlesi (flaş)** haberin en önemli öğesi, özeti ya da sonucudur; haberdeki en önemli, en ilginç, en etkili, en çarpıcı öğeyi içermelidir."
+    },
+    {
+      "id": "yazim-cikmis-008",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi nesnelliğin (objektifliğin) özelliğidir?",
+      "secenekler": [
+        "Haberde çok fazla sıfat yazarak haber anlaşılır kılınmalıdır.",
+        "Dolaylı anlatımlara haberde yer verilmelidir.",
+        "Habercinin yazdıkları, söyledikleri ya da gösterdikleri kimsede yanlış anlamaya yol açmalıdır.",
+        "Bireylerin, kitlelerin, kamunun olguları en yoğun ölçüde doğru tanıma gereksinimini karşılamalıdır.",
+        "Kullanılacak dil basit olmalıdır."
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap taraflılıktan kaçınmayı, yani nesnelliği, **bireylerin, kitlelerin ve kamunun olguları en yoğun ölçüde doğru tanıma gereksinimini karşılamak** olarak tanımlar. Bunun yolu iyi eğitimli, kültürlü ve dürüst bir muhabirin ürettiği anlaşılır haberdir."
+    },
+    {
+      "id": "yazim-cikmis-009",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Bazı bilgilerin derlenip düzenlenmesi ve bedel karşılığı satılması hangi yüzyılda olmuştur?",
+      "secenekler": [
+        "17. yy",
+        "15. yy",
+        "16. yy",
+        "19. yy",
+        "18. yy"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre **17. yüzyılın ilk yarısından** itibaren özellikle Avrupa'da bazı bilgilerin toplanıp derlenmesi ve bedel karşılığı pazarlanmak üzere yayımlanması süreli bir biçime dönüşmüştür."
+    },
+    {
+      "id": "yazim-cikmis-010",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Gazeteciyi “asli, sürekli ve ücretli işe bir ya da birkaç basın organında yazı ve resimle katkıda bulunan ve kazancının çoğunu böylece sağlayan kişi” olarak tanımlayan kuruluş aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Türkiye Gazeteciler Cemiyeti",
+        "Basın Konseyi",
+        "Basın Birliği",
+        "UNESCO",
+        "Uluslararası Gazetecilik Federasyonu"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap bu tanımı **Uluslararası Gazetecilik Federasyonu**'na dayandırır: profesyonel gazeteci, asli, sürekli ve ücretli işe bir ya da birkaç basın organında yazı ve resimle katkıda bulunan ve kazancının çoğunu böyle sağlayan kişidir."
+    },
+    {
+      "id": "yazim-cikmis-011",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "“Bildiri” söz konusu olduğunda hangi fiil geçerlidir?",
+      "secenekler": [
+        "Bildiri yayımlanır.",
+        "Bildiri verilir.",
+        "Bildiri açıklanır.",
+        "Bildiri beyan edilir.",
+        "Bildiri yapılır."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap kaynaktan haber sağlama yollarını hangi fiille kullanılacaklarıyla birlikte verir: resmî bir makamın halka duyurmak için yazdığı **bildiri yayımlanır**. Açıklama yapılır, demeç ve bilgi verilir."
+    },
+    {
+      "id": "yazim-cikmis-012",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "“Konuşma” söz konusu olduğunda hangi fiil geçerlidir?",
+      "secenekler": [
+        "Konuşma yapılır.",
+        "Konuşma açıklanır.",
+        "Konuşma verilir.",
+        "Konuşma beyan edilir.",
+        "Konuşma yayımlanır."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitabın kaynaktan haber sağlama listesine göre bir kişinin dinleyicilere belli bir konuda söylediği sözler için **konuşma yapılır** (ya da konuşulur) denir; konferans ise verilir."
+    },
+    {
+      "id": "yazim-cikmis-013",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Verilere dayanarak haber metnine içerik, anlam kazandırmaya verilen ad aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Seçim",
+        "Yeniden seçim",
+        "Biçimlendirme",
+        "Ayıklama",
+        "Yayımlama"
+      ],
+      "cevap": 2,
+      "aciklama": "Haber üretiminin beşinci aşaması olan **biçimlendirme (kurgulama)**, haberi işlemek, yani verilere dayanarak metne içerik ve anlam kazandırmaktır."
+    },
+    {
+      "id": "yazim-cikmis-014",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Türkçede kaç eylem kipi vardır?",
+      "secenekler": [
+        "6",
+        "8",
+        "9",
+        "7",
+        "5"
+      ],
+      "cevap": 2,
+      "aciklama": "Kitaba göre Türkçede **9 eylem kipi** vardır: belirsiz geçmiş zaman, belirli geçmiş zaman, şimdiki zaman, gelecek zaman, geniş zaman, istek, dilek-koşul, gereklik ve emir."
+    },
+    {
+      "id": "yazim-cikmis-015",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdaki açıklamalardan hangisi gazetecinin tanımıdır?",
+      "secenekler": [
+        "Tartışmalı bir kamu sorunu hakkında görüşlerini ifade eden bireylerin kanaatlerdir.",
+        "Maaşla çalışan ya da haber, yazı, sayfa, program başına ücret alan ve haber üreten kişidir.",
+        "Olayları habere dönüştürme işini de yapan ticarî işletmelerdir.",
+        "Bir ülkede belirli sürelerde yayımlanan gazete, dergi vs. gibi yazılı ürünlerin tümüdür.",
+        "Siyasal erkin kamuoyu oluşturmak amacıyla kitle iletişim araçlarıyla yürüttüğü tüm faaliyetlerdir."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap gazeteciliği, **maaşla çalışan ya da haber, yazı, sayfa, program başına ücret alan** ve bir kitle iletişim aracında ya da haber ajansında haber üreten ya da üretimde payı bulunan kişilerin mesleği olarak tanımlar; gazeteci de bu kişidir."
+    },
+    {
+      "id": "yazim-cikmis-016",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Haberde bir eylemin daha önceden kesin olarak yapıldığını bildirmek için aşağıda yer alan hangi zaman yazılır?",
+      "secenekler": [
+        "Miş’li geçmiş zaman",
+        "Di’li geçmiş zaman",
+        "Şimdiki zaman",
+        "Geniş zaman",
+        "Gelecek zaman"
+      ],
+      "cevap": 1,
+      "aciklama": "Haberler genelde eylemin ya da söylemin daha önce yapıldığını **kesin olarak** bildiren belirli geçmiş zaman (görülen geçmiş, **di'li geçmiş zaman**) kipiyle yazılır."
+    },
+    {
+      "id": "yazim-cikmis-017",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Aşağıdaki hangi kanun kapsamında gazeteci “fikir işçisi” olarak tanımlanmıştır?",
+      "secenekler": [
+        "Matbuat Umum Müdürlüğü Kanunu",
+        "Hak ve Sorumluluk Bildirgesi Kanunu",
+        "Uluslararası Gazetecilik Federasyonu Kanunu",
+        "212 Sayılı Kanun",
+        "Türk Basın Birliği Kanunu"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap, 5953 sayılı Kanun'u değiştiren **212 sayılı Yasa**'nın gazeteciyi gazete, dergi ve ajanslarda **fikir ve sanat işlerinde** ücret karşılığı çalışan kişi olarak tanımladığını aktarır; gazetecinin fikir işçisi sayılması bu tanımdan gelir."
+    },
+    {
+      "id": "yazim-cikmis-018",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Bazı bilgilerin elle yazılıp satılması ilk kez hangi yüzyılda görülmüştür?",
+      "secenekler": [
+        "11. yy",
+        "14. yy",
+        "12. yy",
+        "10. yy",
+        "13. yy"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre bazı bilgi ve düşüncelerin elle yazılarak satılmasına ilk kez **14. yüzyıl sonlarında** Venedik'te rastlanmıştır."
+    },
+    {
+      "id": "yazim-cikmis-019",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Gazetecinin gereksiz gördüğü bilgileri atarak elindeki malzemeyi biçimlendirmesine verilen ad aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Seçim",
+        "Yeniden seçim",
+        "Kurgulama",
+        "Biçimlendirme",
+        "Ayıklama"
+      ],
+      "cevap": 4,
+      "aciklama": "Haber üretiminin dördüncü aşaması olan **ayıklamada** gazeteci gereksiz gördüğü bilgileri, cümleleri ve kelimeleri atarak malzemesini biçimlendirir. Kitap bu veri azaltmanın bilgi toplamak kadar önemli olduğunu vurgular."
+    },
+    {
+      "id": "yazim-cikmis-020",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Haberde yorum yapmamak ne demektir?",
+      "secenekler": [
+        "Haberde vicdanî ve toplumsal değerlere saygı gösterilmesi",
+        "Haberlerin verilmesinde ve yorumlanmasında titiz bir dürüstlük içinde olunması",
+        "Gazetecinin yazdığı haberle ne kendisine ne de yakın çevresine çıkar sağlaması",
+        "Haberde duygulara yer verilmemesi",
+        "Gazetecinin tanık olduğu eylem ve söylemleri yalın bir biçimde aktarması"
+      ],
+      "cevap": 4,
+      "aciklama": "Taraflılıktan kaçınma ilkelerinden **yorum yapmamak**, kitaba göre gazetecinin tanık olduğu eylem ve söylemleri yorumlamadan, **yalın biçimde aktarmasıdır**. Kitaptaki örnekte genç muhabirden yaşlı demek yerine kişinin yaşını yazması istenir."
+    },
+    {
+      "id": "yazim-cikmis-021",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "Bazı bilgilerin elle yazılıp satıldığı ilk kez nerede görülmüştür?",
+      "secenekler": [
+        "Nice",
+        "Floransa",
+        "Paris",
+        "Venedik",
+        "Milano"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre bazı bilgilerin elle yazılarak satılmasına ilk kez 14. yüzyıl sonlarında **Venedik**'te rastlanmıştır; bu el yazmaları Venedik'te avvisi diye anılmıştır."
+    },
+    {
+      "id": "yazim-cikmis-022",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (A kâğıdı)"
+      ],
+      "soru": "“Genel kurulda, MTO Türkiye Milli Komitesi’nin bütçesi oylanarak, 10 milyar 765 milyon lira olarak kabul edildi.” cümlesinde hangi zaman kullanılmıştır?",
+      "secenekler": [
+        "Gelecek zaman",
+        "Geniş zaman",
+        "İstek",
+        "Şimdiki zaman",
+        "Geçmiş zaman"
+      ],
+      "cevap": 4,
+      "aciklama": "Cümlenin yüklemi olan kabul edildi, -dı ekiyle kurulmuş **belirli (di'li) geçmiş zaman** çekimidir. Kitaba göre haberler, eylemin daha önce gerçekleştiğini kesin olarak bildirdiği için genelde bu kiple yazılır."
+    },
+    {
+      "id": "yazim-cikmis-023",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "\"Birçok kez, bildirilen programlar ve gönderilen davetiyeler nedeniyle, çeşitli toplantı ön haberleri birkaç gün önceden 'hatırlatma' amacıyla yazılır. Eldeki veriler, toplantının adı, amacı, yeri, günü, katılacak kişiler ve ele alınacak konulara ilişkindir.\"\nYukarıdaki bilgiler aşağıdaki hangi haber türünün tanımıdır?",
+      "secenekler": [
+        "Tören haberi",
+        "Polis adliye haberi",
+        "Trafik kazası haberi",
+        "Magazin haberi",
+        "Hava durumu haberi"
+      ],
+      "cevap": 0,
+      "aciklama": "Bu tanım kitabın **tören haberleri** bölümünün girişidir: davetiye ve programlar nedeniyle toplantı ön haberleri birkaç gün önceden hatırlatma amacıyla yazılır; veriler toplantının adı, amacı, yeri, günü, katılanlar ve konularıdır."
+    },
+    {
+      "id": "yazim-cikmis-024",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Bilgi” söz konusu olduğunda hangi fiil geçerlidir?",
+      "secenekler": [
+        "Bilgi anlatılır.",
+        "Bilgi verilir.",
+        "Bilgi beyan edilir.",
+        "Bilgi yayımlanır.",
+        "Bilgi açıklanır."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitabın kaynaktan haber sağlama listesinde bir iş ya da konu üzerinde bilinen şey (malumat) için **bilgi alınır** ve **bilgi verilir** denir."
+    },
+    {
+      "id": "yazim-cikmis-025",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Zeytungen” aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İtalyanların elle yazılmış haber mektuplarına verdikleri isim",
+        "Fransızların elle yazılmış haber mektuplarına verdikleri isim",
+        "Almanların elle yazılmış haber mektuplarına verdikleri isim",
+        "Hollandalıların elle yazılmış haber mektuplarına verdikleri isim",
+        "Avusturyalıların elle yazılmış haber mektuplarına verdikleri isim"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre elle yazılmış haber mektupları 15. yüzyıl sonlarından itibaren Venedik'te avvisi, daha sonra da **Hollandalılar** tarafından **zeytungen** diye adlandırılmıştır."
+    },
+    {
+      "id": "yazim-cikmis-026",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Alıntılarda, tırnak iminden önce hangi im kullanılır?",
+      "secenekler": [
+        "Virgül",
+        "Noktalı virgül",
+        "Nokta",
+        "Soru işareti",
+        "İki nokta"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap iki noktanın kullanıldığı yerler arasında bunu açıkça sayar: alıntılarda **tırnak iminden önce iki nokta** konulur."
+    },
+    {
+      "id": "yazim-cikmis-027",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Dil konusundaki eleştirileni Ahfeş adlı yapıtta toplayan eleştirmen kimdir?",
+      "secenekler": [
+        "Necati Cumalı",
+        "Tahsin Yücel",
+        "Füsun Ataklı",
+        "Nurullah Ataç",
+        "Falih Rıfkı Atay"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre dil konusundaki eleştirilerini **Ahfeş** adıyla yazan **Nurullah Ataç**'tır; Ataç, kurallara aşırı bağlı dilbilgini Ahfeş'in keçisine ders veren öyküsünü de anlatır."
+    },
+    {
+      "id": "yazim-cikmis-028",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Çift işlevli fiillerin görevi nedir?",
+      "secenekler": [
+        "Hem eylem ya da söylem anlatırlar hem haberi tek düzelikten kurtarırlar, bir yandan da habere değer katarlar.",
+        "Eylem ya da söylem anlatırlar.",
+        "Eylem anlatırlar.",
+        "Söylem anlatırlar ve habere değer katarlar.",
+        "Eylem ya da söylem anlatırken haberin tek düzelikten kurtulmasına katkı sağlarlar."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap haberde kullanılan fiilleri üçe ayırır: tek işlevliler yalnızca eylem ya da söylem anlatır; **çift işlevliler** bunu yaparken **haberi tek düzelikten kurtarır** (çoğunlukla eş ya da yakın anlamlı fiillerdir); üç işlevliler bunlara ek olarak habere değer katar."
+    },
+    {
+      "id": "yazim-cikmis-029",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdaki sözcüklerden hangisinin yazımı yanlıştır?",
+      "secenekler": [
+        "Cıvata",
+        "Ateşa",
+        "Bijuteri",
+        "Konservatuvar",
+        "Fantezi"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitabın doğru yazımlar listesinde **ataşe** olarak geçer; ateşa yazımı yanlıştır. Cıvata, bijuteri, konservatuvar ve fantezi listedeki doğru biçimlerdir."
+    },
+    {
+      "id": "yazim-cikmis-030",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Haberci, kaynağının söylediklerine destek veriyor ise aşağıdaki hangi fiili kullanır?",
+      "secenekler": [
+        "Belirtmek",
+        "Vurgulamak",
+        "Söylemek",
+        "İfade etmek",
+        "Açıklamak"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre cümlesini **vurguladı** ile bitiren haberci, kaynağının sözlerine **destek verdiğini** artık gizlemez. Belirtmek, söylemek, açıklamak gibi fiiller ise böyle bir destek anlamı taşımaz."
+    },
+    {
+      "id": "yazim-cikmis-031",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Haberde aşağıdaki hangi durumlarda kamu yararından söz edilemez?",
+      "secenekler": [
+        "Ülke çıkarları ve sağlıklı bir demokrasi için, yönetenlerin sorgulanması gerekiyorsa",
+        "Haberle toplumda yararlı tartışmalara yol açılmışsa",
+        "Haber toplumun bir adım daha ileri gitmesini sağlıyorsa",
+        "Tirajı artırmak için toplumun eğilim ve zaaflarını kullanarak yapılıyorsa",
+        "Halk adına bir denetim sağlamak için yapılıyorsa"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap kamu yararından söz edilebilecek durumları sayar: haber toplumu ileri götürüyorsa, yararlı tartışmalar açıyorsa, demokrasi için yönetenleri sorguluyorsa ve bunlar halk adına denetim için yapılıyorsa. **Tirajı artırmak için toplumun zaaflarından yararlanmak** ise kitapta kamu yararıyla bağdaşmayan bir davranış olarak anılır."
+    },
+    {
+      "id": "yazim-cikmis-032",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Kesin olduğuna inanılmayan sözler, bilgiler yanına, ayraç içinde kullanılan im hangisidir?",
+      "secenekler": [
+        "Virgül",
+        "İki Nokta",
+        "Noktalı Virgül",
+        "Soru İşareti",
+        "Nokta"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre **soru imi**, kesin olduğuna inanılmayan söz ve bilgilerin yanına **ayraç içinde** konulur; kitaptaki örnek Evliya Çelebi'nin Mısır'da (?) öldüğünün sanılmasıdır."
+    },
+    {
+      "id": "yazim-cikmis-033",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdaki kullanımlardan hangisi doğrudur?",
+      "secenekler": [
+        "Yaralılar hastaneye getirildi.",
+        "Yaralılar hastaneye götürüldü.",
+        "Yaralılar hastaneye gönderildi.",
+        "Yaralılar hastaneye yatırıldı.",
+        "Yaralılar hastaneye kaldırıldı."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap trafik kazası haberlerinde yaralıların hastaneye **kaldırıldığını** yazar ve ayraç içinde yaralıların hastaneye götürülmediğini, yatırılmadığını ayrıca belirtir. Yaralılar hastaneye kaldırılır, orada tedavi altına alınır."
+    },
+    {
+      "id": "yazim-cikmis-034",
+      "unite": 14,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Aşağıdakilerden hangisi konuşma sorunlarını çözmek için yeterli olacak önerilerden biri değildir?",
+      "secenekler": [
+        "Konuşmaya hazırlıksız çıkmayın.",
+        "Elinizde sıkıştığınız zaman bakacak notlarınız olsun.",
+        "Konuşurken dinleyicileri güldürmek ya da eğlendirmekle görevli olduğunuzu da aklınızdan çıkarmayın.",
+        "Dik durun. Dinleyicilere kendinizden emin olduğunuz imajını verin.",
+        "Önceden amacınızı belirleyerek, konuşmanızın planını yapın."
+      ],
+      "cevap": 2,
+      "aciklama": "Kitabın konuşma sorunlarına önerileri arasında hazırlıksız çıkmamak, amacı belirleyip plan yapmak, not bulundurmak ve dik durmak vardır. Güldürme konusunda öneri tam tersidir: konuşmacı, dinleyicileri **güldürmek ya da eğlendirmekle görevli olmadığını** unutmamalıdır."
+    },
+    {
+      "id": "yazim-cikmis-035",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "Basın Kartı hangi kurum tarafından verilir?",
+      "secenekler": [
+        "Türkiye Cumhuriyeti Cumhurbaşkanlığı İletişim Başkanlığı",
+        "Türkiye Gazeteciler Cemiyeti",
+        "Basın Konseyi",
+        "İletişim Fakülteleri",
+        "Basın Yayın ve Enformasyon Genel Müdürlüğü"
+      ],
+      "cevap": 0,
+      "aciklama": "Basın kartını bugün **Cumhurbaşkanlığı İletişim Başkanlığı** verir; sınavda da bu cevap doğru sayılmıştır. Not: Kitabın tanımlar ünitesi basın kartını 212 sayılı Kanun'a tabi gazetecilere Başbakanlık Basın-Yayın ve Enformasyon Genel Müdürlüğü'nün verdiği sarı kimlik kartı olarak anlatır; bu eski düzenlemedir (genel müdürlüğün görevleri 2018'de İletişim Başkanlığı'na devredildi)."
+    },
+    {
+      "id": "yazim-cikmis-036",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2025-26 (B kâğıdı)"
+      ],
+      "soru": "“Basın Mesleğinde Çalışanlarla Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında 5953 Sayılı Kanun”u değiştiren 212 sayılı yasa hangi yıl yürürlüğe girmiştir?",
+      "secenekler": [
+        "1961",
+        "1952",
+        "1927",
+        "1942",
+        "1938"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre 13 Haziran 1952 tarihli 5953 sayılı Kanun'u değiştiren 212 sayılı Yasa **10 Ocak 1961** tarihlidir."
+    },
+    {
+      "id": "yazim-cikmis-037",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Söylem haberlerinin girişini daha çarpıcı kılmak amacıyla aşağıdaki hangi fiil kullanılmalıdır?",
+      "secenekler": [
+        "Diye ifade etti.",
+        "Açıkladı.",
+        "Dedi.",
+        "Belirtti.",
+        "Diye konuştu."
+      ],
+      "cevap": 2,
+      "aciklama": "Kitap **dedi** fiilini söylem haberlerinin girişinde kullanmanın haberi canlandırdığını, **girişi daha çarpıcı kıldığını**, okura güven verdiğini ve haberciyi yorum tehlikesinden uzaklaştırdığını söyler."
+    },
+    {
+      "id": "yazim-cikmis-038",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "“Denizli'nin Tavas ilçesine bağlı Medet Köyü'nde yaşayan \"sırsız seramik\" ustasını bu sanatın meraklıları tanır. Usta,(I) derme çatma köy evinde yumurta kabuğu inceliğinde seramikler üretir, bunların üzerine desenler çizer sonra...(II) Bu desenlerin büyüleyiciliği nereden geliyor?(III) Besbelli tarihten süzülmüş türlü hayatlardan...(IV) Ya yolu Tavas'a düşürüp görmeliyiz onları ya da Türkiye'nin çeşitli müzelerini dolaşıp raflara daha dikkatli bakmalıyız. (V)”\nBu parçadaki numaralanmış noktalama işaretlerinden hangisi yanlış kullanılmıştır?",
+      "secenekler": [
+        "III.",
+        "I.",
+        "IV.",
+        "II.",
+        "V."
+      ],
+      "cevap": 3,
+      "aciklama": "Kâğıttaki cevap ikinci işarettir. Ancak kitaba göre üç nokta herhangi bir nedenle **bitirilmemiş tümcelerin** sonuna konulur; desenler çizer sonra diye yarım bırakılan cümlede bu kullanım kurala uyar. Öteki işaretler de kitaptaki kurallarla bağdaştığı için soru, kitaba göre tartışmalıdır; kâğıttaki cevap korunmuştur."
+    },
+    {
+      "id": "yazim-cikmis-039",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Haberci “Bu ifadelerin doğruluğuna inanmıyorum. Kanıtlanmadığı sürece iddiadan öteye gidemez. Bunlar yalnızca kaynağı bağlar.” demek istiyorsa aşağıdaki hangi fiili kullanır?",
+      "secenekler": [
+        "Belirtti.",
+        "İleri sürdü.",
+        "Diye konuştu.",
+        "Dedi.",
+        "Açıkladı."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre cümlesini **ileri sürdü**, öne sürdü ya da iddia etti ile bitiren haberci, okura açıkça şunu söyler: bu ifadelerin doğruluğuna inanmıyor, kanıtlanmadıkça iddia saydığı sözlerin yalnızca kaynağı bağladığını düşünüyor."
+    },
+    {
+      "id": "yazim-cikmis-040",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "İstanbul Üniversitesi İletişim Fakültesi’nin temelini oluşturan İstanbul Üniversitesi İktisat Fakültesi Gazetecilik Enstitüsü kaç yılında kurulmuştur?",
+      "secenekler": [
+        "1946",
+        "1950",
+        "1955",
+        "1962",
+        "1939"
+      ],
+      "cevap": 1,
+      "aciklama": "Türkiye'de gazetecilik eğitimi veren ikinci kurum olan İstanbul Üniversitesi İktisat Fakültesi Gazetecilik Enstitüsü, kitaba göre **1950** yılının güz döneminde açılmıştır; bugünkü İletişim Fakültesi'nin temelidir."
+    },
+    {
+      "id": "yazim-cikmis-041",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Ters piramit aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Bir mimari yapı türü",
+        "Bir haber ajansı",
+        "Bir görüşme tekniği",
+        "Bir haber yazma tekniği",
+        "Bir baskı tekniği"
+      ],
+      "cevap": 3,
+      "aciklama": "**Ters piramit**, kitapta anlatılan bir **haber yazma tekniğidir**: 1K+5N sorularının yanıtları ilk paragrafta verilir, sonraki paragraflarda ayrıntılar önem sırasına göre işlenir."
+    },
+    {
+      "id": "yazim-cikmis-042",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Türk Basın Birliği Kanunu hangi yıl kabul edilmiştir?",
+      "secenekler": [
+        "1938",
+        "1961",
+        "1927",
+        "1942",
+        "1952"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap Türk Basın Birliği'nin kuruluşunu anlatırken Basın Birliği Kanunu'nun **14 Temmuz 1938**'de kabul edildiğini belirtir."
+    },
+    {
+      "id": "yazim-cikmis-043",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Haber terminolojisiyle ilgili olarak aşağıdaki tanımlardan hangisi yanlıştır?",
+      "secenekler": [
+        "Haber sızdırmak: Herhangi bir olaya ilişkin bilgileri gizlice vermek",
+        "Haber atlamak: Açıkgözlülük ve beceriklilik (bazen de şans) sayesinde, bir haberi başkalarından önce yayımlamak (yayınlamak)",
+        "Haber merkezi: Bir kitle iletişim aracının haber üretim ve yayma işini üstlenen bölümü",
+        "Düzmece haber (asparagas): Gerçek bir olaydan kaynaklanıyormuş gibi düzenlenen yalan haber",
+        "Habere boğmak: İstihbarat kadrolarının yazı işlerine gereksiniminden çok haber göndermesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitabın tanımlar ünitesine göre **haber atlamak**, önemli bir haberi alamamak ya da yayımlayamamaktır. Şıkta verilen, haberi açıkgözlülükle başkalarından önce yayımlama tanımı **haber atlatmak** kavramına aittir."
+    },
+    {
+      "id": "yazim-cikmis-044",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Haber üretimi kaç aşamada gerçekleştirilir?",
+      "secenekler": [
+        "5",
+        "3",
+        "4",
+        "6",
+        "7"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre haber üretimi **6 aşamada** gerçekleşir: seçim, araştırma, yeniden seçim, ayıklama, biçimlendirme ve yayımlama."
+    },
+    {
+      "id": "yazim-cikmis-045",
+      "unite": 10,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Bir trafik kazası haberi yazarken öncelikle aşağıdakilerden hangisini belirtmek gerekir?",
+      "secenekler": [
+        "Aracın özellikleri",
+        "Ölü yaralı sayısı",
+        "Aracın hızı",
+        "Araçtaki hasar",
+        "Aracın markası"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre bir trafik kazası duyulduğunda önce kazada **kaç kişinin öldüğü ya da yaralandığı** merak edilir; araçtaki hasar sonra ilgilenilen bir konudur. Bu yüzden giriş cümlesi ölü ve yaralı sayısını verir."
+    },
+    {
+      "id": "yazim-cikmis-046",
+      "unite": 12,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdaki sözcüklerden hangisinin yazımı doğrudur?",
+      "secenekler": [
+        "Çaçeron",
+        "Kıral",
+        "El Vermek",
+        "Filim",
+        "Laboratuvar"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitabın doğru yazımlar listesinde **laboratuvar** yer alır; ayrıca ua seslerinin arasına v konulan kelimelerin örnekleri arasında da sayılır. Öteki şıkların doğrusu çaçaron, kral, elvermek ve filmdir."
+    },
+    {
+      "id": "yazim-cikmis-047",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdakilerden hangisi habercinin haber yazarken göz önünde bulundurması gereken öğelerden değildir?",
+      "secenekler": [
+        "Önerilen amaç",
+        "Hedef kitlenin özelliği",
+        "Kitle iletişim aracının (KİA) yayın politikası",
+        "Patronun beklentileri",
+        "Haberin gerektirdikleri"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre haberci haber yazarken dört öğeyi göz önünde bulundurur: **hedef kitlenin özelliği, KİA'nın yayın politikası, önerilen amaç ve kendi dileği**. Patronun beklentileri bu öğeler arasında yoktur; ancak kitabın listesinde haberin gerektirdikleri diye bir öğe de bulunmaz, bu yüzden soru kitaba göre tartışmalıdır ve kâğıttaki cevap korunmuştur."
+    },
+    {
+      "id": "yazim-cikmis-048",
+      "unite": 9,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "“Cumhurbaşkanı: 'Bu afetin yaralarını, Türkiye Cumhuriyeti Devleti büyük bir kudretle, şevkle sarar. Allah tekrarından ve beterinden korusun.'………”\nYukarıdaki cümlede boş bırakılan yere aşağıdaki hangi kelime yazılmalıdır?",
+      "secenekler": [
+        "söyledi.",
+        "vurguladı.",
+        "ima etti",
+        "belirtti.",
+        "dedi."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitaba göre **dedi** genellikle haberin ilk cümlesinde, iki tırnak arasına alınan en önemli ve en çarpıcı alıntıdan sonra kullanılır. Örnekteki gibi doğrudan aktarılan çarpıcı bir sözün ardından yorum içermeyen dedi fiili gelir."
+    },
+    {
+      "id": "yazim-cikmis-049",
+      "unite": 13,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdakilerden hangisi bir kar yağışı haberi yazılırken yapılan anlamsal yanlışlardandır?",
+      "secenekler": [
+        "Bir yangın meydana geldi.",
+        "Adeta kudurmuş gibiydi.",
+        "Araçtaki 40 milyarı alıp kaçtılar.",
+        "Yağmur yağdı böyle oldu.",
+        "Araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamaları söylendi."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitabın kar yağışı haberlerinde kullanılmaması gereken kalıplar listesinde araçların zincir, takoz ve çekme halatı olmadan trafiğe çıkmamalarının **söylendiği** cümlesi yer alır. Öteki şıklar kar yağışı değil, yangın, cinayet, soygun ve trafik kazası haberlerinin listelerinden alınmıştır."
+    },
+    {
+      "id": "yazim-cikmis-050",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdaki hangi durumda büyük harf kullanılmaz?",
+      "secenekler": [
+        "Ünlemden sonra",
+        "Soru işaretinden sonra",
+        "İki noktadan sonra",
+        "Noktadan sonra",
+        "Noktalı virgülden sonra"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap noktalı virgülün kullanımını anlatırken açıkça uyarır: **noktalı virgülden sonra gelen tümce büyük harfle başlatılmaz**. Nokta, soru ve ünlem iminden sonra, iki noktadan sonra da tümce geliyorsa büyük harf kullanılır."
+    },
+    {
+      "id": "yazim-cikmis-051",
+      "unite": 8,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "“Çevrenizde olup biten her şeyden birkaç dakikalığına uzaklaşıp ruhunuzun derinliklerinden gelen kısık sesli müziği dinlediniz mi hiç ( ) Aslında bu müziğin sözü, bestesi tamamen size ait. Emin olun, o şarkının sözlerinde çok şey gizli ( ) Beden, ruh sağlığına dikkat et ( ) para, kariyer önemli ama senden önemli değil; sevdiklerini, bundan da önemlisi kendini ihmal ediyorsun ( ) diye fısıldayacak o şarkının sözleri. Nereden mi biliyorum ( ) Çünkü bunları yaşıyorum.”\nBu parçada ayraçlarla ( ) belirtilen yerlere aşağıdakilerin hangisinde verilen noktalama işaretleri sırasıyla getirilmelidir?",
+      "secenekler": [
+        "(.) (.) (,) (,) (.)",
+        "(!) (:) (,) (!) (?)",
+        "(?) (:) (;) (,) (?)",
+        "(.) (.) (;) (;) (!)",
+        "(?) (.) (,) (,) (.)"
+      ],
+      "cevap": 2,
+      "aciklama": "Soru tümcelerinin sonuna **soru imi**, ardından açıklama gelecek tümceye **iki nokta**, içinde virgül bulunan sıralı tümceleri ayırmak için **noktalı virgül**, tırnak içine alınmamış başkasının sözünün bittiği yere **virgül** konulur. Son cümle de soru olduğu için soru imiyle biter."
+    },
+    {
+      "id": "yazim-cikmis-052",
+      "unite": 14,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Aşağıdakilerden hangisi konuşma yeteneğini geliştirmek için uygulanması gereken koşullardan değildir?",
+      "secenekler": [
+        "Hiç durmadan konuşmak",
+        "Konuşmanın yaşamdaki yeri ve önemini anlamak",
+        "Güzel konuşan bir çevre içinde yetişmek",
+        "Kendini eğitmek",
+        "Doğru ve iyi konuşmanın yol ve yöntemini öğrenmek"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre konuşma yeteneğini geliştirmenin şartı önce iyi bir dinleyici olmak, sonra **kendini eğitmektir**; buna güzel konuşan bir çevrede yetişmek, konuşmanın yaşamdaki yerini anlamak ve doğru konuşmanın yolunu öğrenmek eklenir. Hiç durmadan konuşmak bu koşullar arasında yoktur."
+    },
+    {
+      "id": "yazim-cikmis-053",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Haberin öğelerinden olan ilginçlikle ifade edilmek istenen aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Sıradanlıktan kurtulma, olağan dışı söylem ya da eylemler arayışıdır.",
+        "Habere konu olan olayın yakın geçmiş zamanda gerçekleşmiş ya da yeni öğrenilmiş olmasıdır.",
+        "Toplumsal, siyasal, ekonomik ya da kültürel yaşamı doğrudan etkileyen ve bu alanlarda herhangi bir gelişme ya da değişime yol açmasıdır.",
+        "Haberin gerçeklere ve doğru verilere dayandırılmasıdır.",
+        "Haber metninin yalın, bilinen, anlaşılır sözcükler içeren, girift olmayan cümlelerden oluşmasıdır."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre haberin öğelerinden **ilginçlik**, sıradanlıktan kurtulma, **olağan dışı** söylem ya da eylemler arayışıdır. Öteki şıklar sırasıyla yenilik, önemlilik, gerçeklik ve anlaşılırlık öğelerini tanımlar."
+    },
+    {
+      "id": "yazim-cikmis-054",
+      "unite": 11,
+      "sinav": "final",
+      "kaynak": [
+        "2024-25 Bütünleme"
+      ],
+      "soru": "Belli bir amaçla çıkarılmış, değiştirilmiş, abartılmış habere ne ad verilir?",
+      "secenekler": [
+        "Maksatlı haber",
+        "Serbest haber",
+        "Sansasyonel haber",
+        "Yalan haber",
+        "Rutin haber"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitabın tanımlar ünitesine göre belli bir amaçla çıkarılmış, değiştirilmiş ya da abartılmış habere **maksatlı haber** denir."
+    }
+  ]
+}

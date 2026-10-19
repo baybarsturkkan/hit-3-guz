@@ -1,20 +1,62 @@
 {
   "unite": 10,
   "kartlar": [
-    { "on": "Kuramların sınırlarının belirsizliği", "arka": "Alan yeni, sağlık sürekli sorun üretiyor, alan interdisipliner beslenir; kuramlar dağınık, iletişime yakın sağlığa uzak." },
-    { "on": "Sezgin'in mikro düzey kuramları", "arka": "Sağlık inancı modeli, sosyal öğrenme kuramı, akla dayalı eylem kuramı, risk iletişimi." },
-    { "on": "Sezgin'in makro düzey kuramları", "arka": "Sosyal pazarlama ve yeniliklerin yayılımı kuramı." },
-    { "on": "Sağlık inancı modelinin beş faktörü", "arka": "Algılanan duyarlılık, algılanan ciddiyet, algılanan bariyerler, algılanan yararlar, harekete başlama işaretleri." },
-    { "on": "Harekete başlama işaretleri", "arka": "Karar sürecini tetikler; harici (broşür, medya kampanyası) veya dahili (belirti). Modelin en az araştırılan değişkeni." },
-    { "on": "Sosyal öğrenme kuramının odağı", "arka": "Algılanan kendi kendine yeterlilik: bireyin belirli hareketi yapabileceğine dair inancı. Diğer yapıtaşı: sonuç beklentileri." },
-    { "on": "Sosyal öğrenmenin en büyük katkısı", "arka": "Akılda tutma, taklit ve motivasyonu etkileyen etmenlerin anlaşılması." },
-    { "on": "Akla dayalı eylem kuramı", "arka": "Ana belirleyici niyet; Fishbein ve Ajzen: sonuç inançları ve diğer kişilerin tepkilerine ilişkin inançlar değişmeli. Niyet davranışı garanti etmez." },
-    { "on": "Birincil ve ikincil hedef kitle (Schiavo)", "arka": "Birincil: programın doğrudan etkilemek istediği kişiler.\nİkincil: birincil kitleyi etkileyen birey ve gruplar." },
-    { "on": "Risk iletişimi ve kriz iletişimi", "arka": "Risk: salgın, doğal afet, zehirli kimyasal, güneş ışınları gibi fiziksel tehlikeler.\nKriz: bunlara ek olarak işletme durumları ve beklenmedik olaylar." },
-    { "on": "Parrott'a göre sağlık ve risk iletişimi", "arka": "Sağlık iletişimi hastalık yüküne; risk iletişimi olasılığa ve toplum güvenliğini kontrol için olumsuz olaylara odaklanır." },
-    { "on": "Sosyal pazarlama 4P", "arka": "Ürün (davranış/fayda), fiyat (fiziksel-sosyal-psikolojik bedel), yer (tepkinin temin edilebilirliği), tutundurma (reklam, promosyon, tanıtım)." },
-    { "on": "Sosyal pazarlamaya eleştiriler", "arka": "Bireyleri müşteri görüp ticari kaygıyla hizmet sunma; sağlık sorunlarını bireysel risk faktörlerine indirgeme, sosyal-ekonomik ortamı göz ardı etme." },
-    { "on": "Yeniliklerin yayılımı kuramı", "arka": "Yeni fikir ve uygulamaların yayılması: bilgilenme, ilgi, karar verme, deneme, onay/red. Thomas: avantaj, uyum, basitlik, denenebilirlik, görülebilirlik." }
+    {
+      "on": "Kuramların sınırlarının belirsizliği",
+      "arka": "Alan yeni, sağlık sürekli sorun üretiyor, alan interdisipliner beslenir; kuramlar dağınık, iletişime yakın sağlığa uzak."
+    },
+    {
+      "on": "Sezgin'in mikro düzey kuramları",
+      "arka": "Sağlık inancı modeli, sosyal öğrenme kuramı, akla dayalı eylem kuramı, risk iletişimi."
+    },
+    {
+      "on": "Sezgin'in makro düzey kuramları",
+      "arka": "Sosyal pazarlama ve yeniliklerin yayılımı kuramı."
+    },
+    {
+      "on": "Sağlık inancı modelinin beş faktörü",
+      "arka": "Algılanan duyarlılık, algılanan ciddiyet, algılanan bariyerler, algılanan yararlar, harekete başlama işaretleri."
+    },
+    {
+      "on": "Harekete başlama işaretleri",
+      "arka": "Karar sürecini tetikler; harici (broşür, medya kampanyası) veya dahili (belirti). Modelin en az araştırılan değişkeni."
+    },
+    {
+      "on": "Sosyal öğrenme kuramının odağı",
+      "arka": "Algılanan kendi kendine yeterlilik: bireyin belirli hareketi yapabileceğine dair inancı. Diğer yapıtaşı: sonuç beklentileri."
+    },
+    {
+      "on": "Sosyal öğrenmenin en büyük katkısı",
+      "arka": "Akılda tutma, taklit ve motivasyonu etkileyen etmenlerin anlaşılması."
+    },
+    {
+      "on": "Akla dayalı eylem kuramı",
+      "arka": "Ana belirleyici niyet; Fishbein ve Ajzen: sonuç inançları ve diğer kişilerin tepkilerine ilişkin inançlar değişmeli. Niyet davranışı garanti etmez."
+    },
+    {
+      "on": "Birincil ve ikincil hedef kitle (Schiavo)",
+      "arka": "Birincil: programın doğrudan etkilemek istediği kişiler.\nİkincil: birincil kitleyi etkileyen birey ve gruplar."
+    },
+    {
+      "on": "Risk iletişimi ve kriz iletişimi",
+      "arka": "Risk: salgın, doğal afet, zehirli kimyasal, güneş ışınları gibi fiziksel tehlikeler.\nKriz: bunlara ek olarak işletme durumları ve beklenmedik olaylar."
+    },
+    {
+      "on": "Parrott'a göre sağlık ve risk iletişimi",
+      "arka": "Sağlık iletişimi hastalık yüküne; risk iletişimi olasılığa ve toplum güvenliğini kontrol için olumsuz olaylara odaklanır."
+    },
+    {
+      "on": "Sosyal pazarlama 4P",
+      "arka": "Ürün (davranış/fayda), fiyat (fiziksel-sosyal-psikolojik bedel), yer (tepkinin temin edilebilirliği), tutundurma (reklam, promosyon, tanıtım)."
+    },
+    {
+      "on": "Sosyal pazarlamaya eleştiriler",
+      "arka": "Bireyleri müşteri görüp ticari kaygıyla hizmet sunma; sağlık sorunlarını bireysel risk faktörlerine indirgeme, sosyal-ekonomik ortamı göz ardı etme."
+    },
+    {
+      "on": "Yeniliklerin yayılımı kuramı",
+      "arka": "Yeni fikir ve uygulamaların yayılması: bilgilenme, ilgi, karar verme, deneme, onay/red. Thomas: avantaj, uyum, basitlik, denenebilirlik, görülebilirlik."
+    }
   ],
   "sorular": [
     {
@@ -29,7 +71,10 @@
       ],
       "cevap": 3,
       "aciklama": "Alan iletişim ve diğer sosyal bilimlerden beslenir; tıp özelinde sağlık bilimlerinden ise yeterince beslenmez. Yalnızca tıptan beslendiği söylenemez.",
-      "onemli": ["1.1"]
+      "onemli": [
+        "1.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-02",
@@ -43,7 +88,10 @@
       ],
       "cevap": 2,
       "aciklama": "Sağlık alanı 1970'lerde artı değer anlayışıyla yeniden yapılandırıldığı için sağlık iletişimi iletişime daha yakın, sağlığa daha uzak bir alan konumundadır.",
-      "onemli": ["1.2"]
+      "onemli": [
+        "1.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-03",
@@ -57,7 +105,10 @@
       ],
       "cevap": 1,
       "aciklama": "Sağlıktaki gelişmeler ya bireysel ya da toplumsal/kitlesel bazdadır; bu yüzden mikro (bireysel) ve makro (toplumsal/kitlesel) düzey kuramlar üretilmiştir.",
-      "onemli": ["1.3"]
+      "onemli": [
+        "1.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-04",
@@ -71,11 +122,14 @@
       ],
       "cevap": 3,
       "aciklama": "Tabak yedi grup sayar: tutum değişikliği, aşama, değişim aşamaları, bilişsel, sosyal süreç, duygusal tepki ve kitle iletişimi kuramları (yeniliklerin yayılması, kitle iletişimi yoluyla işleme).",
-      "onemli": ["1.4"]
+      "onemli": [
+        "1.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-05",
-      "soru": "Aşağıdakilerden hangisi Sezgin'in sınıflamasına göre tutum ve davranış değişikliğine ilişkin **mikro düzey** sağlık iletişimi kuramlarından **biri değildir**?",
+      "soru": "Aşağıdakilerden hangisi tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer almaz?",
       "secenekler": [
         "Sağlık inancı modeli",
         "Sosyal öğrenme kuramı",
@@ -85,15 +139,29 @@
       ],
       "cevap": 4,
       "aciklama": "Yeniliklerin yayılımı kuramı makro düzey kuramdır. Mikro düzey kuramlar: sağlık inancı modeli, sosyal öğrenme kuramı, akla dayalı eylem kuramı, risk iletişimi.",
-      "onemli": ["1.5"]
+      "onemli": [
+        "1.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 1
     },
     {
       "id": "saglik-10-06",
-      "soru": "Aşağıdakilerden hangileri tutum ve davranış değişikliğine ilişkin **makro düzey** sağlık iletişimi kuramlarıdır?\nI. Sosyal pazarlama\nII. Yeniliklerin yayılımı kuramı\nIII. Akla dayalı eylem kuramı\nIV. Risk iletişimi",
-      "secenekler": ["Yalnız I", "Yalnız II", "I ve II", "III ve IV", "I, II ve III"],
+      "soru": "Aşağıdakilerden hangisi tutum ve davranış değişikliğine ilişkin makro düzey sağlık iletişimi kuramları arasında yer alır?\n1. Sosyal pazarlama\n2. Yeniliklerin yayılımı kuramı\n3. Akla dayalı eylem kuramı\n4. Risk iletişimi",
+      "secenekler": [
+        "Yalnızca 1",
+        "Yalnızca 2",
+        "Yalnızca 1 ve 2",
+        "Yalnızca 3",
+        "Yalnızca 3 ve 4"
+      ],
       "cevap": 2,
       "aciklama": "Makro düzey kuramlar sosyal pazarlama ve yeniliklerin yayılımı kuramıdır; akla dayalı eylem ve risk iletişimi mikro düzeydedir.",
-      "onemli": ["1.6"]
+      "onemli": [
+        "1.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 4
     },
     {
       "id": "saglik-10-07",
@@ -107,11 +175,14 @@
       ],
       "cevap": 4,
       "aciklama": "Sağlık inancı modeli 1950'lerin başında bir grup sosyal psikolog tarafından tedbirsel (önleyici) tutumları teşvik etmek amacıyla geliştirilmiştir.",
-      "onemli": ["2.1"]
+      "onemli": [
+        "2.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-08",
-      "soru": "Aşağıdakilerden hangisi sağlık inancı modeline göre tedbirsel sağlık tutumunu etkileyen faktörlerden biri **değildir**?",
+      "soru": "Tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer alan sağlık inancı modeline göre aşağıdakilerden hangisi tedbirsel sağlık tutumunu etkileyen faktörlerden değildir?",
       "secenekler": [
         "Algılanan duyarlılık",
         "Algılanan ciddiyet",
@@ -121,7 +192,11 @@
       ],
       "cevap": 3,
       "aciklama": "Beş faktör: algılanan duyarlılık, ciddiyet, bariyerler, yararlar ve harekete başlama işaretleri. \"Algılanan zararlar\" modelde yoktur.",
-      "onemli": ["2.2"]
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 5
     },
     {
       "id": "saglik-10-09",
@@ -135,7 +210,10 @@
       ],
       "cevap": 0,
       "aciklama": "Algılanan duyarlılık, bireyin sağlık tehdidiyle karşılaşma olasılığını öznel olarak değerlendirmesidir; ciddiyet ise tehdidin büyüklüğüne dair inançtır.",
-      "onemli": ["2.3"]
+      "onemli": [
+        "2.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-10",
@@ -149,7 +227,10 @@
       ],
       "cevap": 2,
       "aciklama": "Algılanan bariyerler, önerilen tepkiyi uygulamanın olası maliyetleridir; algılanan yararlar ise önerilen tepkinin uygulanabilirliği ve etkililik derecesidir.",
-      "onemli": ["2.4"]
+      "onemli": [
+        "2.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-11",
@@ -163,7 +244,10 @@
       ],
       "cevap": 4,
       "aciklama": "Harekete başlama işaretleri (broşür gibi harici, belirti gibi dahili) karar sürecini tetikler ve modelde en az araştırılan değişkendir; medya kampanyaları harici işarettir.",
-      "onemli": ["2.5"]
+      "onemli": [
+        "2.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-12",
@@ -177,21 +261,28 @@
       ],
       "cevap": 1,
       "aciklama": "Sezgin, sigara paketlerindeki uyarılara karşın bireylerin algılanan ciddiyet bakımından sigaraya ve uyarıya düşük ciddiyet atfettiğini örnek verir.",
-      "onemli": ["2.6"]
+      "onemli": [
+        "2.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-13",
-      "soru": "Sosyal öğrenme kuramının odak noktası aşağıdakilerden hangisidir?",
+      "soru": "Tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer alan sosyal öğrenme kuramına dair aşağıdaki ifadelerden hangisi yanlıştır?",
       "secenekler": [
-        "Algılanan kendi kendine yetersizlik",
-        "Niyet",
-        "Algılanan kendi kendine yeterlilik",
-        "Pazarlama karması",
-        "Algılanan ciddiyet"
+        "Bu kurama göre beklentiler, kendi kendine yeterlilik, tavırlar, inançlar ve değerler gibi bilişsel süreçler sağlıkla ilgili birçok davranışı etkilemektedir.",
+        "Bu kuramın odak noktası, algılanan kendi kendine yetersizliktir.",
+        "Bu kuramın odak noktası, algılanan kendi kendine yeterliliktir.",
+        "Bu kuramın önemli bir yapıtaşı, sonuç beklentileridir.",
+        "Bu kuramın sağlık iletişimi alanına getirdiği en büyük katkı, belirli bir davranış üzerinde etkili olan akılda tutma, taklit ve motivasyonu etkileyen etmenlerin ve işleyişlerin anlaşılmasını sağlamasıdır."
       ],
-      "cevap": 2,
-      "aciklama": "Sosyal öğrenme kuramının odağı algılanan kendi kendine yeterliliktir: bireyin belirli bir hareketi yapma kabiliyetine ve kendi motivasyonu, davranışı ve sosyal çevresi üzerinde kontrol sahibi olmasına ilişkin inancı.",
-      "onemli": ["2.7"]
+      "cevap": 1,
+      "aciklama": "Sosyal öğrenme kuramının odak noktası algılanan kendi kendine yetersizlik değil, algılanan kendi kendine yeterliliktir: bireyin belirli bir hareketi yapabileceğine ve kendi motivasyonu, davranışı ve sosyal çevresi üzerinde kontrol sahibi olduğuna ilişkin inancı. Sonuç beklentileri de kuramın önemli bir yapıtaşıdır.",
+      "onemli": [
+        "2.7"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 7
     },
     {
       "id": "saglik-10-14",
@@ -205,21 +296,28 @@
       ],
       "cevap": 3,
       "aciklama": "Sonuç beklentileri kuramın önemli yapıtaşıdır; bireyler sosyal normlara uyma/uymamanın sosyal ödül ya da cezasını dikkate alır. İnançlar yanlış, beklentiler gerçekçi olmayabilir.",
-      "onemli": ["2.8"]
+      "onemli": [
+        "2.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-15",
-      "soru": "Sosyal öğrenme kuramının sağlık iletişimi alanına getirdiği en büyük katkı nedir?",
+      "soru": "Tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer alan sosyal öğrenme kuramına dair aşağıdaki ifadelerden hangisi doğrudur?",
       "secenekler": [
-        "Pazarlama karmasını belirlemesi",
-        "Niyetin davranışı garanti etmesi",
-        "Risk ile kriz iletişimini ayırması",
-        "Yeniliklerin yayılma aşamalarını sıralaması",
-        "Belirli bir davranış üzerinde etkili akılda tutma, taklit ve motivasyon etmenlerinin anlaşılmasını sağlaması"
+        "Bu kuramın odak noktası, algılanan kendi kendine yetersizliktir.",
+        "Bu kurama göre beklentiler, kendi kendine yeterlik, tavırlar, inançlar ve değerler gibi bilişsel süreçler sağlıkla ilgili davranışları etkilemez.",
+        "Bu kuram sonuç beklentileri ile ilişkili değildir.",
+        "Bu kurama göre bireyler, sosyal kurallara uyma ya da uymama konusunda sosyal olarak ödüllendirilme veya cezalandırılma durumunu dikkate almazlar.",
+        "Bu kuramın sağlık iletişimi alanına getirdiği en büyük katkı, belirli bir davranış üzerinde etkili olan akılda tutma, taklit ve motivasyonu etkileyen etmenlerin ve işleyişlerin anlaşılmasını sağlamasıdır."
       ],
       "cevap": 4,
       "aciklama": "Kuramın en büyük katkısı belirli bir davranışta etkili olan akılda tutma, taklit ve motivasyonu etkileyen etmenlerin ve işleyişlerin anlaşılmasıdır.",
-      "onemli": ["2.9"]
+      "onemli": [
+        "2.9"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 8
     },
     {
       "id": "saglik-10-16",
@@ -233,7 +331,10 @@
       ],
       "cevap": 0,
       "aciklama": "Sezgin, medyanın özellikle son yıllarda zayıf olmak ve formda kalmak gibi içerikleriyle sağlıklı olma konusundaki öğrenme sürecini olumsuz etkilediğini söyler.",
-      "onemli": ["2.10"]
+      "onemli": [
+        "2.10"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-17",
@@ -247,7 +348,10 @@
       ],
       "cevap": 1,
       "aciklama": "Akla dayalı eylem kuramında bir davranışın ana belirleyicisi o davranışı yerine getirme niyetidir.",
-      "onemli": ["2.11"]
+      "onemli": [
+        "2.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-18",
@@ -261,7 +365,10 @@
       ],
       "cevap": 0,
       "aciklama": "İki inanç: davranışı yapmanın sonuçları ve bu sonuçların değerlendirilmesi ile kişi dışındaki bireylerden gelecek tepkiler ve onlarla uyumlu motivasyon.",
-      "onemli": ["2.12"]
+      "onemli": [
+        "2.12"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-19",
@@ -275,7 +382,10 @@
       ],
       "cevap": 2,
       "aciklama": "Niyetin davranış değişimi sağlayacağına dair bir garanti yoktur.",
-      "onemli": ["2.11"]
+      "onemli": [
+        "2.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-20",
@@ -289,7 +399,10 @@
       ],
       "cevap": 3,
       "aciklama": "Birincil hedef kitle programın doğrudan etkilemek ve değişimden öncelikle yararlandırmak istediği kişilerdir; ikincil hedef kitle birincil kitleyi etkileyen birey ve gruplardır.",
-      "onemli": ["2.13"]
+      "onemli": [
+        "2.13"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-21",
@@ -303,7 +416,10 @@
       ],
       "cevap": 3,
       "aciklama": "Sıkıntı doğuranlar: küreselleşmeyle seyahat–göç ve hastalık yayılımı, ticari kuruluşların riskten yararlanması ve yetkililerin farklı açıklamalarıdır.",
-      "onemli": ["2.14"]
+      "onemli": [
+        "2.14"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-22",
@@ -317,7 +433,10 @@
       ],
       "cevap": 2,
       "aciklama": "Sağlık iletişimi doğrudan etkilenen/etkilenme ihtimali olan bireylerin hastalık yüküne; risk iletişimi araştırması ise olasılığa ve toplum güvenliğini araştırma ve kontrol için olumsuz olaylara odaklanır.",
-      "onemli": ["2.15"]
+      "onemli": [
+        "2.15"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-23",
@@ -331,7 +450,10 @@
       ],
       "cevap": 0,
       "aciklama": "Çalışmalar bilgi ile davranış değiştirme hızı arasında doğrusal ilişki bulamamıştır; davranış değişimi kültürel, sosyal ve davranışsal etkiler dâhil bireysel algılamalardan etkilenir.",
-      "onemli": ["2.16"]
+      "onemli": [
+        "2.16"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-24",
@@ -345,7 +467,10 @@
       ],
       "cevap": 2,
       "aciklama": "Risk iletişimi salgın, doğal afet, zehirli kimyasal ve güneş zararı gibi fiziksel tehlikeleri konu alır; kriz iletişimi buna işletmelerin durumunu ve beklenmedik olayları ekler.",
-      "onemli": ["2.17"]
+      "onemli": [
+        "2.17"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-25",
@@ -359,7 +484,10 @@
       ],
       "cevap": 4,
       "aciklama": "İletişim merkezi uygun mesajların yayılmasına ve haberlerin olumsuz etki yaratmasının önlenmesine yardım eder; medya sağlıkta kamusal alanlar sağlayabilir ve risk ile kriz dönemlerinde önemli bir kaynaktır.",
-      "onemli": ["2.18"]
+      "onemli": [
+        "2.18"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-26",
@@ -373,7 +501,10 @@
       ],
       "cevap": 1,
       "aciklama": "Sosyal pazarlama, ticari pazarlama tekniklerinin hedef kitlenin kişisel ve toplumsal refahı için gönüllü olarak göstereceği davranışları etkilemeye yönelik programlara uygulanmasıdır; amaç davranış değişimidir.",
-      "onemli": ["3.1"]
+      "onemli": [
+        "3.1"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-27",
@@ -387,7 +518,10 @@
       ],
       "cevap": 2,
       "aciklama": "Sosyal pazarlama 1970'li yıllarda Kotler ve Zaltman'ın pazarlamayla ilgili çalışmalarıyla doğmuştur.",
-      "onemli": ["3.2"]
+      "onemli": [
+        "3.2"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-28",
@@ -401,7 +535,10 @@
       ],
       "cevap": 2,
       "aciklama": "Sosyal pazarlama programları, özellikle gelişmekte olan ülkelerde aile planlaması, yenidoğan sağlığı ve HIV'i önlemek için prezervatif kullanımını özendirme gibi alanlarda yürütülür.",
-      "onemli": ["3.3"]
+      "onemli": [
+        "3.3"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-29",
@@ -415,7 +552,10 @@
       ],
       "cevap": 3,
       "aciklama": "Sosyal pazarlamada her kampanyada ürün, fiyat, yer ve tutundurmadan oluşan dört bileşenli pazarlama karması (4P) planlanır; ayrıca hedef kitle analizle belirlenir ve bölümlere ayrılır.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-30",
@@ -429,7 +569,10 @@
       ],
       "cevap": 1,
       "aciklama": "Ürün beklenen davranış veya onun sağlayacağı faydadır (organ bağışı); fiyat kampanyayla ilgili fiziksel, sosyal veya psikolojik bedeldir (sigarayı bırakmanın psikolojik maliyeti).",
-      "onemli": ["3.5"]
+      "onemli": [
+        "3.5"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-31",
@@ -443,21 +586,28 @@
       ],
       "cevap": 1,
       "aciklama": "Yer, tavsiye edilen tepkinin temin edilebilirliğini sağlamaktır; tutundurma, davranışın benimsenmesi için ürünün sunum biçimi, reklam, promosyon ve tanıtım faaliyetleridir.",
-      "onemli": ["3.6"]
+      "onemli": [
+        "3.6"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-32",
-      "soru": "Sosyal pazarlama ile ilgili aşağıdaki ifadelerden hangisi **yanlıştır**?",
+      "soru": "Aşağıdakilerden hangisi sosyal pazarlamaya ilişkin yanlış bir ifadedir?",
       "secenekler": [
-        "Her kampanyada yalnızca ürün, fiyat ve tutundurma planlanır; üç ögeli bir karma yeterlidir.",
-        "Ürün, beklenen davranış veya sağlanacak faydadır.",
-        "Fiyat, fiziksel, sosyal ya da psikolojik bedeldir.",
-        "Yer, tavsiye edilen tepkinin temin edilebilirliğidir.",
-        "Tutundurma, reklam ve promosyon gibi faaliyetleri içerir."
+        "Sosyal pazarlamada her kampanyada ürün, fiyat ve tutundurmadan oluşan üçlü bir pazarlama karması planlanır.",
+        "Sosyal pazarlamada ürün, gerçekleşmesi beklenen davranış veya bu davranış sonucu sağlanacak faydadır.",
+        "Sosyal pazarlamada fiyat, kampanya ile ilgili fiziksel, sosyal ya da psikolojik fiyattır.",
+        "Sosyal pazarlamada yer, tavsiye edilen tepkinin temin edilebilirliğini sağlamaktır.",
+        "Sosyal pazarlamada tutundurma, önerilen davranışın benimsenmesi için ürünün sunum biçimi, reklam, promosyon, tanıtım gibi faaliyetlerin gerçekleştirilmesidir."
       ],
       "cevap": 0,
       "aciklama": "Pazarlama karması üçlü değil, dört bileşenlidir: ürün, fiyat, yer ve tutundurma.",
-      "onemli": ["3.4"]
+      "onemli": [
+        "3.4"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 9
     },
     {
       "id": "saglik-10-33",
@@ -471,7 +621,10 @@
       ],
       "cevap": 1,
       "aciklama": "Sağlık iletişiminde ürün daima soyuttur ve ürünün davranış sonucu ya da sosyal sonuçla örtüşmesi gerekir.",
-      "onemli": ["3.7"]
+      "onemli": [
+        "3.7"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-34",
@@ -485,21 +638,29 @@
       ],
       "cevap": 1,
       "aciklama": "Önemli ilke, tüketici ile davranış arasındaki psikolojik, sosyal, ekonomik ve pratik mesafeyi azaltmaktır; en büyük katkı program araştırmasında hedef kitle merkezli ve piyasanın yönlendirdiği sistemli yaklaşımdır.",
-      "onemli": ["3.8"]
+      "onemli": [
+        "3.8"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-35",
-      "soru": "Aşağıdakilerden hangisi sosyal pazarlamaya yöneltilen eleştirilerden biri **değildir**?",
+      "soru": "Aşağıdakilerden hangisi tutum ve davranış değişikliğine ilişkin makro düzey iletişim kuramlarından olan sosyal pazarlamaya yöneltilen eleştirilerden değildir?",
       "secenekler": [
-        "Toplum sağlığı konularında bireylerin müşteri görülüp ticari kaygılarla hizmet sunulması",
+        "Toplum sağlığı konularında ticari kaygılarla hareket edilmesi",
         "Ciddi sağlık problemlerinin bireysel risk faktörlerine indirgenmesi",
-        "Sağlığın önemli göstergeleri olan sosyal ve ekonomik ortamların göz ardı edilmesi",
-        "Uzun vadeli kâr amaçlı faaliyetlere dönüşme ihtimali",
-        "Toplumun sağlığıyla ilgili sorunların çözümüne odaklanması"
+        "Sağlığın önemli göstergeleri olan sosyal ve ekonomik ortamların öneminin gözlerden kaçırılması",
+        "Uzun vadeli kar amaçlı faaliyetlere dönüşmesi ihtimali",
+        "Toplumun sağlığı ile ilgili konularda sorunların çözümlenmesi üzerinde durulması"
       ],
       "cevap": 4,
       "aciklama": "Eleştiriler ticari kaygı, bireysel risk faktörlerine indirgeme, sosyal–ekonomik ortamın göz ardı edilmesi ve kâr amaçlı faaliyetlere dönüşme ihtimalidir. Sorun çözümüne odaklanmak eleştiri değildir.",
-      "onemli": ["3.9", "3.10"]
+      "onemli": [
+        "3.9",
+        "3.10"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 10
     },
     {
       "id": "saglik-10-36",
@@ -513,7 +674,10 @@
       ],
       "cevap": 1,
       "aciklama": "Yeniliklerin yayılımı kuramı, yeni fikir, kavram ya da uygulamaların bir toplum içinde veya toplumlar arasında nasıl yayıldığını gösterir.",
-      "onemli": ["3.11"]
+      "onemli": [
+        "3.11"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-37",
@@ -527,7 +691,10 @@
       ],
       "cevap": 1,
       "aciklama": "Aşamalar sırasıyla haberdar olma, ilgi/öğrenme, karar verme, deneme ve onay ya da ret şeklindedir.",
-      "onemli": ["3.12"]
+      "onemli": [
+        "3.12"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-38",
@@ -541,7 +708,10 @@
       ],
       "cevap": 4,
       "aciklama": "Yenilik avantaj sunmalı, mevcut değer ve deneyimlerle uyumlu, karmaşık olmayan, denenebilir ve sonuçları görülebilir olmalıdır.",
-      "onemli": ["3.13"]
+      "onemli": [
+        "3.13"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-39",
@@ -555,7 +725,10 @@
       ],
       "cevap": 2,
       "aciklama": "Sezgin örnek olarak Türkiye'de solaryum ve bronzlaştırıcı kozmetik yeniliklerinin duyurulmasını verir.",
-      "onemli": ["3.14"]
+      "onemli": [
+        "3.14"
+      ],
+      "tur": "yz"
     },
     {
       "id": "saglik-10-40",
@@ -569,7 +742,64 @@
       ],
       "cevap": 4,
       "aciklama": "Sezgin örnek olarak musluk suyu risk mesajlarını, AIDS ve cinsel uygulamaları, okul çocuklarını, alkol bağımlılığı ve sigara içmeyi sayar; hıfzısıhha okulları bu bağlamda değildir.",
-      "onemli": ["2.13"]
+      "onemli": [
+        "2.13"
+      ],
+      "tur": "yz"
+    },
+    {
+      "id": "saglik-10-41",
+      "soru": "Aşağıdakilerden hangisi tutum ve davranış değişikliğine ilişkin makro düzey sağlık iletişimi kuramları arasında yer alır?",
+      "secenekler": [
+        "Sosyal pazarlama",
+        "Sağlık inancı modeli",
+        "Sosyal öğrenme kuramı",
+        "Akla dayalı eylem kuramı",
+        "Risk iletişimi"
+      ],
+      "cevap": 0,
+      "aciklama": "Sezgin'in sınıflamasına göre tutum ve davranış değişikliğine ilişkin makro düzey kuramlar sosyal pazarlama ve yeniliklerin yayılımı kuramıdır. Sağlık inancı modeli, sosyal öğrenme kuramı, akla dayalı eylem kuramı ve risk iletişimi mikro düzey kuramlardır.",
+      "onemli": [
+        "1.6"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 2
+    },
+    {
+      "id": "saglik-10-42",
+      "soru": "Aşağıdakilerden hangisi tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer alır?\n1. Sosyal pazarlama\n2. Yeniliklerin yayılımı kuramı\n3. Sağlık inancı modeli\n4. Sosyal öğrenme kuramı",
+      "secenekler": [
+        "Yalnızca 1",
+        "Yalnızca 2",
+        "Yalnızca 1 ve 2",
+        "Yalnızca 3",
+        "Yalnızca 3 ve 4"
+      ],
+      "cevap": 4,
+      "aciklama": "Mikro düzey kuramlar sağlık inancı modeli, sosyal öğrenme kuramı, akla dayalı eylem kuramı ve risk iletişimidir; listede bunlardan sağlık inancı modeli (3) ve sosyal öğrenme kuramı (4) vardır. Sosyal pazarlama ve yeniliklerin yayılımı kuramı makro düzeydedir.",
+      "onemli": [
+        "1.5"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 3
+    },
+    {
+      "id": "saglik-10-43",
+      "soru": "Tutum ve davranış değişikliğine ilişkin mikro düzey sağlık iletişimi kuramları arasında yer alan sağlık inancı modeline göre aşağıdakilerden hangisi tedbirsel sağlık tutumunu etkileyen faktörler arasında yer alır?\n1. Algılanan duyarlılık\n2. Algılanan ciddiyet\n3. Algılanan yararlar\n4. Sosyal pazarlama",
+      "secenekler": [
+        "Yalnızca 1",
+        "Yalnızca 2",
+        "Yalnızca 1 ve 2",
+        "Yalnızca 1, 2 ve 3",
+        "Yalnızca 3 ve 4"
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlık inancı modelinde tedbirsel sağlık tutumunu etkileyen faktörler algılanan duyarlılık, algılanan ciddiyet, algılanan bariyerler, algılanan yararlar ve harekete başlama işaretleridir. Sosyal pazarlama bir faktör değil, makro düzey bir kuramdır.",
+      "onemli": [
+        "2.2"
+      ],
+      "tur": "unite-sonu",
+      "uniteSonu": 6
     }
   ]
 }
