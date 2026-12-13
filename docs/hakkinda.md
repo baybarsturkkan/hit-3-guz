@@ -21,7 +21,7 @@ Bu sitenin İstanbul Üniversitesi veya AUZEF ile hiçbir resmî bağlantısı y
 
 Ağırlıklar ders izlencelerine göre: ara sınav (vize) **%30**, yarıyıl sonu sınavı (final) **%70**. Vize ilk 7 üniteyi, final 14 ünitenin tamamını kapsar.
 
-## Nasıl çalışmalı?
+## Nasıl çalışmalı? {#nasil-calismali}
 
 1. **Ünite özetini oku.** "Kısaca" bölümüyle başla, sonra alt başlıkları sırayla geç.
 2. **"Sınav için önemli" kutularına odaklan.** Tanımlar, sınıflandırmalar ve "kim ne dedi" bilgileri buradadır.

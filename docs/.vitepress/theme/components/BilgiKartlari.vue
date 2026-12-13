@@ -92,6 +92,28 @@ watch(gorunen, () => {
   if (sira.value >= gorunen.value.length) sira.value = 0
 })
 const kart = computed(() => gorunen.value[sira.value])
+
+/**
+ * Filtre (kapsam / sadece bilmediklerim) değişince sıra numarası değil, desteki yer korunur:
+ * o anki kart yeni listede varsa onda kalınır, yoksa destede ondan sonra gelen ilk karta geçilir.
+ */
+function yeriKoru(degistir: () => void) {
+  const onceki = kart.value
+  const tumSira = new Map(kartlar.value.map((k, i) => [k, i]))
+  const eskiYer = onceki ? tumSira.get(onceki)! : -1
+  degistir()
+  const i = eskiYer < 0 ? -1 : gorunen.value.findIndex((k) => tumSira.get(k)! >= eskiYer)
+  sira.value = i >= 0 ? i : 0
+  if (kart.value !== onceki) ters.value = false
+}
+const kapsamSecim = computed({
+  get: () => kapsam.value,
+  set: (v) => yeriKoru(() => (kapsam.value = v)),
+})
+const sadeceBilinmeyenSecim = computed({
+  get: () => sadeceBilinmeyen.value,
+  set: (v) => yeriKoru(() => (sadeceBilinmeyen.value = v)),
+})
 const bilinen = computed(() => kartlar.value.filter((k) => durum.kart[k.anahtar] === 'biliyorum').length)
 const mevcutUniteler = computed(() => [...new Set(kartlar.value.map((k) => k.unite))])
 
@@ -182,13 +204,13 @@ function tus(e: KeyboardEvent) {
       <div class="kart-ayar">
         <template v-if="ders">
           <label :for="etiketId" class="sr-only">Ünite kapsamı</label>
-          <select :id="etiketId" v-model="kapsam">
+          <select :id="etiketId" v-model="kapsamSecim">
             <option value="hepsi">Tüm üniteler (final)</option>
             <option value="vize">Vize (1–{{ VIZE_SON_UNITE }})</option>
             <option v-for="u in mevcutUniteler" :key="u" :value="u">Ünite {{ u }}</option>
           </select>
         </template>
-        <label class="satir-ici"><input v-model="sadeceBilinmeyen" type="checkbox" /> Sadece bilmediklerim</label>
+        <label class="satir-ici"><input v-model="sadeceBilinmeyenSecim" type="checkbox" /> Sadece bilmediklerim</label>
         <button type="button" class="dugme kucuk ikincil" @click="karistirDeste">Karıştır</button>
         <span class="not"><span aria-hidden="true">{{ bilinen }} / {{ kartlar.length }} biliyorum</span><span class="sr-only">{{ bilinenMetni }}</span></span>
       </div>

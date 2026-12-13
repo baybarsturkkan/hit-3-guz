@@ -150,6 +150,8 @@ function soruyaGit(i: number) {
   odakla(soruBaslik)
 }
 function ileri() {
+  // Anında modda cevapsız soru atlanamaz ("Sonraki" düğmesi de kilitli); ok tuşu bu kilidi delmesin.
+  if (props.mod === 'aninda' && secili.value === null) return
   if (sira.value < props.sorular.length - 1) soruyaGit(sira.value + 1)
   else if (props.mod === 'aninda') bitir()
   else duyur('Bu son soru. Sınavı bitirmek için "Sınavı bitir" düğmesini kullan.')
