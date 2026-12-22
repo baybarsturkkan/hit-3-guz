@@ -25,6 +25,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -44,6 +45,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -63,6 +65,7 @@
       "unite": 5,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -138,6 +141,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi nesnelliğin (objektifliğin) özelliğidir?",
@@ -156,6 +160,7 @@
       "unite": 1,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Bazı bilgilerin derlenip düzenlenmesi ve bedel karşılığı satılması hangi yüzyılda olmuştur?",
@@ -228,6 +233,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Verilere dayanarak haber metnine içerik, anlam kazandırmaya verilen ad aşağıdakilerden hangisidir?",
@@ -262,8 +268,9 @@
     {
       "id": "yazim-cikmis-015",
       "unite": 11,
-      "sinav": "final",
+      "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdaki açıklamalardan hangisi gazetecinin tanımıdır?",
@@ -282,6 +289,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Haberde bir eylemin daha önceden kesin olarak yapıldığını bildirmek için aşağıda yer alan hangi zaman yazılır?",
@@ -336,6 +344,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Gazetecinin gereksiz gördüğü bilgileri atarak elindeki malzemeyi biçimlendirmesine verilen ad aşağıdakilerden hangisidir?",
@@ -372,6 +381,7 @@
       "unite": 1,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Bazı bilgilerin elle yazılıp satıldığı ilk kez nerede görülmüştür?",
@@ -390,6 +400,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "“Genel kurulda, MTO Türkiye Milli Komitesi’nin bütçesi oylanarak, 10 milyar 765 milyon lira olarak kabul edildi.” cümlesinde hangi zaman kullanılmıştır?",
@@ -750,6 +761,7 @@
       "unite": 2,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2024-25 Bütünleme"
       ],
       "soru": "Türk Basın Birliği Kanunu hangi yıl kabul edilmiştir?",
@@ -978,6 +990,150 @@
       ],
       "cevap": 0,
       "aciklama": "Kitabın tanımlar ünitesine göre belli bir amaçla çıkarılmış, değiştirilmiş ya da abartılmış habere **maksatlı haber** denir."
+    },
+    {
+      "id": "yazim-cikmis-055",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Haberin anlaşılırlığının önündeki en büyük engellerden biri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Noktalama işaretleri",
+        "Özne ve yüklemin uyumlu olması",
+        "Kısa cümle",
+        "Devrik cümle",
+        "Öğeleri tam cümle"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre haberin anlaşılırlığının önündeki en büyük engellerden biri **devrik cümle**dir ve haberde asla kullanılmamalıdır. Kısa cümle ise anlaşılırlığı kolaylaştırır."
+    },
+    {
+      "id": "yazim-cikmis-056",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Haber üretiminin tüm aşamalarında sorgulanması gereken ilk öğe aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Betimlemeler",
+        "İçerik",
+        "Amaç",
+        "Sonuç",
+        "Giriş"
+      ],
+      "cevap": 2,
+      "aciklama": "Haber üretiminin her aşamasında önce **amaç** sorgulanmalıdır; haberci mümkün olan en nesnel haberi üretmeyi hedeflemelidir."
+    },
+    {
+      "id": "yazim-cikmis-057",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Haber yazımında kullanılacak dil aşağıdakilerden hangisi olmalıdır?",
+      "secenekler": [
+        "Anlaşılmaz",
+        "Betimleyici",
+        "Açıklayıcı",
+        "Basit",
+        "Karmaşık"
+      ],
+      "cevap": 3,
+      "aciklama": "Haberi herkesin anlayabilmesi için kullanılacak dil **basit** olmalıdır."
+    },
+    {
+      "id": "yazim-cikmis-058",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Habercileri ilgilendirmeyen yazı türü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İyi yazı",
+        "Güzel yazı",
+        "Anlaşılır yazı",
+        "Doğru yazı",
+        "Dilbilgisine uygun yazı"
+      ],
+      "cevap": 1,
+      "aciklama": "**Güzel yazı**, yazın ustalarının özel yetenek gerektiren sanat ürünüdür ve habercileri ilgilendirmez. Haberci önce doğru yazmayı öğrenir, sonra iyi yazar."
+    },
+    {
+      "id": "yazim-cikmis-059",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Hangisinde eski kelimesi doğru yerde yazılmıştır?",
+      "secenekler": [
+        "Eski Ankara Sıkıyönetim Komutanı",
+        "Maliye Eski Bakanı",
+        "Genelkurmay Eski Başkanı",
+        "Devlet Eski Bakanı",
+        "İstanbul Eski Belediye Başkanı"
+      ],
+      "cevap": 4,
+      "aciklama": "“İstanbul Belediye Başkanı” bir unvandır; isim tamlaması olan “Belediye Başkanı”dır. Bu yüzden **İstanbul Eski Belediye Başkanı** yazımı doğrudur. Diğer şıklar “Ankara Eski Sıkıyönetim Komutanı”, “Eski Maliye Bakanı”, “Eski Genelkurmay Başkanı” ve “Eski Devlet Bakanı” olmalıydı."
+    },
+    {
+      "id": "yazim-cikmis-060",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Demeç” söz konusu olduğunda hangi fiil geçerlidir?",
+      "secenekler": [
+        "Demeç beyan edilir.",
+        "Demeç yayımlanır.",
+        "Demeç açıklanır.",
+        "Demeç yapılır.",
+        "Demeç verilir."
+      ],
+      "cevap": 4,
+      "aciklama": "Yetkili birinin yayın organlarına yaptığı açıklama olan **demeç verilir**. Açıklama yapılır, bildiri yayımlanır."
+    },
+    {
+      "id": "yazim-cikmis-061",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Basın Mesleğinde Çalışanlarla Çalıştıranlar Arasındaki Münasebetlerin Tanzimi Hakkında 5953 Sayılı Kanun” hangi yıl yürürlüğe girmiştir?",
+      "secenekler": [
+        "1952",
+        "1961",
+        "1938",
+        "1927",
+        "1942"
+      ],
+      "cevap": 0,
+      "aciklama": "5953 sayılı Kanun **13 Haziran 1952** tarihlidir. 1961 ise onu değiştiren 212 sayılı Yasa'nın yılıdır; ikisi sık karıştırılır."
+    },
+    {
+      "id": "yazim-cikmis-062",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi haberin ögelerinden biri değildir?",
+      "secenekler": [
+        "Tarafsızlık",
+        "Doğruluk",
+        "Yenilik",
+        "Güncellik",
+        "Gerçeklik"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitapta haberin ögeleri gerçeklik (doğruluk), yenilik (güncellik), ilginçlik, önemlilik ve anlaşılırlıktır. **Tarafsızlık** haberin ögesi değil, haberciliğin ilkesidir."
     }
   ]
 }

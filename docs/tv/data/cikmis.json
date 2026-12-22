@@ -6,6 +6,7 @@
       "unite": 2,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)",
         "Çıkmış (C kâğıdı)"
@@ -64,6 +65,7 @@
       "unite": 7,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -84,6 +86,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -103,6 +106,7 @@
       "unite": 7,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -141,6 +145,7 @@
       "unite": 2,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -160,6 +165,7 @@
       "unite": 5,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -179,6 +185,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -198,6 +205,7 @@
       "unite": 7,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (B kâğıdı)",
         "Çıkmış (C kâğıdı)"
       ],
@@ -217,6 +225,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (B kâğıdı)",
         "Çıkmış (C kâğıdı)"
       ],
@@ -255,6 +264,7 @@
       "unite": 1,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi kamu hizmeti ve tecimsel yayıncılık yapan kuruluşların ortak yayın özelliklerinden biri değildir?",
@@ -274,6 +284,7 @@
       "unite": 5,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)"
       ],
       "soru": "“Nitel (Quality) televizyon” hakkında aşağıdaki hangi ifade yanlıştır?",
@@ -347,6 +358,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)"
       ],
       "soru": "Dizi ve seriyallerden bazı özellikleri alınarak ortaya yeni bir tür çıkarılmıştır. Aşağıdakilerden hangisi bu türün ortaya çıkarılmasının temel nedenidir?",
@@ -383,6 +395,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi haber program türlerinden olan “tartışma” programlarının özelliklerinden biri değildir?",
@@ -438,6 +451,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (B kâğıdı)"
       ],
       "soru": "Televizyon dramalarının bir alt türü olan \"sabun köpüğü (soap opera)\" türünün hedef kitlesi kimlerdir?",
@@ -528,6 +542,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (B kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi “belgesel” türünün özelliklerinden değildir?",
@@ -636,6 +651,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (C kâğıdı)"
       ],
       "soru": "“Prime time” aşağıdaki ifadelerden hangisine karşılık gelmektedir?",
@@ -654,6 +670,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "Çıkmış (C kâğıdı)"
       ],
       "soru": "Belgesel türünün gerçekliği konusunda tartışma yaratan sebep aşağıdakilerden hangisidir?",
@@ -847,6 +864,43 @@
       "cevap": 1,
       "aciklama": "Raymond Williams'ın program türleri sınıflandırması güncel kitapta yer almaz; konu en yakın biçimde program türlerini anlatan 3. üniteyle ilgilidir. Kâğıttaki cevaba göre **arkası yarınlar** (radyo dizileri) bu kategoriler arasında sayılmaz.",
       "guncel": false
+    },
+    {
+      "id": "tv-cikmis-047",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Televizyonun biçim ve içeriğinin belirlenmesi üzerinde etkili olan faktörler bulunmaktadır. Aşağıdakilerden hangisi bu faktörlerden biri değildir?",
+      "secenekler": [
+        "Yayın amaçları",
+        "İzleyicinin program tercihi",
+        "Teknik imkanlar",
+        "Televizyonun kamu veya tecimsel yayıncılık anlayışı",
+        "Televizyonun izlenme oranları"
+      ],
+      "cevap": 2,
+      "aciklama": "Televizyonun biçim ve içeriğini belirleyen etkenler güncel kitapta bu biçimde sıralanmaz; en yakın konu televizyonun ne olduğunu tartışan 1. ünitedir. Kâğıttaki cevaba göre yayın amacı, yayıncılık anlayışı, izlenme oranı ve izleyici tercihi içeriği belirler; **teknik imkânlar** bu etkenler arasında sayılmaz.",
+      "guncel": false
+    },
+    {
+      "id": "tv-cikmis-048",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Televizyon analizi yapabilmek için aşağıdakilerden hangisini bilmeye gerek yoktur?",
+      "secenekler": [
+        "Televizyon kurumunun sahipliğini",
+        "Programın süresini",
+        "İçeriği belirleyen ve arka planda bulunan medyatik yapıyı",
+        "Televizyonun yayıncılığının amacını (kamu hizmeti/tecimsel)",
+        "Program türünü"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap televizyon içeriğini anlamak için medya sahipliğini, içeriği belirleyen arka plandaki medyatik yapıyı ve içeriğin nasıl oluştuğunu sormayı önerir; tür ayrımı da bir çözümleme aracıdır. **Programın süresi** bu sorular arasında yoktur."
     }
   ]
 }

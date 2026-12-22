@@ -190,3 +190,12 @@ export function bicimle(metin: string): string {
     .replace(/\*\*(.+?)\*\*/g, '<strong>$1</strong>')
     .replace(/\n/g, '<br>')
 }
+
+/** Kökün sonundaki olumsuz yüklem: "… hangisi değildir?", "… hangisi yer almaz?" */
+const OLUMSUZ_SON =
+  /(\s)((?:yer )?(?:değil(?:dir)?|yanlış(?:tır|lardandır)|yoktur|\p{L}+m[ae]z|\p{L}+m[ae]m[ae](?:kta|kte|lı|li)d[ıi]r))(\s*\?\s*)$/u
+
+/** Soru kökü: veride kalın kelime yoksa olumsuz yüklem vurgulanır (sınav kâğıdında da altı çizilidir). */
+export function soruBicimle(metin: string): string {
+  return bicimle(metin.includes('**') ? metin : metin.replace(OLUMSUZ_SON, '$1**$2**$3'))
+}

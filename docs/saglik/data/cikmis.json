@@ -6,6 +6,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -43,6 +44,7 @@
       "unite": 6,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "I. Sağlık hizmeti arzını sağlık hizmeti talebi belirlemeye başlamıştır.\nII. Küresel sermaye, sağlık hizmetlerine talebin boyutunu arttırmaya odaklanmıştır.\nIII. Küresel sermaye, ekonomide yeni bir artı değer olarak sağlık alanının konumlandırılamayacağını anlamıştır.\n1970’li yıllarda sağlık alanında dünyada yaşanan değişimlere ilişkin yukarıda verilen ifadelerden hangisi ya da hangileri doğrudur?",
@@ -97,6 +99,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Dünya Sağlık Örgütü (DSÖ) ile ilgili aşağıdaki ifadelerden hangisi yanlıştır?",
@@ -133,6 +136,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi küreselleşme ile birlikte yaygınlaşan ve sağlık üzerinde olumsuz etkisi bulunan alışkanlıklardan değildir?",
@@ -241,6 +245,7 @@
       "unite": 1,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Toplumsal yapıya ilişkin aşağıda verilen ifadelerden hangisi yanlıştır?",
@@ -295,6 +300,7 @@
       "unite": 2,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi sağlık iletişiminin ilgi alanları arasında değildir?",
@@ -331,6 +337,7 @@
       "unite": 1,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi sağlık üzerinde belirleyici çevresel/dışsal bir etken değildir?",
@@ -619,6 +626,7 @@
       "unite": 5,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (B kâğıdı)"
       ],
       "soru": "TBMM ilanından sonra kurulan Sağlık ve Sosyal Yardım Bakanlığına ilişkin ifadelerden hangisi yanlıştır?",
@@ -691,6 +699,7 @@
       "unite": 2,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (B kâğıdı)"
       ],
       "soru": "Sağlık iletişimi yönetimine ilişkin ifadelerden hangisi yanlıştır?",
@@ -703,6 +712,204 @@
       ],
       "cevap": 0,
       "aciklama": "Kitapta sağlık iletişimi, sağlık konularını **kamunun gündeminde tutmayı**, sağlık sorunlarıyla mücadeleyi, sağlığın geliştirilmesine katkıyı, sağlık kuruluşlarına etkili enformasyon sağlamayı ve sağlık hizmetlerinin tanınmasını hedefler. Endişe verici konuları gündemden uzaklaştırmak bu hedeflere aykırıdır."
+    },
+    {
+      "id": "saglik-cikmis-040",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Psikiyatrik hastalıklarda artış olmuştur.\nII. Bulaşıcı hastalıklarda artış olmuştur.\nIII. Kamusal sağlık harcamaları yoksullar lehine artmıştır.\nYukarıdakilerden hangisi veya hangileri sağlık alanında Türkiye’de 2001 Krizi’ni çevreleyen dönemde gözlenen değişikliklerdendir?",
+      "secenekler": [
+        "Yalnız I",
+        "II ve III",
+        "Yalnız II",
+        "I ve II",
+        "I ve III"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitaba göre 2001 Krizi döneminde hem **bulaşıcı** hem de **psikiyatrik** hastalıklar artmıştır. Kamusal sağlık harcamalarında ise çalışanlar ve yoksullar **aleyhine** olumsuzluklar yaşanmıştır; III yanlıştır."
+    },
+    {
+      "id": "saglik-cikmis-041",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi ekonomide küreselleşmeye bağlı olarak sağlık alanında meydana gelen değişimler bakımından yanlış bir ifadedir?",
+      "secenekler": [
+        "Devletin sağlık hizmetlerindeki rolü azaltılmıştır.",
+        "Sağlık hizmetlerinde tedavi edici hizmetlerin bedeli artmıştır.",
+        "Sağlık hizmetlerinde koruyucu hizmetler arka plana atılmıştır.",
+        "Sağlık hizmetlerinde tedavi edici hizmetler arka plana atılmıştır.",
+        "Çok uluslu ilaç şirketleri tüm ülkelerde egemen olan bazı tıbbi uygulamalar ortaya çıkartmışlardır."
+      ],
+      "cevap": 3,
+      "aciklama": "Küreselleşmeyle arka plana atılan **koruyucu** hizmetlerdir; tedavi edici hizmetler özel sektöre bırakılmış, öne çıkmış ve pahalılaşmıştır."
+    },
+    {
+      "id": "saglik-cikmis-042",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Sağlık işletmeciliğinde müşteri değil hasta anlayışı hakimdir.\nII. Sağlık işletmeciliğine yönelik pazar arayışları yeni kamuoyu yaratma ihtiyacını doğurmuştur.\nIII. Sağlık işletmeciliği, büyük özel kuruluşların yönetiminde ve finansal liderliğinde verilen sağlık hizmetidir.\nSağlık işletmeciliğine ilişkin yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "I ve II",
+        "I ve III",
+        "Yalnız II",
+        "Yalnız I",
+        "II ve III"
+      ],
+      "cevap": 4,
+      "aciklama": "Sağlık işletmeciliği büyük özel kuruluşların yönetiminde ve finansal liderliğinde verilen hizmettir ve pazar arayışı yeni bir kamuoyu yaratma ihtiyacı doğurmuştur. Bu anlayışta hasta değil **müşteri** vardır; I yanlıştır."
+    },
+    {
+      "id": "saglik-cikmis-043",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Osmanlı’da 19. yüzyıldan itibaren Hekimbaşılık Kurumu’nun yerine batılı yapılar getirilmiştir.\nII. Osmanlı’da orduya yönelik sağlık hizmetleri 19. yüzyıldan sonra başlamıştır.\nIII. Sağlık hizmetleri yönetimi ilk defa Osmanlının son döneminde bakanlık düzeyinde verilmiştir.\nOsmanlı’da sağlık hizmetlerinin örgütlenmesi ile ilgili yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız I",
+        "II ve III",
+        "Yalnız II",
+        "I ve III",
+        "Yalnız III"
+      ],
+      "cevap": 3,
+      "aciklama": "Osmanlı'da 19. yüzyıldan itibaren Hekimbaşılığın yerine Batılı yapılar gelmiş, son dönemde sağlık yönetimi ilk kez bakanlık düzeyinde ele alınmıştır. Orduya yönelik sağlık hizmetleri ise 19. yüzyıldan **önce** de vardır; II yanlıştır."
+    },
+    {
+      "id": "saglik-cikmis-044",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Bilgiye ulaşmanın ve paylaşmanın kolaylaşması\nII. Gelir dağılımındaki dengesizliklerin artması\nIII. İşsizliğin ve yoksulluğun artması\nYukarıdakilerden hangisi veya hangileri ekonomik küreselleşmeden kaynaklanan ve sağlık alanında olumsuzluklara yol açan durumlardandır?",
+      "secenekler": [
+        "I ve II",
+        "I ve III",
+        "Yalnız I",
+        "II ve III",
+        "Yalnız II"
+      ],
+      "cevap": 3,
+      "aciklama": "Ekonomik küreselleşme **gelir dağılımını bozmuş, işsizliği ve yoksulluğu artırmıştır**; bunlar sağlığı olumsuz etkiler. Bilgiye ulaşmanın kolaylaşması ise küreselleşmenin olumlu yönüdür."
+    },
+    {
+      "id": "saglik-cikmis-045",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Ruh sağlığı hastalıkları için kurum açılması Fatih Sultan Mehmet döneminde başlamıştır.\nII. 1930 tarihli Umumi Hıfzısıhha Kanunu tedavi edici sağlık hizmetlerinin anayasasıdır.\nIII. İkinci Dünya Savaşı'ndan sonra Sağlık Bakanlığı'nın istikrarlı yapısı bozulmaya başlamıştır.\nSağlık alanına ilişkin olarak yukarıda verilen ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız II",
+        "I ve III",
+        "Yalnız III",
+        "Yalnız I",
+        "I ve II"
+      ],
+      "cevap": 1,
+      "aciklama": "Ruh sağlığı kurumlarının açılması Fatih'le başlamış, 1945'ten sonra bakanların sık değişmesiyle Sağlık Bakanlığı istikrarını yitirmeye başlamıştır. 1930 tarihli Umumi Hıfzısıhha Kanunu ise tedavi edici değil **koruyucu** sağlık hizmetlerinin anayasasıdır; II yanlıştır."
+    },
+    {
+      "id": "saglik-cikmis-046",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Hastalık riskinin veya hastalığın kendisinin birey tarafından tek başına taşınması halinde sigorta yükü artar.” açıklaması sağlık hizmetlerinin klasik piyasa yapısından aşağıdaki hangi farklı yönünü ifade etmektedir?",
+      "secenekler": [
+        "Hizmetin belirsizliği",
+        "Sağlık hizmetlerinde talebin yapısı",
+        "Fiyat yapısı",
+        "Doktorun davranışı",
+        "Hastaların talepte irrasyonel tutumları"
+      ],
+      "cevap": 2,
+      "aciklama": "Tam sigortalama, hastalık riskinin birey tarafından tek başına taşınması ve bireyin ödeyeceği prim, kitapta **fiyat yapısı** başlığı altında sayılır."
+    },
+    {
+      "id": "saglik-cikmis-047",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Sinirsel hastalıklarda irrasyonel davranışlar olasıdır.” açıklaması sağlık hizmetlerinin klasik piyasa yapısından hangi farklı yönünü ifade etmektedir?",
+      "secenekler": [
+        "Hizmetin dışsal yapısı",
+        "Hizmetin belirsizliği",
+        "Ahlaki sorunlar",
+        "Fiyat yapısı",
+        "Hastaların talepte irrasyonel tutumları"
+      ],
+      "cevap": 4,
+      "aciklama": "Sinirsel hastalıklarda akılcı olmayan davranışların görülebilmesi, **hastaların talepte irrasyonel tutumları** başlığına girer."
+    },
+    {
+      "id": "saglik-cikmis-048",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Sürekliliği olan kaynak kullanım\nII. Toplumsal adalet ve hakkaniyet\nIII. Sağlıklı kamu politikaları\nHangisi veya hangileri Ottowa Sözleşmesi’nde sağlığa ilişkin ön koşullar kapsamındadır?",
+      "secenekler": [
+        "Yalnız III",
+        "Yalnız I",
+        "I ve II",
+        "Yalnız II",
+        "II ve III"
+      ],
+      "cevap": 2,
+      "aciklama": "Ottowa Sözleşmesi'nin ön koşulları gıda, barınma, barış, gelir, stabil ekosistem, **sürekliliği olan kaynak kullanımı** ile **toplumsal adalet ve hakkaniyet**tir. Sağlıklı kamu politikaları oluşturmak ise ön koşul değil, beş anahtar stratejiden biridir."
+    },
+    {
+      "id": "saglik-cikmis-049",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi sağlık iletişiminin hedeflerinden biri değildir?",
+      "secenekler": [
+        "Sağlık hizmetlerinin tanınması",
+        "Sağlık davranışlarının geliştirilmesi",
+        "Sağlıkla ilgili altyapı eksikliklerinin giderilmesi",
+        "Sağlıkla ilgili doğru bilgilerin yayılması",
+        "Sağlıkla ilgili olumlu tutumların geliştirilmesi"
+      ],
+      "cevap": 2,
+      "aciklama": "Sağlık iletişiminin hedefleri hizmetlerin tanınması, doğru bilgilerin yayılması, sağlık davranışlarının ve olumlu tutumların geliştirilmesidir. **Altyapı eksikliğini gidermek** iletişimin değil, sağlık hizmeti yatırımlarının işidir."
+    },
+    {
+      "id": "saglik-cikmis-050",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Sağlıkta; doğaya, biyolojik sürece ve gönüllü seçime dayalı kararlardan kaynaklanan farklılıklar eşitsizlik sayılmaz.\nII. Sağlıkta eşitsizlik; haksızlık ve adaletsizlik yönü olan, ancak kaçınılamaz farklılıklardır.\nIII. Sağlıkta eşitsizlik; doğal değil toplumsal nedenlerden kaynaklanan, dolayısıyla sağlıkla ilgili kabul edilemez farklılıklardır.\nSağlıkta eşitsizlik konusuna ilişkin yukarıdaki ifadelerden hangisi veya hangileri doğrudur?",
+      "secenekler": [
+        "I ve III",
+        "II ve III",
+        "I ve II",
+        "Yalnız II",
+        "Yalnız I"
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlıkta eşitsizlik; haksız, toplumsal nedenlere dayanan ve **kaçınılabilir** farklılıklardır. II “kaçınılamaz” dediği için yanlıştır; doğadan, biyolojiden ve gönüllü seçimden doğan farklılıklar eşitsizlik sayılmaz."
     }
   ]
 }

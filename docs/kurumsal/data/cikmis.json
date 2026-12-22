@@ -3327,6 +3327,366 @@
       ],
       "cevap": 3,
       "aciklama": "Eski kitaptaki sınıflamada yıllık raporlar (basın konferansları, kriz iletişimi ve itibar yönetimiyle birlikte) yönetim iletişimi kapsamında sayılır. Güncel kitapta (8. ünite) faaliyet raporları kurumun yazılı iletişim araçları arasında anlatılır."
+    },
+    {
+      "id": "kurumsal-cikmis-183",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Yeni işe başlayan çalışanlara kurumun değerleri, çalışma biçimi ve işleyişi hakkında çeşitli bilgiler aktarılmaktadır. Kurum, bu sürecin yalnızca yazılı belgelerle sınırlı kalmaması için yeni çalışanları belirli oturumlarda bir araya getirerek karşılıklı etkileşime dayalı bir iletişim ortamı oluşturmaktadır.\nYukarıda verilen bu uygulamanın temel amacı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumsal iletişimde yazılı araçların kullanımını azaltmak",
+        "Çalışanların kurumsal iletişim kanallarını kullanım sıklığını ölçmek",
+        "Çalışanların bireysel performanslarını standartlaştırmak",
+        "Kurumsal kültürün ilk elden ve etkileşimli biçimde aktarılmasını sağlamak",
+        "Kurumun dış paydaşlar nezdindeki görünürlüğünü artırmak"
+      ],
+      "cevap": 3,
+      "aciklama": "Yeni çalışanları karşılıklı etkileşime dayalı oturumlarda bir araya getirmek, kurum kültürünü **ilk elden ve etkileşimli** biçimde aktarmayı amaçlar. Kitap kültürün yazılı kurallarla sınırlı olmadığını, çalışanların etkileşimiyle sürekli yeniden üretildiğini vurgular."
+    },
+    {
+      "id": "kurumsal-cikmis-184",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurum sürdürülebilirlik alanında itibarını uzun vadede güçlendirmeyi hedeflemektedir. Bu doğrultuda (1) kurumun genel yönelimini belirlemekte, (2) bu hedefe yönelik yıllık bir iletişim kampanyası planlamakta ve (3) kampanya kapsamında basın bülteni ile sosyal medya gönderileri hazırlamaktadır.\nBuna göre (1), (2) ve (3) numaralı faaliyetlerin karşılığı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "(1) Strateji – (2) Program – (3) Taktik",
+        "(1) Taktik – (2) Program – (3) Strateji",
+        "(1) Strateji – (2) Taktik – (3) Program",
+        "(1) Program – (2) Taktik – (3) Strateji",
+        "(1) Program – (2) Strateji – (3) Taktik"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaptaki karşılaştırmaya göre **strateji** uzun vadeli genel yönelim, **program** yıllık/dönemsel iletişim kampanyası, **taktik** ise basın bülteni ve sosyal medya gönderisi gibi kısa vadeli eylemlerdir."
+    },
+    {
+      "id": "kurumsal-cikmis-185",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Belirli bir ürün veya hizmetin paydaşların zihninde oluşturduğu algı.\nII. Bir markayı rakiplerinden ayıran isim, sembol ve görsel unsurların tüketici zihninde oluşturduğu psikolojik değerlerin ve genel algının bütünü.\nYukarıdaki tanımlar sırasıyla hangi imaj türlerini ifade etmektedir?",
+      "secenekler": [
+        "I. Marka imajı – II. Ürün imajı",
+        "I. Marka imajı – II. Kurumsal imaj",
+        "I. Ürün imajı – II. Marka imajı",
+        "I. Kurumsal imaj – II. Marka imajı",
+        "I. Ürün imajı – II. Kurumsal kimlik"
+      ],
+      "cevap": 2,
+      "aciklama": "**Ürün imajı** belirli bir ürün ya da hizmete ilişkin paydaş algısıdır. **Marka imajı** ise ad, sembol ve görsel unsurların tüketici zihninde bıraktığı değerlerin toplamıdır."
+    },
+    {
+      "id": "kurumsal-cikmis-186",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "1970’lerden itibaren ivme kazanan neoliberalizm, toplumsal ve ekonomik hayatı piyasa mantığı doğrultusunda yeniden şekillendirirken kurumların yapısında da önemli değişikliklere yol açmıştır.\nAşağıdakilerden hangisi neoliberal dönemde kurumların dönüşümüne dair verilen doğru bir bilgidir?",
+      "secenekler": [
+        "Sermayenin serbest dolaşımının sınırlandırılmasıyla kurumlar arasındaki rekabetin azalması",
+        "Kurumların mal üretmenin yanı sıra markalaşma ve kurumsal imaj oluşturma ihtiyacı duyan aktörlere dönüşmesi",
+        "Kurumların yalnızca yerel pazarlara yönelik üretim yapan yapılar hâline gelmesi",
+        "Özelleştirmelerin ve serbest pazarın kurumların faaliyetleri üzerindeki etkisinin ortadan kalkması",
+        "Kurumların rekabetten uzaklaşarak devlet desteğine daha fazla bağımlı hâle gelmesi"
+      ],
+      "cevap": 1,
+      "aciklama": "Neoliberal dönemde rekabet küreselleşmiş; kurumlar yalnızca mal üreten yapılar olmaktan çıkıp **markalaşmak ve kurumsal imaj oluşturmak** zorunda kalan aktörlere dönüşmüştür."
+    },
+    {
+      "id": "kurumsal-cikmis-187",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi kurumların ortaya çıkışlarını ve yapılarını açıklamaya yönelik temel yaklaşımlardan biri değildir?",
+      "secenekler": [
+        "Yeni Kurumsalcılık",
+        "Weberci Yaklaşım",
+        "İşlevselcilik",
+        "Rasyonel Tercih Yaklaşımı",
+        "Eleştirel/Marksist Yaklaşım"
+      ],
+      "cevap": 3,
+      "aciklama": "Kitabın tablosundaki yaklaşımlar işlevselcilik, eleştirel/Marksist yaklaşım, Weberci yaklaşım, yeni kurumsalcılık ve toplumsal inşacılıktır. **Rasyonel tercih yaklaşımı** bunların arasında yoktur."
+    },
+    {
+      "id": "kurumsal-cikmis-188",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurumda çalışanların kişisel başarıları ve bireysel sorumlulukları öne çıkarılmakta; performans değerlendirmelerinde bireysel hedeflerin gerçekleştirilmesine ve kişisel başarıların ödüllendirilmesine ağırlık verilmektedir. İletişimde de doğrudan ve açık ifade biçimleri tercih edilmektedir.\nBu özellikler kültüre dair verilen aşağıdaki kavramlardan hangisiyle yakından ilişkilidir?",
+      "secenekler": [
+        "Eril kültür",
+        "Güç mesafesi",
+        "Belirsizlikten kaçınma",
+        "Uzun dönemli yönelim",
+        "Bireycilik"
+      ],
+      "cevap": 4,
+      "aciklama": "Hofstede'nin boyutlarından **bireycilik**te kişisel başarı, bireysel sorumluluk ve doğrudan iletişim öne çıkar. Karşıtı olan kolektivizmde ise grup uyumu ve “biz” odaklı iletişim belirgindir."
+    },
+    {
+      "id": "kurumsal-cikmis-189",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurum, kendisini sahip olduğu değerler, özellikler ve kurumsal anlayış üzerinden tanımlamakta; buna karşılık müşteriler, çalışanlar ve diğer dış paydaşlar kurumu kendi deneyimleri ve değerlendirmeleri doğrultusunda algılamaktadır.\nKurumun kendisine ilişkin tanımlaması ile dış paydaşların kurum hakkındaki algısını ifade eden kavramlar sırasıyla aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumsal imaj – Kurumsal kimlik",
+        "Kurumsal itibar – Kurumsal kültür",
+        "Kurumsal vizyon – Kurumsal misyon",
+        "Kurumsal kimlik – Kurumsal imaj",
+        "Kurumsal kültür – Kurumsal itibar"
+      ],
+      "cevap": 3,
+      "aciklama": "Kurumun kendini nasıl tanımladığı **kurumsal kimlik**, dış paydaşların onu nasıl algıladığı **kurumsal imaj**dır. Soru kavramları bu sırayla istediği için A şıkkı ters sıralıdır."
+    },
+    {
+      "id": "kurumsal-cikmis-190",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Postmodern toplumda homojen kitle anlayışının zayıflamasıyla birlikte toplum; farklı kimlikler, alt kültürler ve yaşam tarzları etrafında daha parçalı bir yapı kazanmıştır. Bu durum, kurumların tüm hedef kitlelere aynı mesajı ilettiği geleneksel iletişim anlayışının sorgulanmasına neden olmuştur.\nBu toplumsal dönüşümün kurumsal iletişim açısından temel sonucu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumların farklılaşan toplumsal kimlikleri ortak bir kurumsal söylem altında yeniden bütünleştirmeye yönelmesi",
+        "Kurumların farklı paydaş gruplarına yönelik iletişimlerinde ortak ve standart mesajları koruması",
+        "Kurumların hedef kitlelerini farklılaştırırken iletişimi ağırlıklı olarak tek yönlü bilgi aktarımı biçiminde sürdürmesi",
+        "Kurumların karar alma süreçlerinde paydaş katılımını sınırlı tutması",
+        "Kurumların farklı paydaşların ihtiyaç ve beklentilerine göre iletişimlerini çeşitlendirmesi ve karşılıklı etkileşime dayalı iletişim biçimlerini geliştirmesi"
+      ],
+      "cevap": 4,
+      "aciklama": "Homojen kitle anlayışı yıkılınca herkese tek tip mesaj vermek olanaksızlaşmış; **paydaş odaklı, kişiselleştirilmiş ve diyaloğa dayalı** iletişim zorunlu hâle gelmiştir."
+    },
+    {
+      "id": "kurumsal-cikmis-191",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Sanayi toplumunda üretim süreçlerinin daha düzenli ve verimli hâle getirilmesi amacıyla işlerin bilimsel yöntemlerle analiz edilmesi, hareket ve zaman etütleriyle çalışma süreçlerinin ölçülmesi ve her görev için en iyi, en kısa ve en etkili uygulama biçiminin belirlenmesi gerektiği savunulmuştur. Bu yaklaşımda çalışanların görevleri standartlaştırılmış, iş süreçleri ayrıntılı biçimde tanımlanmış ve insan unsuru büyük ölçüde üretim sürecinin mekanik bir parçası olarak ele alınmıştır.\nBu yönetim anlayışını sistematik biçimde ortaya koyan düşünür ve temel eseri aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Henri Fayol – Genel ve Endüstriyel Yönetim (Administration Industrielle et Générale)",
+        "Elton Mayo – Endüstriyel Uygarlığın İnsan Sorunları (The Human Problems of an Industrial Civilization)",
+        "Frederick Winslow Taylor – Bilimsel Yönetimin İlkeleri (The Principles of Scientific Management)",
+        "Max Weber – Ekonomi ve Toplum (Economy and Society)",
+        "Peter Drucker – Yönetim Uygulaması (The Practice of Management)"
+      ],
+      "cevap": 2,
+      "aciklama": "Zaman ve hareket etütleriyle işi standartlaştıran anlayış **Frederick Winslow Taylor**'un Bilimsel Yönetimin İlkeleri (1911) çalışmasına dayanır ve Taylorizm diye anılır. Fayol ve Weber klasik kuramın diğer temel adlarıdır."
+    },
+    {
+      "id": "kurumsal-cikmis-192",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurumun faaliyetlerinden etkilenen veya kurumun karar ve faaliyetlerini etkileyebilen çalışanlar, tüketiciler, tedarikçiler, yerel topluluklar, sivil toplum kuruluşları ve medya gibi grupların hepsi aşağıdaki kavramlardan hangisiyle ifade edilir?",
+      "secenekler": [
+        "Hissedarlar",
+        "Yöneticiler",
+        "Rakipler",
+        "Paydaşlar",
+        "Müşteriler"
+      ],
+      "cevap": 3,
+      "aciklama": "Kurumu etkileyen ya da kurumdan etkilenen bütün gruplara **paydaşlar** denir: çalışanlar, tüketiciler, tedarikçiler, yerel topluluklar, sivil toplum ve medya. Hissedarlar ya da müşteriler bunların yalnızca bir bölümüdür."
+    },
+    {
+      "id": "kurumsal-cikmis-193",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurumun piyasa değerinin yalnızca sahip olduğu fiziksel varlıklarla açıklanmasının giderek yetersiz kaldığı; marka değeri, güven, itibar ve paydaş ilişkileri gibi soyut unsurların da kurumsal değer üzerinde önemli bir rol oynadığı görülmektedir. Özellikle dijitalleşme ve küreselleşmeyle birlikte kurumların daha geniş ve farklı paydaş gruplarıyla sürekli etkileşim içinde olması, itibarın sistematik biçimde yönetilmesini önemli hâle getirmiştir.\nBu gelişmeler aşağıdakilerden hangisini açıklamaktadır?",
+      "secenekler": [
+        "İtibar yönetiminin akademik ve profesyonel bir alan olarak önem kazanmasını",
+        "Halkla ilişkiler faaliyetlerinin kurumsal yönetimden bağımsızlaşmasını",
+        "Fiziksel varlıkların kurumsal değer açısından temel önemini tamamen kaybetmesini",
+        "Kurumsal iletişimin giderek yalnızca reklam faaliyetlerine dayanmasını",
+        "Kurumların paydaşlarla doğrudan iletişim kurma ihtiyacının azalmasını"
+      ],
+      "cevap": 0,
+      "aciklama": "Dijitalleşme, küreselleşme ve **soyut varlıkların** kurum değerinde öne çıkması, itibar yönetiminin akademik ve profesyonel bir alan olarak gelişmesini sağlamıştır. Fiziksel varlıklar önemini tümüyle yitirmiş değildir."
+    },
+    {
+      "id": "kurumsal-cikmis-194",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir organizasyonu/kurumu rastgele bir insan topluluğundan ayıran temel özellik aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Ortak amaçlar doğrultusunda belirlenmiş kurallar, hiyerarşik yapı ve tutarlı bir iletişim sisteminin bulunması",
+        "Bireylerin farklı gereksinimlerini ortak bir sosyal ilişki ağı içinde karşılaması",
+        "Üyelerin aynı fiziksel ortamda ve benzer zamanlarda bir araya gelmesi",
+        "Üyeler arasında sürekli ve doğrudan iletişim kurulması",
+        "Ortak bir sosyal çevreye ve benzer bireysel özelliklere sahip olunması"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre bir organizasyonu rastgele topluluktan ayıran; **ortak amaçlar, belirli kurallar, hiyerarşik yapı ve tutarlı bir iletişim sistemidir**. Aynı ortamda bulunmak ya da benzer özellikler taşımak yeterli değildir."
+    },
+    {
+      "id": "kurumsal-cikmis-195",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurumun çalışanlara yönelik yönetim anlayışı, kriz anlarındaki tutumu, müşteri ilişkileri, tedarikçi yönetimi, sosyal sorumluluk faaliyetleri ve iş etiği uygulamaları gibi alanlarda ortaya koyduğu fiili eylem ve somut tutumların bütünü aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumsal kültür",
+        "Kurumsal imaj",
+        "Kurumsal davranış",
+        "Kurumsal kimlik",
+        "Kurumsal felsefe"
+      ],
+      "cevap": 2,
+      "aciklama": "Kurumun içeride ve dışarıda ortaya koyduğu fiilî eylem ve somut tutumların bütünü **kurumsal davranış**tır. Kitap bunu kurumun söyledikleriyle (söylem) yaptıkları (eylem) arasındaki ayrımla açıklar."
+    },
+    {
+      "id": "kurumsal-cikmis-196",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurumun varlık nedenini, temel değerlerini, etik ilkelerini ve geleceğe yönelik vizyonunu belirleyen; “Biz kimiz?”, “Neden varız?” ve “Hangi ilkelere bağlı kalacağız?” sorularına yanıt veren düşünsel zemin aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Kurumsal itibar",
+        "Kurumsal felsefe",
+        "Kurumsal imaj",
+        "Kurumsal kimlik",
+        "Kurumsal kültür"
+      ],
+      "cevap": 1,
+      "aciklama": "“Biz kimiz?”, “Neden varız?” ve “Hangi ilkelere bağlı kalacağız?” sorularına yanıt veren düşünsel zemin **kurumsal felsefe**dir. Kurumsal kimlik ise kurumun kendini nasıl tanımlayıp sunduğuyla ilgilidir."
+    },
+    {
+      "id": "kurumsal-cikmis-197",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Raymond Williams’ın “Kültür sıradandır” çıkışı, kültürün yalnızca elit sanat ve entelektüel birikimle sınırlandırılmasına karşı çıkarak gündelik yaşamı ve sıradan insanların deneyimlerini kültür kavramının merkezine taşımıştır.\nBu yaklaşımı geliştiren ve kültürü gündelik yaşamla ilişkilendiren Williams, aşağıdaki kuramsal geleneklerden hangisinin önemli temsilcilerinden biridir?",
+      "secenekler": [
+        "Toronto Okulu",
+        "Chicago Okulu",
+        "İngiliz Kültürel Çalışmalar Okulu",
+        "Yapısalcı Okul",
+        "Frankfurt Okulu"
+      ],
+      "cevap": 2,
+      "aciklama": "Raymond Williams, Birmingham Okulu olarak da anılan **İngiliz Kültürel Çalışmalar Okulu**'nun en önemli adlarındandır; kültürü “bütün bir yaşam biçimi” olarak görür."
+    },
+    {
+      "id": "kurumsal-cikmis-198",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Türkiye’de sanayileşme sürecinin hız kazanmasıyla birlikte yönetim ve kurum alanındaki bilgi birikiminin, üretim süreçlerinin düzenlenmesi, verimliliğin artırılması ve insan kaynağının sevk ve idaresi gibi pratik ihtiyaçlara yanıt verecek biçimde geliştiği görülmektedir. Bu gelişim, yönetim anlayışının yalnızca teorik tartışmalar üzerinden ilerlemediğini; uygulama alanındaki ihtiyaçlarla karşılıklı etkileşim içinde şekillendiğini göstermektedir.\nBuna göre Türkiye’de yönetim ve kurum literatürünün gelişim çizgisini aşağıdakilerden hangisi en doğru biçimde açıklar?",
+      "secenekler": [
+        "Sanayileşme ihtiyaçları doğrultusunda uygulayıcı kuramcılar ve davranışçı yaklaşımlar ekseninde gelişmesi",
+        "Ağırlıklı olarak soyut ve eleştirel kuramlar üzerinden gelişerek uygulamadan bağımsız bir literatür oluşturması",
+        "Küresel yönetim yaklaşımlarından bağımsız olarak yalnızca yerel kurumsal deneyimler üzerinden şekillenmesi",
+        "Öncelikle sembolik iletişim ve kültürel kimlik sorunlarına odaklanarak üretim süreçlerinden uzaklaşması",
+        "Yönetim ve kurum çalışmalarını insan kaynağından bağımsız biçimde, yalnızca teknik verimlilik ölçütleri üzerinden ele alması"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitap, Türkiye'deki yönetim ve kurum yazınının sanayileşmenin pratik ihtiyaçları doğrultusunda ağırlıklı olarak **uygulayıcı kuramcılar ve davranışçı kuramlar** ekseninde geliştiğini belirtir."
+    },
+    {
+      "id": "kurumsal-cikmis-199",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Kurumsal kültürün çalışanlar arasında aktarılması ve sürekliliğinin sağlanmasında kurucu liderler, geçmiş başarılar ve geçmişte kriz ve başarı dönemlerinde sergilenen tutumlar önemli bir işleve sahiptir. Bu anlatılar, çalışanlara kurumun hangi değerleri önemsediğini ve hangi davranışları takdir ettiğini aktarırken ortak hafızanın oluşmasına da katkıda bulunur.\nBuna göre aşağıdakilerden hangisi bu süreci ifade eden kavramdır?",
+      "secenekler": [
+        "Kurumsal kimlik yönetimi",
+        "Kurumsal anlatı ve hikâye anlatıcılığı",
+        "Kurumsal iklim",
+        "Stratejik iletişim",
+        "Kurumsal sosyalleşme"
+      ],
+      "cevap": 1,
+      "aciklama": "Kurucu liderlerin hikâyeleri, geçmiş başarılar ve kriz anlarındaki tutumlar yoluyla kültürün aktarılması **kurumsal (örgütsel) anlatı ve hikâye anlatıcılığı**dır. Kurumsal sosyalleşme ise yeni çalışanın kuruma uyum sürecidir."
+    },
+    {
+      "id": "kurumsal-cikmis-200",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Sanayi toplumunda çalışma ve üretim süreçleri belirli mesai saatlerine, takvimlere ve birbirini izleyen aşamalara göre düzenlenirken, enformasyon toplumunda dijital teknolojiler farklı zamanlarda gerçekleşen faaliyetlerin aynı anda erişilebilir ve etkileşimli hâle gelmesini sağlamıştır. Örneğin bir çalışan dünyanın başka bir yerindeki ekip arkadaşlarıyla eşzamanlı iletişim kurabilmekte, farklı zamanlarda üretilen içeriklere anında erişebilmekte ve çalışma süreçlerini geleneksel mesai sınırlarının dışına taşıyabilmektedir.\nBu durum, aşağıdaki zaman anlayışlarından hangisiyle açıklanır?",
+      "secenekler": [
+        "Çizgisel ve disiplinli zaman",
+        "Kronolojik zaman",
+        "Kurumsal zaman",
+        "Döngüsel zaman",
+        "Zamansız zaman"
+      ],
+      "cevap": 4,
+      "aciklama": "Castells'in ağ toplumunda dijital ağlar anlık ve eşzamanlı erişim sağlar; bu anlayışa **zamansız zaman** denir. Sanayi toplumunun mesai ve takvime bağlı anlayışı ise çizgisel ve disiplinli zamandır."
+    },
+    {
+      "id": "kurumsal-cikmis-201",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Bir kurumda genel müdürün verdiği bir talimat, sırasıyla bölüm yöneticisine, birim sorumlusuna ve çalışana aktarılmaktadır. İletişim belirli kademeler üzerinden yukarıdan aşağıya veya aşağıdan yukarıya doğru ilerlemekte, bu nedenle mesajın her aşamada gecikme veya anlam değişikliğine uğrama ihtimali bulunmaktadır.\nYukarıda verilen iletişim yapısı aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Merkezî Model (Wheel)",
+        "Zincir Modeli",
+        "Dairesel Model (Circle)",
+        "Y Modeli",
+        "Serbest Model (All-Channel)"
+      ],
+      "cevap": 1,
+      "aciklama": "İletişimin dikey hat boyunca kademe kademe aktarıldığı yapı **zincir modeli**dir. Kanal uzadıkça mesajın gecikmesi, çarpıtılması ya da kaybolması riski artar."
+    },
+    {
+      "id": "kurumsal-cikmis-202",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Küresel ölçekte faaliyet gösteren bir kurumun farklı ülkelerde bulunan çalışanları, yöneticileri ve paydaşları fiziksel olarak aynı binada bulunmadan dijital platformlar üzerinden sürekli iletişim kurmakta; toplantılar çevrim içi gerçekleştirilebilmekte, kurumsal bilgiler eş zamanlı olarak farklı coğrafyalara aktarılabilmekte ve karar süreçleri fiziksel merkezden bağımsız biçimde yürütülebilmektedir.\nBu durum, kurumsal iletişim açısından aşağıdaki dönüşümlerden hangisini ifade etmektedir?",
+      "secenekler": [
+        "Kurumsal iletişimde merkezî ve yüz yüze iletişim biçimlerinin yeniden güçlenmesini",
+        "Kurumsal iletişimin fiziksel çalışma ortamına daha fazla bağımlı hâle gelmesini",
+        "Kurumsal iletişimin yalnızca kurumun merkez ofisindeki çalışanlarla sınırlandırılmasını",
+        "Kurumsal iletişimde fiziksel mekânın örgütsel ilişkilerin temel belirleyicisi hâline gelmesini",
+        "Kurumsal iletişimin mekânsal sınırları aşarak dijital ağlar üzerinden eşzamanlı ve sürekli hâle gelmesini"
+      ],
+      "cevap": 4,
+      "aciklama": "Castells'in **akışlar mekânı** kavramına göre bilgi, karar ve iletişim süreçleri dijital ağlarda mekândan bağımsız ve eşzamanlı akar. Diğer şıklar fiziksel mekâna bağımlılığın arttığını söylediği için yanlıştır."
     }
   ]
 }

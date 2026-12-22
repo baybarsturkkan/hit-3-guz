@@ -1,5 +1,5 @@
 <script setup lang="ts">
-import { computed, nextTick, onMounted, ref, useId } from 'vue'
+import { computed, nextTick, onMounted, ref, shallowRef, useId, watch } from 'vue'
 import TestOyna from './TestOyna.vue'
 import { DERSLER, VIZE_SON_UNITE, dersBul } from '../../dersler'
 import { denemeKaydet, durum, yukle } from '../store'
@@ -16,6 +16,9 @@ import {
 
 type Kaynak = SoruKaynagi | 'karisik'
 const KAYNAKLAR: Kaynak[] = ['cikmis', 'unite-sonu', 'yz', 'karisik']
+const ADETLER = [10, 20, 30, 40, 60, 80, 100]
+/** Soru sayısı seçeneği: havuzdaki soruların hepsi */
+const TUMU = 0
 
 const uid = useId()
 const ayarBaslik = ref<HTMLElement | null>(null)
@@ -29,8 +32,9 @@ const eskiDahil = ref(true)
 const sorular = ref<KonumluSoru[]>([])
 const basladi = ref(false)
 const yukleniyor = ref(false)
-const havuz = ref(0)
-const bosHavuz = ref(false)
+/** Seçili ders, sınav ve eski konu ayarının havuzları (yüklenene kadar null) */
+const havuzlar = shallowRef<Record<SoruKaynagi, KonumluSoru[]> | null>(null)
+const hata = ref(false)
 
 const cikmisVar = computed(() => cikmisVarMi(ders.value))
 const uniteSonuVar = computed(() => uniteSonuVarMi(ders.value))
@@ -38,7 +42,10 @@ const uniteSonuVar = computed(() => uniteSonuVarMi(ders.value))
 const kaynakVar = (k: Kaynak) =>
   k === 'cikmis' ? cikmisVar.value : k === 'unite-sonu' ? uniteSonuVar.value : true
 // Seçili kaynak bu derste yoksa karışığa düşülür.
-const etkinKaynak = computed<Kaynak>(() => (kaynakVar(kaynak.value) ? kaynak.value : 'karisik'))
+const etkinKaynak = computed<Kaynak>({
+  get: () => (kaynakVar(kaynak.value) ? kaynak.value : 'karisik'),
+  set: (k) => (kaynak.value = k),
+})
 const kaynakAdi: Record<Kaynak, string> = {
   cikmis: 'Çıkmış sorular',
   'unite-sonu': 'Ünite sonu soruları',
@@ -52,6 +59,7 @@ onMounted(() => {
   const q = new URLSearchParams(window.location.search)
   if (q.get('ders') && dersBul(q.get('ders')!)) ders.value = q.get('ders')!
   if (q.get('tur') === 'final') tur.value = 'final'
+  watch([ders, tur, eskiDahil], havuzHazirla, { immediate: true })
 })
 
 const kapsam = computed(() =>
@@ -60,31 +68,58 @@ const kapsam = computed(() =>
 const hazirUniteler = computed(() => kapsam.value.filter((u) => uniteVarMi(ders.value, u)))
 const eksik = computed(() => kapsam.value.length - hazirUniteler.value.length)
 
+let yuklemeNo = 0
+/** Havuzları yükler; ayar bu sırada yeniden değiştiyse geç gelen eski sonuç yok sayılır. */
+async function havuzHazirla() {
+  const no = ++yuklemeNo
+  hata.value = false
+  try {
+    const h = await havuzlariYukle(ders.value, tur.value, hazirUniteler.value, eskiDahil.value)
+    if (no === yuklemeNo) havuzlar.value = h
+  } catch {
+    // Bağlantı kopması ya da sitenin yeni sürümü: eski ayarın havuzuyla devam edilmez.
+    if (no === yuklemeNo) {
+      havuzlar.value = null
+      hata.value = true
+    }
+  }
+}
+
+/** Seçili kaynağa giren, boş olmayan havuzlar */
+const doluHavuzlar = computed(() => {
+  const h = havuzlar.value
+  if (!h) return []
+  const k = etkinKaynak.value
+  return (k === 'karisik' ? (['cikmis', 'unite-sonu', 'yz'] as SoruKaynagi[]) : [k]).map((x) => h[x]).filter((x) => x.length)
+})
+const havuzAdet = computed(() => doluHavuzlar.value.reduce((t, x) => t + x.length, 0))
+/** Havuzdan küçük seçenekler; havuz kadar ya da daha fazlası "Tümü" ile aynı şeydir. */
+const adetler = computed(() => ADETLER.filter((n) => (havuzlar.value ? n < havuzAdet.value : n <= 40)))
+const seciliAdet = computed<number>({
+  get: () => (adetler.value.includes(adet.value) ? adet.value : TUMU),
+  set: (n) => (adet.value = n),
+})
+/** Sınava girecek soru sayısı (havuz yüklenmeden "Tümü" için bilinmez: 0) */
+const hedefAdet = computed(() => seciliAdet.value || havuzAdet.value)
+
 async function baslat() {
   yukleniyor.value = true
-  const k = etkinKaynak.value
-  const h = await havuzlariYukle(ders.value, tur.value, hazirUniteler.value, eskiDahil.value)
-  if (k === 'karisik') {
-    // Dolu kaynaklardan eşit pay; bir kaynak yetmezse eksik kalan diğerlerinden tamamlanır.
-    const doluHavuzlar = (['cikmis', 'unite-sonu', 'yz'] as SoruKaynagi[]).map((x) => h[x]).filter((x) => x.length)
-    havuz.value = doluHavuzlar.reduce((t, x) => t + x.length, 0)
-    const secilen: KonumluSoru[] = []
-    doluHavuzlar.forEach((x, i) => {
-      const pay = Math.ceil((adet.value - secilen.length) / (doluHavuzlar.length - i))
-      secilen.push(...dengeliSec(x, pay))
-    })
-    if (secilen.length < adet.value) {
-      const kalan = doluHavuzlar.flat().filter((s) => !secilen.includes(s))
-      secilen.push(...dengeliSec(kalan, adet.value - secilen.length))
-    }
-    sorular.value = karistir(secilen)
-  } else {
-    havuz.value = h[k].length
-    sorular.value = dengeliSec(h[k], adet.value)
-  }
+  // Ayar az önce değiştiyse ya da önceki yükleme başarısızsa havuz burada tazelenir.
+  await havuzHazirla()
   yukleniyor.value = false
-  bosHavuz.value = !sorular.value.length
-  if (bosHavuz.value) return
+  if (!havuzAdet.value) return
+  const n = hedefAdet.value
+  // Dolu kaynaklardan eşit pay; bir kaynak yetmezse eksik kalan diğerlerinden tamamlanır.
+  const h = doluHavuzlar.value
+  const secilen: KonumluSoru[] = []
+  h.forEach((x, i) => {
+    secilen.push(...dengeliSec(x, Math.ceil((n - secilen.length) / (h.length - i))))
+  })
+  if (secilen.length < n) {
+    const alinan = new Set(secilen)
+    secilen.push(...dengeliSec(h.flat().filter((s) => !alinan.has(s)), n - secilen.length))
+  }
+  sorular.value = karistir(secilen)
   basladi.value = true
   window.scrollTo({ top: 0 })
 }
@@ -135,9 +170,13 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
       <fieldset class="form-satir">
         <legend class="etiket">Soru sayısı</legend>
         <div class="secim-grup">
-          <label v-for="n in [10, 20, 30, 40]" :key="n" class="cip" :class="{ aktif: adet === n }">
-            <input v-model.number="adet" class="cip-girdi" type="radio" :name="`${uid}-adet`" :value="n" />
+          <label v-for="n in adetler" :key="n" class="cip" :class="{ aktif: seciliAdet === n }">
+            <input v-model="seciliAdet" class="cip-girdi" type="radio" :name="`${uid}-adet`" :value="n" />
             {{ n }}<span class="sr-only"> soru</span>
+          </label>
+          <label class="cip" :class="{ aktif: seciliAdet === TUMU }">
+            <input v-model="seciliAdet" class="cip-girdi" type="radio" :name="`${uid}-adet`" :value="TUMU" />
+            Tümü<template v-if="havuzlar"> ({{ havuzAdet }}<span class="sr-only"> soru</span>)</template>
           </label>
         </div>
       </fieldset>
@@ -151,7 +190,7 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
             :class="{ aktif: etkinKaynak === k, pasif: !kaynakVar(k) }"
           >
             <input
-              v-model="kaynak"
+              v-model="etkinKaynak"
               class="cip-girdi"
               type="radio"
               :name="`${uid}-kaynak`"
@@ -162,7 +201,7 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
           </label>
         </div>
       </fieldset>
-      <label class="form-satir satir-ici"><input v-model="sureli" type="checkbox" /> Süreli (soru başına 1 dakika: {{ adet }}<span aria-hidden="true"> dk</span><span class="sr-only"> dakika</span>)</label>
+      <label class="form-satir satir-ici"><input v-model="sureli" type="checkbox" /> <span>Süreli (soru başına 1 dakika<template v-if="hedefAdet">: {{ hedefAdet }}<span aria-hidden="true"> dk</span><span class="sr-only"> dakika</span></template>)</span></label>
       <label v-if="cikmisDahil" class="form-satir satir-ici">
         <input v-model="eskiDahil" type="checkbox" /> Güncel e-kitapta artık yer almayan eski konulardaki çıkmış soruları da kat
       </label>
@@ -183,7 +222,7 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
           <strong>Yapay zekâ soruları:</strong> Ünite metinlerinden yapay zekâ ile hazırlanmıştır; çıkmış soru
           bulunmayan konular için eklenen sorular da bu gruptadır.
         </li>
-        <li><strong>Karışık:</strong> Mevcut kaynaklardan eşit sayıda soru.</li>
+        <li><strong>Karışık:</strong> Mevcut kaynaklardan eşit sayıda soru; bir kaynağın soruları yetmezse kalanı diğerlerinden gelir.</li>
       </ul>
       <p class="not">
         Sorular kapsamdaki ünitelerden dengeli seçilir. Sınav bitene kadar doğru cevap gösterilmez; yanlış ve boş
@@ -197,7 +236,10 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
       >
         {{ yukleniyor ? 'Hazırlanıyor…' : 'Denemeyi başlat' }}
       </button>
-      <p v-if="bosHavuz" class="not uyari" role="alert">
+      <p v-if="hata" class="not uyari" role="alert">
+        Sorular yüklenemedi. İnternet bağlantını denetleyip sayfayı yenile.
+      </p>
+      <p v-else-if="havuzlar && !havuzAdet" class="not uyari" role="alert">
         Bu seçimde soru bulunamadı; başka bir soru kaynağı ya da sınav türü seç.
       </p>
 
@@ -221,7 +263,6 @@ const turAdi = { vize: 'Vize', final: 'Final', tekrar: 'Tekrar' }
       <p class="not">
         <strong>{{ dersBul(ders)?.ad }}</strong> · {{ turAdi[tur] }} denemesi ·
         {{ kaynakAdi[etkinKaynak].toLocaleLowerCase('tr') }} · {{ sorular.length }} soru
-        <span v-if="sorular.length < adet">(havuzda {{ havuz }} soru vardı)</span>
         · <button type="button" class="metin-dugme" @click="ayarlaraDon">Ayarlara dön</button>
       </p>
       <TestOyna

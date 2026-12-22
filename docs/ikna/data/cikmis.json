@@ -404,8 +404,9 @@
     {
       "id": "ikna-cikmis-023",
       "unite": 3,
-      "sinav": "final",
+      "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2023-24 Büt"
       ],
       "soru": "I. Demografik özellikler II. Kişilik özellikleri III. Biyolojik özellikler Yukarıdakilerden hangisi/hangileri mesaj üzerinde etkili olan unsurlardandır?",
@@ -934,8 +935,9 @@
     {
       "id": "ikna-cikmis-052",
       "unite": 7,
-      "sinav": "final",
+      "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2024-25 Final"
       ],
       "soru": "I. Davranışın neticesinde oluşur. II. Hedefe ulaşılması ile geçici de olsa giderilmiş olur. III. Üzerine tartışmaların sürdüğü bir terimdir.\nGüdülenmeye ilişkin olarak yukarıdakilerden hangisi/hangileri söylenebilir?",
@@ -1890,6 +1892,330 @@
       ],
       "cevap": 0,
       "aciklama": "Soruya soruyla yanıt vermek, iknacının zor bir sorudan kaçmasını sağlar."
+    },
+    {
+      "id": "ikna-cikmis-105",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Ethos – Dinleyicinin duygu durumu\nII. Pathos – Konuşmacının kişiliği\nIII. Logos – Konuşmanın içeriği ve mantık\nYukarıdaki eşleştirmelerden hangisi/hangileri doğrudur?",
+      "secenekler": [
+        "Yalnız III",
+        "I ve III",
+        "I ve II",
+        "Yalnız II",
+        "Yalnız I"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitapta **ethos** konuşmacının kişiliği, **pathos** dinleyicinin duygu durumu, **logos** ise konuşmanın içeriği ve mantıktır. I ve II'de ethos ile pathosun karşılıkları yer değiştirmiştir; yalnız III doğrudur."
+    },
+    {
+      "id": "ikna-cikmis-106",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Zaman\nII. Söylev\nIII. Gürültü\nYukarıdakilerden hangisi/hangileri retoriğin içerisinde yer alan kavramlardandır?",
+      "secenekler": [
+        "I ve II",
+        "Yalnız III",
+        "Yalnız I",
+        "Yalnız II",
+        "I ve III"
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre retorik **zaman, söylev ve amaç** olmak üzere üç kavram içerdiği için “retoriksel üçleme” diye anılır. Gürültü ise iletişim sürecinin bir ögesidir, retoriğin değil."
+    },
+    {
+      "id": "ikna-cikmis-107",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Tutum nedir?",
+      "secenekler": [
+        "Bir insanın toplum içindeki rolünü belirleyen bir özellik olarak tanımlanır.",
+        "Sosyal normlara uygun davranışları ifade eden bir ölçüttür.",
+        "Bir nesnenin fiziksel özelliklerini tanımlayan bir kavramdır.",
+        "Bir bireyin, bir nesne veya duruma karşı geliştirdiği düşünce, duygu ve davranış eğilimlerinin toplamıdır.",
+        "Bir bireyin belirli bir olay karşısında yaşadığı kısa süreli duygusal tepki olarak tanımlanır."
+      ],
+      "cevap": 3,
+      "aciklama": "Kitap tutumu, bireyin psikolojik bir nesneye karşı geliştirdiği **duygu, düşünce ve davranışlarla** biçimlenen eğilim olarak tanımlar. Kısa süreli duygusal tepki ya da toplumsal rol tutum değildir."
+    },
+    {
+      "id": "ikna-cikmis-108",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Sağduyu\nII. İyi ahlaki karakter\nIII. İyi niyet\nIV. Samimiyet\nV. Özgüven\nAristoteles, hatibin karakterine güven sağlanması ve bir şeye inandırabilmesi için üç unsur barındırması gerektiğini belirtmiştir.\nYukarıdakilerden hangisi/hangileri bu unsurlardandır?",
+      "secenekler": [
+        "I, II ve III",
+        "II, III ve IV",
+        "I, II ve IV",
+        "I, II ve V",
+        "I, III ve IV"
+      ],
+      "cevap": 0,
+      "aciklama": "Aristoteles'e göre hatibin güven vermesi ve inandırabilmesi için üç şey gerekir: **sağduyu, iyi ahlaki karakter ve iyi niyet**. Samimiyet ve öz güven, 2. ünitede kaynağın güven unsurları arasında geçer."
+    },
+    {
+      "id": "ikna-cikmis-109",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Konuşma\nII. Konuşmacı\nIII. Dinleyiciler\nIV. Ortam\nV. Gürültü\nYukarıdakilerden hangisi/hangileri Aristoteles’in Retorik eserinde iletişimin sahip olması gereken temel ögelerdendir?",
+      "secenekler": [
+        "I, III, IV ve V",
+        "I, II, III ve IV",
+        "I, II ve III",
+        "I ve III",
+        "II ve III"
+      ],
+      "cevap": 2,
+      "aciklama": "Aristoteles, Retorik'te iletişimin üç temel ögesini **konuşmacı, konuşma ve dinleyiciler** olarak sayar. Ortam ve gürültü bu üçlüde yer almaz."
+    },
+    {
+      "id": "ikna-cikmis-110",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Kitlelerde gözlemlenebilecek karakteristik özelliklere ilişkin olarak aşağıdakilerden hangisi söylenemez?",
+      "secenekler": [
+        "Kitlelerin abartı ve sadelik hali şüphe ve kararsızlığı artırır.",
+        "Kitleler bilinçaltı tarafından yönlendirilir.",
+        "Kitle etkilenmeye hazırdır.",
+        "Telkin ve bulaşma yoluyla duygular çok hızlı yayılır.",
+        "Kitleler muhafazakârlık güdüsüne sahiptirler."
+      ],
+      "cevap": 0,
+      "aciklama": "Kitaba göre kitlenin abartı ve sadelik hâli şüphe ve kararsızlığı **yok eder**, artırmaz. Diğer şıklar kitlelerin sayılan özelliklerindendir: bilinçaltıyla yönlenme, telkine açıklık, duyguların hızla yayılması ve tutuculuk."
+    },
+    {
+      "id": "ikna-cikmis-111",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "İletişimin doğru ve sağlıklı olabilmesinin temel koşulu aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Nesnelerin ve diğer insanların tanımlanması",
+        "Karşılıklı mesaj alışverişinin olması",
+        "İletişimin en az iki kişi arasında gerçekleşmesi",
+        "İletişim taraflarının benzer simgeler sistemine sahip olması, bu simgelerin iletişimde kullanılması",
+        "Etkileşimi sağlaması"
+      ],
+      "cevap": 3,
+      "aciklama": "Tarafların **benzer simgeler sistemine** sahip olması ve bu simgeleri kullanması, doğru ve sağlıklı iletişimin temel koşuludur; ortak simgeler yoksa kurulan iletişim etkisiz ve anlamsız kalır."
+    },
+    {
+      "id": "ikna-cikmis-112",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Güvenilirliğe ilişkin aşağıdakilerden hangisi söylenemez?",
+      "secenekler": [
+        "Güvenin olmadığı ilişki düzlemlerinde sorunların yaşanması da çok olağandır.",
+        "Güven oluşumu, iletişimin her iki tarafı için de geçerlidir.",
+        "Karşıdaki kişinin isteyerek zarar vermeyeceğine yönelik inançtır.",
+        "Güvenin olduğu ikili ilişkilerde, iletişim taraflarının güvenin zedelenmemesi için çaba sarf etmesi ya da hassasiyet göstermesi ihtiyacı ortadan kalkar.",
+        "Güven üzerine kurulmuş ilişkiler, bu güveni devam ettirme niyetiyle âdeta sessiz bir anlaşma yapmış ilişkilerdir."
+      ],
+      "cevap": 3,
+      "aciklama": "Güvene dayalı ilişkide de güven zarar görebilir; bu yüzden tarafların onu korumak için **çaba ve hassasiyet göstermesi zorunludur**. D şıkkı bunun tersini söyler."
+    },
+    {
+      "id": "ikna-cikmis-113",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Kişi, kendisiyle ilgili konuşulduğunda ne duymak istiyorsa bu ….. oluşturur.” cümlesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "öz beni",
+        "algılanan beni",
+        "saptanan beni",
+        "gerçek beni",
+        "ideal beni"
+      ],
+      "cevap": 4,
+      "aciklama": "Her insanın bir **ideal ben**i vardır; kişinin kendisi hakkında duymak istedikleri bunu oluşturur. Öz güven/öz saygı, ideal ben ile gerçek ben arasındaki farkla ilgilidir."
+    },
+    {
+      "id": "ikna-cikmis-114",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Kişinin kendi yeteneklerine, bilgi ve becerilerine duyduğu güven” olarak tanımlanan kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Tutarlılık",
+        "Samimiyet",
+        "Uzmanlık",
+        "Analitik düşünme",
+        "Özgüven"
+      ],
+      "cevap": 4,
+      "aciklama": "Kaynağın güven unsurlarından **öz güven**, kişinin kendi yetenek, bilgi ve becerilerine duyduğu güvendir. Uzmanlık ise kişinin belli bir konudaki bilgi birikimine duyulan güvendir."
+    },
+    {
+      "id": "ikna-cikmis-115",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aristoteles’in üç ikna kanıtından biri olan, konuşan kişinin bireysel karakter özellikleriyle birlikte düşünülen kanıt aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Animus",
+        "Logos",
+        "Ethos",
+        "Pathos",
+        "Anima"
+      ],
+      "cevap": 2,
+      "aciklama": "Aristoteles'in artistik kanıtlarından **ethos**, konuşanın kişisel karakter özellikleriyle ilgilidir. Pathos dinleyenin duygularına, logos sözlerin mantığına dayanır."
+    },
+    {
+      "id": "ikna-cikmis-116",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Tutumun davranışsal yönü değiştirilirse bilişsel yönünün de zamanla davranışa uyum sağlayacak bir şekilde değiştiği görülmektedir. Söz konusu yönde bir tutum değişimi düşüncesinin ……………… tarafından ortaya atıldığı bilinmektedir.” İfadesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "Fritz Heider",
+        "Eric Erickson",
+        "Carl Gustave Jung",
+        "Leon Festinger",
+        "Sigmund Freud"
+      ],
+      "cevap": 3,
+      "aciklama": "Davranış değişince düşüncenin de zamanla ona uyum sağladığı görüşü, bilişsel çelişki kuramının sahibi **Leon Festinger**'e aittir. Heider ise insanlar arası ilişkilerde denge arayışını incelemiştir."
+    },
+    {
+      "id": "ikna-cikmis-117",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Kişinin belli bir konudaki bilgi birikimine duyulan güven aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Analitik düşünme",
+        "Samimiyet",
+        "Özgüven",
+        "Tutarlılık",
+        "Uzmanlık"
+      ],
+      "cevap": 4,
+      "aciklama": "Kaynağın güven unsurlarından **uzmanlık**, kişinin belli bir konudaki bilgi birikimine duyulan güvendir. Öz güven kişinin kendine duyduğu güveni, tutarlılık ise söz ile eylemin çelişmemesini anlatır."
+    },
+    {
+      "id": "ikna-cikmis-118",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "I. Bir süreçtir.\nII. Duygu ve düşüncelerin saklanmasıdır.\nIII. Belli bir amacı vardır.\nİletişim ile ilgili olarak yukarıdakilerden hangisi/hangileri söylenebilir?",
+      "secenekler": [
+        "Yalnız III",
+        "Yalnız I",
+        "I ve III",
+        "Yalnız II",
+        "I ve II"
+      ],
+      "cevap": 2,
+      "aciklama": "İletişim bir **süreçtir** ve belli bir **amaca** yöneliktir. Duygu ve düşüncelerin saklanması değil, karşılıklı alışverişidir; bu yüzden II yanlıştır."
+    },
+    {
+      "id": "ikna-cikmis-119",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“………………. insanlar arası kurulan ilişkilerde denge arayışı çerçevesinde insanların birbirlerinin tutumlarını nasıl etkilediğini araştırmıştır.” ifadesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "Sigmund Freud",
+        "Carl Gustave Jung",
+        "Fritz Heider",
+        "Leon Festinger",
+        "Eric Erickson"
+      ],
+      "cevap": 2,
+      "aciklama": "**Fritz Heider**, denge arayışı çerçevesinde insanların birbirinin tutumlarını nasıl etkilediğini araştırmıştır. Festinger ise bireyin kendi duygu, düşünce ve davranışları arasındaki çelişkiyle ilgilenir."
+    },
+    {
+      "id": "ikna-cikmis-120",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Freud’a göre, kitlelerin ruhunun özünü hangi kavram belirler?",
+      "secenekler": [
+        "Anonimlik",
+        "Libido",
+        "İkna",
+        "Sosyal bulaşma",
+        "Telkin"
+      ],
+      "cevap": 1,
+      "aciklama": "Freud, Le Bon ve McDougall'ın telkin kavramı yerine **libido**yu öne çıkarır; kitle ruhunun özünü sevgi, aşk gibi libidoya dayalı bağlar belirler."
+    },
+    {
+      "id": "ikna-cikmis-121",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“Cannetti, kitlede ortaya çıkan ve kitleyi yaratan en önemli olayı ……….. olarak açıklar.” ifadesinde boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "Sosyal bulaşma",
+        "Deşarj",
+        "Telkin yatkınlığı",
+        "Geçicilik",
+        "Kolektiflik"
+      ],
+      "cevap": 1,
+      "aciklama": "Canetti'ye göre kitleyi yaratan en önemli olay **deşarj**dır: bu anda herkes farklılıklarından sıyrılır ve kendini diğerleriyle eşit hisseder. (Kitapta ve kâğıtta ad “Cannetti” diye de yazılmıştır.)"
+    },
+    {
+      "id": "ikna-cikmis-122",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "İknada hedefin duygu durumuna ilişkin olarak aşağıdakilerden hangisi söylenemez?",
+      "secenekler": [
+        "Olumlu duygu durumu halinde hedef, en azından mesajı kabul etmese bile dinleme konusunda karşısındaki kaynakla gerekli uzlaşımı sağlar.",
+        "Hedef konumunda olan kişinin olumsuz bir duygu hâli içinde olması, bu duygu durumundan çıkış yolu aramasını yavaşlatmaktadır.",
+        "Olumlu duygu durumu hâli, kişinin gerginliğinin olmadığı haldir ve bireylerin yeni şeyler öğrenme arzusunu destekleyebilir ve yaratıcılığını arttırabilir.",
+        "Dengesi bozulmuş olan bireyi dengeli konuma getirme çabasında ikna başarıyla gerçekleştirilebilir.",
+        "Olumsuz duygu hâli pek çok zaman bireyin sadece o duyguya odaklanmasına ve diğer mesajlara kapalı olmasına neden olabilmektedir."
+      ],
+      "cevap": 1,
+      "aciklama": "Kitaba göre olumsuz duygu hâli, kişinin bu durumdan çıkış yolu aramasını yavaşlatmaz, **hızlandırır**; çözüm içeren mesajlar bu yüzden etkili olabilir."
     }
   ]
 }

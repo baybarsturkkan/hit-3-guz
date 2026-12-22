@@ -225,6 +225,13 @@
   line-height: 1.55;
   margin: 1rem 0 0.8rem;
 }
+/* Kök zaten yarı kalın: olumsuz yüklem (değildir, yanlıştır…) altı çizilerek ayrılır. */
+.vp-doc .soru-metin strong,
+.vp-doc .tekrar-soru strong {
+  font-weight: 800;
+  text-decoration: underline;
+  text-underline-offset: 0.18em;
+}
 .vp-doc .soru-etiket {
   margin: 0.8rem 0 -0.5rem;
   font-size: 0.78rem;

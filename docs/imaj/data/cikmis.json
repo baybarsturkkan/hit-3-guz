@@ -25,6 +25,7 @@
       "unite": 5,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Biz kendimizi kabul ettik mi, diğerleri de bizi kabul edeceklerdir. Bir kere gerçek kişiliğimiz kabul edildiğinde aşağıdaki durumların hangisinin ilk aşamada gerçekleşmesi düşünülemez?",
@@ -116,6 +117,7 @@
       "unite": 3,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "İnsanlar dış görünüşleriyle karşılanır, şahsiyetleriyle uğurlanırlar. Karşımızdaki kişi hakkında yargılara varmaya başladığımız ilk an karşılaşma anımızdır.\nYukarıdaki ifadede tanımlanan kavram aşağıdakilerden hangisidir?",
@@ -170,6 +172,7 @@
       "unite": 4,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)",
         "2025-26 (B kâğıdı)"
       ],
@@ -207,6 +210,7 @@
       "unite": 1,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi, \"Öz güven nasıl geliştirilebilir?\" sorusunun yanıtı olamaz?",
@@ -279,6 +283,7 @@
       "unite": 5,
       "sinav": "vize",
       "kaynak": [
+        "2026-27 Vize",
         "2025-26 (A kâğıdı)"
       ],
       "soru": "Aşağıdakilerden hangisi imaj kırıcılardan biri olamaz?",
@@ -635,6 +640,276 @@
       ],
       "cevap": 3,
       "aciklama": "Jones ve Pittman'ın taktiklerinden **yalvarma** (supplication), bireyin zayıflıklarını öne çıkararak yardıma muhtaç görünmesidir; göze girme pohpohlamaya, gözdağı ise korkutmaya dayanır."
+    },
+    {
+      "id": "imaj-cikmis-036",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“………………………, her şeyin, her davranışın, her mesajın bir anlam taşıdığı, anlamlandırılması ve bilinçli bir biçimde bu anlamların yönetilmesi gereğinden yola çıkılarak ortaya konan yeni bir konudur.” sözcesindeki boşluğa aşağıdaki kavramlardan hangisi gelmelidir?",
+      "secenekler": [
+        "Marka Yönetimi",
+        "İzlenim Yönetimi",
+        "Yönetişim",
+        "İmaj",
+        "İmgebilim"
+      ],
+      "cevap": 1,
+      "aciklama": "Kitap **izlenim yönetimi**ni, her davranış ve mesajın bir anlam taşıdığı ve bu anlamların bilinçli biçimde yönetilmesi gerektiği düşüncesine dayandırır. Süreç iki yönlüdür."
+    },
+    {
+      "id": "imaj-cikmis-037",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Önemli olan kişisel imajımızı bize kazandıran bir duruma getirmek için sürekli çalışmamız gerektiğidir. Bunun için aşağıdaki seçeneklerden hangisi yapılmamalıdır?",
+      "secenekler": [
+        "Başkalarının beden dilini doğru okumaya çalışmak.",
+        "İletişim becerilerimizi geliştirmek.",
+        "Beden dilini sözlerle birlikte uyumlu bir biçimde kullanmak.",
+        "Beden diliyle olumlu ancak örtük mesajlar vermek.",
+        "Dili daha doğru ve güzel kullanma ve toplum önünde konuşma konularında kendini geliştirmek."
+      ],
+      "cevap": 3,
+      "aciklama": "Beden diliyle olumlu ve **açık** mesajlar vermek gerekir; örtük mesaj vermek kitabın önerilerinin tersidir. Diğer şıkların hepsi kişisel imajı güçlendirmek için sayılan önerilerdendir."
+    },
+    {
+      "id": "imaj-cikmis-038",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdaki seçeneklerden hangisi sağlıklı sorulmuş soruların özelliklerinden biri değildir?",
+      "secenekler": [
+        "Konuşmadaki iyi anlaşılmış bölümlerin tekrarını sağlar.",
+        "Doğru sorunun sorulması konuşmacıyı da mutlu eder.",
+        "Konuşan kişiye bir tür konuyla ilgili olduğunuza ilişkin bir geribildirimdir.",
+        "İlgi göstergesidir.",
+        "Kişinin ilgilendiği alanları ortaya koyar."
+      ],
+      "cevap": 0,
+      "aciklama": "Sağlıklı sorular, konuşmanın iyi değil **az anlaşılmış** bölümlerinin tekrarını sağlar. İlgi göstergesi olması, geri bildirim vermesi ve konuşmacıyı mutlu etmesi ise sayılan özelliklerdendir."
+    },
+    {
+      "id": "imaj-cikmis-039",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Doğru tokalaşma ile ilgili aşağıdaki seçeneklerden hangisi yanlıştır?",
+      "secenekler": [
+        "Başparmakla işaret parmağı arasındaki boşlukta tokalaşılan kişinin avuç içi kavranmalıdır.",
+        "Solak değilseniz öncelikle sağ el uzatılmalıdır.",
+        "Elin avuç içi açık pozisyonda olmalıdır.",
+        "Karşımızdaki kişiyle göz temasında bulunulmalıdır.",
+        "Çok sert ya da çok gevşek tokalaşma yapılmalıdır."
+      ],
+      "cevap": 4,
+      "aciklama": "Doğru tokalaşma çok sert ya da çok gevşek **olmamalıdır**. Göz teması kurmak, sağ eli uzatmak, avuç içini açık tutmak ve karşıdakinin avucunu kavramak ise kitabın doğru tokalaşma tarifidir."
+    },
+    {
+      "id": "imaj-cikmis-040",
+      "unite": 7,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": ".........., profesyonel yaşantımızda başarılı olabilmemiz, çevremizdekilerle iyi ilişkiler kurup kabul görmemiz, örnek gösterilmemiz için uymamız gereken bir dizi nezaket kuralıdır.\nYukarıdaki cümlede boş bırakılan yere aşağıdakilerden hangisi getirilmelidir?",
+      "secenekler": [
+        "Fiyat etiketi",
+        "Ürün etiketi",
+        "İş etiketi",
+        "Telefon etiketi",
+        "Kitap etiketi"
+      ],
+      "cevap": 2,
+      "aciklama": "Profesyonel yaşamda uyulması gereken nezaket kurallarına **iş etiketi**, diğer adıyla iş adabı denir."
+    },
+    {
+      "id": "imaj-cikmis-041",
+      "unite": 4,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "İyi izlenimli birinin karakter özellikleri arasında aşağıdakilerden hangisi yer almaz?",
+      "secenekler": [
+        "Sıcakkanlı",
+        "Anlayışlı",
+        "Nazik",
+        "Kibar",
+        "Benmerkezci"
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap iyi izlenimli kişiyi sıcakkanlı, nazik, kibar ve anlayışlı olarak anlatır; ayrıca **sen merkezci** olmayı, yani ilgiyi karşıdakine yöneltmeyi önerir. Benmerkezcilik bunun tersidir."
+    },
+    {
+      "id": "imaj-cikmis-042",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi Ken Cooper’e göre iyi bir selamlaşmanın beş aşamasından biri değildir?",
+      "secenekler": [
+        "Seremoninin son safhası göz temasıdır.",
+        "Üçüncü aşama “selam”dır ve selamlarken karşımızdaki kişinin adı da zikredilir.",
+        "Konuşmaya karar verdiğimizde “gördüm” aşamasına geçilir ve kaş kaldırarak süreç başlatılır.",
+        "Gerçek bir selamlaşmanın ilk aşaması “görme”dir.",
+        "Selamlaşmanın dördüncü aşaması avuç içinin sunulmasıdır. Bunu el sallayarak da yapabiliriz."
+      ],
+      "cevap": 3,
+      "aciklama": "Ken Cooper'a göre ilk aşama “görme” değil **“bakma”**dır. Sıra şöyledir: bakma, gördüm (kaş kaldırma), selam, avuç içinin sunulması, göz teması."
+    },
+    {
+      "id": "imaj-cikmis-043",
+      "unite": 1,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Eleri Sampson’un “yol kesiciler” biçiminde nitelendirdiği bir dizi zihinsel engel, açık iletişim hatlarında karışıklığa yol açar ve araya karışanın ne olduğunu anlamadan karşımızdaki kişiyle uyuşamayacağımıza karar veririz. Aşağıdaki seçeneklerden hangisi bu engellerden biri olarak eksik ifade edilmiştir?",
+      "secenekler": [
+        "Yargı",
+        "Yaş",
+        "Deneyim",
+        "Toplumsal etmenler",
+        "Ekinsel farklılıklar"
+      ],
+      "cevap": 0,
+      "aciklama": "Eleri Sampson'un “yol kesiciler”i geçmiş deneyim, yaş, **önyargı**, toplumsal etmenler ve ekinsel farklılıklardır. Kâğıtta “önyargı” yerine yalnızca “yargı” yazıldığı için bu şık eksiktir."
+    },
+    {
+      "id": "imaj-cikmis-044",
+      "unite": 5,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi sağlıklı kişisel bir imajı olanların belirtilerinden değildir?",
+      "secenekler": [
+        "Reddedilmekten korkmazlar.",
+        "Hizmette bulunmak ve hizmetçilik yapmak arasındaki ayrımı bilirler.",
+        "Arkadaşlık ve tanışıklık arasındaki sınırı çok iyi bilirler.",
+        "Çok fazla söz verirler.",
+        "Kendine güven ve kendini beğenmişlik arasındaki çizgiyi nereden çekeceğini bilirler."
+      ],
+      "cevap": 3,
+      "aciklama": "Sağlıklı kişisel imajı olanlar **fazla söz vermez**. Çok söz vermek, kitapta zayıf kişisel imajın belirtileri arasında anlatılır."
+    },
+    {
+      "id": "imaj-cikmis-045",
+      "unite": 6,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Eli bu şekilde sıkılan kişi tarafından çoğunlukla itici olarak nitelendirilen bir el sıkış biçimidir. Bu şekilde ellerini uzatan kişiler parmaklarını değil, tüm ellerini karşısındakinin eline verirler ama sanki o elin hiç kemiği yok gibidir. Çoğunlukla el sıkmaya alışık olmayan ve bundan rahatsızlık duyan kişiler olabileceği gibi, bu kişiler dokunulmaktan hoşlanmıyor, ama mecbur kaldığı için tokalaşıyor ya da mahrem alanına girildiği için geriliyor olabilirler. Bir diğer olasılık ise kişinin içindeki küstahlık ve saldırganlık duygularını bu gevşek el sıkışı ile maskelemeye çalışıyor olmasıdır.\nYukarıda tanımı yapılan el sıkma stili aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "Eşitlik içeren",
+        "Parmak ezici, maço, mengene ya da güreşçi",
+        "Politikacı eldiven el sıkışı",
+        "Kol kavrayıcılar",
+        "Ölü balık"
+      ],
+      "cevap": 4,
+      "aciklama": "Gevşek, kemiksiz izlenimi veren ve itici bulunan el sıkış **ölü balık**tır; çoğu kişi bunu zayıf karakter göstergesi sayar. Parmak ezici ise bunun tersine saldırgan ve serttir."
+    },
+    {
+      "id": "imaj-cikmis-046",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“……, kendimizin ya da başkalarının zihninde oluşan, bilgilenme, yargılama, ilişkiler gibi etkileşimlerle biçimlenen bir imgedir.” tümcesindeki boşluğa aşağıdaki seçeneklerden hangisi gelmelidir?",
+      "secenekler": [
+        "İmaj",
+        "Özdüzenleme",
+        "Özdenetim",
+        "Özsaygı",
+        "Özgüven"
+      ],
+      "cevap": 0,
+      "aciklama": "**İmaj**, kendimizin ya da başkalarının zihninde oluşan ve bilgilenme, yargılama, ilişkiler gibi etkileşimlerle biçimlenen bir imgedir."
+    },
+    {
+      "id": "imaj-cikmis-047",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Birisiyle düşünce ayrılığına düştüğünüzde hedefiniz “bir tartışmadan galip çıkmak” yerine karşınızdakinin kendi düşüncesini değiştirmesini ve olayları sizin gözünüzle görmesini sağlamak olmalıdır. Bu nedenle onun egosunu işe karıştırmaktan kaçınmalısınız. Bunu gerçekleştirmede aşağıdaki seçeneklerden hangisi size yardımcı olamaz?",
+      "secenekler": [
+        "Karşınızdakinin “onurunu kurtarmasına” olanak tanıyın.",
+        "%100 galibiyet konusunda ısrarcı olmayın.",
+        "Kendi görüşünü dile getirmesine olanak tanıyın.",
+        "Yanıtlamadan önce bekleyin.",
+        "Üçüncü kişi(ler) aracılığıyla konuşmayın."
+      ],
+      "cevap": 4,
+      "aciklama": "Kitap üçüncü kişiler aracılığıyla **konuşmayı önerir**; “konuşmayın” ifadesi bu kuralın tersidir. Diğer şıklar, karşıdakinin egosunu işe karıştırmamak için verilen altı kuraldandır."
+    },
+    {
+      "id": "imaj-cikmis-048",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Aşağıdakilerden hangisi ilk izlenimi olumlu kılmanın yollarından biri olan istenilenin bilinmemesi bağlamında yanlıştır?",
+      "secenekler": [
+        "Profesyonel bir izlenim vermek istiyorsanız, profesyonel biçimde bir ses tonuyla başlayın.",
+        "Karşınızdaki kişiye yaklaşım biçiminiz, ilk sözcüğünüz ve davranışlarınız genellikle ilk görüşmenin tümünün anahtarıyla aynı sesi taşır.",
+        "Resmî olmak istemiyorsanız, ciddi bir ses tonuyla başlayabilirsiniz.",
+        "Ne istediğinizi bilin, sonra ona uygun davranın.",
+        "İlk sözcüklerinizin, davranışlarınızın ve tutumunuzun her zaman anahtar işlevi gördüğünü unutmayın."
+      ],
+      "cevap": 2,
+      "aciklama": "Resmî olmak istemeyen kişi ciddi değil **samimi** bir ses tonuyla başlamalıdır. İlk sözcükler görüşmenin tümünün anahtarını belirlediği için ses tonu istenen izlenime uymalıdır."
+    },
+    {
+      "id": "imaj-cikmis-049",
+      "unite": 2,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "“İletişimin tüm imkanlarını doğru bir biçimde kullanarak kendini etkileyici bir biçimde ifade edebilmektir. Söz konusu yönetimin taktikleriyle içerdeki sizi doğru ve etkili bir biçimde dışarı yansıtarak, profesyonel ve sosyal yaşamdaki rollerinize uygun ve aynı zamanda tutarlı bir profesyonel imaj çizilmelidir. Tutarlılık burada anahtar sözcüktür.” sözcesinde tanımlanan kavram aşağıdakilerden hangisidir?",
+      "secenekler": [
+        "İmaj",
+        "Kariyer yönetimi",
+        "İlk izlenim",
+        "İmaj yönetimi",
+        "Kişisel imaj"
+      ],
+      "cevap": 3,
+      "aciklama": "İletişimin bütün olanaklarını kullanarak kendini etkileyici biçimde ifade etmek **imaj yönetimi**dir; anahtar sözcüğü tutarlılıktır. İmaj ise zihinde oluşan imgenin kendisidir."
+    },
+    {
+      "id": "imaj-cikmis-050",
+      "unite": 3,
+      "sinav": "vize",
+      "kaynak": [
+        "2026-27 Vize"
+      ],
+      "soru": "Sözsüz iletişimin bir kolunu oluşturan nesnel iletişim aşağıdaki ögelerden hangisini içermez?",
+      "secenekler": [
+        "Beden dili",
+        "Kullanılan aksesuarlar",
+        "Kıyafetler",
+        "Sahip olunan tarz",
+        "Seçilen renkler"
+      ],
+      "cevap": 0,
+      "aciklama": "Sözsüz iletişimin üç kolu nesnel, sesli ve sessiz iletişimdir. **Beden dili sessiz iletişime** girer; kıyafet, aksesuar ve sahip olunan tarz ise nesnel iletişimin ögeleridir."
     }
   ]
 }

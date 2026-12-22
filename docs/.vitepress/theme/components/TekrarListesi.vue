@@ -4,7 +4,7 @@ import { withBase } from 'vitepress'
 import TestOyna from './TestOyna.vue'
 import { DERSLER, dersBul, iki } from '../../dersler'
 import { TEKRAR_CIKIS_SERISI, denemeKaydet, durum, tekrarTemizle, tekrardanCikar, yukle } from '../store'
-import { bicimle, idIleSorular, karistir, uniteVarMi, type KonumluSoru } from '../veri'
+import { KAYNAK_ADI, idIleSorular, karistir, soruBicimle, soruKaynagi, uniteVarMi, type KonumluSoru } from '../veri'
 
 const sorular = ref<KonumluSoru[]>([])
 const yukleniyor = ref(true)
@@ -67,7 +67,7 @@ const uniteLink = (s: KonumluSoru) =>
   withBase(s.unite && uniteVarMi(s.ders, s.unite) ? `/${s.ders}/${iki(s.unite)}` : `/${s.ders}/`)
 /** En fazla N soru sınırıyla teste girecek soru sayısı */
 const testAdet = (n: number) => (sinir.value ? Math.min(sinir.value, n) : n)
-const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak ? (s.kaynak.some((k) => k !== 'Ek soru') ? 'Çıkmış soru' : 'Ek soru') : ''].filter(Boolean).join(' · ')
+const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', KAYNAK_ADI[soruKaynagi(s)]].filter(Boolean).join(' · ')
 </script>
 
 <template>
@@ -158,7 +158,7 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', s.kaynak
               <span class="sr-only">Seri {{ durum.tekrar[s.id]?.seri ?? 0 }} / {{ TEKRAR_CIKIS_SERISI }}. </span>
             </span>
             <span class="tekrar-soru">
-              <span v-html="bicimle(s.soru)" />
+              <span v-html="soruBicimle(s.soru)" />
               <small>
                 <a :href="uniteLink(s)">{{ yerAdi(s) }}</a> · {{ durum.tekrar[s.id]?.yanlis }} kez yanlış
               </small>

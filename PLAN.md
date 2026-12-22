@@ -121,6 +121,13 @@ GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparı
 - İstisna (kullanıcı kararı): yazim-cikmis-035 basın kartı — sınavın cevabı (İletişim Başkanlığı) esas; kitabın eski bilgisi (BYEGM) açıklamada not.
 - Birebir kaynak ayrıştırma ve eşleme betikleri oturumun scratchpad'inde kaldı (`tasnif/`); tekrar gerekirse `kaynaklar/cikmis-sorular/*.md` ve kitap metinlerinden yeniden üretilebilir.
 
+## 2026-27 vize soruları ve site taraması (2026-12-22)
+- 6 dersin 2026-27 vize kâğıdı (6×20 soru) havuza işlendi: 74 yeni kayıt; 46 soru havuzda zaten vardı, onların `kaynak` listesine "2026-27 Vize" eklendi. TV kâğıdında aynı soru iki kez sorulmuş (S1 ve S5 → tv-cikmis-001).
+- Yeni id'ler: ikna 105–122, imaj 036–050, kurumsal 183–202, saglik 040–050, tv 047–048 (047 `guncel:false`), yazim 055–062. Cevaplar kitap metniyle karşılaştırıldı, çelişki yok.
+- Güncel çıkmış sayıları: İkna 105 (+17 ek), İmaj 50, Kurumsal 114 (+88 ek), Sağlık 50, TV 48, Yazım 62.
+- Deneme: 40 soru sınırı kalktı. Seçenekler havuza göre 10–100 ve "Tümü (N)"; havuz ayar değiştikçe önceden yüklenir, yükleme hatasında uyarı çıkar.
+- Süre artık saatten hesaplanır (arka plandaki sekmede yavaşlamaz). Olumsuz yüklem veride kalın değilse gösterimde vurgulanır (`veri.ts → soruBicimle`) ve altı çizilir. Tekrar listesindeki kaynak adları deneme sayfasıyla aynı.
+
 ## Sıradaki adımlar
 1. İsteğe bağlı: kurumsal-cikmis-040'ı `guncel:false` yapmak; Kurumsal çıkmış kayıtlarına [A] (2025-26 Vize) kaynağını eklemek.
-2. **Push yapılmadı.** GitHub'da public repo açılınca remote ekleme ve push kullanıcının onayıyla yapılacak; Pages kaynağı "GitHub Actions" seçilecek.
+2. Site yayında (GitHub Pages, `hit-3-guz`): main'e her push kontrol + derleme + yayın çalıştırır.

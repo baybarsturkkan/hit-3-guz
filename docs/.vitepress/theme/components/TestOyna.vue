@@ -2,7 +2,7 @@
 import { computed, nextTick, onBeforeUnmount, onMounted, ref, useId, watch } from 'vue'
 import { withBase } from 'vitepress'
 import { cevapKaydet, durum, yukle } from '../store'
-import { HARFLER, KAYNAK_ADI, bicimle, soruKaynagi, uniteVarMi, type KonumluSoru } from '../veri'
+import { HARFLER, KAYNAK_ADI, bicimle, soruBicimle, soruKaynagi, uniteVarMi, type KonumluSoru } from '../veri'
 import { dersBul, iki } from '../../dersler'
 
 const props = withDefaults(
@@ -36,6 +36,7 @@ const gecen = ref(0)
 /** Bu test sırasında art arda 2. doğruyu alıp tekrar listesinden çıkan sorular */
 const cikanlar = ref(new Set<string>())
 let zamanlayici: ReturnType<typeof setInterval> | undefined
+let baslangic = 0
 
 // ---- Odak ve ekran okuyucu duyuruları ----
 const kok = ref<HTMLElement | null>(null)
@@ -86,18 +87,27 @@ function baslat() {
   cikanlar.value = new Set()
   gecen.value = 0
   duyuruTemizle()
+  baslangic = Date.now()
   clearInterval(zamanlayici)
-  zamanlayici = setInterval(() => {
-    if (bitti.value) return
-    gecen.value++
-    if (props.sureSn) {
-      const kalan = props.sureSn - gecen.value
-      if (kalan <= 0) bitir(true)
-      else if (kalan === 300 && props.sureSn > 300) duyur('Sınavın bitmesine 5 dakika kaldı.')
-      else if (kalan === 60 && props.sureSn > 60) duyur('Sınavın bitmesine 1 dakika kaldı.')
-    }
-  }, 1000)
+  zamanlayici = setInterval(sureIsle, 1000)
   return odakIcerde
+}
+
+/**
+ * Süre tik sayısından değil saatten hesaplanır: arka plandaki sekmede ya da kilitli telefonda
+ * tarayıcı zamanlayıcıyı yavaşlatır, bu yüzden tikler (ve tam 5 dk / 1 dk anı) atlanabilir.
+ */
+function sureIsle() {
+  if (bitti.value) return
+  const onceki = gecen.value
+  const simdi = Math.max(onceki, Math.floor((Date.now() - baslangic) / 1000))
+  gecen.value = props.sureSn ? Math.min(simdi, props.sureSn) : simdi
+  if (!props.sureSn) return
+  const kalan = props.sureSn - gecen.value
+  const gecildi = (esik: number) => props.sureSn - onceki > esik && kalan <= esik
+  if (kalan <= 0) bitir(true)
+  else if (gecildi(60)) duyur('Sınavın bitmesine 1 dakika kaldı.')
+  else if (gecildi(300)) duyur('Sınavın bitmesine 5 dakika kaldı.')
 }
 
 onMounted(() => {
@@ -268,7 +278,7 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
       <div class="ilerleme" aria-hidden="true"><div :style="{ width: ((sira + 1) / sorular.length) * 100 + '%' }" /></div>
 
       <p v-if="etiketGoster" class="soru-etiket">{{ etiket(soru) }}</p>
-      <p :id="`${uid}-kok`" class="soru-metin" v-html="bicimle(soru.soru)" />
+      <p :id="`${uid}-kok`" class="soru-metin" v-html="soruBicimle(soru.soru)" />
       <div class="secenekler" role="group" :aria-labelledby="`${uid}-konum ${uid}-kok`">
         <button
           v-for="(sec_, i) in soru.secenekler"
@@ -365,7 +375,7 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
             <a :href="uniteLink(x.s)">{{ etiket(x.s) }}</a>
           </p>
           <component :is="hAlt" class="inceleme-baslik soru-metin">
-            <span class="sr-only">Soru {{ x.i + 1 }}: </span><span v-html="bicimle(x.s.soru)" />
+            <span class="sr-only">Soru {{ x.i + 1 }}: </span><span v-html="soruBicimle(x.s.soru)" />
             <template v-for="d in [sonucDurumu(x.c, x.s)]" :key="'s' + x.i">
               <span class="durum-etiketi" :class="d.sinif"><span class="sr-only">. </span>{{ d.metin }}</span>
             </template>
