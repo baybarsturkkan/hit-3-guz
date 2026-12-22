@@ -29,7 +29,7 @@ function yeniden() {
 <template>
   <section class="kutu-bilesen">
     <h2 :id="`sorular-${id}`" tabindex="-1">Ünite soruları</h2>
-    <p v-if="yukleniyor" class="not">Sorular yükleniyor…</p>
+    <p v-if="yukleniyor" class="not bekleme">Sorular yükleniyor…</p>
     <template v-else>
       <p class="not">
         {{ tum.length }} soru · Her cevaptan sonra açıklamayı oku. Yanlışların otomatik olarak

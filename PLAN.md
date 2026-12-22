@@ -128,6 +128,12 @@ GitHub'da public repo açarsın; remote ekleme ve push'u senin onayınla yaparı
 - Deneme: 40 soru sınırı kalktı. Seçenekler havuza göre 10–100 ve "Tümü (N)"; havuz ayar değiştikçe önceden yüklenir, yükleme hatasında uyarı çıkar.
 - Süre artık saatten hesaplanır (arka plandaki sekmede yavaşlamaz). Olumsuz yüklem veride kalın değilse gösterimde vurgulanır (`veri.ts → soruBicimle`) ve altı çizilir. Tekrar listesindeki kaynak adları deneme sayfasıyla aynı.
 
+## Geçişler ve arayüz düzeltmeleri (2026-12-23)
+- Geçişler `custom.css` → "Geçişler" bölümünde (soru, kart, açıklama, liste) ve `theme/index.ts`te (sayfa, tema, "Bu sayfada" kaydırması). `prefers-reduced-motion` açıksa hepsi kapanır.
+- Seçili çip kalın yazıyla değil çift kenarla gösterilir (yazı kalınlaşınca düğmeler kayıyordu).
+- `config.mts`: ek alan kalın ifadeler (`**"x"**tır`) artık doğru işlenir, emoji kısaltmaları kapalı, boş köşeli tablolarda ilk sütun satır başlığı, tablolar `.tablo-kaydir` içinde.
+- Varsayılan temanın menü, arama ve sayfa bölgesi işaretlemesi `theme/index.ts`te düzeltilir; VitePress yükseltilirse yeniden denenmeli.
+
 ## Sıradaki adımlar
 1. İsteğe bağlı: kurumsal-cikmis-040'ı `guncel:false` yapmak; Kurumsal çıkmış kayıtlarına [A] (2025-26 Vize) kaynağını eklemek.
 2. Site yayında (GitHub Pages, `hit-3-guz`): main'e her push kontrol + derleme + yayın çalıştırır.

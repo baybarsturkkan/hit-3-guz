@@ -37,6 +37,8 @@ const gecen = ref(0)
 const cikanlar = ref(new Set<string>())
 let zamanlayici: ReturnType<typeof setInterval> | undefined
 let baslangic = 0
+/** Soru geçiş animasyonunun yönü */
+const yon = ref<'ileri' | 'geri'>('ileri')
 
 // ---- Odak ve ekran okuyucu duyuruları ----
 const kok = ref<HTMLElement | null>(null)
@@ -156,6 +158,7 @@ function sec(i: number) {
 function soruyaGit(i: number) {
   if (i < 0 || i >= props.sorular.length) return
   duyuruTemizle()
+  yon.value = i < sira.value ? 'geri' : 'ileri'
   sira.value = i
   odakla(soruBaslik)
 }
@@ -265,7 +268,7 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
     <!-- Soru çözme ekranı -->
     <template v-else-if="!bitti && soru">
       <div class="test-ust">
-        <component :is="hBaslik" :id="`${uid}-konum`" ref="soruBaslik" class="test-baslik" tabindex="-1">
+        <component :is="hBaslik" :id="`${uid}-konum`" ref="soruBaslik" class="test-baslik" tabindex="-1" :aria-describedby="`${uid}-kok`">
           <span aria-hidden="true">Soru {{ sira + 1 }} / {{ sorular.length }}</span>
           <span class="sr-only">Soru {{ sira + 1 }}, toplam {{ sorular.length }}</span>
         </component>
@@ -277,6 +280,8 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
       </div>
       <div class="ilerleme" aria-hidden="true"><div :style="{ width: ((sira + 1) / sorular.length) * 100 + '%' }" /></div>
 
+      <!-- key: soru değişince blok yeniden kurulur, giriş animasyonu oynar ve önceki şıkkın rengi taşınmaz. -->
+      <div :key="`${sira}-${soru.id}`" class="soru-blok" :class="yon">
       <p v-if="etiketGoster" class="soru-etiket">{{ etiket(soru) }}</p>
       <p :id="`${uid}-kok`" class="soru-metin" v-html="soruBicimle(soru.soru)" />
       <div class="secenekler" role="group" :aria-labelledby="`${uid}-konum ${uid}-kok`">
@@ -309,12 +314,15 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
         </button>
       </div>
 
-      <div v-if="mod === 'aninda' && secili !== null" class="geri-bildirim" :class="secili === soru.cevap ? 'iyi' : 'kotu'">
+      <div v-if="mod === 'aninda' && secili !== null" class="acilan"><div class="acilan-ic">
+      <div class="geri-bildirim" :class="secili === soru.cevap ? 'iyi' : 'kotu'">
         <strong>{{ secili === soru.cevap ? 'Doğru!' : `Yanlış — doğru cevap ${HARFLER[soru.cevap]}.` }}</strong>
         <span v-if="secili !== soru.cevap" class="not"> Tekrar listene eklendi.</span>
         <span v-else-if="cikanlar.has(soru.id)" class="not"> Art arda 2. doğru: tekrar listesinden çıktı <span aria-hidden="true">✓</span></span>
         <span v-else-if="tekrardaMi(soru.id)" class="not"> Tekrar listesinde: bir doğru daha ve çıkıyor.</span>
         <p v-html="bicimle(soru.aciklama)" />
+      </div>
+      </div></div>
       </div>
 
       <div class="test-alt">
@@ -369,7 +377,7 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
       <component :is="hBaslik" class="sr-only">Cevapların</component>
       <label class="filtre"><input v-model="sadeceYanlis" type="checkbox" /> Sadece yanlış/boş olanları göster</label>
       <p v-if="!sonucListesi.length" class="not">Yanlış ya da boş soru yok.</p>
-      <ol v-else class="inceleme">
+      <ol v-else class="inceleme" role="list">
         <li v-for="x in sonucListesi" :key="x.s.id" :value="x.i + 1">
           <p v-if="etiketGoster || mod === 'sinav'" class="soru-etiket">
             <a :href="uniteLink(x.s)">{{ etiket(x.s) }}</a>
@@ -380,7 +388,7 @@ function sonucDurumu(c: number | null, s: KonumluSoru) {
               <span class="durum-etiketi" :class="d.sinif"><span class="sr-only">. </span>{{ d.metin }}</span>
             </template>
           </component>
-          <ul class="secenekler salt">
+          <ul class="secenekler salt" role="list">
             <li v-for="(sec_, i) in x.s.secenekler" :key="i" class="secenek" :class="secenekSinifi(i, x.s, x.c, true)">
               <span class="harf" aria-hidden="true">{{ HARFLER[i] }}</span>
               <span class="secenek-metin">

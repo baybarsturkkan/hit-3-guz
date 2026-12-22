@@ -1,6 +1,6 @@
-import { h, nextTick, ref } from 'vue'
+import { defineComponent, h, nextTick, provide, ref } from 'vue'
 import DefaultTheme from 'vitepress/theme'
-import { inBrowser, type Theme } from 'vitepress'
+import { inBrowser, useData, type Theme } from 'vitepress'
 import './custom.css'
 
 import AnaSayfa from './components/AnaSayfa.vue'
@@ -11,6 +11,33 @@ import DersIlerleme from './components/DersIlerleme.vue'
 import KartDestesi from './components/KartDestesi.vue'
 import TekrarListesi from './components/TekrarListesi.vue'
 import UniteSorulari from './components/UniteSorulari.vue'
+
+/* ---------- Geçişler (hareketi azalt ayarı açıksa hiçbiri çalışmaz) ---------- */
+
+const azHareket = () => window.matchMedia('(prefers-reduced-motion: reduce)').matches
+
+/** Yeni sayfanın içeriği yumuşakça belirir; menüler yerinde kalır. */
+function sayfaBelirsin() {
+  if (azHareket()) return
+  document
+    .querySelector('#VPContent .content-container, #VPContent .VPHome, #VPContent .NotFound')
+    ?.animate([{ opacity: 0, transform: 'translateY(8px)' }, { opacity: 1, transform: 'none' }], {
+      duration: 280,
+      easing: 'cubic-bezier(0.2, 0.7, 0.2, 1)',
+    })
+}
+
+/** "Bu sayfada" bağlantılarında bölüme atlamak yerine kayılır; sayfa değişiminde kaydırma anlık kalır. */
+function bolumeKay(e: MouseEvent) {
+  const kok = document.documentElement
+  const birak = () => kok.classList.remove('yumusak-kaydir')
+  birak()
+  if (!(e.target as Element | null)?.closest?.('.outline-link, .VPLocalNavOutlineDropdown a')) return
+  kok.classList.add('yumusak-kaydir')
+  // Kaydırma sürerken kaldırılırsa sayfa hedefe zıplar.
+  document.addEventListener('scrollend', birak, { once: true })
+  window.setTimeout(birak, 3000) // scrollend desteklemeyen tarayıcılar
+}
 
 /* ---------- Ekran okuyucu desteği (görünür hiçbir şey eklemez) ---------- */
 
@@ -59,6 +86,12 @@ function sayfaDegistiDuyur() {
  * Varsayılan temada İngilizce kalan görünmez etiketler (bileşen dosyalarına dokunmadan) Türkçeleştirilir.
  * Yalnızca aria-label / görünmez (visually-hidden) metinler değişir.
  */
+function ozellik(el: Element, ad: string, deger: string | null) {
+  if (el.getAttribute(ad) === deger) return
+  if (deger === null) el.removeAttribute(ad)
+  else el.setAttribute(ad, deger)
+}
+
 function etiketleriTurkcele() {
   const metin = (sec: string, yeni: string) => {
     document.querySelectorAll(sec).forEach((el) => {
@@ -75,15 +108,101 @@ function etiketleriTurkcele() {
   metin('#doc-footer-aria-label', 'Önceki ve sonraki sayfa')
   etiket('.VPNavBarHamburger', 'Menü')
   etiket('.VPNavBarExtra > button, .VPNavBarExtra .button', 'Diğer ayarlar')
-  // Kenar menüsündeki daralt/genişlet okları: Türkçe ad ve açık/kapalı durumu.
-  document.querySelectorAll<HTMLElement>('.VPSidebarItem .caret[role="button"]').forEach((el) => {
-    const oge = el.closest('.VPSidebarItem')
-    const grup = oge?.querySelector('.item .text')?.textContent?.trim()
-    const ad = grup ? `${grup} bölümü` : 'Bölüm'
-    if (el.getAttribute('aria-label') !== ad) el.setAttribute('aria-label', ad)
-    const acik = oge?.classList.contains('collapsed') ? 'false' : 'true'
-    if (el.getAttribute('aria-expanded') !== acik) el.setAttribute('aria-expanded', acik)
+  // Kenar menüsü grupları: tema iç içe iki düğme üretir. Açılır grupta satırın kendisi tek düğme olur
+  // (açık/kapalı durumuyla), ok yalnız görseldir; açılmayan grup düğme değil başlıktır.
+  document.querySelectorAll('.VPSidebarItem > .item[tabindex], .VPSidebarItem > .item[role]').forEach((el) => {
+    const oge = el.parentElement!
+    if (oge.classList.contains('is-link')) return
+    if (oge.classList.contains('collapsible')) {
+      ozellik(el, 'aria-expanded', oge.classList.contains('collapsed') ? 'false' : 'true')
+      const ok = el.querySelector('.caret')
+      if (ok) {
+        ozellik(ok, 'role', null)
+        ozellik(ok, 'tabindex', null)
+        ozellik(ok, 'aria-label', null)
+        ozellik(ok, 'aria-hidden', 'true')
+      }
+    } else {
+      ozellik(el, 'role', null)
+      ozellik(el, 'tabindex', null)
+    }
   })
+  document.querySelectorAll('.DocSearch-Button-Keys').forEach((el) => ozellik(el, 'aria-hidden', 'true'))
+  // Ana sayfa ve 404 düzeninde <main> yok; belge sayfalarında temanın kendi <main>'i kullanılır.
+  const icerik = document.getElementById('VPContent')
+  if (icerik) ozellik(icerik, 'role', icerik.querySelector('main') ? null : 'main')
+  tablolariDenetle()
+  aramayiDuzenle()
+}
+
+/**
+ * Tema arama penceresini "düğme" rolüyle açar ve sonuç sayısını duyurmaz. Pencere iletişim kutusu,
+ * giriş alanı sonuç listesine bağlı arama kutusu olur; sonuç sayısı yazma durunca okunur.
+ */
+let aramaZamani: number | undefined
+/** Arama açılmadan önce odakta olan öğe ve açıldığı adres: vazgeçilince odak oraya döner. */
+let aramaOncesi: HTMLElement | null = null
+let aramaAdresi: string | null = null
+function odagiIzle(e: FocusEvent) {
+  const el = e.target as HTMLElement | null
+  if (el && !el.closest?.('.VPLocalSearchBox')) aramaOncesi = el
+}
+function aramayiDuzenle() {
+  const pencere = document.querySelector('.VPLocalSearchBox')
+  if (pencere) aramaAdresi ??= location.href
+  else if (aramaAdresi !== null) {
+    const vazgecildi = aramaAdresi === location.href
+    aramaAdresi = null
+    if (vazgecildi && document.activeElement === document.body && aramaOncesi?.isConnected)
+      aramaOncesi.focus({ preventScroll: true })
+  }
+  const giris = pencere?.querySelector<HTMLInputElement>('.search-input')
+  if (!pencere || !giris) return
+  ozellik(pencere, 'role', 'dialog')
+  ozellik(pencere, 'aria-modal', 'true')
+  ozellik(pencere, 'aria-label', 'Sitede ara')
+  for (const ad of ['aria-labelledby', 'aria-expanded', 'aria-haspopup', 'aria-owns']) ozellik(pencere, ad, null)
+  pencere.querySelectorAll('kbd[aria-label]').forEach((el) => ozellik(el, 'role', 'img'))
+  // Sonuçlar arasında oklarla gezilir, Enter açar; içteki bağlantı ayrı bir Tab durağı olmasın.
+  pencere.querySelectorAll('.results a.result').forEach((el) => ozellik(el, 'tabindex', '-1'))
+  const sayi = pencere.querySelectorAll('.results .result').length
+  ozellik(giris, 'role', 'combobox')
+  ozellik(giris, 'aria-expanded', sayi ? 'true' : 'false')
+  ozellik(giris, 'aria-haspopup', 'listbox')
+
+  let bolge = pencere.querySelector<HTMLElement>('.arama-duyurusu')
+  if (!bolge) {
+    bolge = document.createElement('div')
+    bolge.className = 'arama-duyurusu sr-only'
+    bolge.setAttribute('role', 'status')
+    pencere.querySelector('.shell')?.append(bolge)
+  }
+  const metin = !giris.value.trim() ? '' : sayi ? `${sayi} sonuç` : 'Sonuç bulunamadı'
+  window.clearTimeout(aramaZamani)
+  aramaZamani = window.setTimeout(() => {
+    if (bolge.textContent !== metin) bolge.textContent = metin
+  }, 600)
+}
+
+/** Taşan tablo klavyeyle kaydırılabilsin; sığan tablo gereksiz Tab durağı olmasın. */
+function tablolariDenetle() {
+  document.querySelectorAll<HTMLElement>('.tablo-kaydir').forEach((el) => {
+    const tasiyor = el.scrollWidth > el.clientWidth + 1
+    if (tasiyor === el.hasAttribute('tabindex')) return
+    if (tasiyor) {
+      el.setAttribute('tabindex', '0')
+      el.setAttribute('role', 'group')
+      el.setAttribute('aria-label', 'Yana kayan tablo')
+    } else ['tabindex', 'role', 'aria-label'].forEach((ad) => el.removeAttribute(ad))
+  })
+}
+
+/** Menü grubu düğmesi Enter'ın yanında boşluk tuşuyla da çalışır. */
+function menuBosluk(e: KeyboardEvent) {
+  const el = e.target as HTMLElement | null
+  if (e.key !== ' ' || !el?.matches?.('.VPSidebarItem > .item[role="button"]')) return
+  e.preventDefault()
+  el.click()
 }
 
 let bekleyen = false
@@ -98,8 +217,18 @@ function etiketleriPlanla() {
 
 export default {
   extends: DefaultTheme,
-  Layout: () =>
-    h(DefaultTheme.Layout, null, {
+  Layout: defineComponent(() => {
+    const { isDark } = useData()
+    // Açık/koyu tema bir anda değil çapraz geçişle değişir (tarayıcı desteklemiyorsa eskisi gibi).
+    provide('toggle-appearance', () => {
+      const degistir = () => {
+        isDark.value = !isDark.value
+        return nextTick()
+      }
+      if (typeof document.startViewTransition !== 'function' || azHareket()) degistir()
+      else document.startViewTransition(degistir)
+    })
+    return () => h(DefaultTheme.Layout, null, {
       // Varsayılan footer kenar çubuklu sayfalarda görünmediği için uyarı ayrıca eklenir.
       'doc-footer-before': () =>
         h(
@@ -114,7 +243,8 @@ export default {
           { id: 'sayfa-duyurusu', class: 'sr-only', role: 'status', 'aria-live': 'polite', 'aria-atomic': 'true' },
           duyuru.value,
         ),
-    }),
+    })
+  }),
   enhanceApp({ app, router }) {
     app.component('AnaSayfa', AnaSayfa)
     app.component('BilgiKartlari', BilgiKartlari)
@@ -141,6 +271,12 @@ export default {
     if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', baslat, { once: true })
     else baslat()
 
+    document.addEventListener('click', bolumeKay, true)
+    document.addEventListener('keydown', menuBosluk)
+    document.addEventListener('focusin', odagiIzle)
+    window.addEventListener('resize', etiketleriPlanla)
+
+    let sonYol = location.pathname
     // router.go() ilk yüklemede de bu kancayı çağırır; o çağrı atlanır.
     let ilkYukleme = true
     const onceki = router.onAfterRouteChanged
@@ -151,6 +287,8 @@ export default {
         return
       }
       await nextTick()
+      if (location.pathname !== sonYol) sayfaBelirsin()
+      sonYol = location.pathname
       // Varsayılan tema gezinmeden sonra odağı sayfa başına alır; ondan sonra çalışmak için kısa bekleme.
       window.setTimeout(() => {
         // Başlığa odaklanmak ekran okuyucuya başlığı zaten okutur; duyuru yalnızca

@@ -15,6 +15,8 @@ interface DesteKarti extends Kart {
 const kartlar = ref<DesteKarti[]>([])
 const sira = ref(0)
 const ters = ref(false)
+/** Kart metninin giriş animasyonu: çevirme ya da ileri/geri geçiş */
+const hareket = ref<'cevir' | 'ileri' | 'geri'>('ileri')
 const sadeceBilinmeyen = ref(false)
 const kapsam = ref<'hepsi' | 'vize' | number>('hepsi')
 const yukleniyor = ref(true)
@@ -140,6 +142,7 @@ function git(adim: number) {
   const n = gorunen.value.length
   if (!n) return false
   const onceki = sira.value
+  hareket.value = adim < 0 ? 'geri' : 'ileri'
   sira.value = (sira.value + adim + n) % n
   ters.value = false
   return adim > 0 && n > 1 && sira.value < onceki
@@ -149,6 +152,7 @@ function gez(adim: number) {
   duyur((basaDondu ? `${sonMetni} ${bilinenMetni.value} ` : '') + kartDuyurusu())
 }
 function cevir() {
+  hareket.value = 'cevir'
   ters.value = !ters.value
   if (kart.value) duyur(ters.value ? `Cevap: ${duz(kart.value.arka)}` : `Ön yüz: ${duz(kart.value.on)}`)
 }
@@ -156,6 +160,7 @@ function isaretle(deger: 'biliyorum' | 'tekrar') {
   if (!kart.value) return
   const anahtar = kart.value.anahtar
   const kaldir = durum.kart[anahtar] === deger
+  hareket.value = 'ileri'
   kartIsaretle(anahtar, kaldir ? null : deger)
   let basaDondu = false
   // "Sadece bilmediklerim" açıkken bilinen kart listeden düşer; sıra kendiliğinden sonrakine geçer.
@@ -196,7 +201,7 @@ function tus(e: KeyboardEvent) {
   <section class="kutu-bilesen kartlar" @keydown="tus">
     <h2 v-if="id" :id="`kartlar-${id}`" tabindex="-1">Bilgi kartları</h2>
     <p class="sr-only" aria-live="polite" aria-atomic="true">{{ duyuru }}</p>
-    <p v-if="yukleniyor" class="not">Kartlar yükleniyor…</p>
+    <p v-if="yukleniyor" class="not bekleme">Kartlar yükleniyor…</p>
     <p v-else-if="!kartlar.length" class="not">
       {{ ders ? `${dersBul(ders)?.ad} için henüz kart yok.` : 'Bu ünite için henüz kart yok.' }}
     </p>
@@ -231,7 +236,7 @@ function tus(e: KeyboardEvent) {
             <span>{{ sira + 1 }} / {{ gorunen.length }}</span>
           </span>
           <span class="sr-only">{{ konumMetni() }}. {{ ters ? 'Cevap:' : 'Ön yüz:' }}</span>
-          <span class="kart-metin" v-html="bicimle(ters ? kart.arka : kart.on)" />
+          <span :key="`${kart.anahtar}-${ters}`" class="kart-metin" :class="hareket" v-html="bicimle(ters ? kart.arka : kart.on)" />
           <span v-if="isaretMetni" class="sr-only">{{ isaretMetni }}</span>
           <span class="kart-ipucu" aria-hidden="true">{{ ters ? 'cevap' : 'çevirmek için dokun' }}</span>
           <span class="sr-only">{{ ters ? 'Ön yüze dönmek için bas.' : 'Cevabı görmek için bas.' }}</span>
@@ -252,6 +257,10 @@ function tus(e: KeyboardEvent) {
 </template>
 
 <style scoped>
+/* Ders değişip kartlar yüklenirken altındaki içerik zıplamasın. */
+.kartlar {
+  min-height: 300px;
+}
 /* Program yoluyla odaklanan bilgi satırında fare/dokunma sonrası çerçeve çıkmasın. */
 p[tabindex='-1']:focus:not(:focus-visible) {
   outline: none;

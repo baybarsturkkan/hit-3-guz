@@ -67,23 +67,62 @@ export default defineConfig({
   head: [['meta', { name: 'theme-color', content: '#2f6f62' }]],
   markdown: {
     breaks: false,
+    // ":*" gibi noktalama dizileri emojiye dönüşmesin ("üç türlüdür**:** …").
+    emoji: { shortcuts: {} },
     config(md) {
-      // Başlık yanındaki kalıcı bağlantının ekran okuyucu etiketi Türkçe olsun ("Permalink to" yerine).
-      md.core.ruler.push('tr_baslik_baglantisi', (state) => {
+      // CommonMark, tırnak ya da ayraçla biten kalın ifadeye bitişik eki tanımaz: **"anlamak"**tır yıldızlarıyla
+      // görünürdü. "**" için yalnız boşluğa bakılır: ardında boşluk yoksa açar, önünde boşluk yoksa kapatır.
+      const tara = md.inline.State.prototype.scanDelims
+      md.inline.State.prototype.scanDelims = function (start: number, canSplitWord: boolean) {
+        const s = tara.call(this, start, canSplitWord)
+        if (this.src[start] !== '*' || s.length !== 2) return s
+        const bosluk = (i: number) => i < 0 || i >= this.posMax || /\s/.test(this.src[i])
+        return { ...s, can_open: !bosluk(start + 2), can_close: !bosluk(start - 1) }
+      }
+      // Başlık yanındaki "#" yalnız fareyle kullanılan bir kısayol: başlık iki kez okunmasın, Tab sırasına
+      // girmesin (aynı bağlantılar "Bu sayfada" listesinde var). Dış bağlantının yeni sekmede açıldığı okunur.
+      md.core.ruler.push('tr_baglantilar', (state) => {
         for (const t of state.tokens) {
           if (t.type !== 'inline' || !t.children) continue
-          const metin = t.children
-            .filter((c) => c.type === 'text' || c.type === 'code_inline')
-            .map((c) => c.content)
-            .join('')
-            .trim()
-          for (const c of t.children) {
-            if (c.type === 'link_open' && (c.attrGet('class') || '').includes('header-anchor')) {
-              c.attrSet('aria-label', `${metin} başlığına bağlantı`)
+          let dis = false
+          t.children = t.children.flatMap((c) => {
+            if (c.type === 'link_open') {
+              if ((c.attrGet('class') || '').includes('header-anchor')) {
+                c.attrs = (c.attrs ?? []).filter(([ad]) => ad !== 'aria-label')
+                c.attrSet('aria-hidden', 'true')
+                c.attrSet('tabindex', '-1')
+              }
+              dis = /^https?:/.test(String(c.attrGet('href')))
+            } else if (c.type === 'link_close' && dis) {
+              dis = false
+              const not = new state.Token('html_inline', '', 0)
+              not.content = '<span class="sr-only"> (yeni sekmede açılır)</span>'
+              return [not, c]
             }
-          }
+            return [c]
+          })
         }
       })
+      // Sol üst köşesi boş tablolar iki yönlüdür: boş köşe başlık sayılmaz, ilk sütun satır başlığı olur.
+      md.core.ruler.push('tr_tablo_basliklari', (state) => {
+        const ts = state.tokens
+        let ikiYonlu = false
+        let govde = false
+        ts.forEach((t, i) => {
+          if (t.type === 'table_open') ikiYonlu = govde = false
+          else if (t.type === 'tbody_open') govde = true
+          else if (t.type === 'th_open' && !ts[i + 1].content.trim()) {
+            t.tag = ts[i + 2].tag = 'td'
+            if (ts[i - 1].type === 'tr_open') ikiYonlu = true
+          } else if (t.type === 'td_open' && govde && ikiYonlu && ts[i - 1].type === 'tr_open') {
+            t.tag = ts[i + 2].tag = 'th'
+            t.attrSet('scope', 'row')
+          }
+        })
+      })
+      // Dar ekranda tablo değil sarmalayıcı kayar: display:block tablo yapısını Safari/VoiceOver'da bozuyor.
+      md.renderer.rules.table_open = () => '<div class="tablo-kaydir"><table>\n'
+      md.renderer.rules.table_close = () => '</table></div>\n'
     },
   },
   /**
@@ -130,7 +169,7 @@ export default defineConfig({
       title: 'SAYFA BULUNAMADI',
       quote: 'Aradığın sayfa taşınmış ya da henüz hazırlanmamış olabilir.',
       linkLabel: 'Ana sayfaya dön',
-      linkText: 'Ana sayfa',
+      linkText: 'Ana sayfaya dön',
     },
     footer: {
       message:
@@ -156,7 +195,7 @@ export default defineConfig({
           },
         },
         translations: {
-          button: { buttonText: 'Ara', buttonAriaLabel: 'Sitede ara' },
+          button: { buttonText: 'Ara', buttonAriaLabel: 'Ara' },
           modal: {
             displayDetails: 'Ayrıntılı liste',
             resetButtonTitle: 'Aramayı temizle',

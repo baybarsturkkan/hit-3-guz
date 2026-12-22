@@ -17,16 +17,15 @@ const sonraki = computed(() =>
 
 <template>
   <div class="calistim">
-    <!-- Ad sabit kalır, durum aria-pressed ile okunur ("basılı" / "basılı değil"). -->
+    <!-- Yazı (ve düğmenin adı) sabit kalır; durum onay işaretiyle görünür, aria-pressed ile okunur. -->
     <button
       type="button"
-      class="dugme"
+      class="dugme ikincil"
       :class="{ tamam }"
       :aria-pressed="tamam"
-      aria-label="Bu üniteyi çalıştım"
       @click="calistimDegistir(id)"
     >
-      {{ tamam ? '✓ Bu üniteyi çalıştım' : 'Bu üniteyi çalıştım olarak işaretle' }}
+      <span class="onay" aria-hidden="true">✓</span>Bu üniteyi çalıştım
     </button>
     <span v-if="skor" class="not">
       <span aria-hidden="true">Ünite testi en iyi skorun: {{ skor.enIyi }}/100</span>

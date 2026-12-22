@@ -72,7 +72,7 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', KAYNAK_A
 
 <template>
   <div class="kutu-bilesen">
-    <p v-if="yukleniyor" class="not">Liste yükleniyor…</p>
+    <p v-if="yukleniyor" class="not bekleme">Liste yükleniyor…</p>
 
     <template v-else-if="test">
       <p class="not">
@@ -138,7 +138,7 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', KAYNAK_A
               :aria-controls="`tekrar-liste-${x.d.slug}`"
               @click="acik[x.d.slug] = !acik[x.d.slug]"
             >
-              <span aria-hidden="true">{{ acik[x.d.slug] ? '▾' : '▸' }} </span>{{ x.d.ad }}
+              <span class="acilir-ok" :class="{ acik: acik[x.d.slug] }" aria-hidden="true">▸</span>{{ x.d.ad }}
               <span class="rozet">{{ x.sorular.length }}<span class="sr-only"> soru</span></span>
             </button>
           </h3>
@@ -151,7 +151,7 @@ const yerAdi = (s: KonumluSoru) => [s.unite ? `Ünite ${s.unite}` : '', KAYNAK_A
             </button>
           </span>
         </div>
-        <ul v-show="acik[x.d.slug]" :id="`tekrar-liste-${x.d.slug}`" class="tekrar-liste">
+        <ul v-show="acik[x.d.slug]" :id="`tekrar-liste-${x.d.slug}`" class="tekrar-liste" role="list">
           <li v-for="s in x.sorular" :key="s.id">
             <span class="seri" :title="`Seri: ${durum.tekrar[s.id]?.seri ?? 0}/${TEKRAR_CIKIS_SERISI}`">
               <span v-for="n in TEKRAR_CIKIS_SERISI" :key="n" aria-hidden="true">{{ n <= (durum.tekrar[s.id]?.seri ?? 0) ? '●' : '○' }}</span>
